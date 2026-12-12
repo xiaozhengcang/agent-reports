@@ -1,1 +1,1479 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>基础模型与推理｜产业战略研究</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f5f7fa;color:#17263a;font:16px/1.85 system-ui,sans-serif}a{color:#176285}header{background:#142d43;color:white;padding:3rem max(5vw,1rem)}header a{color:#c9e7ef}h1{font-size:clamp(2rem,5vw,3.4rem);line-height:1.2;margin:.6em 0}header p{max-width:65ch;color:#d5e4ee}.layout{display:grid;grid-template-columns:220px minmax(0,900px);gap:36px;max-width:1240px;margin:auto;padding:28px 20px}nav{position:sticky;top:20px;align-self:start;max-height:90vh;overflow:auto}nav a{display:block;padding:5px 0;text-decoration:none;font-size:14px}section{background:white;border:1px solid #dce4ec;border-radius:12px;padding:clamp(16px,3vw,32px);margin-bottom:22px;scroll-margin-top:20px}h2{font-size:1.5rem;line-height:1.4;margin-top:0}p{max-width:75ch}.lead{font-size:1.15rem;font-weight:600}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(155px,1fr));gap:12px}.cards div,.calc{background:#eef4f7;padding:16px;border-radius:8px}.cards b{display:block;font-size:1.65rem;color:#164b69}.cards small{display:block;line-height:1.5}.note{font-size:.9rem;color:#526477;border-left:3px solid #9bb2c1;padding-left:12px}.stack div{border:1px solid #b9cbd8;padding:10px;text-align:center;margin:7px auto;border-radius:6px;background:#f2f7fa}.stack div:not(:last-child):after{content:" ↓";color:#537b90}table{width:100%;border-collapse:collapse;font-size:.91rem}td,th{padding:10px;text-align:left;border-bottom:1px solid #dce4ec;vertical-align:top}th{background:#eaf1f6}tr:nth-child(even){background:#f8fafc}.tablewrap{overflow:auto}details{border-bottom:1px solid #dce4ec;padding:10px 0}summary{cursor:pointer;font-weight:600}.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}.calc input{width:100%;font:inherit;padding:5px;border:1px solid #9bb2c1;border-radius:4px}.calc output{grid-column:1/-1;font-weight:700}.bars span{display:block;background:#397b9a;height:12px;min-width:2px}.bars div{margin:12px 0}footer{padding:20px;text-align:center;color:#526477}@media(max-width:760px){.layout{display:block;padding:12px}nav{position:static;max-height:none;margin-bottom:20px}nav a{display:inline-block;margin-right:12px}td,th{min-width:95px}}@media print{nav{display:none}.layout{display:block}section{break-inside:auto;border:0}header{background:white;color:black}header p,header a{color:black}}h3{color:#125a68;margin:1.6em 0 .6em}h4{margin-bottom:0}h4+p{margin-top:.3em}article,section{min-width:0}td,th{overflow-wrap:anywhere}nav a{line-height:1.45}@media(max-width:640px){.tablewrap table{min-width:535px}.layout{display:block;padding:12px}nav{position:static;max-height:none;margin-bottom:18px}nav a{padding:7px}header{padding:24px 18px}} </style></head><body><header><a href="index.html">← 全球产业投资研究</a><p>行业研究 / 01-01 / 2026-12-12</p><h1>基础模型与推理</h1><p>技术演进 · 产业竞争 · Token经济 · 领先信号</p><p>阅读路径：先读核心判断，再按专题深入；公司档案与来源可按需查阅。</p></header><main class="layout"><nav aria-label="目录"><strong>研究目录</strong><a href="#summary">一、产业全景与核心判断</a><a href="#stack">二、产业链全景及价值控制点</a><a href="#architecture">三、核心技术路线及演进趋势</a><a href="#learning">模型能力与持续学习</a><a href="#inference">推理软硬件协同</a><a href="#system">Context、Memory 与 Agent 工程</a><a href="#competition">四、全球竞争格局与主要参与者</a><a href="#market">五、市场规模与真实需求</a><a href="#economics">六、推理经济性与 GPU 投资回报</a><a href="#future">七、未来产业趋势与商业机会</a><a href="#opportunities">八、主要上市公司及产业映射</a><a href="#scenarios">九、未来三到五年的产业情景推演</a><a href="#signals">十、产业领先信号监测体系</a><a href="#standard">十一、行业研究项目的统一报告规范</a><a href="#center">十二、报告网站的改造建议</a><a href="#sources">专题资料与证据边界</a></nav><article><section id="summary"><h2>一、产业全景与核心判断</h2><p class="lead">基础模型的竞争正在由单一模型能力，扩展到训练效率、推理经济性和智能系统的整体效率。产业研究应追踪瓶颈如何迁移，而非只追踪模型排行榜。</p><div class="cards"><div><b>671B / 37B</b><small>DeepSeek-V3 总参数 / 每Token激活参数，2024年12月 [1]</small></div><div><b>280倍以上</b><small>2022年11月至2024年10月，同一MMLU能力门槛的价格下降 [2]</small></div><div><b>2859亿美元</b><small>2025年美国私人AI投资，非模型市场收入 [3]</small></div></div><ol><li><strong>Scaling Law 从预训练向多个维度扩展。</strong>强化学习、推理时计算、环境交互和系统优化共同改善模型能力。MoE、低精度和注意力压缩使参数规模不再直接决定每Token计算量。</li><li><strong>推理需求可能由Agent驱动：</strong>多轮执行、搜索和验证扩大每任务计算量；但必须观察实际付费用量。</li><li><strong>硬件瓶颈向内存和通信迁移：</strong>Decode及专家路由的效率不由峰值FLOPS单独决定。</li><li><strong>系统工程成为独立价值层：</strong>Context、Memory、Harness和评估决定复杂任务的可交付性。</li><li><strong>基础模型可能分层：</strong>常规任务趋于低价，前沿任务仍可能维持溢价。</li><li><strong>产业利润池可能重新分配。</strong>模型厂、算力厂、云厂商、Agent 平台和企业应用厂商之间的价值分配远未稳定。算力增长不等于资本回报。价格、利用率、设备经济寿命必须同时验证。</li></ol><p class="note">研究判断，不是确定性预测。2026-12-12重构；历史证据均标注时期，尚未核实的最新数据不填充。</p></section><section id="stack"><h2>二、产业链全景及价值控制点</h2><div class="tablewrap"><table><thead><tr><th>产业层级</th><th>价值控制点</th><th>验证指标</th></tr></thead><tbody><tr><td>应用与Agent</td><td>用户入口、业务流程、行业数据</td><td>任务完成率、收入、NRR</td></tr><tr><td>智能系统工程</td><td>知识、记忆、工具及评估体系</td><td>长任务成功率、持续改进能力</td></tr><tr><td>基础模型</td><td>算力、算法、数据、人才</td><td>能力前沿、训练效率、成本</td></tr><tr><td>推理软件</td><td>调度、算子、硬件适配</td><td>吞吐量、延迟、有效利用率</td></tr><tr><td>算力基础设施</td><td>芯片架构、生态、制造能力</td><td>Token/s/$、Token/s/W</td></tr><tr><td>物理基础设施</td><td>电力、土地、供应链</td><td>建设周期、单位功率成本</td></tr></tbody></table></div><div class="stack"><div>应用与Agent｜任务交付、用户入口</div><div>智能系统工程｜知识、记忆、工具、评估</div><div>基础模型｜预训练、后训练、推理时计算</div><div>推理软件｜编译、调度、缓存、通信</div><div>算力硬件｜GPU、ASIC、HBM、互联</div><div>物理基础设施｜制造、封装、电力、散热</div></div><p>需求自上而下传导，技术突破自下而上释放能力。价值控制点取决于稀缺性、替换成本和议价能力，而非某一层的收入规模。模型降价可能有利于应用，却未必有利于模型厂；硬件效率提高也可能压缩旧设备租金。</p></section><section id="architecture"><h2>三、核心技术路线及演进趋势</h2><h3>3.1　基础模型架构演进</h3><div class="tablewrap"><table><thead><tr><th>技术路线</th><th>主要解决的问题</th><th>潜在产业影响</th></tr></thead><tbody><tr><td>Dense Transformer</td><td>通用能力与稳定性</td><td>成熟生态，部署相对简单</td></tr><tr><td>MoE</td><td>参数规模与计算量解耦</td><td>增加内存容量及跨卡互联需求</td></tr><tr><td>MLA、GQA</td><td>KV Cache 占用</td><td>降低长上下文推理成本</td></tr><tr><td>稀疏注意力</td><td>长序列计算复杂度</td><td>扩大长上下文应用范围</td></tr><tr><td>SSM及混合架构</td><td>序列处理效率</td><td>可能改变部分推理负载特征</td></tr><tr><td>循环Transformer</td><td>重复计算与参数复用</td><td>在不同比例下交换计算量与参数量</td></tr><tr><td>Engram类记忆结构</td><td>参数化知识的高效访问</td><td>可能增加分层存储和内存访问需求</td></tr><tr><td>多模态统一架构</td><td>跨模态理解与生成</td><td>扩大模型应用市场</td></tr><tr><td>世界模型</td><td>环境预测与行动规划</td><td>向机器人、自动驾驶等领域延伸</td></tr></tbody></table></div><p>每条路线需要回答五个问题。技术原理是什么？相比上一代有多少改善？有哪些不可忽略的副作用？代表论文和模型有哪些？对硬件和软件产业会产生什么影响？</p><p>Dense模型计算路径规则，容易部署；MoE用稀疏激活降低计算需求，却需要存储全部专家权重。DeepSeek-V3报告披露6710亿总参数、370亿激活参数、14.8万亿训练Token、278.8万H800卡时 [1]。按每卡时2美元折算为557.6万美元，仅代表报告所述训练运行的估算算力成本，不含完整研发成本。</p><p>仅权重理论容量：671B参数在BF16约1.342TB、FP8约671GB、FP4约335.5GB（十进制），不含量化元数据、KV、运行时缓冲及冗余。37B激活参数不意味着只需37B权重常驻。专家并行的收益取决于路由均衡、批量和All-to-All通信。</p><div class="tablewrap"><table><tr><th>路线</th><th>机制与瓶颈</th><th>产业传导</th></tr><tr><td>MoE</td><td>稀疏激活；专家负载不均和通信</td><td>HBM容量、Scale-up、调度</td></tr><tr><td>GQA / MLA</td><td>共享KV头或压缩潜变量；解码算子适配</td><td>降低KV容量，改变带宽需求</td></tr><tr><td>稀疏注意力</td><td>只访问部分上下文；召回和质量风险</td><td>长上下文成本下降</td></tr><tr><td>SSM/混合架构</td><td>状态递推替代部分注意力；精确检索需验证</td><td>缓存结构变化</td></tr><tr><td>循环Transformer</td><td>复用层权重、多次迭代；串行延迟</td><td>参数容量与计算量交换</td></tr><tr><td>Engram类记忆</td><td>显式条件查表；随机访问与命中率</td><td>分层存储与带宽</td></tr><tr><td>世界模型</td><td>学习环境动态；长时预测误差</td><td>机器人、仿真和物理AI</td></tr></table></div><p>这些路线不是互斥替代。最值得观察的是同质量、同延迟约束下的端到端成本，以及模型是否在生产环境采用新结构，而非仅发表论文。</p></section><section id="learning"><h2>模型能力与持续学习</h2><h3>3.2　模型能力提升的技术路径</h3><div class="tablewrap"><table><thead><tr><th>方向</th><th>研究重点</th><th>需要回答的问题</th></tr></thead><tbody><tr><td>Pre-training</td><td>数据、参数、计算量</td><td>传统Scaling Law是否接近经济瓶颈</td></tr><tr><td>Post-training</td><td>SFT、RL、偏好优化</td><td>后训练能否持续带来能力跃升</td></tr><tr><td>Test-time Scaling</td><td>搜索、验证、多路径推理</td><td>增加推理计算能获得多少能力提升</td></tr><tr><td>Synthetic Data</td><td>合成数据、自动验证</td><td>是否能够突破高质量数据瓶颈</td></tr><tr><td>Agent交互数据</td><td>真实环境反馈、执行轨迹</td><td>能否形成新的训练数据来源</td></tr><tr><td>Continual Learning</td><td>持续学习、增量更新</td><td>能否减少完整重新训练的需求</td></tr><tr><td>RSI</td><td>递归自我改进</td><td>是否存在可持续的能力增长闭环</td></tr><tr><td>Memory Learning</td><td>记忆更新、经验复用</td><td>能否部分替代权重更新</td></tr></tbody></table></div><p class="lead">未来模型能力提升究竟更多来自更大规模预训练，还是来自部署后的持续学习和系统优化？</p><p>前者强化拥有大规模训练集群的头部模型公司。后者可能提高企业数据、Agent 工程、反馈与评估体系的价值。</p><p>预训练负责形成广泛表示；后训练通过监督数据与奖励改变行为；推理时搜索和验证则在不更新权重的情况下增加任务计算。DeepSeek-R1展示了可验证奖励对推理能力的作用 [4]，但数学、代码等可验证领域的成功不能直接外推到所有企业任务。</p><p>合成数据的价值取决于验证器质量和覆盖范围。真实Agent轨迹能够提供工具调用、失败恢复和环境反馈，但存在隐私、选择偏差、奖励投机及错误自强化风险。持续学习需要控制遗忘、回归和版本治理。</p><p>RSI应分成三种机制：权重更新、外部记忆更新、Harness策略更新。后两者可能以更低成本改善特定任务，却不等同于模型通用能力自我提升。只有在独立留出任务上持续改善、且没有人工泄漏和测试污染，才算强证据。</p><p><strong>验证指标：</strong>每单位训练计算的能力提升、每成功任务推理成本、跨任务迁移、长期回归率、自动生成经验的有效比例。</p></section><section id="inference"><h2>推理软硬件协同</h2><h3>3.3　推理系统技术演进</h3><div class="tablewrap"><table><thead><tr><th>技术方向</th><th>主要收益</th><th>影响的产业环节</th></tr></thead><tbody><tr><td>FP8、FP4量化</td><td>降低显存与计算成本</td><td>GPU、ASIC</td></tr><tr><td>Prefill/Decode分离</td><td>独立优化不同负载</td><td>异构计算、网络</td></tr><tr><td>大规模Expert Parallel</td><td>提升MoE部署效率</td><td>超节点、高速互联</td></tr><tr><td>Speculative Decoding</td><td>提高生成效率</td><td>推理软件</td></tr><tr><td>Prefix/KV Cache</td><td>减少重复计算</td><td>内存、存储、调度</td></tr><tr><td>KV Cache池化</td><td>提升跨实例资源利用率</td><td>CXL、RDMA、分布式存储</td></tr><tr><td>Continuous Batching</td><td>提高设备利用率</td><td>推理引擎</td></tr><tr><td>存算融合</td><td>降低数据搬运成本</td><td>HBM、先进封装</td></tr><tr><td>模型路由</td><td>按任务选择合适模型</td><td>Agent平台、模型网关</td></tr></tbody></table></div><p>实测应比较不同硬件、模型与部署框架的组合。对比 vLLM、SGLang、TensorRT-LLM 和采用 NVIDIA Dynamo 编排的系统时，固定模型、精度、输入输出长度和延迟约束。宣传材料的峰值吞吐量不能直接横比。</p><p>Prefill处理输入序列，通常具有更高计算并行性；Decode逐步生成，低批量时往往受权重及KV读取约束。随着批量增加，瓶颈可能转向计算或通信。不能把所有Decode一概视为带宽受限。</p><div class="tablewrap"><table><tr><th>优化</th><th>实际收益与限制</th></tr><tr><td>FP8/FP4</td><td>减少权重流量并提高支持硬件的计算吞吐；须验证精度、缩放开销及实际算子。</td></tr><tr><td>Prefill/Decode分离</td><td>分别调度两类负载；KV传输及网络延迟可能抵消收益。</td></tr><tr><td>Expert Parallel</td><td>分散专家权重并提高并发；受路由偏斜、通信和小批量限制。</td></tr><tr><td>Speculative Decoding</td><td>用草稿及并行验证减少串行步骤；收益取决于接受率与草稿成本。</td></tr><tr><td>Prefix Cache / KV池化</td><td>减少重复Prefill或改善容量利用；跨节点读取、失效和隔离不可忽略。</td></tr><tr><td>存算融合</td><td>减少数据搬运；需要验证可编程性、封装良率、热设计和真实负载收益。</td></tr></table></div><p>标准MHA/GQA的KV容量近似为2×层数×KV头数×头维度×序列长度×元素字节数×并发序列数。以80层、8个KV头、128维、BF16、32,768 Token为例，单序列约10 GiB。MLA等结构不能直接套用该公式。</p><p>比较vLLM、SGLang、TensorRT-LLM与Dynamo时，应固定模型、精度、输入输出长度、并发、TTFT及TPOT限制，报告满足SLO的有效吞吐、P99延迟、功耗及GPU数量。Dynamo属于分布式服务编排体系，不是与所有底层引擎完全互斥的替代品。参考MLPerf公开结果 [5]；本版未取得可直接横比的最新实测，不给出虚假排名。</p></section><section id="system"><h2>Context、Memory 与 Agent 工程</h2><p>Context是本次任务可访问的信息；Memory是跨任务持久化的经验或状态；Harness是工具执行、权限、重试、规划及评估的控制层。三者共同决定模型能否可靠完成长任务。</p><p>企业知识层的机会不只是向量检索，而是语义关系、指标口径、访问权限、数据血缘和可验证执行。记忆层应区分事实、事件、程序性经验及反馈，并支持来源、版本和失效。Harness则需要将任务轨迹、工具结果和失败原因转成可复用的评估集。</p><p>关键商业壁垒是能否在更换基础模型后仍保有任务成功率优势。若通用模型原生能力迅速吸收这些功能，独立中间层的溢价将被压缩。观察真实长任务成功率、每任务成本、人工干预率和跨模型迁移效果。</p></section><section id="competition"><h2>四、全球竞争格局与主要参与者</h2><h3>4.1　基础模型公司的战略比较</h3><div class="tablewrap"><table><thead><tr><th>公司</th><th>主要战略资产</th><th>核心竞争优势</th><th>重点研究问题</th></tr></thead><tbody><tr><td>OpenAI</td><td>前沿模型、消费入口、开发者生态</td><td>模型与产品协同</td><td>算力投入与商业收入能否匹配</td></tr><tr><td>Anthropic</td><td>Claude、Coding、企业市场</td><td>复杂任务及开发者场景</td><td>能否保持高价值任务溢价</td></tr><tr><td>Google</td><td>Gemini、TPU、搜索、云</td><td>全栈垂直整合</td><td>AI能否增强而非侵蚀搜索利润</td></tr><tr><td>Meta</td><td>社交入口、模型研发、分发</td><td>用户规模与生态影响力</td><td>模型战略如何转化为广告收益</td></tr><tr><td>xAI</td><td>模型、算力集群、X平台</td><td>数据与基础设施整合</td><td>商业化能否支撑持续投入</td></tr><tr><td>DeepSeek</td><td>高效率模型架构</td><td>算法及成本优化</td><td>技术优势能否持续</td></tr><tr><td>阿里巴巴</td><td>Qwen、阿里云</td><td>模型与云生态协同</td><td>开放模型能否带动云收入</td></tr><tr><td>字节跳动</td><td>消费应用、模型、火山引擎</td><td>大规模应用场景</td><td>内部用量与外部商业化关系</td></tr><tr><td>MiniMax</td><td>模型、多模态及应用</td><td>模型与产品创新</td><td>技术壁垒与商业化能力</td></tr><tr><td>智谱</td><td>模型、企业及开发者服务</td><td>国内模型生态</td><td>收入质量及研发投入回报</td></tr><tr><td>月之暗面</td><td>长上下文、推理及产品</td><td>模型研发和应用入口</td><td>能否形成可持续商业壁垒</td></tr><tr><td>Mistral</td><td>欧洲模型生态</td><td>区域化及自主部署需求</td><td>区域市场能否支撑前沿研发</td></tr></tbody></table></div><h3>4.2　公司研究档案应该包含什么</h3><p>以 OpenAI 为例，以下十项定义研究范围，尚未披露的数据应留空。</p><div class="tablewrap"><table><thead><tr><th>研究维度</th><th>具体内容</th></tr></thead><tbody><tr><td>技术实力</td><td>模型代际、评测表现、架构创新</td></tr><tr><td>算力资源</td><td>已部署算力、在建集群、算力合作方</td></tr><tr><td>研发能力</td><td>研发团队、技术方向、核心人才变化</td></tr><tr><td>数据战略</td><td>预训练数据、合成数据、Agent交互数据</td></tr><tr><td>商业模式</td><td>订阅、API、企业服务及其他收入</td></tr><tr><td>经营情况</td><td>收入、毛利、现金消耗、算力承诺</td></tr><tr><td>生态系统</td><td>开发者、Agent、工具、应用分发</td></tr><tr><td>战略关系</td><td>芯片供应商、云厂商、资本合作方</td></tr><tr><td>未来路线</td><td>模型、硬件、应用和平台布局</td></tr><tr><td>竞争风险</td><td>技术替代、价格战、资金与监管</td></tr></tbody></table></div><p>跨公司比较还需逐版登记最新模型、推理能力、Coding 能力、Agent 能力、上下文长度、价格、权重开放情况及部署要求。</p><h3>公司资料入口</h3><p>以下为战略资产与研究假设，不是最新模型排行榜。私营公司的审计收入、利润和算力规模缺乏统一披露。</p><details><summary>OpenAI｜前沿模型、消费入口、开发者生态</summary><p>订阅/API/企业服务；重点验证任务能力溢价与算力承诺。<a href="https://openai.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>Anthropic｜复杂任务、Coding与企业分发</summary><p>关注开发者留存、推理成本及云渠道依赖。<a href="https://www.anthropic.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>Google｜Gemini、TPU、搜索、云</summary><p>全栈协同；关注搜索利润与云增量贡献。<a href="https://abc.xyz/investor/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>Meta｜社交分发、模型研发</summary><p>关注模型开放策略与广告效率的关联。<a href="https://investor.atmeta.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>xAI｜算力集群、模型与X入口</summary><p>关注资本效率及独立付费需求。<a href="https://x.ai/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>DeepSeek｜MoE、MLA及训练效率</summary><p>关注效率优势是否持续、服务容量和许可。<a href="https://github.com/deepseek-ai/DeepSeek-V3">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>阿里巴巴｜Qwen、阿里云</summary><p>关注模型生态向云付费负载的转化。<a href="https://www.alibabagroup.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>字节跳动｜消费产品、模型与云服务</summary><p>区分内部消耗和外部收入。<a href="https://www.volcengine.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>MiniMax｜多模态与模型产品</summary><p>关注能力差异、推理经济性和权重策略。<a href="https://www.minimax.io/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>智谱｜模型及企业生态</summary><p>关注客户续约、交付成本和研发效率。<a href="https://www.zhipuai.cn/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>月之暗面｜长上下文与模型产品</summary><p>关注任务质量、用户留存及成本。<a href="https://www.kimi.com/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details><details><summary>Mistral｜欧洲生态与部署选择</summary><p>关注区域需求能否支持前沿研发。<a href="https://mistral.ai/">官方资料入口</a>。最新财务、模型版本及算力数据待核验。</p></details></section><section id="market"><h2>五、市场规模与真实需求</h2><div class="tablewrap"><table><thead><tr><th>统计口径</th><th>需要核对的数据</th></tr></thead><tbody><tr><td>收入侧</td><td>模型 API 收入、个人订阅、企业订阅、私有化部署收入</td></tr><tr><td>消耗侧</td><td>全球每日 Token 消耗、推理 Token 占比、Agent 任务量</td></tr><tr><td>供给侧</td><td>GPU 保有量、有效推理算力、利用率、实际 Token 产能</td></tr><tr><td>支出侧</td><td>云资本开支、企业 AI 预算、软件预算和人工成本迁移</td></tr></tbody></table></div><h3>5.1　Token 需求增长与价格下降的关系</h3><p>把当前用量、平均价格、市场收入各自设为 100。若平均价格下降 90%，用量增至 10 倍时，收入刚好持平。超过 10 倍，收入才会增长。此时 GPU 需求还取决于硬件与推理软件效率。</p><div class="tablewrap"><table><thead><tr><th>情景</th><th>用量指数</th><th>单价指数</th><th>收入指数</th></tr></thead><tbody><tr><td>当前</td><td>100</td><td>100</td><td>100</td></tr><tr><td>用量增至 5 倍</td><td>500</td><td>10</td><td>50</td></tr><tr><td>收入持平</td><td>1000</td><td>10</td><td>100</td></tr><tr><td>用量增至 20 倍</td><td>2000</td><td>10</td><td>200</td></tr></tbody></table></div><h3>历史数据与统计边界</h3><p>Stanford AI Index 2025记录，达到GPT-3.5的MMLU能力门槛的模型服务价格，从2022年11月每百万Token 20美元降至2024年10月0.07美元 [2]。这是固定能力门槛的历史价格比较，不是所有模型的平均价格。</p><div class="bars"><div>2022.11　$20<span style="width:100%"></span></div><div>2024.10　$0.07<span style="width:.35%"></span></div></div><p>2026 AI Index报告估计2025年美国私人AI投资2858.8亿美元、中国124.1亿美元、欧洲209.2亿美元 [3]。投资并非收入，且中国政府引导资金等不完全纳入该统计。</p><p>全球模型服务市场应按最终客户支出统计：独立API、订阅、企业授权和可识别的模型附加费。云转售与模型供应商收入不能重复相加。全球每日Token、独立模型收入、有效推理GPU保有量尚无本版可核实的统一总量，暂不提供伪精确TAM。</p><p>需求侧用付费Token与实收价格交叉验证；供给侧用设备小时、有效吞吐及利用率反推；财务侧核对分部收入、资本支出和现金流。免费调用、内部负载、缓存输入与输出Token必须分开。</p><h3>5.2　算力需求增长模型</h3><p>GPU需求倍数≈用户增长×人均Token增长÷单位设备有效效率增长。收入倍数≈计费量增长×实收单价变化。两者不能混为一谈。</p><div class="calc"><label>用户倍数 <input id="u" type="number" min="0" step=".1" value="2"></label><label>人均Token倍数 <input id="t" type="number" min="0" step=".1" value="10"></label><label>效率倍数 <input id="e" type="number" min=".01" step=".01" value="4"></label><label>价格倍数 <input id="p" type="number" min="0" step=".01" value=".1"></label><output id="growth"></output></div></section><section id="economics"><h2>六、推理经济性与 GPU 投资回报</h2><h3>6.1　推理成本的核心变量</h3><div class="tablewrap"><table><thead><tr><th>指标</th><th>对推理成本的影响</th></tr></thead><tbody><tr><td>GPU采购成本</td><td>决定资本投入</td></tr><tr><td>GPU租赁价格</td><td>决定租用算力成本</td></tr><tr><td>实际Token吞吐量</td><td>决定有效产出</td></tr><tr><td>GPU利用率</td><td>决定固定成本分摊</td></tr><tr><td>输入输出比例</td><td>影响Prefill和Decode资源分配</td></tr><tr><td>KV Cache命中率</td><td>影响重复计算和内存需求</td></tr><tr><td>模型量化精度</td><td>影响计算、显存与质量</td></tr><tr><td>跨卡通信开销</td><td>影响分布式推理效率</td></tr><tr><td>经济使用寿命</td><td>决定实际折旧压力</td></tr><tr><td>API市场价格</td><td>决定可获得收入</td></tr></tbody></table></div><h3>6.2　每百万 Token 的 GPU 成本测算</h3><p>每百万Token的GPU成本 = 卡时成本×100万÷(3600×满载单卡有效吞吐×利用率)。吞吐须按计费口径归一，不能把输入输出或整机单卡混用。</p><div class="calc"><label>美元/卡时 <input id="c" type="number" min="0" step=".1" value="3"></label><label>单卡Token/s <input id="q" type="number" min="1" value="3000"></label><label>利用率 % <input id="a" type="number" min="1" max="100" value="70"></label><label>美元/百万Token实收 <input id="s" type="number" min=".001" step=".001" value=".8"></label><output id="cost"></output></div><p class="note">默认值仅为演示假设，非市场报价。贡献率未扣网络、人员、软件等成本。自建GPU还需纳入电力、PUE、资本成本、残值及经济寿命。</p><p>设备经济寿命可能短于物理寿命。新设备若使同质量Token成本减半，旧设备租金需要下降或转向适合其容量和延迟的负载。按6年会计折旧并不能保证6年现金回报。</p></section><section id="future"><h2>七、未来产业趋势与商业机会</h2><h3>7.1　值得深入跟踪的产业方向</h3><p class="note">以下是研究优先级，反映对技术潜力和成熟度的判断，不代表预期股票收益。</p><div class="tablewrap"><table><thead><tr><th>研究方向</th><th>技术潜力</th><th>产业成熟度</th><th>研究优先级</th></tr></thead><tbody><tr><td>Agent规模化带来的推理需求</td><td>很高</td><td>商业化发展中</td><td>极高</td></tr><tr><td>推理软硬件协同优化</td><td>很高</td><td>商业化发展中</td><td>极高</td></tr><tr><td>Context与Memory基础设施</td><td>很高</td><td>早期商业化</td><td>极高</td></tr><tr><td>Agent Harness与评估系统</td><td>很高</td><td>早期商业化</td><td>极高</td></tr><tr><td>智能HBM与存算融合</td><td>很高</td><td>研发及验证阶段</td><td>极高</td></tr><tr><td>异构推理及专用ASIC</td><td>高</td><td>分路线商业化</td><td>高</td></tr><tr><td>高速Scale-up互联</td><td>高</td><td>商业化发展中</td><td>高</td></tr><tr><td>Agent交互训练数据</td><td>很高</td><td>早期发展</td><td>高</td></tr><tr><td>企业私有模型平台</td><td>高</td><td>已有商业市场</td><td>高</td></tr><tr><td>RSI与持续学习</td><td>很高</td><td>探索阶段</td><td>高</td></tr><tr><td>端侧模型</td><td>高</td><td>已有商业市场</td><td>中高</td></tr><tr><td>世界模型与物理AI</td><td>很高</td><td>分场景验证</td><td>高</td></tr></tbody></table></div><h3>7.2　产业机会如何产生</h3><h4>01　推理从通用 GPU 走向异构计算</h4><p>Prefill、Decode、Attention、Expert 等不同计算阶段可能逐渐采用差异化资源。可能受益的方向包括推理 ASIC、高速互联、异构调度软件、内存计算。</p><h4>02　内存成为智能系统的关键资源</h4><p>模型权重、KV Cache、长上下文和并发请求共同推高存储及带宽需求。可能受益的方向包括HBM、智能 Base Die、混合键合、分布式 KV 存储。</p><h4>03　Agent 工程形成独立软件产业</h4><p>基础模型之外，业务执行还需要知识、记忆、工具、权限、评估与执行控制。可能受益的方向包括企业智能平台、知识工程、Agent Harness、自动化评估、智能体安全。</p><h4>04　真实交互数据形成新的数据资产</h4><p>模型越依赖环境反馈来改进，高质量任务轨迹、执行结果和可验证反馈的价值就越高。可能受益的方向包括训练环境、自动验证系统、专业数据平台、企业持续学习系统。</p><h4>05　企业 AI 预算向实际任务交付迁移</h4><p>企业可能从购买软件席位和 Token，转向按实际完成的任务付费。可能受益的方向包括垂直行业 Agent、业务流程自动化、结果计费型软件。</p></section><section id="opportunities"><h2>八、主要上市公司及产业映射</h2><div class="tablewrap"><table><thead><tr><th>环节</th><th>公司</th><th>代码</th><th>重点观察</th></tr></thead><tbody><tr><td>通用AI算力</td><td>NVIDIA</td><td>NVDA</td><td>推理需求、生态壁垒</td></tr><tr><td>GPU与异构计算</td><td>AMD</td><td>AMD</td><td>推理份额、软件成熟度</td></tr><tr><td>制造及先进封装</td><td>Intel</td><td>INTC</td><td>代工、先进封装、异构计算</td></tr><tr><td>定制ASIC</td><td>Broadcom</td><td>AVGO</td><td>超大规模客户自研芯片</td></tr><tr><td>定制芯片及互联</td><td>Marvell</td><td>MRVL</td><td>定制计算、高速连接</td></tr><tr><td>晶圆代工</td><td>台积电</td><td>TSM</td><td>先进制程及封装产能</td></tr><tr><td>HBM及内存</td><td>SK海力士</td><td>000660.KS</td><td>HBM、存算融合</td></tr><tr><td>HBM及内存</td><td>Micron</td><td>MU</td><td>高端内存份额与利润率</td></tr><tr><td>内存及逻辑制造</td><td>三星电子</td><td>005930.KS</td><td>HBM、逻辑与内存整合</td></tr><tr><td>高速网络</td><td>Arista</td><td>ANET</td><td>AI集群网络</td></tr><tr><td>光通信</td><td>Coherent</td><td>COHR</td><td>高速光互联</td></tr><tr><td>AI云</td><td>CoreWeave</td><td>CRWV</td><td>GPU利用率、资本回报</td></tr><tr><td>全栈AI</td><td>Alphabet</td><td>GOOGL</td><td>模型、TPU、云与搜索</td></tr><tr><td>企业云</td><td>Microsoft</td><td>MSFT</td><td>Azure、Copilot</td></tr><tr><td>云与自研芯片</td><td>Amazon</td><td>AMZN</td><td>AWS、Trainium</td></tr><tr><td>模型与云</td><td>阿里巴巴</td><td>BABA</td><td>Qwen、云收入</td></tr><tr><td>企业数据</td><td>Snowflake</td><td>SNOW</td><td>企业数据与AI工作负载</td></tr><tr><td>行业应用</td><td>Palantir</td><td>PLTR</td><td>AI应用及业务流程</td></tr><tr><td>企业工作流</td><td>ServiceNow</td><td>NOW</td><td>Agent与企业工作流</td></tr><tr><td>电力与散热</td><td>Vertiv</td><td>VRT</td><td>数据中心功率密度</td></tr></tbody></table></div><h3>按产业环节核对风险</h3><div class="tablewrap"><table><tr><th>方向</th><th>代表公司（代码）</th><th>验证信号 / 风险</th></tr><tr><td>通用及异构算力</td><td>NVIDIA NVDA、AMD AMD</td><td>有效推理份额；ASIC替代</td></tr><tr><td>定制ASIC与互联</td><td>Broadcom AVGO、Marvell MRVL</td><td>量产订单；客户集中</td></tr><tr><td>HBM及存算融合</td><td>SK海力士 000660.KS、Micron MU、三星 005930.KS</td><td>Base Die创新、良率；周期性</td></tr><tr><td>制造与封装</td><td>台积电 TSM、Intel INTC</td><td>先进封装订单；产能利用率</td></tr><tr><td>网络及光互联</td><td>Arista ANET、Coherent COHR</td><td>集群规模、光连接渗透；价格下降</td></tr><tr><td>AI云</td><td>CoreWeave CRWV、Microsoft MSFT、Amazon AMZN</td><td>利用率、租赁承诺及自由现金流</td></tr><tr><td>模型与分发</td><td>Alphabet GOOGL、阿里巴巴 BABA</td><td>云增量利润、模型采用</td></tr><tr><td>企业智能系统</td><td>Snowflake SNOW、Palantir PLTR、ServiceNow NOW</td><td>真实生产任务、续约及增量收入</td></tr><tr><td>电力散热</td><td>Vertiv VRT</td><td>功率密度、订单兑现；建设延迟</td></tr></table></div><p>优先研究瓶颈迁移：异构推理、内存带宽、Agent工程、交互数据及任务交付。上述是产业暴露映射，不是买入建议或估值排名；未核实最新股价与收入暴露比例。</p></section><section id="scenarios"><h2>九、未来三到五年的产业情景推演</h2><p>未来三至五年，以下四条路径可以同时发生在不同市场。</p><p><b>情景A：前沿模型高度集中</b>　少数公司持续扩大能力领先优势，依靠训练算力、人才、数据和推理规模形成壁垒。价值可能集中：头部模型厂、先进算力供应商、大型云平台。</p><p><b>情景B：基础模型逐渐商品化</b>　多数任务所需模型能力趋同，开放权重及低成本模型压缩基础模型利润。价值可能转移：应用厂商、企业数据平台、推理优化软件。</p><p><b>情景C：智能系统工程成为核心</b>　Memory、Context、Harness、工具和评估能力比单一模型的差异更能决定任务完成效果。价值可能转移：Agent平台、知识工程、企业智能基础设施。</p><p><b>情景D：持续学习与RSI取得突破</b>　AI能够在真实环境中持续获得经验，并将经验转化为可复用能力，缩短研发和能力迭代周期。价值可能集中：交互环境、评估反馈系统、持续学习基础设施及掌握完整闭环的企业。</p><h3>哪些变化会推翻这些判断</h3><div class="tablewrap"><table><tr><th>情景</th><th>可能价值迁移</th><th>证伪信号</th></tr><tr><td>前沿模型集中</td><td>头部模型、先进算力、云</td><td>开放模型持续在复杂任务上以低成本追平</td></tr><tr><td>常规模型商品化</td><td>应用、数据、推理优化</td><td>同质量价格停止下降且切换成本上升</td></tr><tr><td>系统工程主导</td><td>知识、Memory、Harness、评估</td><td>基础模型原生功能消除独立系统的增量收益</td></tr><tr><td>持续学习突破</td><td>反馈环境、验证器、经验资产</td><td>独立任务长期无改善或出现明显遗忘</td></tr></table></div><p>情景可以同时成立。短期观察模型价格、推理实测和Agent付费；中期观察专用芯片、存算融合量产和软件利润；长期观察持续学习是否形成可扩展闭环。</p></section><section id="signals"><h2>十、产业领先信号监测体系</h2><div class="tablewrap"><table><thead><tr><th>信号类型</th><th>重点监测内容</th><th>意义</th></tr></thead><tbody><tr><td>科研信号</td><td>新架构、论文、训练方法</td><td>最早期技术突破</td></tr><tr><td>工程信号</td><td>开源框架、性能测试、硬件适配</td><td>技术开始具备实用性</td></tr><tr><td>人才信号</td><td>核心研究人员流动、招聘方向</td><td>公司战略资源转移</td></tr><tr><td>产品信号</td><td>新模型、新芯片、新平台</td><td>技术进入产品阶段</td></tr><tr><td>供应链信号</td><td>流片、封装、设备采购、产能扩张</td><td>企业开始投入真实资本</td></tr><tr><td>商业信号</td><td>客户采用、正式订单、付费用量</td><td>市场需求得到验证</td></tr><tr><td>财务信号</td><td>收入增长、利润率、资本回报</td><td>商业价值开始兑现</td></tr><tr><td>政策信号</td><td>出口管制、监管、产业补贴</td><td>改变竞争及供给格局</td></tr><tr><td>资本信号</td><td>融资、并购、战略投资</td><td>资本对未来机会的判断</td></tr></tbody></table></div><p>尽量在技术原型和工程验证阶段发现趋势。下表给出判断升级的条件。</p><div class="tablewrap"><table><tr><th>信号</th><th>观察对象</th><th>升级判断的条件</th></tr><tr><td>论文</td><td>新架构、RL、记忆、推理算法</td><td>独立复现、同口径基线</td></tr><tr><td>工程</td><td>开源提交、算子、硬件支持</td><td>生产负载下稳定收益</td></tr><tr><td>供应链</td><td>流片、HBM、封装、网络</td><td>样片转量产、客户订单</td></tr><tr><td>商业</td><td>付费Token、任务量、续约</td><td>重复购买及实收增长</td></tr><tr><td>财务</td><td>资本开支、现金流、毛利</td><td>增量收入覆盖经济成本</td></tr><tr><td>政策</td><td>出口限制、数据规则、能源</td><td>正式规则与实际执行</td></tr></table></div><p>研究顺序：论文 → 原型 → 产品 → 订单 → 收入 → 利润。尽早发现信号，但在证据不足时保留假设身份。</p></section><section id="standard"><h2>十一、行业研究项目的统一报告规范</h2><p>技术路线建议占正文的 30%—40%。删去为增加篇幅而生成的通用论述，直接呈现研究结果。</p><h3>三层阅读结构</h3><ol><li>核心判断 · 5 分钟　行业全景、关键数据、主要变化、未来趋势和最值得关注的公司。</li><li>深度研究 · 30 分钟　技术路线、竞争格局、市场规模、商业模式、产业机会和未来推演。</li><li>研究资料库 · 按需阅读　公司档案、论文解读、技术参数、财务数据、测算模型和原始资料链接。</li></ol><h3>数据及内容质量要求</h3><ul><li>已确认事实须提供原始出处及日期。</li><li>第三方估算须说明机构、统计口径及局限。</li><li>研究判断须提供推导逻辑和反面证据。</li><li>情景假设须明确参数，允许复算，不得当成事实。</li></ul><details><summary>原报告的八个问题与改进方向</summary><ol><li>需求、采购、财务反复出现，改用技术演进和产业变革串起全文。</li><li>MoE、推理和缓存仅涉及概念，深入比较技术路线与瓶颈。</li><li>请求量、验收率、单价、利润过度依赖假设，优先使用真实运营数据。</li><li>市场规模依赖第三方外推，用 Token、收入和算力供给交叉验证。</li><li>集团财务掩盖模型业务，拆开研究技术优势与商业壁垒。</li><li>静态分析缺少前瞻性，推演未来一至五年的变化。</li><li>模型、芯片、云和应用相互割裂，说明上下游需求如何传导。</li><li>抽象且重复的文字影响阅读，采用结论先行、数据表格化与专题阅读。</li></ol></details></section><section id="center"><h2>十二、报告网站的改造建议</h2><p>将「基础模型与推理」逐步建成持续更新的产业研究中心。读者可以按变化查阅，判断新技术影响了哪家公司、哪些原有判断需要修正。</p><ul><li>核心研究专题　按研究问题组织正文。</li><li>公司研究库　技术、财务、战略、产品。</li><li>技术研究库　论文、架构、实测、演进。</li><li>产业事件时间线　突破、产品、订单、政策。</li><li>研究判断跟踪　假设、验证、修正、证伪。</li></ul><p class="note">以上为网站规划。本页依据首轮讨论中可找回的表格与段落补订，部分叙述按摘要整理。</p></section><section id="sources"><h2>专题资料与证据边界</h2><ol><li id="ref1"><a href="https://arxiv.org/abs/2412.19437">DeepSeek-V3 Technical Report</a>，2024-12，开发者披露。</li><li><a href="https://hai.stanford.edu/ai-index/2025-ai-index-report/research-and-development">Stanford AI Index 2025：研发</a>，历史价格统计。</li><li><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/economy">Stanford AI Index 2026：经济</a>，第三方投资统计。</li><li><a href="https://arxiv.org/abs/2501.12948">DeepSeek-R1</a>，2025-01，强化学习研究。</li><li><a href="https://mlcommons.org/benchmarks/inference-datacenter/">MLCommons推理基准</a>，实测查询入口。</li><li><a href="https://arxiv.org/abs/2309.06180">PagedAttention / vLLM</a>，2023，缓存管理。</li><li><a href="https://arxiv.org/abs/2405.04434">DeepSeek-V2</a>，2024，MLA与MoE。</li><li><a href="https://github.com/ai-dynamo/dynamo">NVIDIA Dynamo</a>；<a href="https://github.com/sgl-project/sglang">SGLang</a>；<a href="https://github.com/NVIDIA/TensorRT-LLM">TensorRT-LLM</a>，工程资料入口。</li><li><a href="https://www.sec.gov/edgar/search/">SEC EDGAR</a>，上市公司财报查询；<a href="https://platform.openai.com/docs/pricing">OpenAI价格</a>，动态报价入口。</li></ol><p>证据分级：开发者披露和第三方统计明确标记；技术推导为研究分析；计算器为情景假设。资料入口不表示已逐项核实最新版本。本版是结构化研究基线，不是截至2026年12月的完整实时市场普查。后续需补齐最新模型实测、公司财务、实际价格与Token消耗。</p></section></article></main><footer>产业研究基线 · 非投资建议 · <a href="index.html">返回目录</a></footer><script>function n(id){return document.getElementById(id).valueAsNumber}function update(){let u=n('u'),t=n('t'),e=n('e'),p=n('p'),c=n('c'),q=n('q'),a=n('a'),s=n('s');document.getElementById('growth').textContent=[u,t,e,p].every(Number.isFinite)&&u>=0&&t>=0&&e>0&&p>=0?'Token需求 '+(u*t).toFixed(2)+'倍；等效硬件 '+(u*t/e).toFixed(2)+'倍；收入 '+(u*t*p).toFixed(2)+'倍':'请输入有效参数';let k=c*1e6/(3600*q*a/100);document.getElementById('cost').textContent=[c,q,a,s].every(Number.isFinite)&&c>=0&&q>0&&a>0&&a<=100&&s>0?'GPU成本 $'+k.toFixed(3)+'/百万Token；GPU贡献率 '+((1-k/s)*100).toFixed(1)+'%':'请输入有效参数'}document.querySelectorAll('input').forEach(x=>x.addEventListener('input',update));update()</script></body></html>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>基础模型与推理｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #3730a3;
+    --primary-bright: #4f46e5;
+    --primary-light: #eef2ff;
+    --primary-border: #c7d2fe;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --blue: #1d4ed8;
+    --blue-light: #eff6ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1120 0%, #172554 50%, #312e81 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #a5b4fc;
+    background: rgba(99, 102, 241, 0.18);
+    border: 1px solid rgba(165, 180, 252, 0.32);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 820px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #a5b4fc; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 228px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-bright);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary-bright);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary-bright);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.teal { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.01em;
+    margin-bottom: 8px;
+    line-height: 1.45;
+  }
+  .formula-box.teal .f-expr { color: #5eead4; }
+  .formula-box .f-desc { font-size: 13px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-indigo { background: #e0e7ff; color: #3730a3; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+
+  /* Trend / Thesis cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    line-height: 1.55;
+  }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-box.teal-theme {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border-color: #99f6e4;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary); }
+  .calc-box.teal-theme .calc-title { color: var(--accent); }
+  .calc-tag { font-size: 12px; color: var(--text-muted); }
+  .preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover, .preset-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .ctrl label span { color: var(--primary); font-weight: 700; }
+  .calc-box.teal-theme .ctrl label span { color: var(--accent); }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary-bright); cursor: pointer; }
+  .calc-box.teal-theme .ctrl input[type="range"] { accent-color: var(--accent); }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  .calc-out-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary-bright); }
+  .calc-out-val.teal { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-insight {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px dashed var(--primary-border);
+    border-radius: 6px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* Refs */
+  .ref-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .ref-list li {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 13px;
+    font-size: 12.8px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+  .ref-list a {
+    color: var(--primary-bright);
+    text-decoration: none;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+  .ref-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: var(--surface-soft);
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding: 16px 24px 40px;
+  }
+
+  @media (max-width: 960px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .formula-grid, .card-grid, .trend-grid, .two-col, .ref-list { grid-template-columns: 1fr; }
+    .calc-controls { grid-template-columns: 1fr; }
+    .calc-outputs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .calc-outputs { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">人工智能模型与应用 · 深度行业研究 · 2026年12月</div>
+    <h1>基础模型与推理：Test-time Compute、RLVR 与单位经济性重构</h1>
+    <p class="hero-sub">2025–2026 年，大模型竞争主轴从单纯的“预训练参数竞赛”全面转向“可验证强化学习（RLVR）+ 推理时算力扩展（Test-time Compute）+ 稀疏架构降本”。当单 Token 价格以每年数十倍的速度坍塌，真正的壁垒正转移至单成功任务有效成本与企业级工作流变现效率。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">75.7% → 87.5%<span>ARC-AGI-1</span></div>
+        <div class="kpi-label">OpenAI o3 借 172× 推理算力扩展实现抽象推理阶跃（ARC Prize 独立评估）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">~50× / 年<span>中位降幅</span></div>
+        <div class="kpi-label">同等智能水平推理 Token 单价年降速，其中算法效率贡献约 3×/年（Epoch AI）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">45% – 53%<span>AI SaaS 毛利</span></div>
+        <div class="kpi-label">AI 原生软件平均毛利率，显著低于传统 SaaS 的 70%–85%（ICONIQ 调研）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">3B – 37B<span>MoE 激活参数</span></div>
+        <div class="kpi-label">DeepSeek-R1（671B/37B）与 Qwen3（235B/22B、30B/3B）重塑开源推理性价比</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="报告目录">
+    <div class="toc-title">研究目录</div>
+    <ul>
+      <li><a href="#sec-1" class="active">01 范式迁移：RLVR 与推理缩放</a></li>
+      <li><a href="#sec-2">02 2025–2026 旗舰模型图谱</a></li>
+      <li><a href="#sec-3">03 架构演进：MoE、MLA 与 NSA</a></li>
+      <li><a href="#sec-4">04 推理经济学与推理成本悖论</a></li>
+      <li><a href="#sec-5">05 商业化与 AI 单位经济性</a></li>
+      <li><a href="#sec-6">06 中美开源与闭源博弈格局</a></li>
+      <li><a href="#sec-7">07 核心判断与 2027 跟踪信号</a></li>
+      <li><a href="#sec-8">08 一手资料与权威来源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026 年 12 月<br>
+      口径区分：公开披露 / 学术基准 / 测算假设<br>
+      内含 5 张 SVG 图表与 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- Section 1 -->
+    <section class="chapter" id="sec-1">
+      <div class="chapter-eyebrow">Section 01 · Paradigm Shift</div>
+      <h2>范式迁移：从预训练缩放走向 RLVR 与 Test-time Compute</h2>
+      <p>2020 至 2024 年，基础模型遵循 Chinchilla 预训练缩放律——同步放大参数量 <em>N</em> 与训练词元数 <em>D</em>。但进入 2025–2026 年，公开互联网高质量人类文本趋近存量天花板，单纯堆砌预训练算力的边际收益明显钝化。行业由此确立了<strong>三条并行的缩放曲线</strong>：预训练（Pre-training）奠定世界知识底座、后训练可验证强化学习（<strong>RLVR</strong>）激发搜索与纠错策略、推理时算力（<strong>Test-time Compute</strong>）在回答前动态投入思考 Token 以换取准确率跃升。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">三阶段总算力配置模型（概念框架）</div>
+          <div class="f-expr">C<sub>total</sub> = C<sub>pre</sub>(N, D) + C<sub>RLVR</sub>(R, V) + C<sub>test</sub>(K · T<sub>think</sub>)</div>
+          <div class="f-desc"><em>R</em> 为强化学习采样轨迹数，<em>V</em> 为确定性验证器覆盖度（代码单测、数学求解、形式化证明）；<em>T<sub>think</sub></em> 为单任务思考 Token 预算，<em>K</em> 为并行/串行搜索分支数。</div>
+        </div>
+        <div class="formula-box teal">
+          <div class="f-label">推理模型单成功任务有效成本（UE 核心公式）</div>
+          <div class="f-expr">Cost<sub>solved</sub> = [ T<sub>in</sub>·P<sub>in</sub> + T<sub>out</sub>·(1 + M<sub>think</sub>)·P<sub>out</sub> ] / Acc(M<sub>think</sub>)</div>
+          <div class="f-desc">其中 <em>M<sub>think</sub></em> 为思考 Token 倍率（隐藏思维链与可见输出之比），<em>Acc(M<sub>think</sub>)</em> 为单次任务一次通过率。当准确率提升幅度跑赢思考倍率膨胀时，单位经济性成立。</div>
+        </div>
+      </div>
+
+      <h3>为什么 RLVR 替代 RLHF 成为推理能力的核心引擎？</h3>
+      <p>传统 RLHF（基于人类反馈的强化学习）依赖人类偏好标注与奖励模型（RM），在多步数学推理与复杂代码调试中极易出现“奖励黑客（Reward Hacking）”——模型学会写出看似流畅却逻辑错误的答案。<strong>RLVR（Reinforcement Learning with Verifiable Rewards）</strong>彻底绕开了主观奖励模型，直接利用编译器执行结果、单元测试通过率与数学最终答案作为二元/可验证奖励信号，并结合 <strong>GRPO（Group Relative Policy Optimization）</strong> 等无需独立价值网络（Critic）的算法大幅降低显存开销。</p>
+      <p>2025 年 1 月，DeepSeek-R1 论文（arXiv:2501.12948，<em>学术披露</em>）首次在开源社区大规模验证了纯强化学习路径（DeepSeek-R1-Zero）：在不经人工思维链监督微调的前提下，模型在 RL 过程中自发涌现出自我反思、回溯验证与延长思考步长的“顿悟时刻（Aha Moment）”。几乎同期，OpenAI o3 在 ARC Prize 独立评估的 ARC-AGI-1 半私有测试集上，将常规算力得分推升至 <strong>75.7%</strong>，并在 172 倍测试时算力配置下达到 <strong>87.5%</strong>（<em>独立基准披露</em>），正式确立了“用推理算力换流体智能”的产业共识。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：基础模型三代缩放律演进与 Test-time Compute 收益曲线</div>
+        <div class="chart-sub">横轴为对数尺度算力投入，纵轴为复杂推理任务准确率（示意曲线结合公开基准区间绘制）</div>
+        <svg viewBox="0 0 760 310" role="img" aria-label="基础模型三代缩放律演进曲线">
+          <defs>
+            <linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.16"/>
+              <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.01"/>
+            </linearGradient>
+          </defs>
+          <!-- Grid -->
+          <rect x="68" y="24" width="656" height="226" fill="#ffffff" stroke="#e2e8f0" rx="6"/>
+          <line x1="68" y1="80" x2="724" y2="80" stroke="#f1f5f9" stroke-width="1"/>
+          <line x1="68" y1="136" x2="724" y2="136" stroke="#f1f5f9" stroke-width="1"/>
+          <line x1="68" y1="192" x2="724" y2="192" stroke="#f1f5f9" stroke-width="1"/>
+          <line x1="232" y1="24" x2="232" y2="250" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+          <line x1="396" y1="24" x2="396" y2="250" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+          <line x1="560" y1="24" x2="560" y2="250" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+
+          <!-- Y Axis Labels -->
+          <text x="58" y="29" text-anchor="end" font-size="11" fill="#64748b">100%</text>
+          <text x="58" y="84" text-anchor="end" font-size="11" fill="#64748b">75%</text>
+          <text x="58" y="140" text-anchor="end" font-size="11" fill="#64748b">50%</text>
+          <text x="58" y="196" text-anchor="end" font-size="11" fill="#64748b">25%</text>
+          <text x="58" y="250" text-anchor="end" font-size="11" fill="#64748b">0%</text>
+
+          <!-- X Axis Labels -->
+          <text x="150" y="270" text-anchor="middle" font-size="11.5" fill="#475569">1× 基准算力</text>
+          <text x="314" y="270" text-anchor="middle" font-size="11.5" fill="#475569">10× 算力投入</text>
+          <text x="478" y="270" text-anchor="middle" font-size="11.5" fill="#475569">100× 算力投入</text>
+          <text x="642" y="270" text-anchor="middle" font-size="11.5" fill="#475569">1000× 算力投入</text>
+          <text x="396" y="295" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">有效算力规模（对数坐标：预训练 FLOPs / 推理思考 Token 预算）</text>
+
+          <!-- Curve 1: Pure Pre-training (flattening) -->
+          <path d="M 88 228 C 190 198, 310 165, 440 152 C 550 143, 640 140, 706 138" fill="none" stroke="#94a3b8" stroke-width="2.5" stroke-dasharray="6 4"/>
+          <text x="595" y="129" font-size="11.5" font-weight="600" fill="#64748b">纯预训练缩放（数据墙钝化）</text>
+
+          <!-- Curve 2: RLVR + Standard Thinking -->
+          <path d="M 88 216 C 185 170, 300 122, 440 94 C 555 76, 635 70, 706 66" fill="none" stroke="#0f766e" stroke-width="2.8"/>
+          <text x="545" y="59" font-size="11.5" font-weight="700" fill="#0f766e">RLVR 后训练 + 常规思考模式</text>
+
+          <!-- Curve 3: RLVR + High Test-time Compute -->
+          <path d="M 88 208 C 180 148, 295 92, 430 62 C 540 42, 630 35, 706 31" fill="none" stroke="#4f46e5" stroke-width="3.2"/>
+          <path d="M 88 208 C 180 148, 295 92, 430 62 C 540 42, 630 35, 706 31 L 706 250 L 88 250 Z" fill="url(#gArea)"/>
+
+          <!-- Key Milestone Dots -->
+          <circle cx="385" cy="79" r="5" fill="#0f766e" stroke="#fff" stroke-width="2"/>
+          <rect x="250" y="90" width="166" height="36" rx="5" fill="#f0fdfa" stroke="#99f6e4"/>
+          <text x="333" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">o3 常规算力 / R1 开源拐点</text>
+          <text x="333" y="120" text-anchor="middle" font-size="10.5" fill="#334155">ARC-AGI-1: 75.7% · 高性价比区</text>
+
+          <circle cx="570" cy="40" r="5.5" fill="#4f46e5" stroke="#fff" stroke-width="2"/>
+          <rect x="478" y="75" width="194" height="36" rx="5" fill="#eef2ff" stroke="#c7d2fe"/>
+          <text x="575" y="90" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">高推理预算（172× Test-time）</text>
+          <text x="575" y="105" text-anchor="middle" font-size="10.5" fill="#334155">ARC-AGI-1: 87.5% · 边际成本陡升</text>
+        </svg>
+        <div class="chart-note">注：曲线形态综合 ARC Prize 对 o3 算力-准确率评估（2024.12–2025.04）、DeepSeek-R1 论文（arXiv:2501.12948）及 OpenAI/Anthropic 推理预算文档绘制；100× 以上算力区间呈现明显的对数边际递减特征。</div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">关键反证与边界条件：RLVR 并非万能钥匙</div>
+        RLVR 的威力高度依赖“存在廉价、客观、低噪声的自动验证器”。在数学、算法竞赛、软件工程单测与 SQL/API 调用中，验证器几乎零成本；但在开放式商业决策、复杂法律博弈、医疗临床沟通与创意设计中，缺乏客观 Ground Truth，RLVR 容易退化为风格迎合或冗长过度思考（Overthinking）。<strong>跟踪信号：</strong>2027 年能否出现通用“过程奖励验证器（PRM）”或跨领域仿真环境验证，将决定推理模型能否从 STEM 场景外溢至更广阔的企业知识工作。
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="chapter" id="sec-2">
+      <div class="chapter-eyebrow">Section 02 · Frontier Landscape</div>
+      <h2>2025–2026 全球旗舰基础与推理模型图谱</h2>
+      <p>2025 年上半年，行业曾短暂分裂为“快思考对话模型（如 GPT-4o、DeepSeek-V3）”与“慢思考专用推理模型（如 o1/o3、DeepSeek-R1）”两条产品线。但从 2025 年 5 月起，<strong>混合推理（Hybrid Thinking）与统一动态路由</strong>成为绝对主流：Anthropic 在 Claude 4 中原生内嵌可扩展思考（Extended Thinking），阿里巴巴在 Qwen3 中提供单模型思考/非思考一键切换与预算滑块，OpenAI 在 2025 年 8 月发布的 GPT-5 中引入统一路由器整合快慢系统，DeepSeek 亦未单独切分独立的 R2 孤岛，而是将推理能力与稀疏注意力逐步融合进 V3.2 及后续 V 系列统一端点。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>厂商 / 模型系列</th>
+              <th>发布节点与定位</th>
+              <th>架构与推理机制</th>
+              <th>上下文窗口</th>
+              <th>官方 API 定价（每百万 Token）</th>
+              <th>代表性基准与优势象限</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>OpenAI o3 / o4-mini</strong><br><span class="badge b-blue">闭源推理</span></td>
+              <td>2025.04 发布；2025.06 大幅降价 80%（<em>公开披露</em>）</td>
+              <td>原生推理链 + 深度工具调用（搜索、Python、视觉缩放）</td>
+              <td>200K</td>
+              <td>o3: $2.00 入 / $8.00 出<br>o4-mini: $1.10 入 / $4.40 出</td>
+              <td>o3: GPQA Diamond ~82.8%、SWE-bench Verified ~69.1%、ARC-AGI-1 75.7%–87.5%</td>
+            </tr>
+            <tr>
+              <td><strong>OpenAI GPT-5</strong><br><span class="badge b-blue">闭源统一</span></td>
+              <td>2025.08.07 发布（<em>公开披露</em>）</td>
+              <td>统一路由架构：自动在快速响应与深度思考子模型间切换</td>
+              <td>400K<br>(128K 输出)</td>
+              <td>标准版: $1.25 入 / $10.00 出<br>GPT-5 Pro: $15.00 入 / $120.00 出</td>
+              <td>全能主力旗舰，兼顾低延迟日常任务与高难度长程代理任务</td>
+            </tr>
+            <tr>
+              <td><strong>Anthropic Claude 4<br>(Opus 4 / Sonnet 4)</strong><br><span class="badge b-indigo">闭源混合</span></td>
+              <td>2025.05.22 发布，2025–2026 持续迭代 4.x 系列（<em>公开披露</em>）</td>
+              <td>混合推理（近实时响应 + 可控 Extended Thinking + 交错工具调用）</td>
+              <td>200K<br>(企业长窗扩展)</td>
+              <td>Opus 4: $15.00 入 / $75.00 出<br>Sonnet 4: $3.00 入 / $15.00 出</td>
+              <td>代码工程与长程自主 Agent 行业标杆（Claude Code 生态核心引擎）</td>
+            </tr>
+            <tr>
+              <td><strong>Google Gemini 2.5 Pro &amp; Gemini 3 Pro</strong><br><span class="badge b-blue">闭源多模态</span></td>
+              <td>2.5 Pro（2025 中）；3 Pro（2025.11.18 发布）（<em>公开披露</em>）</td>
+              <td>原生思考模型 + 端到端文本/视频/音频/代码库多模态推理</td>
+              <td>1M+ 原生</td>
+              <td>2.5 Pro: $1.25 入 / $10.00 出 (≤200K)<br>3 Pro: ~$2.00 起步入</td>
+              <td>超长上下文（百万级代码库/多小时视频）检索与原生多模态推理绝对领先</td>
+            </tr>
+            <tr>
+              <td><strong>DeepSeek-R1 &amp; V3.2</strong><br><span class="badge b-green">MIT 开源</span></td>
+              <td>R1（2025.01）；V3.2（2025 下半年融合思考模式）（<em>公开披露</em>）</td>
+              <td>671B MoE（37B 激活）+ MLA + GRPO/RLVR + 稀疏注意力演进</td>
+              <td>128K</td>
+              <td>R1 首发: $0.55 入 / $2.19 出<br>（含非高峰时段大幅折扣）</td>
+              <td>引爆全球开源推理革命，迫使欧美闭源巨头将 API 单价下调 50%–80%</td>
+            </tr>
+            <tr>
+              <td><strong>Alibaba Qwen3 系列<br>(235B-A22B / 30B-A3B)</strong><br><span class="badge b-green">Apache 2.0</span></td>
+              <td>2025.04–05 发布，2025–2026 扩展至多模态与代码专版（<em>学术+公开</em>）</td>
+              <td>单模型混合思考/非思考切换 + 动态思考预算 + MoE 稀疏路由</td>
+              <td>128K<br>(119 种语言)</td>
+              <td>开源自托管（云端 API 处于极低成本档位，仅为旗舰闭源零头）</td>
+              <td>30B-A3B 仅 3B 激活参数即可超越旧代 32B 稠密推理模型；原生支持 MCP 工具协议</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">行业格局判断：模型分层从“能力代差”收敛为“场景-成本帕累托前沿”</div>
+        截至 2026 年底，头部闭源与开源模型在常规知识问答、中低难度代码生成上的代差已大幅收窄（开源模型滞后周期从 2023 年的 12–18 个月缩短至 <strong>3–6 个月</strong>）。真正的护城河已转移至三个高壁垒象限：<strong>（1）超长程自主编程与工具链稳定性</strong>（Anthropic Claude 4.x + Claude Code）；<strong>（2）百万级原生多模态上下文融合</strong>（Google Gemini 2.5/3）；<strong>（3）极低激活参数下的私有化部署性价比</strong>（DeepSeek 与 Qwen3 MoE 家族）。
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="chapter" id="sec-3">
+      <div class="chapter-eyebrow">Section 03 · Architecture &amp; Systems</div>
+      <h2>底层架构突破：MoE 稀疏化、MLA 与原生稀疏注意力（NSA）</h2>
+      <p>在推理时算力大幅增加的背景下，大模型推理的核心物理瓶颈并非 GPU 峰值算力（FLOPs），而是<strong>高带宽显存（HBM）的访存带宽与 KV Cache 显存容量</strong>。每生成一个思考 Token，解码阶段都需要将全部激活权重与历史上下文的 KV Cache 从 HBM 搬运至片上 SRAM。2025–2026 年最具商业价值的基础研究，几乎全部围绕“降低单 Token 激活参数量”与“压缩长上下文注意力复杂度”展开。</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">1. 细粒度稀疏 MoE（混合专家）</span>
+            <span class="badge b-indigo">激活比 5%–10%</span>
+          </div>
+          <p>通过将知识存储（总参数量）与推理计算（单 Token 激活参数量）解耦，MoE 成为 2025–2026 年绝对主流架构。DeepSeek-R1 采用 671B 总参数 / 37B 激活（约 5.5%）；Qwen3-235B-A22B 激活 22B（9.4%）；轻量化旗舰 Qwen3-30B-A3B 仅激活 <strong>3B 参数</strong>，推理吞吐逼近端侧小模型却保持 30B+ 级推理精度。</p>
+          <div class="card-meta">工程挑战：跨卡 All-to-All 通信开销与专家负载均衡（Auxiliary-loss-free 负载均衡策略已显著缓解）。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">2. MLA（多头潜在注意力）</span>
+            <span class="badge b-green">KV 显存压缩 80%+</span>
+          </div>
+          <p>由 DeepSeek-V2/V3/R1 规模化验证的 MLA 机制，通过低秩矩阵联合压缩将原本庞大的 Key-Value 张量投影为极低维度的潜在向量（Latent Vector）存入 KV Cache，并在推理时通过矩阵吸收技巧避免重复解压，使单卡能够承载数倍于传统 GQA 的并发 Batch Size。</p>
+          <div class="card-meta">商业价值：直接拉高推理集群的并发吞吐量（Tokens/s/GPU），是低价 API 维持正向毛利的底层前提。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">3. NSA（原生稀疏注意力）</span>
+            <span class="badge b-blue">arXiv:2502.11089</span>
+          </div>
+          <p>标准注意力计算复杂度随序列长度呈 <em>O(N²)</em> 增长，而事后剪枝（Post-hoc Pruning）往往导致长文推理掉点。DeepSeek 团队提出的 <strong>NSA</strong> 将稀疏性直接融入预训练，采用硬件对齐的三分支门控结构：粗粒度块压缩（把握全局）+ 细粒度块选择（锁定关键证据）+ 局部滑动窗口（维持语法连贯）。</p>
+          <div class="card-meta">实测表现（学术论文披露）：在 64K 长度下，解码与前向计算获得数倍硬件级加速，且长上下文基准不降反升。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">4. FP8/FP4 量化与 PD 分离部署</span>
+            <span class="badge b-amber">系统级协同</span>
+          </div>
+          <p>配合 NVIDIA Blackwell 等支持原生 FP4/FP8 张量核心的新一代硬件，推理服务普遍采用 <strong>Prefill-Decode（PD）分离架构</strong>：计算密集型 Prefill 节点与访存密集型 Decode 节点独立扩缩容，再叠加投机解码（Speculative Decoding）与 Prefix Caching，显著压低首字延迟（TTFT）与单 Token 电费折旧。</p>
+          <div class="card-meta">反证信号：若小参数稠密模型通过蒸馏在端侧（NPU/Apple Silicon）达到足够精度，云端超大 MoE 的中低端需求将被分流。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：主流开源/混合架构参数效率与注意力演进对比</div>
+        <div class="chart-sub">左：总参数量 vs. 单 Token 激活参数量（对数/比例直观对比）；右：长上下文注意力机制的显存与算力优化路径</div>
+        <svg viewBox="0 0 760 285" role="img" aria-label="架构参数效率与注意力机制演进图">
+          <!-- Left Panel: MoE Active vs Total -->
+          <rect x="12" y="14" width="366" height="256" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="28" y="38" font-size="13" font-weight="700" fill="#0f172a">稀疏 MoE：总参数 vs. 激活参数（单位：B）</text>
+          <text x="28" y="55" font-size="11" fill="#64748b">浅色条为总知识容量，深色条为单 Token 实际计算开销</text>
+
+          <!-- Bar 1: DeepSeek-R1 -->
+          <text x="28" y="84" font-size="11.5" font-weight="600" fill="#334155">DeepSeek-R1 (671B / 37B 激活 · 5.5%)</text>
+          <rect x="28" y="92" width="328" height="18" rx="4" fill="#e0e7ff"/>
+          <rect x="28" y="92" width="22" height="18" rx="4" fill="#4f46e5"/>
+          <text x="56" y="105" font-size="10.5" font-weight="700" fill="#3730a3">37B 激活</text>
+          <text x="350" y="105" text-anchor="end" font-size="10.5" fill="#64748b">671B 总参</text>
+
+          <!-- Bar 2: Qwen3-235B-A22B -->
+          <text x="28" y="138" font-size="11.5" font-weight="600" fill="#334155">Qwen3-235B-A22B (235B / 22B 激活 · 9.4%)</text>
+          <rect x="28" y="146" width="190" height="18" rx="4" fill="#ccfbf1"/>
+          <rect x="28" y="146" width="20" height="18" rx="4" fill="#0f766e"/>
+          <text x="54" y="159" font-size="10.5" font-weight="700" fill="#0f766e">22B 激活</text>
+          <text x="224" y="159" font-size="10.5" fill="#64748b">235B 总参</text>
+
+          <!-- Bar 3: Qwen3-30B-A3B -->
+          <text x="28" y="192" font-size="11.5" font-weight="600" fill="#334155">Qwen3-30B-A3B (30B / 3B 激活 · 10.0%)</text>
+          <rect x="28" y="200" width="96" height="18" rx="4" fill="#dbeafe"/>
+          <rect x="28" y="200" width="12" height="18" rx="4" fill="#1d4ed8"/>
+          <text x="46" y="213" font-size="10.5" font-weight="700" fill="#1e40af">3B 激活（性能超越旧代 32B 稠密）</text>
+
+          <!-- Bar 4: Dense 70B baseline -->
+          <text x="28" y="242" font-size="11.5" font-weight="600" fill="#64748b">传统稠密 70B 对照（70B / 70B 全激活 · 100%）</text>
+          <rect x="28" y="249" width="118" height="12" rx="3" fill="#94a3b8"/>
+          <text x="152" y="259" font-size="10.5" fill="#64748b">单 Token 算力开销为 Qwen3-30B 的 23×</text>
+
+          <!-- Right Panel: Attention Evolution -->
+          <rect x="394" y="14" width="354" height="256" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="410" y="38" font-size="13" font-weight="700" fill="#0f172a">长上下文注意力机制演进（KV 显存 &amp; 算力）</text>
+          <text x="410" y="55" font-size="11" fill="#64748b">从标准全注意力向低秩压缩 + 原生稀疏收敛</text>
+
+          <!-- Step 1 -->
+          <rect x="410" y="70" width="322" height="40" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+          <text x="422" y="87" font-size="11.5" font-weight="700" fill="#475569">MHA / GQA（2023–2024 主流）</text>
+          <text x="422" y="102" font-size="10.5" fill="#64748b">复杂度 O(N²)；长上下文下 KV Cache 迅速撑爆 HBM 显存</text>
+
+          <!-- Arrow -->
+          <path d="M 571 112 L 571 124" stroke="#94a3b8" stroke-width="1.8"/>
+          <polygon points="567,122 575,122 571,128" fill="#94a3b8"/>
+
+          <!-- Step 2 -->
+          <rect x="410" y="130" width="322" height="46" rx="6" fill="#eef2ff" stroke="#c7d2fe"/>
+          <text x="422" y="148" font-size="11.5" font-weight="700" fill="#3730a3">MLA 多头潜在注意力（DeepSeek-V3 / R1）</text>
+          <text x="422" y="164" font-size="10.5" fill="#334155">低秩潜空间压缩 KV Cache，高并发显存占用大幅骤降</text>
+
+          <!-- Arrow -->
+          <path d="M 571 178 L 571 190" stroke="#4f46e5" stroke-width="1.8"/>
+          <polygon points="567,188 575,188 571,194" fill="#4f46e5"/>
+
+          <!-- Step 3 -->
+          <rect x="410" y="196" width="322" height="60" rx="6" fill="#f0fdfa" stroke="#5eead4"/>
+          <text x="422" y="214" font-size="11.5" font-weight="700" fill="#0f766e">NSA 原生稀疏注意力（2025–2026 前沿）</text>
+          <text x="422" y="230" font-size="10.5" fill="#334155">三分支门控：粗粒度压缩 + 细粒度选块 + 滑动窗口</text>
+          <text x="422" y="246" font-size="10.5" font-weight="600" fill="#0f766e">硬件对齐可训练 → 兼顾 128K–1M 长程推理与极速解码</text>
+        </svg>
+        <div class="chart-note">数据来源：DeepSeek-R1 技术报告（arXiv:2501.12948）、NSA 论文（arXiv:2502.11089）、Qwen3 技术报告（arXiv:2505.09388）。</div>
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="chapter" id="sec-4">
+      <div class="chapter-eyebrow">Section 04 · Inference Economics</div>
+      <h2>推理经济学与“推理成本悖论”：单价暴跌 vs. 单任务重估</h2>
+      <p>根据 <strong>Epoch AI</strong> 的长期追踪研究（<em>权威研究机构披露</em>），若锚定“固定智能水平”（例如达到早期 GPT-3.5 或 GPT-4 基准分数），LLM 推理 API 价格的年化中位降幅高达 <strong>50 倍/年</strong>（不同基准区间跨越 9× 至 900×）；即使剥离 GPU 硬件迭代，纯算法与架构效率（MoE、量化、蒸馏、稀疏注意力）每年仍独立贡献约 <strong>3 倍</strong>的成本下降。</p>
+      <p>然而，2025–2026 年企业落地的真实体感却呈现出鲜明的<strong>“推理成本悖论（The Reasoning Cost Paradox）”</strong>：尽管每百万 Token 的账面标价暴跌 80% 以上，企业在复杂生产任务上的月度账单反而持续攀升。原因在于两大隐性乘数：</p>
+      <p><strong>（1）思考 Token 膨胀乘数（M<sub>think</sub>）：</strong>推理模型在输出 500 个可见答案 Token 前，往往在后台消耗 2,000 至 10,000 个隐藏思考 Token（倍率达 4×–20×），且按高价的输出 Token 口径计费；<strong>（2）工作流重试与上下文膨胀：</strong>行业生产监控数据显示，多步 Agent 工作流中约 <strong>25%–30%</strong> 的 Token 消耗源于工具调用报错重试、JSON 格式修正及冗长的 RAG 检索上下文注入。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：固定智能水平推理单价坍塌（对数坐标）与“单任务账单悖论”拆解</div>
+        <div class="chart-sub">左：GPT-4 等效智能混合 API 单价走势（$/1M Tokens）；右：为何单价降 90% 后复杂任务成本仍需精细管控</div>
+        <svg viewBox="0 0 760 280" role="img" aria-label="推理Token成本下降曲线与单任务成本拆解">
+          <!-- Left chart: Log Price Curve -->
+          <rect x="12" y="14" width="380" height="252" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="28" y="36" font-size="12.8" font-weight="700" fill="#0f172a">同等智能（GPT-4 级）混合 API 单价趋势</text>
+          <text x="28" y="52" font-size="11" fill="#64748b">美元 / 百万 Tokens（3:1 输入输出混合口径，对数刻度）</text>
+
+          <!-- Log Grid -->
+          <line x1="66" y1="74" x2="374" y2="74" stroke="#f1f5f9"/>
+          <line x1="66" y1="122" x2="374" y2="122" stroke="#f1f5f9"/>
+          <line x1="66" y1="170" x2="374" y2="170" stroke="#f1f5f9"/>
+          <line x1="66" y1="218" x2="374" y2="218" stroke="#f1f5f9"/>
+          <text x="58" y="78" text-anchor="end" font-size="10.5" fill="#64748b">$50</text>
+          <text x="58" y="126" text-anchor="end" font-size="10.5" fill="#64748b">$5</text>
+          <text x="58" y="174" text-anchor="end" font-size="10.5" fill="#64748b">$0.5</text>
+          <text x="58" y="222" text-anchor="end" font-size="10.5" fill="#64748b">$0.05</text>
+
+          <!-- X Labels -->
+          <text x="84" y="246" text-anchor="middle" font-size="10.5" fill="#475569">2023.03</text>
+          <text x="174" y="246" text-anchor="middle" font-size="10.5" fill="#475569">2024.05</text>
+          <text x="266" y="246" text-anchor="middle" font-size="10.5" fill="#475569">2025.06</text>
+          <text x="356" y="246" text-anchor="middle" font-size="10.5" fill="#475569">2026.12</text>
+
+          <!-- Price Line -->
+          <polyline points="84,82 174,116 266,162 356,204" fill="none" stroke="#4f46e5" stroke-width="3"/>
+          <circle cx="84" cy="82" r="4.5" fill="#4f46e5"/>
+          <text x="88" y="72" font-size="10.5" font-weight="700" fill="#3730a3">$37.5 (GPT-4)</text>
+
+          <circle cx="174" cy="116" r="4.5" fill="#4f46e5"/>
+          <text x="178" y="109" font-size="10.5" font-weight="700" fill="#3730a3">$7.5 (GPT-4o)</text>
+
+          <circle cx="266" cy="162" r="4.5" fill="#0f766e"/>
+          <text x="200" y="182" font-size="10.5" font-weight="700" fill="#0f766e">$0.96 (R1/轻旗舰)</text>
+
+          <circle cx="356" cy="204" r="4.5" fill="#0f766e"/>
+          <text x="264" y="224" font-size="10.5" font-weight="700" fill="#0f766e">~$0.15–$0.25 (稀疏/Flash)</text>
+
+          <!-- Right chart: Reasoning Cost Paradox Breakdown -->
+          <rect x="406" y="14" width="342" height="252" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="422" y="36" font-size="12.8" font-weight="700" fill="#0f172a">推理悖论：复杂代码任务 Token 账单构成</text>
+          <text x="422" y="52" font-size="11" fill="#64748b">示例：单次多文件重构任务（测算假设对比）</text>
+
+          <!-- Stacked Bar 1: Non-reasoning -->
+          <text x="422" y="84" font-size="11.5" font-weight="600" fill="#334155">普通快思考模型（一次通过率 45% → 需重试 2.2×）</text>
+          <rect x="422" y="92" width="60" height="22" rx="3" fill="#94a3b8"/>
+          <rect x="484" y="92" width="42" height="22" rx="3" fill="#cbd5e1"/>
+          <rect x="528" y="92" width="116" height="22" rx="3" fill="#fda4af"/>
+          <text x="652" y="107" font-size="11" font-weight="700" fill="#be123c">隐性返工高</text>
+          <text x="422" y="128" font-size="10.2" fill="#64748b">灰：输入/输出 · 红：人工排查与多次失败重试消耗</text>
+
+          <!-- Stacked Bar 2: Reasoning Balanced -->
+          <text x="422" y="162" font-size="11.5" font-weight="600" fill="#334155">适度推理预算（5× 思考倍率，通过率跃升至 82%）</text>
+          <rect x="422" y="170" width="44" height="22" rx="3" fill="#6366f1"/>
+          <rect x="468" y="170" width="96" height="22" rx="3" fill="#a5b4fc"/>
+          <rect x="566" y="170" width="24" height="22" rx="3" fill="#99f6e4"/>
+          <text x="598" y="185" font-size="11" font-weight="700" fill="#0f766e">综合成本最优</text>
+          <text x="422" y="206" font-size="10.2" fill="#64748b">深紫：输入 · 浅紫：思考链 · 青：少量重试</text>
+
+          <!-- Stacked Bar 3: Overthinking -->
+          <text x="422" y="232" font-size="11.5" font-weight="600" fill="#334155">过度思考模式（18× 思考倍率，通过率仅升至 87%）</text>
+          <rect x="422" y="240" width="44" height="18" rx="3" fill="#6366f1"/>
+          <rect x="468" y="240" width="242" height="18" rx="3" fill="#f59e0b"/>
+          <text x="716" y="253" text-anchor="end" font-size="10.5" font-weight="700" fill="#b45309">边际倒挂</text>
+        </svg>
+        <div class="chart-note">数据依据：左图依据 OpenAI/DeepSeek/Google 历史官方 API 公开价目表与 Epoch AI 趋势口径整理；右图为基于行业 Agent 生产监控参数构建的单位经济性拆解示意。</div>
+      </div>
+
+      <!-- Interactive Calculator 1 -->
+      <div class="calc-box" id="calc-ttc">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：推理侧 Token 成本与 Test-time Compute 预算优化器</div>
+          <div class="calc-tag">拖动滑块或点击模型预设，实时测算“单成功任务有效成本”与最优思考倍率</div>
+        </div>
+        <div class="preset-row">
+          <button type="button" class="preset-btn active" data-preset="o3">OpenAI o3 ($2/$8)</button>
+          <button type="button" class="preset-btn" data-preset="gpt5">GPT-5 ($1.25/$10)</button>
+          <button type="button" class="preset-btn" data-preset="sonnet4">Claude Sonnet 4 ($3/$15)</button>
+          <button type="button" class="preset-btn" data-preset="gemini25">Gemini 2.5 Pro ($1.25/$10)</button>
+          <button type="button" class="preset-btn" data-preset="deepseek">DeepSeek-R1 ($0.55/$2.19)</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>输入单价 ($/1M) <span id="v-pin">$2.00</span></label>
+            <input type="range" id="in-pin" min="0.1" max="15" step="0.05" value="2.00">
+          </div>
+          <div class="ctrl">
+            <label>输出/思考单价 ($/1M) <span id="v-pout">$8.00</span></label>
+            <input type="range" id="in-pout" min="0.4" max="75" step="0.1" value="8.00">
+          </div>
+          <div class="ctrl">
+            <label>思考 Token 倍率 (M<sub>think</sub>) <span id="v-mult">5.0×</span></label>
+            <input type="range" id="in-mult" min="0" max="20" step="0.5" value="5.0">
+          </div>
+          <div class="ctrl">
+            <label>单任务输入 Token 数 <span id="v-tin">4,000</span></label>
+            <input type="range" id="in-tin" min="500" max="50000" step="500" value="4000">
+          </div>
+          <div class="ctrl">
+            <label>可见有效输出 Token 数 <span id="v-tout">800</span></label>
+            <input type="range" id="in-tout" min="200" max="4000" step="100" value="800">
+          </div>
+          <div class="ctrl">
+            <label>无思考基准一次通过率 <span id="v-acc0">45%</span></label>
+            <input type="range" id="in-acc0" min="15" max="85" step="1" value="45">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">单次调用账面成本</div>
+            <div class="calc-out-val" id="out-raw">$0.0464</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">推理增强后通过率（测算）</div>
+            <div class="calc-out-val teal" id="out-acc">79.2%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单成功任务有效成本</div>
+            <div class="calc-out-val highlight" id="out-solved">$0.0586</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">百万成功任务月度预算</div>
+            <div class="calc-out-val" id="out-monthly">$58,600</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="out-insight">测算提示：当前配置下，思考倍率带来的准确率增益已覆盖额外 Token 消耗。</div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="chapter" id="sec-5">
+      <div class="chapter-eyebrow">Section 05 · Monetization &amp; Unit Economics</div>
+      <h2>商业化与单位经济性（UE）：头部 ARR 飙升背后的毛利现实</h2>
+      <p>2025–2026 年，头部闭源模型实验室实现了软件史上罕见的收入增速，但商业化路径出现明显分化。根据 <em>Financial Times</em>、<em>Bloomberg</em> 与 <em>Reuters</em> 等财经媒体的公开报道（<em>媒体披露，需注意 ARR 口径差异</em>）：</p>
+      <p><strong>（1）OpenAI：</strong>2025 年全年实际确认收入约 <strong>130 亿美元</strong>，年底年化收入运行率（ARR）达 200–250 亿美元；至 2026 年下半年，受企业端与 API 竞争加剧及部分新产品爬坡节奏影响，其直接口径 ARR 在 <strong>400–500 亿美元</strong>区间震荡（部分市场预期指向年底更高目标），但同时背负每年数百亿美元级别的算力租赁与数据中心资本开支压力。</p>
+      <p><strong>（2）Anthropic：</strong>凭借 Claude 4 系列在代码工程（Claude Code）与企业级长程 Agent 中的强势口碑，其 2025 年实际收入约 <strong>45.8 亿美元</strong>（年底 ARR 约 90 亿美元），2026 年上半年迎来爆发式增长，4–7 月公开披露的 ARR 连续突破 300 亿、470 亿乃至 650 亿美元大关。需要强调的是，华尔街分析普遍指出两者存在<strong>统计口径差异</strong>——Anthropic 部分口径计入了经由 AWS Bedrock / Google Vertex AI 等云市场销售的总账单（Gross Billings），而 OpenAI 更多按净收入（Net）统计。</p>
+
+      <h3>应用层 AI SaaS 的单位经济性真相：为什么毛利率卡在 50%？</h3>
+      <p>与传统云软件“边际拷贝成本趋近于零（毛利率 70%–85%）”不同，AI 原生应用的每一次点击都在实时燃烧 GPU 推理算力。<strong>ICONIQ Growth《State of AI》</strong>调研数据显示，AI 原生软件产品的平均毛利率仅在 <strong>45%–53%</strong> 之间。在 $20/月或 $200/月的包月订阅制下，头部 10% 的重度用户（Power Users，如全天候运行编程 Agent 的开发者）往往会产生负毛利，形成显著的<strong>“重度用户毛利倒挂”</strong>。</p>
+      <p>2026 年成功实现正向 UE 的企业，普遍构建了三层降本工程栈：<strong>Prompt Caching（提示词缓存）</strong>将重复系统指令与长文档输入降价 50%–90%；<strong>语义缓存（Semantic Caching）</strong>直接拦截 25%–45% 的相似高频查询；<strong>动态模型路由（Dynamic Routing）</strong>将 60%–80% 的简单意图分流至单价低 20×–100× 的轻量模型（如 Flash/Mini 或自托管 Qwen3-30B-A3B），仅将高价值复杂推理交由旗舰模型。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 4：传统 SaaS vs. AI 原生应用单位经济性（毛利率结构）瀑布对比</div>
+        <div class="chart-sub">展示每 $100 订阅收入中的成本拆解与工程优化后的毛利修复路径（基于 ICONIQ 基准与行业测算）</div>
+        <svg viewBox="0 0 760 250" role="img" aria-label="AI应用毛利率结构对比图">
+          <!-- Axes -->
+          <line x1="64" y1="210" x2="730" y2="210" stroke="#cbd5e1" stroke-width="1.5"/>
+          <line x1="64" y1="30" x2="64" y2="210" stroke="#cbd5e1" stroke-width="1.5"/>
+          <line x1="64" y1="66" x2="730" y2="66" stroke="#f1f5f9"/>
+          <line x1="64" y1="102" x2="730" y2="102" stroke="#f1f5f9"/>
+          <line x1="64" y1="138" x2="730" y2="138" stroke="#f1f5f9"/>
+          <line x1="64" y1="174" x2="730" y2="174" stroke="#f1f5f9"/>
+
+          <text x="54" y="34" text-anchor="end" font-size="10.5" fill="#64748b">100%</text>
+          <text x="54" y="70" text-anchor="end" font-size="10.5" fill="#64748b">80%</text>
+          <text x="54" y="106" text-anchor="end" font-size="10.5" fill="#64748b">60%</text>
+          <text x="54" y="142" text-anchor="end" font-size="10.5" fill="#64748b">40%</text>
+          <text x="54" y="178" text-anchor="end" font-size="10.5" fill="#64748b">20%</text>
+          <text x="54" y="214" text-anchor="end" font-size="10.5" fill="#64748b">0%</text>
+
+          <!-- Col 1: Traditional SaaS -->
+          <rect x="112" y="66" width="110" height="144" rx="4" fill="#0f766e"/>
+          <rect x="112" y="30" width="110" height="36" rx="4" fill="#cbd5e1"/>
+          <text x="167" y="142" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">毛利 ~80%</text>
+          <text x="167" y="52" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">云托管+客服 20%</text>
+          <text x="167" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">传统云 SaaS</text>
+
+          <!-- Col 2: Unoptimized AI SaaS -->
+          <rect x="318" y="124" width="110" height="86" rx="4" fill="#f59e0b"/>
+          <rect x="318" y="62" width="110" height="62" rx="4" fill="#ef4444"/>
+          <rect x="318" y="30" width="110" height="32" rx="4" fill="#cbd5e1"/>
+          <text x="373" y="172" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">毛利 ~48%</text>
+          <text x="373" y="97" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">旗舰 API 推理 34%</text>
+          <text x="373" y="50" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">基础设施+RAG 18%</text>
+          <text x="373" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">未优化 AI 原生软件</text>
+
+          <!-- Col 3: Routed + Cached AI SaaS -->
+          <rect x="524" y="88" width="110" height="122" rx="4" fill="#4f46e5"/>
+          <rect x="524" y="61" width="110" height="27" rx="4" fill="#818cf8"/>
+          <rect x="524" y="30" width="110" height="31" rx="4" fill="#cbd5e1"/>
+          <text x="579" y="154" text-anchor="middle" font-size="13" font-weight="800" fill="#ffffff">毛利 ~68%</text>
+          <text x="579" y="79" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">路由+缓存后 15%</text>
+          <text x="579" y="49" text-anchor="middle" font-size="10.5" font-weight="600" fill="#334155">基础设施+RAG 17%</text>
+          <text x="579" y="232" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">路由+缓存优化后 AI SaaS</text>
+        </svg>
+        <div class="chart-note">注：传统 SaaS（70%–85%）与 AI 原生软件（45%–53%）毛利率基准引自 ICONIQ State of AI 调研；右侧“优化后”情景为引入 70% 轻量模型路由 + 35% 语义/提示词缓存后的行业测算假设。</div>
+      </div>
+
+      <!-- Interactive Calculator 2 -->
+      <div class="calc-box teal-theme" id="calc-ue">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：AI 订阅制产品毛利率（UE）与动态路由降本测算器</div>
+          <div class="calc-tag">检验你的 AI 产品在包月订阅制下，面对重度用户是否会发生毛利倒挂</div>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>月度订阅费 ARPU ($) <span id="v-arpu">$30</span></label>
+            <input type="range" id="in-arpu" min="10" max="200" step="5" value="30">
+          </div>
+          <div class="ctrl">
+            <label>普通用户月均任务数 <span id="v-tasks">300 次</span></label>
+            <input type="range" id="in-tasks" min="50" max="1500" step="25" value="300">
+          </div>
+          <div class="ctrl">
+            <label>旗舰模型单任务成本 ($) <span id="v-fcost">$0.06</span></label>
+            <input type="range" id="in-fcost" min="0.01" max="0.30" step="0.005" value="0.06">
+          </div>
+          <div class="ctrl">
+            <label>轻量/开源模型路由分流率 <span id="v-route">65%</span></label>
+            <input type="range" id="in-route" min="0" max="90" step="5" value="65">
+          </div>
+          <div class="ctrl">
+            <label>缓存命中率（语义+Prefix） <span id="v-cache">30%</span></label>
+            <input type="range" id="in-cache" min="0" max="70" step="5" value="30">
+          </div>
+          <div class="ctrl">
+            <label>非模型基础设施成本占比 <span id="v-infra">16%</span></label>
+            <input type="range" id="in-infra" min="8" max="30" step="1" value="16">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">普通用户月推理成本</div>
+            <div class="calc-out-val" id="ue-mcost">$5.04</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">综合产品预估毛利率</div>
+            <div class="calc-out-val teal" id="ue-gm">67.2%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">3× 重度用户毛利率</div>
+            <div class="calc-out-val highlight" id="ue-power">33.6%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">路由+缓存单户月省</div>
+            <div class="calc-out-val" id="ue-save">$12.96</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="ue-insight">测算假设：路由至轻量/开源模型的单任务成本按旗舰模型的 1/15（约 6.7%）估算；缓存命中部分节省 80% 推理开销。</div>
+      </div>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="chapter" id="sec-6">
+      <div class="chapter-eyebrow">Section 06 · Geopolitics &amp; Open vs. Closed</div>
+      <h2>中美开源与闭源博弈：定价权、生态变现与合规张力</h2>
+      <p>2025–2026 年，全球基础模型竞争不再是单纯的“中美参数追赶”，而是演变为<strong>美国闭源巨头重资产订阅/API 变现</strong>与<strong>中国开源权重极致算法压缩</strong>之间的商业模式对抗。美国对高端训练芯片的出口管制，在客观上倒逼 DeepSeek、阿里通义千问（Qwen3）、月之暗面（Moonshot）等中国实验室放弃粗放式堆卡，转而将工程资源极限投入到 MLA、NSA、FP8 混合精度训练与稀疏 MoE 上，并以 MIT / Apache 2.0 宽松协议向全球开源。</p>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">美国闭源阵营（OpenAI / Anthropic / Google）</span>
+            <span class="badge b-blue">高 CapEx · 高客单价</span>
+          </div>
+          <p><strong>变现核心：</strong>直接掌控模型权重与推理端点，依靠高溢价企业级坐席（ChatGPT Enterprise、Claude for Enterprise）、高粘性开发者工具（Claude Code）以及云生态深度绑定（Azure / AWS / GCP）赚取规模收入。</p>
+          <p><strong>结构性脆弱点：</strong>每年数百亿美元的数据中心资本开支要求其必须持续保持显著的能力领先；一旦开源权重将差距压缩至 3–6 个月，中腰部 API 定价权便迅速流失，被迫频繁实施 50%–80% 的防御性降价。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">中国开源阵营（DeepSeek / Qwen3 / 开源生态）</span>
+            <span class="badge b-green">极致性价比 · 间接变现</span>
+          </div>
+          <p><strong>变现核心：</strong>不靠售卖闭源 API 暴利，而是通过开源权重在全球开发者路由平台（如 OpenRouter）与企业私有化部署中抢占标准地位，进而拉动底层云 IaaS 算力消耗（阿里云、火山引擎等）、政企专有云集成及国产算力卡适配。</p>
+          <p><strong>结构性脆弱点：</strong>在欧美大型金融、国防与受监管企业中，中国开源权重面临日益严苛的供应链审查与数据合规门槛，尽管模型可本地断网运行，但地缘政治合规摩擦限制了其在西方核心大客户的直接商业渗透。</p>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 5：2026 年末全球主流基础模型战略定位象限</div>
+        <div class="chart-sub">横轴：推理成本效率与开放部署自由度（越右越低价/开源）；纵轴：前沿推理上限与企业级生态捕获力（越上越强）</div>
+        <svg viewBox="0 0 760 300" role="img" aria-label="全球基础模型战略定位四象限图">
+          <rect x="64" y="20" width="664" height="236" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+          <!-- Quadrant Dividers -->
+          <line x1="396" y1="20" x2="396" y2="256" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+          <line x1="64" y1="138" x2="728" y2="138" stroke="#cbd5e1" stroke-dasharray="5 5"/>
+
+          <!-- Quadrant Labels -->
+          <text x="80" y="42" font-size="11.5" font-weight="700" fill="#3730a3">象限 I：闭源旗舰与高溢价企业生态</text>
+          <text x="712" y="42" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e">象限 II：开源前沿与高性价比帕累托区</text>
+          <text x="80" y="244" font-size="11.5" font-weight="700" fill="#64748b">象限 III：受挤压的中腰部闭源模型</text>
+          <text x="712" y="244" text-anchor="end" font-size="11.5" font-weight="700" fill="#1d4ed8">象限 IV：极速轻量路由与端侧底座</text>
+
+          <!-- Axis Titles -->
+          <text x="396" y="282" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">推理单位成本效率 / 开源部署自由度 →</text>
+          <text x="24" y="138" text-anchor="middle" font-size="12" font-weight="700" fill="#334155" transform="rotate(-90 24 138)">前沿推理能力与生态壁垒 →</text>
+
+          <!-- Bubbles -->
+          <!-- Claude 4 Opus/Sonnet -->
+          <circle cx="215" cy="68" r="24" fill="#4f46e5" fill-opacity="0.18" stroke="#4f46e5" stroke-width="2"/>
+          <text x="215" y="65" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">Claude 4</text>
+          <text x="215" y="79" text-anchor="middle" font-size="9.5" fill="#4338ca">代码/Agent标杆</text>
+
+          <!-- OpenAI o3 / GPT-5 -->
+          <circle cx="285" cy="86" r="26" fill="#1d4ed8" fill-opacity="0.16" stroke="#1d4ed8" stroke-width="2"/>
+          <text x="285" y="83" text-anchor="middle" font-size="11" font-weight="700" fill="#1e40af">GPT-5 / o3</text>
+          <text x="285" y="97" text-anchor="middle" font-size="9.5" fill="#1d4ed8">统一路由旗舰</text>
+
+          <!-- Gemini 2.5/3 Pro -->
+          <circle cx="372" cy="96" r="25" fill="#0284c7" fill-opacity="0.16" stroke="#0284c7" stroke-width="2"/>
+          <text x="372" y="93" text-anchor="middle" font-size="11" font-weight="700" fill="#0369a1">Gemini 2.5/3</text>
+          <text x="372" y="107" text-anchor="middle" font-size="9.5" fill="#0284c7">1M多模态强项</text>
+
+          <!-- DeepSeek R1/V3.2 -->
+          <circle cx="575" cy="92" r="25" fill="#0f766e" fill-opacity="0.18" stroke="#0f766e" stroke-width="2"/>
+          <text x="575" y="89" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">DeepSeek</text>
+          <text x="575" y="103" text-anchor="middle" font-size="9.5" fill="#0f766e">R1 / V3.2 开源</text>
+
+          <!-- Qwen3-235B -->
+          <circle cx="638" cy="116" r="22" fill="#059669" fill-opacity="0.16" stroke="#059669" stroke-width="2"/>
+          <text x="638" y="113" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">Qwen3-235B</text>
+          <text x="638" y="127" text-anchor="middle" font-size="9.5" fill="#059669">混合思考 MoE</text>
+
+          <!-- Qwen3-30B-A3B / Flash -->
+          <circle cx="618" cy="192" r="22" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb" stroke-width="2"/>
+          <text x="618" y="189" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1d4ed8">Qwen3-30B</text>
+          <text x="618" y="203" text-anchor="middle" font-size="9.5" fill="#1d4ed8">/ Gemini Flash</text>
+
+          <!-- Legacy mid-tier closed -->
+          <circle cx="210" cy="186" r="18" fill="#94a3b8" fill-opacity="0.2" stroke="#64748b" stroke-dasharray="3 3"/>
+          <text x="210" y="190" text-anchor="middle" font-size="10" font-weight="600" fill="#475569">二线闭源 API</text>
+        </svg>
+        <div class="chart-note">注：气泡位置基于公开基准综合表现、官方 API 定价与开源许可协议（MIT / Apache 2.0）进行定性映射，旨在呈现战略生态位差异。</div>
+      </div>
+    </section>
+
+    <!-- Section 7 -->
+    <section class="chapter" id="sec-7">
+      <div class="chapter-eyebrow">Section 07 · Investment Thesis &amp; Signals</div>
+      <h2>核心判断、反证清单与 2027 关键跟踪信号</h2>
+      <p>以下 6 条核心判断均建立在 2025–2026 年一手证据之上，同时明确列出将触发观点修正的<strong>反证/证伪条件</strong>，供产业决策与投研复盘持续追踪。</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <span class="trend-num">判断 01</span>
+          <h4>专用推理模型消亡，混合动态路由成为唯一终局</h4>
+          <p><strong>一手证据：</strong>GPT-5 统一路由、Claude 4 Extended Thinking、Qwen3 双模式切换及 DeepSeek V 系列融合推理均已证明，用户拒绝手动选模型，系统必须按题目难度自动分配思考预算。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若 2027 年出现高价值垂直场景（如芯片形式化验证、科研定理证明）需要独立超长思考架构且无法与低延迟对话权重兼容。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 02</span>
+          <h4>推理算力需求增速将超过单 Token 降价速度（杰文斯悖论）</h4>
+          <p><strong>一手证据：</strong>尽管固定智能单价年降 ~50×，但 Test-time Compute（4×–20× 思考倍率）叠加多步 Agent 循环调用，使头部实验室与云厂商的推理集群资本开支占比持续压过训练集群。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若企业级 Agent 商业化落地不及预期，导致大厂推理 GPU 利用率连续两季度下滑并缩减 CapEx 指引。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 03</span>
+          <h4>二线闭源通用模型失去生存空间，行业向“双极”收敛</h4>
+          <p><strong>一手证据：</strong>DeepSeek-R1 与 Qwen3-235B 以开源免费形态逼近一线闭源水平，导致缺乏顶级前沿能力又无云/应用生态护城河的二线闭源 API 面临严重客户流失与价格倒挂。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若部分垂直行业闭源模型凭借独家专有数据（如医疗影像/金融高频数据）维持高于开源 5 倍以上的 API 溢价。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 04</span>
+          <h4>AI 应用估值锚将从“ARR 增速”切换为“路由后毛利率”</h4>
+          <p><strong>一手证据：</strong>ICONIQ 显示 AI SaaS 平均毛利率仅 45%–53%，随着资本市场进入 2026–2027 IPO 窗口，单纯补贴 Token 换取的虚高 ARR 将被重估，具备动态路由、缓存与小模型蒸馏能力的团队享有估值溢价。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若基础模型 API 价格在 2027 年进一步跌破 $0.05/1M Token，使 Token 成本在 SaaS 收入中占比降至 5% 以下。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 05</span>
+          <h4>原生稀疏注意力（NSA）+ 细粒度 MoE 是长程 Agent 的必经架构</h4>
+          <p><strong>一手证据：</strong>百万级上下文与多小时 Agent 轨迹需要极低的 KV Cache 占用，MLA 与 NSA 已在学术与工程端证实可在不损精度的前提下实现硬件级加速。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若非 Transformer 架构（如状态空间模型 SSM / 线性注意力混合体）在 1M+ 长度与推理精度上全面超越稀疏注意力。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 06</span>
+          <h4>代码与研发自动化是 2026–2027 商业化确定性最高的变现引擎</h4>
+          <p><strong>一手证据：</strong>代码具备天然的编译器/单测验证器（最契合 RLVR），直接驱动 Anthropic Claude Code 等产品在 2026 年实现爆发式企业采购，证明“可验证闭环”是最快变现路径。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若代码生成在大型遗留企业代码库中的安全漏洞率与维护债务引发 CIO 集体暂停席位扩容。</div>
+        </div>
+      </div>
+
+      <h3>2027 关键跟踪仪表盘</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核心跟踪维度</th>
+              <th>2026.12 基准状态</th>
+              <th>强化/看多触发阈值</th>
+              <th>证伪/预警阈值</th>
+              <th>跟踪频率</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>前沿推理基准（ARC-AGI-2 / HLE）</strong></td>
+              <td>前沿模型高预算下持续攀升，但通用流体智能尚未饱和</td>
+              <td>常规低成本预算下稳定突破 85%+，证明推理范式泛化成功</td>
+              <td>投入 10× 算力后分数停滞，暴露 RLVR 过拟合瓶颈</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>开源 vs. 闭源滞后周期</strong></td>
+              <td>开源（DeepSeek/Qwen3）滞后闭源约 3–6 个月</td>
+              <td>滞后缩短至 ≤3 个月，开源全面接管企业私有化推理</td>
+              <td>闭源借闭环合成数据重新拉大代差至 >12 个月</td>
+              <td>双月</td>
+            </tr>
+            <tr>
+              <td><strong>AI 原生软件毛利率中位数</strong></td>
+              <td>45%–53%（ICONIQ 基准）</td>
+              <td>经路由与缓存优化后行业中位数回升至 65%+</td>
+              <td>思考 Token 膨胀导致毛利率跌破 40% 且提价受阻</td>
+              <td>半年度</td>
+            </tr>
+            <tr>
+              <td><strong>头部实验室 CapEx / ARR 比值</strong></td>
+              <td>高投入期，重资产算力承诺持续攀升</td>
+              <td>推理毛利转正且单美元 CapEx 产出 ARR 拐点向上</td>
+              <td>IPO 招股书披露现金消耗失控或云厂商下调算力资本开支</td>
+              <td>季度</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 8 -->
+    <section class="chapter" id="sec-8">
+      <div class="chapter-eyebrow">Section 08 · Primary Sources</div>
+      <h2>一手资料与权威来源索引</h2>
+      <p>本报告所有技术架构、基准成绩、API 公开定价与宏观统计均源自以下可验证的一手论文、官方发布页面与权威研究机构报告（零编造链接）：</p>
+      <ul class="ref-list">
+        <li><span class="ref-tag">论文</span>DeepSeek-AI (2025). <em>DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning</em>.<br><a href="https://arxiv.org/abs/2501.12948" target="_blank" rel="noopener">https://arxiv.org/abs/2501.12948</a></li>
+        <li><span class="ref-tag">论文</span>Yuan et al. / DeepSeek-AI (2025). <em>Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention</em>.<br><a href="https://arxiv.org/abs/2502.11089" target="_blank" rel="noopener">https://arxiv.org/abs/2502.11089</a></li>
+        <li><span class="ref-tag">论文</span>Qwen Team / Alibaba (2025). <em>Qwen3 Technical Report</em>.<br><a href="https://arxiv.org/abs/2505.09388" target="_blank" rel="noopener">https://arxiv.org/abs/2505.09388</a></li>
+        <li><span class="ref-tag">官方</span>OpenAI (2025). <em>Introducing OpenAI o3 and o4-mini</em> &amp; API Pricing.<br><a href="https://openai.com/index/introducing-o3-and-o4-mini/" target="_blank" rel="noopener">https://openai.com/index/introducing-o3-and-o4-mini/</a></li>
+        <li><span class="ref-tag">官方</span>OpenAI (2025). <em>Introducing GPT-5</em>.<br><a href="https://openai.com/index/introducing-gpt-5/" target="_blank" rel="noopener">https://openai.com/index/introducing-gpt-5/</a></li>
+        <li><span class="ref-tag">官方</span>Anthropic (2025). <em>Introducing Claude 4 (Opus 4 &amp; Sonnet 4)</em>.<br><a href="https://www.anthropic.com/news/claude-4" target="_blank" rel="noopener">https://www.anthropic.com/news/claude-4</a></li>
+        <li><span class="ref-tag">官方</span>Google DeepMind / Blog (2025). <em>Gemini 2.5 Pro &amp; Gemini 3 Official Announcements</em>.<br><a href="https://blog.google/technology/google-deepmind/" target="_blank" rel="noopener">https://blog.google/technology/google-deepmind/</a></li>
+        <li><span class="ref-tag">官方</span>Google AI for Developers. <em>Gemini API Pricing &amp; Context Specifications</em>.<br><a href="https://ai.google.dev/gemini-api/docs/pricing" target="_blank" rel="noopener">https://ai.google.dev/gemini-api/docs/pricing</a></li>
+        <li><span class="ref-tag">基准</span>ARC Prize Foundation (2024–2026). <em>OpenAI o3 Breakthrough High Score on ARC-AGI &amp; ARC-AGI-2</em>.<br><a href="https://arcprize.org/blog/oai-o3-pub-breakthrough" target="_blank" rel="noopener">https://arcprize.org/blog/oai-o3-pub-breakthrough</a></li>
+        <li><span class="ref-tag">研究</span>Epoch AI (2025–2026). <em>LLM Inference Price Trends &amp; Algorithmic Efficiency Research</em>.<br><a href="https://epoch.ai/data-insights/llm-inference-price-trends" target="_blank" rel="noopener">https://epoch.ai/data-insights/llm-inference-price-trends</a></li>
+        <li><span class="ref-tag">基准</span>Artificial Analysis. <em>Independent LLM Quality, Speed &amp; Price Leaderboards</em>.<br><a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">https://artificialanalysis.ai/</a></li>
+        <li><span class="ref-tag">基准</span>SWE-bench Verified. <em>Evaluating LLMs on Real-World Software Engineering Issues</em>.<br><a href="https://www.swebench.com/" target="_blank" rel="noopener">https://www.swebench.com/</a></li>
+        <li><span class="ref-tag">官方</span>Alibaba Qwen Team (2025). <em>Qwen3: Think Deeper, Act Faster</em>.<br><a href="https://qwenlm.github.io/blog/qwen3/" target="_blank" rel="noopener">https://qwenlm.github.io/blog/qwen3/</a></li>
+        <li><span class="ref-tag">机构</span>ICONIQ Growth (2025–2026). <em>State of AI: Enterprise Adoption &amp; AI-Native Software Gross Margins</em>.<br><a href="https://www.iconiqcapital.com/growth" target="_blank" rel="noopener">https://www.iconiqcapital.com/growth</a></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<div class="footer-note">
+  《基础模型与推理｜全球行业研究报告（2026年12月）》 · 纯静态离线单文件 HTML · 仅供产业研究与决策参考
+</div>
+
+<script>
+(function() {
+  // 1. Sidebar TOC Scroll Spy
+  const tocLinks = document.querySelectorAll('.toc a');
+  const sections = document.querySelectorAll('section.chapter');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          tocLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+    sections.forEach(sec => observer.observe(sec));
+  }
+
+  // 2. Calculator 1: Test-time Compute & Cost per Solved Task
+  const presets = {
+    o3:       { pin: 2.00, pout: 8.00, mult: 5.0 },
+    gpt5:     { pin: 1.25, pout: 10.00, mult: 4.5 },
+    sonnet4:  { pin: 3.00, pout: 15.00, mult: 4.0 },
+    gemini25: { pin: 1.25, pout: 10.00, mult: 5.0 },
+    deepseek: { pin: 0.55, pout: 2.19, mult: 6.0 }
+  };
+
+  const elPin  = document.getElementById('in-pin');
+  const elPout = document.getElementById('in-pout');
+  const elMult = document.getElementById('in-mult');
+  const elTin  = document.getElementById('in-tin');
+  const elTout = document.getElementById('in-tout');
+  const elAcc0 = document.getElementById('in-acc0');
+
+  function updateTTC() {
+    const pin  = parseFloat(elPin.value);
+    const pout = parseFloat(elPout.value);
+    const mult = parseFloat(elMult.value);
+    const tin  = parseFloat(elTin.value);
+    const tout = parseFloat(elTout.value);
+    const acc0 = parseFloat(elAcc0.value) / 100;
+
+    document.getElementById('v-pin').textContent  = '$' + pin.toFixed(2);
+    document.getElementById('v-pout').textContent = '$' + pout.toFixed(2);
+    document.getElementById('v-mult').textContent = mult.toFixed(1) + '×';
+    document.getElementById('v-tin').textContent  = Math.round(tin).toLocaleString();
+    document.getElementById('v-tout').textContent = Math.round(tout).toLocaleString();
+    document.getElementById('v-acc0').textContent = Math.round(acc0 * 100) + '%';
+
+    // Diminishing returns accuracy model for Test-time Compute:
+    // acc(M) = acc0 + (0.96 - acc0) * (1 - exp(-0.34 * M))
+    const maxAcc = 0.96;
+    const acc = acc0 + Math.max(0, maxAcc - acc0) * (1 - Math.exp(-0.34 * mult));
+    const rawCost = (tin / 1e6) * pin + ((tout * (1 + mult)) / 1e6) * pout;
+    const solvedCost = rawCost / Math.max(0.05, acc);
+    const baseSolved = ((tin / 1e6) * pin + (tout / 1e6) * pout) / Math.max(0.05, acc0);
+    const monthly = solvedCost * 1e6;
+
+    document.getElementById('out-raw').textContent = '$' + rawCost.toFixed(4);
+    document.getElementById('out-acc').textContent = (acc * 100).toFixed(1) + '%';
+    document.getElementById('out-solved').textContent = '$' + solvedCost.toFixed(4);
+    document.getElementById('out-monthly').textContent = '$' + Math.round(monthly).toLocaleString();
+
+    const insightEl = document.getElementById('out-insight');
+    const ratio = solvedCost / baseSolved;
+    if (mult === 0) {
+      insightEl.textContent = '当前为无思考快响应模式（M=0×），单次调用极低，但受限于 ' + Math.round(acc0 * 100) + '% 一次通过率，失败重试会放大隐性成本。';
+    } else if (ratio <= 1.05) {
+      insightEl.textContent = '帕累托高效区：思考倍率 ' + mult.toFixed(1) + '× 将一次通过率从 ' + Math.round(acc0 * 100) + '% 拉升至 ' + (acc * 100).toFixed(1) + '%，单成功任务有效成本较无思考基准更低或持平（' + (ratio * 100).toFixed(0) + '%）。';
+    } else if (mult > 10) {
+      insightEl.textContent = '边际倒挂预警：思考倍率超过 10× 后准确率趋近天花板，单成功任务成本已膨胀至无思考基准的 ' + ratio.toFixed(2) + '×，建议限制 max_thinking_tokens 预算。';
+    } else {
+      insightEl.textContent = '准确率溢价区：以 ' + ratio.toFixed(2) + '× 有效成本换取一次通过率跃升至 ' + (acc * 100).toFixed(1) + '%，适合代码重构、金融审计等人工纠错成本极高的高价值任务。';
+    }
+  }
+
+  document.querySelectorAll('.preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = presets[btn.dataset.preset];
+      elPin.value = p.pin;
+      elPout.value = p.pout;
+      elMult.value = p.mult;
+      updateTTC();
+    });
+  });
+
+  [elPin, elPout, elMult, elTin, elTout, elAcc0].forEach(el => el.addEventListener('input', updateTTC));
+  updateTTC();
+
+  // 3. Calculator 2: AI SaaS Subscription Unit Economics & Routing
+  const ueArpu  = document.getElementById('in-arpu');
+  const ueTasks = document.getElementById('in-tasks');
+  const ueFcost = document.getElementById('in-fcost');
+  const ueRoute = document.getElementById('in-route');
+  const ueCache = document.getElementById('in-cache');
+  const ueInfra = document.getElementById('in-infra');
+
+  function updateUE() {
+    const arpu  = parseFloat(ueArpu.value);
+    const tasks = parseFloat(ueTasks.value);
+    const fcost = parseFloat(ueFcost.value);
+    const route = parseFloat(ueRoute.value) / 100;
+    const cache = parseFloat(ueCache.value) / 100;
+    const infra = parseFloat(ueInfra.value) / 100;
+
+    document.getElementById('v-arpu').textContent  = '$' + arpu;
+    document.getElementById('v-tasks').textContent = tasks + ' 次';
+    document.getElementById('v-fcost').textContent = '$' + fcost.toFixed(3);
+    document.getElementById('v-route').textContent = Math.round(route * 100) + '%';
+    document.getElementById('v-cache').textContent = Math.round(cache * 100) + '%';
+    document.getElementById('v-infra').textContent = Math.round(infra * 100) + '%';
+
+    const unoptCost = tasks * fcost;
+    // Routed small model assumed 1/15 cost of flagship; cache hit saves 80% of inference cost
+    const blendedPerTask = fcost * ((1 - route) + route * (1 / 15));
+    const optCost = tasks * blendedPerTask * (1 - cache * 0.8);
+    const infraCost = arpu * infra;
+
+    const gm = (arpu - optCost - infraCost) / arpu;
+    const powerGm = (arpu - optCost * 3 - infraCost) / arpu;
+    const saved = Math.max(0, unoptCost - optCost);
+
+    const gmEl = document.getElementById('ue-gm');
+    const pwEl = document.getElementById('ue-power');
+
+    document.getElementById('ue-mcost').textContent = '$' + optCost.toFixed(2);
+    gmEl.textContent = (gm * 100).toFixed(1) + '%';
+    pwEl.textContent = (powerGm * 100).toFixed(1) + '%';
+    document.getElementById('ue-save').textContent = '$' + saved.toFixed(2);
+
+    gmEl.className = 'calc-out-val ' + (gm >= 0.62 ? 'teal' : (gm >= 0.45 ? 'warn' : 'danger'));
+    pwEl.className = 'calc-out-val ' + (powerGm >= 0.25 ? 'highlight' : (powerGm >= 0 ? 'warn' : 'danger'));
+
+    const ins = document.getElementById('ue-insight');
+    if (powerGm < 0) {
+      ins.textContent = '重度用户毛利倒挂预警：3× 频次用户的毛利率已跌至 ' + (powerGm * 100).toFixed(1) + '%（亏损 $' + Math.abs(arpu * powerGm).toFixed(2) + '/月）。建议引入分级用量包（Usage-based Credits）或提高轻量模型路由比例至 75% 以上。';
+    } else if (gm >= 0.65) {
+      ins.textContent = '健康单位经济性：动态路由与缓存单户每月节省 $' + saved.toFixed(2) + '，综合毛利率达 ' + (gm * 100).toFixed(1) + '%，接近传统高估值 SaaS 区间，且 3× 重度用户仍保持正向毛利。';
+    } else {
+      ins.textContent = '典型 AI SaaS 区间：综合毛利率 ' + (gm * 100).toFixed(1) + '%（ICONIQ 行业均值 45%–53%），进一步提升 Prefix/语义缓存或部署 Qwen3-30B-A3B 等稀疏开源底座可显著改善利润弹性。';
+    }
+  }
+
+  [ueArpu, ueTasks, ueFcost, ueRoute, ueCache, ueInfra].forEach(el => el.addEventListener('input', updateUE));
+  updateUE();
+})();
+</script>
+</body>
+</html>

@@ -1,52 +1,447 @@
-<!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>深度研报目录</title><style>
-:root{--paper:#fcfbf7;--ink:#1a312f;--muted:#55645f;--accent:#286254;--line:#e1e7dd}
-*{box-sizing:border-box}
-html{scroll-padding-top:1.25rem}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.9 system-ui,"Noto Sans CJK SC",sans-serif}
-a{color:#225b4e;text-underline-offset:.21em}
-a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
-.mast,.hero,.layout,footer,.catalog{max-width:1330px;margin:auto}
-.mast{display:flex;justify-content:space-between;padding:1.3rem clamp(1rem,4vw,3rem);gap:1rem;font-size:.9rem}
-.hero{background:#153e36;color:#f7f6ee;border-radius:16px;padding:clamp(1.4rem,5vw,4rem);margin:0 auto 2rem}
-.hero a{color:#cceadc}.hero p{max-width:48rem;margin:0;color:#d8e8dd}
-h1,h2,h3,h4{line-height:1.42}
-h1{font-size:clamp(2rem,5vw,3.75rem);margin:.4rem 0 1rem;letter-spacing:-.04em}
-.eyebrow{font-size:.9rem;color:#c8e0ce}
-.layout{display:grid;grid-template-columns:minmax(12rem,18rem) minmax(0,1fr);gap:clamp(1.5rem,4vw,4rem);padding:0 clamp(1rem,4vw,3rem)}
-.toc{position:sticky;top:1rem;align-self:start;max-height:90vh;overflow:auto;padding-right:1rem;font-size:.88rem;border-right:1px solid var(--line)}
-.toc ul{padding-left:1.2rem}.toc a{text-decoration:none}.toc a:hover{text-decoration:underline}
-article{max-width:52rem;min-width:0;overflow-wrap:anywhere}
-article h2{font-size:1.58rem;padding:1rem 0 .35rem;border-top:1px solid var(--line);margin:2.6rem 0 .8rem}
-article h2:first-child{margin-top:0}article h3{font-size:1.2rem;margin-top:2rem;color:var(--accent)}
-article p{margin:.82rem 0 1.16rem}li{margin:.32rem 0}
-blockquote{border-left:4px solid #568d78;background:#edf4ec;margin:1.5rem 0;padding:.6rem 1rem}
-code{background:#e9eee6;padding:.1em .2em;border-radius:.2em}pre{overflow:auto;padding:.75rem;background:#e9eee6}
-.table-wrap{overflow:auto;margin:1.4rem 0}table{border-collapse:collapse;width:100%;font-size:.87rem}
-td,th{text-align:left;padding:.64em .75em;vertical-align:top;border-bottom:1px solid var(--line)}
-th{background:#dcebe1}tr:nth-child(even){background:#f1f4ed}
-footer{font-size:.88rem;padding:2rem clamp(1rem,4vw,3rem);color:var(--muted)}
-.catalog{padding:0 clamp(1rem,4vw,3rem)}.catalog input{width:min(100%,42rem);padding:.7rem 1rem;font:inherit;border:1px solid #829b8d;border-radius:8px}
-.groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem;margin-top:1rem}
-.group{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1.2rem}
-.group h2{font-size:1.12rem;margin:0 0 .5rem}.item{margin:.6rem 0}.item small{display:block;color:var(--muted)}
-[hidden]{display:none!important}
-@media(max-width:780px){.layout{display:block}.toc{position:static;max-height:19rem;border:1px solid var(--line);padding:.8rem;border-radius:10px;margin-bottom:1.2rem}.hero{border-radius:0}}
-@media print{body{background:#fff;font-size:11pt}.hero{background:#fff;color:#000;padding:.4rem}.hero p,.eyebrow{color:#000}.mast,.toc,footer{display:none}.layout{display:block;padding:0}article{max-width:none}article h2,article h3{break-after:avoid}table{font-size:9pt}.table-wrap{overflow:visible}tr,blockquote{break-inside:avoid}}
-</style></head><body id="top"><nav class="mast" aria-label="主要导航"><a href="../index.html">← 返回报告首页</a><a href="#top">回到页首 ↑</a></nav><header class="hero"><div class="eyebrow">2026 年 12 月版</div><h1>全球产业投资研究</h1><p>36 册　·　正文约 61.0 万字</p></header><main class="catalog"><input type="search" placeholder="筛选行业或专题" aria-label="筛选行业或专题"><div class="groups"><section class="group"><h2>人工智能模型与应用</h2><div class="item"><a href="01-01 基础模型与推理.html">基础模型与推理</a><small>17,781 字正文</small></div><div class="item"><a href="01-02 多模态与世界模型.html">多模态与世界模型</a><small>16,987 字正文</small></div><div class="item"><a href="01-03 智能体与企业软件.html">智能体与企业软件</a><small>16,823 字正文</small></div><div class="item"><a href="01-04 科学与行业应用.html">科学与行业应用</a><small>16,929 字正文</small></div></section><section class="group"><h2>计算与通信</h2><div class="item"><a href="02-01 异构计算.html">异构计算</a><small>16,940 字正文</small></div><div class="item"><a href="02-02 下一代通信.html">下一代通信</a><small>16,722 字正文</small></div><div class="item"><a href="02-03 存算融合与先进存储.html">存算融合与先进存储</a><small>16,483 字正文</small></div><div class="item"><a href="02-04 光互连与先进封装.html">光互连与先进封装</a><small>16,504 字正文</small></div></section><section class="group"><h2>能源</h2><div class="item"><a href="03-01 长时储能.html">长时储能</a><small>17,271 字正文</small></div><div class="item"><a href="03-02 先进核能.html">先进核能</a><small>17,360 字正文</small></div></section><section class="group"><h2>材料</h2><div class="item"><a href="04-01 新型功能材料.html">新型功能材料</a><small>17,221 字正文</small></div><div class="item"><a href="04-02 先进复合材料.html">先进复合材料</a><small>16,843 字正文</small></div></section><section class="group"><h2>化学</h2><div class="item"><a href="05-01 电化学制造.html">电化学制造</a><small>16,919 字正文</small></div><div class="item"><a href="05-02 低碳化工.html">低碳化工</a><small>16,759 字正文</small></div></section><section class="group"><h2>生命科学</h2><div class="item"><a href="06-01 基因编辑.html">基因编辑</a><small>16,918 字正文</small></div><div class="item"><a href="06-02 合成生物学.html">合成生物学</a><small>17,084 字正文</small></div></section><section class="group"><h2>医疗</h2><div class="item"><a href="07-01 个性化治疗.html">个性化治疗</a><small>16,854 字正文</small></div><div class="item"><a href="07-02 再生医学.html">再生医学</a><small>16,572 字正文</small></div></section><section class="group"><h2>农业</h2><div class="item"><a href="08-01 生物育种.html">生物育种</a><small>17,494 字正文</small></div><div class="item"><a href="08-02 精准农业.html">精准农业</a><small>17,207 字正文</small></div></section><section class="group"><h2>食品</h2><div class="item"><a href="09-01 精准发酵.html">精准发酵</a><small>17,214 字正文</small></div><div class="item"><a href="09-02 替代蛋白.html">替代蛋白</a><small>16,896 字正文</small></div></section><section class="group"><h2>制造</h2><div class="item"><a href="10-01 柔性自动化.html">柔性自动化</a><small>16,993 字正文</small></div><div class="item"><a href="10-02 增材制造.html">增材制造</a><small>17,159 字正文</small></div></section><section class="group"><h2>交通</h2><div class="item"><a href="11-01 自动驾驶.html">自动驾驶</a><small>16,787 字正文</small></div><div class="item"><a href="11-02 下一代航空.html">下一代航空</a><small>17,074 字正文</small></div></section><section class="group"><h2>航天</h2><div class="item"><a href="12-01 可复用发射.html">可复用发射</a><small>16,990 字正文</small></div><div class="item"><a href="12-02 在轨制造与服务.html">在轨制造与服务</a><small>16,947 字正文</small></div></section><section class="group"><h2>资源</h2><div class="item"><a href="13-01 关键矿物提取.html">关键矿物提取</a><small>16,475 字正文</small></div><div class="item"><a href="13-02 资源循环利用.html">资源循环利用</a><small>16,571 字正文</small></div></section><section class="group"><h2>环境</h2><div class="item"><a href="14-01 新型水处理.html">新型水处理</a><small>16,842 字正文</small></div><div class="item"><a href="14-02 碳移除.html">碳移除</a><small>16,757 字正文</small></div></section><section class="group"><h2>建筑</h2><div class="item"><a href="15-01 新型建筑材料.html">新型建筑材料</a><small>16,563 字正文</small></div><div class="item"><a href="15-02 建筑工业化.html">建筑工业化</a><small>16,582 字正文</small></div></section><section class="group"><h2>消费与服务</h2><div class="item"><a href="16-01 服务机器人.html">服务机器人</a><small>16,957 字正文</small></div><div class="item"><a href="16-02 老龄化服务创新.html">老龄化服务创新</a><small>17,176 字正文</small></div></section></div></main><script>
-const searchInput = document.querySelector('input');
-searchInput.addEventListener('input', () => {
-  const query = searchInput.value.trim().toLowerCase();
-  for (const group of document.querySelectorAll('.group')) {
-    const title = group.querySelector('h2').textContent.toLowerCase();
-    let visible = 0;
-    for (const item of group.querySelectorAll('.item')) {
-      const matches = title.includes(query) || item.textContent.toLowerCase().includes(query);
-      item.hidden = !matches;
-      visible += Number(matches);
-    }
-    group.hidden = visible === 0;
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>全球前沿产业深度研究报告目录（2026年12月版）</title>
+<style>
+  :root {
+    --bg: #f8fafc; --surface: #ffffff; --border: #e2e8f0;
+    --text: #0f172a; --secondary: #334155; --muted: #64748b;
+    --primary: #1d4ed8; --primary-light: #eff6ff; --accent: #0f766e;
   }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.65;
+  }
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 52%, #1e3a8a 100%);
+    color: #f8fafc; padding: 52px 24px 44px;
+  }
+  .hero-inner { max-width: 1200px; margin: 0 auto; }
+  .badge {
+    display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .06em;
+    color: #93c5fd; background: rgba(59,130,246,.16); border: 1px solid rgba(147,197,253,.28);
+    padding: 4px 12px; border-radius: 999px; margin-bottom: 14px;
+  }
+  h1 { font-size: clamp(28px, 4vw, 40px); font-weight: 800; letter-spacing: -.02em; margin-bottom: 10px; }
+  .hero-desc { color: #cbd5e1; font-size: 15.5px; max-width: 780px; margin-bottom: 24px; }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .kpi {
+    background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14);
+    border-radius: 8px; padding: 14px 16px;
+  }
+  .kpi-v { font-size: 22px; font-weight: 800; color: #fff; }
+  .kpi-l { font-size: 12.5px; color: #cbd5e1; margin-top: 2px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 24px 64px; }
+  .toolbar { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 22px; }
+  .toolbar input {
+    flex: 1; min-width: 260px; max-width: 480px; padding: 11px 16px; font-size: 14.5px;
+    border: 1px solid #cbd5e1; border-radius: 10px; background: #fff; outline: none;
+  }
+  .toolbar input:focus { border-color: var(--primary); box-shadow: 0 0 0 3px rgba(29,78,216,.12); }
+  .count-pill { font-size: 13px; color: var(--muted); }
+  .groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .group {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+    padding: 20px 22px; box-shadow: 0 1px 2px rgba(15,23,42,.04);
+  }
+  .g-head { display: flex; align-items: center; gap: 10px; padding-bottom: 12px; border-bottom: 1px solid var(--border); margin-bottom: 12px; }
+  .g-num {
+    font-size: 12px; font-weight: 800; color: var(--primary); background: var(--primary-light);
+    padding: 2px 8px; border-radius: 6px;
+  }
+  .g-head h2 { font-size: 16.5px; font-weight: 700; color: var(--text); }
+  .r-list { display: flex; flex-direction: column; gap: 10px; }
+  .report-item {
+    display: block; text-decoration: none; padding: 12px 14px; border-radius: 8px;
+    border: 1px solid #eef2f6; background: #f8fafc; transition: all .15s ease;
+  }
+  .report-item:hover { border-color: #93c5fd; background: #eff6ff; transform: translateY(-1px); }
+  .r-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
+  .r-title { font-size: 14.8px; font-weight: 700; color: var(--text); }
+  .report-item:hover .r-title { color: var(--primary); }
+  .r-meta { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  .r-sub { font-size: 12.8px; color: var(--secondary); margin-top: 4px; line-height: 1.5; }
+  [hidden] { display: none !important; }
+  footer { text-align: center; font-size: 12.5px; color: var(--muted); padding: 12px 24px 40px; }
+  @media (max-width: 860px) { .groups, .kpis { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="badge">全球前沿产业研究 · 2026年12月全新重构版</div>
+    <h1>全球产业投资与技术演进研究（36 册全集）</h1>
+    <p class="hero-desc">按 16 大行业真实商业矛盾定制章节结构，融合 2025–2026 年一手财报/监管/学术检索、原创矢量 SVG 图表与交互式单位经济性（UE）测算器。</p>
+    <div class="kpis">
+      <div class="kpi"><div class="kpi-v">36 册</div><div class="kpi-l">覆盖 16 大前沿产业核心赛道</div></div>
+      <div class="kpi"><div class="kpi-v">约 42.9 万字</div><div class="kpi-l">精炼高密度正文，去除冗余套话</div></div>
+      <div class="kpi"><div class="kpi-v">188 张</div><div class="kpi-l">原创内联 SVG 矢量分析图表</div></div>
+      <div class="kpi"><div class="kpi-v">70+ 个</div><div class="kpi-l">行业专属交互式单位经济性测算器</div></div>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <div class="toolbar">
+    <input id="q" type="search" placeholder="搜索行业、专题或关键词（如：核能、基因编辑、机器人、HBM、碳移除）..." aria-label="筛选报告">
+    <span class="count-pill" id="cnt">显示全部 36 份报告</span>
+  </div>
+  <div class="groups">
+      <section class="group" data-group="人工智能模型与应用">
+        <div class="g-head"><span class="g-num">01</span><h2>人工智能模型与应用</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="01-01 基础模型与推理.html">
+          <div class="r-top">
+            <span class="r-title">01-01 基础模型与推理</span>
+            <span class="r-meta">12,032 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="01-02 多模态与世界模型.html">
+          <div class="r-top">
+            <span class="r-title">01-02 多模态与世界模型</span>
+            <span class="r-meta">12,587 字 · 6 图 · 9 章</span>
+          </div>
+          <div class="r-sub">当 AI 从“读懂像素与文本”跨入“预测动作后果与模拟物理空间”，技术路线正在分化，而决定商业成败的核心问题是：谁能把模型能力转化为可验收、可复购的持续收…</div>
+        </a>
+        <a class="report-item" href="01-03 智能体与企业软件.html">
+          <div class="r-top">
+            <span class="r-title">01-03 智能体与企业软件</span>
+            <span class="r-meta">12,665 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="01-04 科学与行业应用.html">
+          <div class="r-top">
+            <span class="r-title">01-04 科学与行业应用</span>
+            <span class="r-meta">11,774 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">2025–2026 年，AI for Science 正式告别“论文级加速”叙事，进入临床读出、业务化运行与机器人湿实验闭环的硬核验证期。本报告深度拆解 …</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="计算与通信">
+        <div class="g-head"><span class="g-num">02</span><h2>计算与通信</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="02-01 异构计算.html">
+          <div class="r-top">
+            <span class="r-title">02-01 异构计算</span>
+            <span class="r-meta">13,762 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="02-02 下一代通信.html">
+          <div class="r-top">
+            <span class="r-title">02-02 下一代通信</span>
+            <span class="r-meta">11,568 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当传统无线代际更迭不再带来新一轮 Capex 超级周期，通信产业的真实增量正转向三大主线：3GPP Rel-20 牵引的 6G 架构预研、低轨卫星直连手机…</div>
+        </a>
+        <a class="report-item" href="02-03 存算融合与先进存储.html">
+          <div class="r-top">
+            <span class="r-title">02-03 存算融合与先进存储</span>
+            <span class="r-meta">9,914 字 · 5 图 · 9 章</span>
+          </div>
+          <div class="r-sub">当 AI 推理与长上下文 Agentic 工作流全面撞上“内存墙”，存储芯片正从算力的附属品跃升为决定单卡 BOM 成本（占比超 65%）、集群吞吐上限与…</div>
+        </a>
+        <a class="report-item" href="02-04 光互连与先进封装.html">
+          <div class="r-top">
+            <span class="r-title">02-04 光互连与先进封装</span>
+            <span class="r-meta">12,466 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="能源">
+        <div class="g-head"><span class="g-num">03</span><h2>能源</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="03-01 长时储能.html">
+          <div class="r-top">
+            <span class="r-title">03-01 长时储能</span>
+            <span class="r-meta">12,034 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="03-02 先进核能.html">
+          <div class="r-top">
+            <span class="r-title">03-02 先进核能</span>
+            <span class="r-meta">12,951 字 · 6 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="材料">
+        <div class="g-head"><span class="g-num">04</span><h2>材料</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="04-01 新型功能材料.html">
+          <div class="r-top">
+            <span class="r-title">04-01 新型功能材料</span>
+            <span class="r-meta">11,922 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">聚焦第三代半导体（SiC 8 英寸衬底与价格战、AI 800V 架构下的 GaN）、固态电池电解质（硫化物/氧化物/聚合物）及极限热管理（CVD 金刚石/…</div>
+        </a>
+        <a class="report-item" href="04-02 先进复合材料.html">
+          <div class="r-top">
+            <span class="r-title">04-02 先进复合材料</span>
+            <span class="r-meta">13,368 字 · 6 图 · 9 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="化学">
+        <div class="g-head"><span class="g-num">05</span><h2>化学</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="05-01 电化学制造.html">
+          <div class="r-top">
+            <span class="r-title">05-01 电化学制造</span>
+            <span class="r-meta">12,047 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="05-02 低碳化工.html">
+          <div class="r-top">
+            <span class="r-title">05-02 低碳化工</span>
+            <span class="r-meta">10,988 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">2025–2026年是低碳化工跨越“示范项目”迈入“规则收费”的分水岭：欧盟 CBAM 正式开征、FuelEU Maritime 与 ReFuelEU A…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="生命科学">
+        <div class="g-head"><span class="g-num">06</span><h2>生命科学</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="06-01 基因编辑.html">
+          <div class="r-top">
+            <span class="r-title">06-01 基因编辑</span>
+            <span class="r-meta">12,747 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">2025–2026 年，基因编辑正式跨过“能否在人体精准改写 DNA”的科学验证期，全面进入由体内（in vivo）LNP 递送效率、FDA 个体化平台审…</div>
+        </a>
+        <a class="report-item" href="06-02 合成生物学.html">
+          <div class="r-top">
+            <span class="r-title">06-02 合成生物学</span>
+            <span class="r-meta">11,188 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="医疗">
+        <div class="g-head"><span class="g-num">07</span><h2>医疗</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="07-01 个性化治疗.html">
+          <div class="r-top">
+            <span class="r-title">07-01 个性化治疗</span>
+            <span class="r-meta">12,094 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="07-02 再生医学.html">
+          <div class="r-top">
+            <span class="r-title">07-02 再生医学</span>
+            <span class="r-meta">13,767 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="农业">
+        <div class="g-head"><span class="g-num">08</span><h2>农业</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="08-01 生物育种.html">
+          <div class="r-top">
+            <span class="r-title">08-01 生物育种</span>
+            <span class="r-meta">10,596 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当中国转基因玉米跨越 8,000 万亩大田门槛、欧盟正式通过 NGT 基因编辑条例、国产液相芯片将分型成本压低至 1/10，生物育种的决胜关键不再是“实验…</div>
+        </a>
+        <a class="report-item" href="08-02 精准农业.html">
+          <div class="r-top">
+            <span class="r-title">08-02 精准农业</span>
+            <span class="r-meta">11,111 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当大宗粮价回调压制传统重型农机资本开支，精准农业正在穿越“概念验证期”进入“账本驱动期”：北美大农场以 AI 精准变量施药（See &amp;amp; Spray…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="食品">
+        <div class="g-head"><span class="g-num">09</span><h2>食品</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="09-01 精准发酵.html">
+          <div class="r-top">
+            <span class="r-title">09-01 精准发酵</span>
+            <span class="r-meta">11,487 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="09-02 替代蛋白.html">
+          <div class="r-top">
+            <span class="r-title">09-02 替代蛋白</span>
+            <span class="r-meta">12,464 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="制造">
+        <div class="g-head"><span class="g-num">10</span><h2>制造</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="10-01 柔性自动化.html">
+          <div class="r-top">
+            <span class="r-title">10-01 柔性自动化</span>
+            <span class="r-meta">11,389 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">聚焦协作机器人（Cobot）、移动复合机器人（AMR+机械臂）、3D 视觉无序抓取、工业具身智能（VLA）与虚拟 PLC（vPLC），系统拆解中小批量多品…</div>
+        </a>
+        <a class="report-item" href="10-02 增材制造.html">
+          <div class="r-top">
+            <span class="r-title">10-02 增材制造</span>
+            <span class="r-meta">12,093 字 · 6 图 · 9 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="交通">
+        <div class="g-head"><span class="g-num">11</span><h2>交通</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="11-01 自动驾驶.html">
+          <div class="r-top">
+            <span class="r-title">11-01 自动驾驶</span>
+            <span class="r-meta">11,095 字 · 6 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="11-02 下一代航空.html">
+          <div class="r-top">
+            <span class="r-title">11-02 下一代航空</span>
+            <span class="r-meta">10,375 字 · 6 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当欧洲先驱出清、中美领跑者跨入适航审定“最后一公里”，下一代航空正从“概念与原型机估值”彻底转向“取证速度、电池安全边界、空域吞吐与单座公里账本”的硬核兑…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="航天">
+        <div class="g-head"><span class="g-num">12</span><h2>航天</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="12-01 可复用发射.html">
+          <div class="r-top">
+            <span class="r-title">12-01 可复用发射</span>
+            <span class="r-meta">12,111 字 · 6 图 · 9 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="12-02 在轨制造与服务.html">
+          <div class="r-top">
+            <span class="r-title">12-02 在轨制造与服务</span>
+            <span class="r-meta">11,287 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">2025–2026 年，随着 MRV-1 双机械臂升空、Varda 连续高频返回、ADRAS-J 圆满离轨与 NASA 商业空间站二期截标，在轨经济正从“…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="资源">
+        <div class="g-head"><span class="g-num">13</span><h2>资源</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="13-01 关键矿物提取.html">
+          <div class="r-top">
+            <span class="r-title">13-01 关键矿物提取</span>
+            <span class="r-meta">11,473 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="13-02 资源循环利用.html">
+          <div class="r-top">
+            <span class="r-title">13-02 资源循环利用</span>
+            <span class="r-meta">12,774 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">2025–2026年，全球资源循环行业经历残酷出清与规则重塑：碳酸锂从6万元/吨低谷宽幅修复、欧盟黑粉出口禁令落地、Li-Cycle破产重组与Redwoo…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="环境">
+        <div class="g-head"><span class="g-num">14</span><h2>环境</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="14-01 新型水处理.html">
+          <div class="r-top">
+            <span class="r-title">14-01 新型水处理</span>
+            <span class="r-meta">11,566 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="14-02 碳移除.html">
+          <div class="r-top">
+            <span class="r-title">14-02 碳移除</span>
+            <span class="r-meta">12,870 字 · 5 图 · 9 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="建筑">
+        <div class="g-head"><span class="g-num">15</span><h2>建筑</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="15-01 新型建筑材料.html">
+          <div class="r-top">
+            <span class="r-title">15-01 新型建筑材料</span>
+            <span class="r-meta">12,619 字 · 5 图 · 9 章</span>
+          </div>
+          <div class="r-sub">聚焦低碳水泥与熟料替代（LC3、碳化养护、地聚物、CCS）、零碳绿钢、工程木结构（CLT）、气凝胶超薄保温与光伏建筑一体化（BIPV），穿透“千亿市场”叙…</div>
+        </a>
+        <a class="report-item" href="15-02 建筑工业化.html">
+          <div class="r-top">
+            <span class="r-title">15-02 建筑工业化</span>
+            <span class="r-meta">10,940 字 · 6 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当中国“十四五”30%装配式目标收官、建筑业农民工较峰值缩减超 1,400 万人、北美技工缺口持续高位，建筑工业化正告别“政策拼装配率”的粗放时代，进入以…</div>
+        </a>
+        </div>
+      </section>
+      <section class="group" data-group="消费与服务">
+        <div class="g-head"><span class="g-num">16</span><h2>消费与服务</h2></div>
+        <div class="r-list">
+        <a class="report-item" href="16-01 服务机器人.html">
+          <div class="r-top">
+            <span class="r-title">16-01 服务机器人</span>
+            <span class="r-meta">12,244 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub"></div>
+        </a>
+        <a class="report-item" href="16-02 老龄化服务创新.html">
+          <div class="r-top">
+            <span class="r-title">16-02 老龄化服务创新</span>
+            <span class="r-meta">10,773 字 · 5 图 · 8 章</span>
+          </div>
+          <div class="r-sub">当 3.23 亿老年人口与 3.4 亿长护险参保盘在 2026 年交汇，养老产业正告别“重资产补砖头”的地产旧逻辑，转向由支付方扩容、非接触式智能传感、认…</div>
+        </a>
+        </div>
+      </section>
+  </div>
+</main>
+<footer>全球产业研究报告集（2026年12月）｜单文件离线 HTML，零外部依赖，仅供行业研究参考</footer>
+<script>
+const input = document.getElementById('q');
+const cnt = document.getElementById('cnt');
+input.addEventListener('input', () => {
+  const kw = input.value.trim().toLowerCase();
+  let shown = 0;
+  for (const g of document.querySelectorAll('.group')) {
+    const gMatch = g.dataset.group.toLowerCase().includes(kw);
+    let gShown = 0;
+    for (const a of g.querySelectorAll('.report-item')) {
+      const ok = !kw || gMatch || a.textContent.toLowerCase().includes(kw);
+      a.hidden = !ok;
+      if (ok) { gShown++; shown++; }
+    }
+    g.hidden = gShown === 0;
+  }
+  cnt.textContent = kw ? '匹配 ' + shown + ' / 36 份报告' : '显示全部 36 份报告';
 });
-</script></body></html>
+</script>
+</body>
+</html>
