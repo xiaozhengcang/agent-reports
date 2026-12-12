@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Agents · 研究报告统一目录</title>
+<style>
+  :root {
+    --bg: #f8f7f2;
+    --card: #ffffff;
+    --ink: #183a37;
+    --muted: #49655e;
+    --accent: #176c60;
+    --accent-soft: #eaf0ea;
+    --border: #c8d4cd;
+    --warn-bg: #fdf3e7;
+    --warn-border: #e6c69c;
+    --warn-ink: #7a4b10;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: clamp(16px, 4vw, 44px);
+  }
+  header {
+    border-top: 7px solid var(--accent);
+    padding-top: 16px;
+    margin-bottom: 22px;
+  }
+  .subtitle {
+    color: var(--muted);
+    margin: 0;
+    font-size: 13px;
+    letter-spacing: 0.02em;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(26px, 4vw, 38px);
+    line-height: 1.2;
+  }
+  .meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-top: 10px;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 4px 11px;
+    border-radius: 999px;
+    font-size: 13px;
+    background: var(--accent-soft);
+    color: var(--ink);
+    border: 1px solid var(--border);
+  }
+  .badge.warn {
+    background: var(--warn-bg);
+    border-color: var(--warn-border);
+    color: var(--warn-ink);
+  }
+  .toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 18px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    padding: 5px 12px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 13px;
+    transition: all 0.15s ease;
+  }
+  .tab:hover {
+    border-color: var(--accent);
+    color: var(--ink);
+  }
+  .tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 500;
+  }
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  input[type="search"] {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+    font-size: 14px;
+    color: var(--ink);
+    background: #fff;
+    min-width: 210px;
+  }
+  button.btn {
+    cursor: pointer;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fff;
+    padding: 6px 12px;
+    border-radius: 4px;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+  }
+  button.btn.secondary {
+    background: #fff;
+    color: var(--accent);
+  }
+  .notice {
+    display: none;
+    background: var(--warn-bg);
+    border: 1px solid var(--warn-border);
+    border-left: 4px solid #c77d1c;
+    color: var(--warn-ink);
+    border-radius: 4px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    font-size: 13px;
+  }
+  .notice.show { display: block; }
+  .notice code {
+    background: rgba(255, 255, 255, 0.7);
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .item {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 14px 18px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .item:hover {
+    border-color: var(--accent);
+    box-shadow: 0 2px 6px rgba(24, 58, 55, 0.06);
+  }
+  .item-main {
+    min-width: 240px;
+    flex: 1;
+  }
+  .item-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 4px;
+  }
+  .source-pill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 3px;
+    background: #183a37;
+    color: #fff;
+  }
+  .source-pill.invest {
+    background: #0f766e;
+    color: #fff;
+  }
+  .type-pill {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 3px;
+    background: #dfece6;
+    color: #145c52;
+  }
+  .type-pill.weekly { background: #e6ecf8; color: #22447a; }
+  .type-pill.monthly { background: #f3eaf8; color: #5b2875; }
+  .type-pill.brief { background: #fef3c7; color: #92400e; }
+  .type-pill.other { background: #eef1ef; color: #49655e; }
+  .item-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .item-title:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+  .item-meta {
+    font-size: 13px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .item-links {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+  }
+  .link-btn {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-decoration: none;
+    border: 1px solid var(--accent);
+    color: var(--accent);
+    background: #fff;
+  }
+  .link-btn.primary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .link-btn:hover { opacity: 0.88; }
+  .empty {
+    text-align: center;
+    padding: 36px 16px;
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    color: var(--muted);
+  }
+  footer {
+    margin-top: 28px;
+    font-size: 12px;
+    color: var(--muted);
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <p class="subtitle">TechRadar · InvestCompass · 统一报告归档中心</p>
+    <h1>Agents 研究报告目录</h1>
+    <div class="meta-bar" id="metaBar">
+      <span class="badge">正在扫描报告目录...</span>
+    </div>
+  </header>
+
+  <div class="notice" id="fileNotice">
+    当前通过本地文件（<code>file://</code>）打开，浏览器安全策略会限制自动读取子目录文件。
+    你可以点击右侧「选择 Agents 目录」实时扫描最新报告，或在 <code>Agents</code> 目录运行 <code>python3 -m http.server 8090</code> 后通过 <code>http://localhost:8090</code> 访问以自动更新。
+  </div>
+
+  <div class="toolbar">
+    <div class="tabs" id="filterTabs">
+      <button class="tab active" data-filter="all">全部</button>
+      <button class="tab" data-filter="source:TechRadar">TechRadar</button>
+      <button class="tab" data-filter="source:InvestCompass">InvestCompass</button>
+      <button class="tab" data-filter="type:daily">日报</button>
+      <button class="tab" data-filter="type:weekly">周报</button>
+      <button class="tab" data-filter="type:monthly">月报</button>
+      <button class="tab" data-filter="type:brief">观点简报</button>
+    </div>
+    <div class="actions">
+      <input type="search" id="searchInput" placeholder="搜索标题、日期或文件名...">
+      <button class="btn secondary" id="refreshBtn" title="重新扫描报告">刷新</button>
+      <button class="btn" id="pickDirBtn" style="display:none;" title="手动选择 Agents 文件夹以实时读取">选择 Agents 目录</button>
+      <input type="file" id="dirInput" webkitdirectory directory multiple style="display:none;">
+    </div>
+  </div>
+
+  <main class="list" id="reportList">
+    <div class="empty">正在加载报告列表...</div>
+  </main>
+
+  <footer>
+    自动汇总 TechRadar/data/reports 与 InvestCompass/reports · 按报告日期与生成时间倒序排列（最新在最前）
+  </footer>
+</div>
+
+<script>
+  // 离线兜底快照（当通过 file:// 直接打开且未手动选择目录时使用）
+  const FALLBACK_SNAPSHOT = [
+    { source: "InvestCompass", filename: "2026-12-12.html", type: "brief", title: "InvestCompass 每日观点简报 · 2026-12-12", dateKey: "2026-12-12", generatedAt: "2026-12-12T01:17:00.000Z", sizeBytes: 67614, baseDir: "./InvestCompass/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-12.html", type: "daily", title: "全球产业突破预警 · 2026-12-12", dateKey: "2026-12-12", generatedAt: "2026-12-12T03:44:49.177Z", sizeBytes: 796708, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业趋势周报_2026-12-12.html", type: "weekly", title: "全球产业趋势周报 · 2026-12-12", dateKey: "2026-12-12", generatedAt: "2026-12-12T01:17:48.642Z", sizeBytes: 918731, baseDir: "./TechRadar/data/reports" },
+    { source: "InvestCompass", filename: "2026-12-11.html", type: "brief", title: "InvestCompass 每日观点简报 · 2026-12-11", dateKey: "2026-12-11", generatedAt: "2026-12-11T04:11:00.000Z", sizeBytes: 38429, baseDir: "./InvestCompass/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-11.html", type: "daily", title: "全球产业突破预警 · 2026-12-11", dateKey: "2026-12-11", generatedAt: "2026-12-11T03:47:13.160Z", sizeBytes: 761125, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-10.html", type: "daily", title: "全球产业突破预警 · 2026-12-10", dateKey: "2026-12-10", generatedAt: "2026-12-10T03:45:30.729Z", sizeBytes: 653157, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-09.html", type: "daily", title: "全球产业突破预警 · 2026-12-09", dateKey: "2026-12-09", generatedAt: "2026-12-09T03:51:51.699Z", sizeBytes: 656602, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-08.html", type: "daily", title: "全球产业突破预警 · 2026-12-08", dateKey: "2026-12-08", generatedAt: "2026-12-08T04:10:49.302Z", sizeBytes: 523579, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业趋势周报_2026-12-07.html", type: "weekly", title: "全球产业趋势周报 · 2026-12-07", dateKey: "2026-12-07", generatedAt: "2026-12-07T04:50:54.072Z", sizeBytes: 533234, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-07.html", type: "daily", title: "全球产业突破预警 · 2026-12-07", dateKey: "2026-12-07", generatedAt: "2026-12-07T03:55:52.742Z", sizeBytes: 295906, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-06.html", type: "daily", title: "全球产业突破预警 · 2026-12-06", dateKey: "2026-12-06", generatedAt: "2026-12-06T05:27:47.499Z", sizeBytes: 295261, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-05.html", type: "daily", title: "全球产业突破预警 · 2026-12-05", dateKey: "2026-12-05", generatedAt: "2026-12-05T13:04:59.363Z", sizeBytes: 321336, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-04.html", type: "daily", title: "全球产业突破预警 · 2026-12-04", dateKey: "2026-12-04", generatedAt: "2026-12-04T03:56:04.305Z", sizeBytes: 289328, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-03.html", type: "daily", title: "全球产业突破预警 · 2026-12-03", dateKey: "2026-12-03", generatedAt: "2026-12-03T04:25:14.192Z", sizeBytes: 224173, baseDir: "./TechRadar/data/reports" },
+    { source: "TechRadar", filename: "全球产业突破预警_2026-12-02.html", type: "daily", title: "全球产业突破预警 · 2026-12-02", dateKey: "2026-12-02", generatedAt: "2026-12-02T06:44:56.258Z", sizeBytes: 173546, baseDir: "./TechRadar/data/reports" }
+  ];
+
+  const TYPE_LABELS = {
+    daily: "日报",
+    weekly: "周报",
+    monthly: "月报",
+    brief: "观点简报",
+    other: "报告"
+  };
+
+  let allReports = [];
+  let activeFilter = "all";
+  let searchQuery = "";
+  let sourceLabel = "";
+
+  function normalizeReport(source, filename, baseDir, extra = {}) {
+    const cleanName = decodeURIComponent(filename.split("/").pop() || filename);
+    const dateMatch = cleanName.match(/(\d{4}-\d{2}-\d{2})/);
+    const dateKey = extra.dateKey || (dateMatch ? dateMatch[1] : "");
+
+    let type = extra.type;
+    if (!type) {
+      if (source === "InvestCompass") {
+        type = "brief";
+      } else if (cleanName.includes("周报")) {
+        type = "weekly";
+      } else if (cleanName.includes("月报")) {
+        type = "monthly";
+      } else if (cleanName.includes("预警") || cleanName.includes("日报")) {
+        type = "daily";
+      } else {
+        type = "other";
+      }
+    }
+
+    let title = extra.title;
+    if (!title) {
+      const base = cleanName.replace(/\.html?$/i, "");
+      if (source === "InvestCompass") {
+        title = dateKey && base === dateKey ? `InvestCompass 每日观点简报 · ${dateKey}` : `InvestCompass · ${base}`;
+      } else {
+        title = base.replace(/_/g, " · ");
+      }
+    }
+
+    return {
+      source,
+      filename: cleanName,
+      type,
+      title,
+      dateKey,
+      generatedAt: extra.generatedAt || (dateKey ? `${dateKey}T00:00:00.000Z` : ""),
+      sizeBytes: extra.sizeBytes || null,
+      href: `${baseDir}/${encodeURIComponent(cleanName)}`
+    };
+  }
+
+  function sortReportsNewestFirst(list) {
+    return [...list].sort((a, b) => {
+      const dateCmp = (b.dateKey || "").localeCompare(a.dateKey || "");
+      if (dateCmp !== 0) return dateCmp;
+      const timeCmp = (b.generatedAt || "").localeCompare(a.generatedAt || "");
+      if (timeCmp !== 0) return timeCmp;
+      return b.filename.localeCompare(a.filename, "zh-CN");
+    });
+  }
+
+  function formatSize(bytes) {
+    if (!bytes || bytes <= 0) return "";
+    if (bytes < 1024) return `${bytes} B`;
+    if (bytes < 1024 * 1024) return `${(bytes / 1024).toFixed(1)} KB`;
+    return `${(bytes / (1024 * 1024)).toFixed(2)} MB`;
+  }
+
+  function formatTime(iso) {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return "";
+    return d.toLocaleString("zh-CN", {
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: false
+    });
+  }
+
+  function escapeHtml(str) {
+    return String(str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;");
+  }
+
+  function renderMetaBar() {
+    const metaBar = document.getElementById("metaBar");
+    let techCount = 0;
+    let investCount = 0;
+    for (const r of allReports) {
+      if (r.source === "TechRadar") techCount++;
+      else if (r.source === "InvestCompass") investCount++;
+    }
+    const latest = allReports[0]?.dateKey || "暂无";
+    metaBar.innerHTML = `
+      <span class="badge">共 <strong>${allReports.length}</strong> 份报告</span>
+      <span class="badge">最新日期：<strong>${escapeHtml(latest)}</strong></span>
+      <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount}</span>
+      ${sourceLabel ? `<span class="badge ${sourceLabel.includes("离线") ? "warn" : ""}">${escapeHtml(sourceLabel)}</span>` : ""}
+    `;
+  }
+
+  function renderList() {
+    const container = document.getElementById("reportList");
+    const q = searchQuery.trim().toLowerCase();
+    const filtered = allReports.filter((r) => {
+      if (activeFilter.startsWith("source:")) {
+        if (r.source !== activeFilter.slice(7)) return false;
+      } else if (activeFilter.startsWith("type:")) {
+        if (r.type !== activeFilter.slice(5)) return false;
+      }
+      if (!q) return true;
+      return (
+        r.title.toLowerCase().includes(q) ||
+        r.filename.toLowerCase().includes(q) ||
+        r.source.toLowerCase().includes(q) ||
+        (r.dateKey || "").toLowerCase().includes(q)
+      );
+    });
+
+    if (filtered.length === 0) {
+      container.innerHTML = `<div class="empty">没有找到匹配的报告</div>`;
+      return;
+    }
+
+    container.innerHTML = filtered
+      .map((r) => {
+        const typeLabel = TYPE_LABELS[r.type] || TYPE_LABELS.other;
+        const sizeText = formatSize(r.sizeBytes);
+        const timeText = formatTime(r.generatedAt);
+        const sourceClass = r.source === "InvestCompass" ? "invest" : "";
+        return `
+          <article class="item">
+            <div class="item-main">
+              <div class="item-top">
+                <span class="source-pill ${sourceClass}">${escapeHtml(r.source)}</span>
+                <span class="type-pill ${escapeHtml(r.type)}">${escapeHtml(typeLabel)}</span>
+                <a class="item-title" href="${escapeHtml(r.href)}">${escapeHtml(r.title)}</a>
+              </div>
+              <div class="item-meta">
+                <span>文件名：${escapeHtml(r.filename)}</span>
+                ${r.dateKey ? `<span>日期：${escapeHtml(r.dateKey)}</span>` : ""}
+                ${timeText ? `<span>时间：${escapeHtml(timeText)}</span>` : ""}
+                ${sizeText ? `<span>大小：${escapeHtml(sizeText)}</span>` : ""}
+              </div>
+            </div>
+            <div class="item-links">
+              <a class="link-btn primary" href="${escapeHtml(r.href)}">阅读报告</a>
+              <a class="link-btn" href="${escapeHtml(r.href)}" download="${escapeHtml(r.filename)}">下载</a>
+            </div>
+          </article>
+        `;
+      })
+      .join("");
+  }
+
+  async function tryFetchJson(url) {
+    const res = await fetch(url, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    return res.json();
+  }
+
+  async function tryFetchDirectoryHtml(dirUrl) {
+    const res = await fetch(dirUrl, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    const contentType = res.headers.get("content-type") || "";
+    if (!contentType.includes("text/html")) throw new Error("Not directory HTML");
+    const html = await res.text();
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    const links = Array.from(doc.querySelectorAll("a[href]"));
+    const seen = new Set();
+    const filenames = [];
+
+    for (const a of links) {
+      const rawHref = a.getAttribute("href") || "";
+      const cleanPath = rawHref.split("?")[0].split("#")[0];
+      const name = decodeURIComponent(cleanPath.replace(/\/$/, "").split("/").pop() || "");
+      if (!name || !/\.html?$/i.test(name) || name.toLowerCase() === "index.html") continue;
+      if (seen.has(name)) continue;
+      seen.add(name);
+      filenames.push(name);
+    }
+
+    return filenames;
+  }
+
+  async function loadReports() {
+    const fileNotice = document.getElementById("fileNotice");
+    const pickDirBtn = document.getElementById("pickDirBtn");
+    fileNotice.classList.remove("show");
+
+    if (window.location.protocol === "file:") {
+      pickDirBtn.style.display = "inline-block";
+      fileNotice.classList.add("show");
+      allReports = sortReportsNewestFirst(
+        FALLBACK_SNAPSHOT.map((item) => normalizeReport(item.source, item.filename, item.baseDir, item))
+      );
+      sourceLabel = "离线快照（file:// 模式）";
+      renderMetaBar();
+      renderList();
+      return;
+    }
+
+    const merged = new Map();
+    let liveSources = 0;
+
+    // 1. TechRadar: 先读 reports_index.json，再扫描目录补充新文件
+    try {
+      const indexList = await tryFetchJson("./TechRadar/data/reports_index.json");
+      if (Array.isArray(indexList)) {
+        liveSources++;
+        for (const item of indexList) {
+          const r = normalizeReport("TechRadar", item.filename, "./TechRadar/data/reports", item);
+          merged.set(`${r.source}:${r.filename}`, r);
+        }
+      }
+    } catch {
+      // ignore
+    }
+
+    try {
+      const techFiles = await tryFetchDirectoryHtml("./TechRadar/data/reports/");
+      if (techFiles.length > 0) liveSources++;
+      for (const name of techFiles) {
+        const key = `TechRadar:${name}`;
+        if (!merged.has(key)) {
+          merged.set(key, normalizeReport("TechRadar", name, "./TechRadar/data/reports"));
+        }
+      }
+    } catch {
+      // ignore
+    }
+
+    // 2. InvestCompass: 扫描 InvestCompass/reports/ 目录下的 html，若不支持目录列表则尝试 reports_index.json 或兜底快照
+    let investLoaded = false;
+    try {
+      const investFiles = await tryFetchDirectoryHtml("./InvestCompass/reports/");
+      if (investFiles.length > 0) {
+        liveSources++;
+        investLoaded = true;
+      }
+      for (const name of investFiles) {
+        const key = `InvestCompass:${name}`;
+        if (!merged.has(key)) {
+          merged.set(key, normalizeReport("InvestCompass", name, "./InvestCompass/reports"));
+        }
+      }
+    } catch {
+      // ignore
+    }
+
+    if (!investLoaded) {
+      try {
+        const investIndex = await tryFetchJson("./InvestCompass/reports/reports_index.json");
+        if (Array.isArray(investIndex)) {
+          liveSources++;
+          investLoaded = true;
+          for (const item of investIndex) {
+            const r = normalizeReport("InvestCompass", item.filename, "./InvestCompass/reports", item);
+            merged.set(`${r.source}:${r.filename}`, r);
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+
+    if (!investLoaded && liveSources > 0) {
+      for (const item of FALLBACK_SNAPSHOT) {
+        if (item.source === "InvestCompass") {
+          const r = normalizeReport(item.source, item.filename, item.baseDir, item);
+          merged.set(`${r.source}:${r.filename}`, r);
+        }
+      }
+    }
+
+    if (merged.size > 0 && liveSources > 0) {
+      allReports = sortReportsNewestFirst(Array.from(merged.values()));
+      sourceLabel = "实时扫描：双目录";
+      renderMetaBar();
+      renderList();
+      return;
+    }
+
+    // 兜底快照
+    pickDirBtn.style.display = "inline-block";
+    allReports = sortReportsNewestFirst(
+      FALLBACK_SNAPSHOT.map((item) => normalizeReport(item.source, item.filename, item.baseDir, item))
+    );
+    sourceLabel = "离线快照";
+    renderMetaBar();
+    renderList();
+  }
+
+  function processPickedFiles(fileEntries) {
+    const merged = new Map();
+    for (const { relPath, file } of fileEntries) {
+      if (!/\.html?$/i.test(file.name) || file.name.toLowerCase() === "index.html") continue;
+      const normPath = relPath.replace(/\\/g, "/");
+      const meta = {
+        sizeBytes: file.size,
+        generatedAt: file.lastModified ? new Date(file.lastModified).toISOString() : undefined
+      };
+      if (normPath.includes("TechRadar/data/reports/")) {
+        const r = normalizeReport("TechRadar", file.name, "./TechRadar/data/reports", meta);
+        merged.set(`${r.source}:${r.filename}`, r);
+      } else if (normPath.includes("InvestCompass/reports/")) {
+        const r = normalizeReport("InvestCompass", file.name, "./InvestCompass/reports", meta);
+        merged.set(`${r.source}:${r.filename}`, r);
+      }
+    }
+
+    if (merged.size === 0) return;
+    allReports = sortReportsNewestFirst(Array.from(merged.values()));
+    sourceLabel = "实时扫描：本地已选目录";
+    document.getElementById("fileNotice").classList.remove("show");
+    renderMetaBar();
+    renderList();
+  }
+
+  async function walkDirHandle(dirHandle, prefix = "") {
+    const out = [];
+    for await (const entry of dirHandle.values()) {
+      const relPath = prefix ? `${prefix}/${entry.name}` : entry.name;
+      if (entry.kind === "file" && /\.html?$/i.test(entry.name)) {
+        if (relPath.includes("TechRadar/data/reports/") || relPath.includes("InvestCompass/reports/")) {
+          out.push({ relPath, file: await entry.getFile() });
+        }
+      } else if (entry.kind === "directory") {
+        if (
+          entry.name === "node_modules" ||
+          entry.name === ".git" ||
+          entry.name === "dist"
+        ) {
+          continue;
+        }
+        out.push(...(await walkDirHandle(entry, relPath)));
+      }
+    }
+    return out;
+  }
+
+  document.getElementById("filterTabs").addEventListener("click", (e) => {
+    const btn = e.target.closest("button[data-filter]");
+    if (!btn) return;
+    activeFilter = btn.dataset.filter;
+    for (const el of document.querySelectorAll("#filterTabs .tab")) {
+      el.classList.toggle("active", el === btn);
+    }
+    renderList();
+  });
+
+  document.getElementById("searchInput").addEventListener("input", (e) => {
+    searchQuery = e.target.value;
+    renderList();
+  });
+
+  document.getElementById("refreshBtn").addEventListener("click", () => {
+    loadReports();
+  });
+
+  document.getElementById("pickDirBtn").addEventListener("click", async () => {
+    if (window.showDirectoryPicker) {
+      try {
+        const dirHandle = await window.showDirectoryPicker();
+        const entries = await walkDirHandle(dirHandle);
+        processPickedFiles(entries);
+        return;
+      } catch (err) {
+        if (err && err.name === "AbortError") return;
+      }
+    }
+    document.getElementById("dirInput").click();
+  });
+
+  document.getElementById("dirInput").addEventListener("change", (e) => {
+    if (!e.target.files) return;
+    const entries = Array.from(e.target.files).map((file) => ({
+      relPath: file.webkitRelativePath || file.name,
+      file
+    }));
+    processPickedFiles(entries);
+  });
+
+  loadReports();
+</script>
+</body>
+</html>
