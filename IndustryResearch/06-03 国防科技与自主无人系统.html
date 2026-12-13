@@ -1,0 +1,1408 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>国防科技与自主无人系统：软件定义防务与攻防成本重构｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #f0fdfa;
+    --primary-border: #99f6e4;
+    --accent: #0284c7;
+    --accent-light: #f0f9ff;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1922 0%, #10373c 50%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(20, 184, 166, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.3);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #5eead4; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.blue { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #5eead4;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+    line-height: 1.45;
+  }
+  .formula-box.alt .f-expr { color: #7dd3fc; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend / Signal cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); line-height: 1.55; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.8px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary-dark); }
+  .calc-tag { font-size: 11.8px; color: var(--text-muted); }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .preset-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.three { grid-template-columns: repeat(3, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.2px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+  .ctrl label span { color: var(--primary-dark); font-weight: 700; white-space: nowrap; }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+  }
+  .calc-outputs.four { grid-template-columns: repeat(4, 1fr); }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .calc-out-label { font-size: 11.2px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary); }
+  .calc-out-val.blue { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-verdict {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: 6px;
+    padding: 9px 12px;
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    padding: 9px 0 9px 30px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li:last-child { border-bottom: none; }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .ref-list a {
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+  }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .calc-controls { grid-template-columns: repeat(2, 1fr); }
+    .calc-outputs, .calc-outputs.four { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .formula-grid, .stage-grid, .trend-grid, .two-col,
+    .calc-controls, .calc-controls.three, .calc-outputs, .calc-outputs.four {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">前沿产业与防务科技专题 · 2026.12.13 V2 新增基线</div>
+    <h1>国防科技与自主无人系统：软件定义防务与攻防成本重构</h1>
+    <p class="hero-sub">当现代防务从“少数昂贵精锐平台”加速转向“软件定义 + 低成本可消耗无人集群”，Anduril、Palantir、Shield AI 与 Helsing 正在打破传统军工的成本加成壁垒，而定向能反无人机与低轨防务星座则成为破解攻防成本不对称的终极赛场。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">$61B / $28.8B</div>
+        <div class="kpi-label">2026年 Anduril（H轮）与 Shield AI 一级市场估值，软件定义防务迈入超级独角兽时代</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">~$2.9 <span>万亿美元</span></div>
+        <div class="kpi-label">SIPRI 口径全球年度军费开支逼近历史新高，欧美与亚太采购加速向自主无人与防空倾斜</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">€150 <span>亿→1500亿</span></div>
+        <div class="kpi-label">欧盟 SAFE 长期防务联合贷款工具达 €150B，强制要求至少 65% 欧洲/乌克兰本土供应链比例</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">¥66.3 <span>万亿日元</span></div>
+        <div class="kpi-label">2026年12月日本发布 FY2027–2031 五年核心防务预算（约 $411B，较前五年大增约 50%）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec1" class="active">01 核心判断与2026范式拐点</a></li>
+      <li><a href="#sec2">02 软件定义防务与军工巨头转型</a></li>
+      <li><a href="#sec3">03 跨域无人集群：CCA/USV与巡飞</a></li>
+      <li><a href="#sec4">04 反无人机与定向能攻防经济学</a></li>
+      <li><a href="#sec5">05 低轨防务星座与战场AI指管</a></li>
+      <li><a href="#sec6">06 攻防交换比与单机成本测算器</a></li>
+      <li><a href="#sec7">07 全球军费结构与合规伦理边界</a></li>
+      <li><a href="#sec8">08 2027–2028跟踪仪表盘与反证</a></li>
+      <li><a href="#sec9">09 一手资料与权威参考来源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 官方预算 / 工程模型<br>
+      内置工具：3 张 SVG 图表 + 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section class="chapter" id="sec1">
+      <div class="chapter-eyebrow">Section 01 · Executive Summary</div>
+      <h2>核心判断与 2026 范式拐点：为什么防务科技今年真正完成“主记录项目”跨越？</h2>
+      <p>过去三十年，现代军工体系沿着“单件性能极致化、研发周期十年化、采购模式成本加成（Cost-Plus）化”的线性路径演进，造就了单价超 8,000 万美元的五代机、数十亿美元的驱逐舰与数百万美元一枚的拦截弹。然而，俄乌与中东高强度冲突彻底暴露了这一体系的致命脆弱性：<strong>当 $500–$2,000 的 FPV 与 $20,000–$50,000 的单程巡飞弹以饱和蜂群袭来，依赖 $300 万–$400 万拦截弹的传统防空体系即使实现 100% 拦截，也会先于对手在财政与弹药库存上破产。</strong></p>
+      <p>2025 至 2026 年，全球防务科技行业跨过了从“硅谷概念原型”向“数十亿美元主记录项目（Program of Record）”的决定性门槛。以下四大判断构成 2026 年底全球防务科技产业的核心主线：</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断一：软件定义防务独角兽拿到正式“入场券”，估值锚彻底重构</span>
+            <span class="badge b-teal">资本重估</span>
+          </div>
+          <p><strong>一手证据：</strong>2026 年 5 月，Anduril 完成 50 亿美元 H 轮融资，估值飙升至 <strong>610 亿美元</strong>，并提前推进美国空军协同作战飞机（CCA Increment 1，Fury 机型）与陆军 Project Linchpin 企业级指管框架；Shield AI 估值攀升至 <strong>288 亿美元</strong>，欧洲防务 AI 龙头 Helsing 估值达 <strong>180 亿美元</strong>，无人艇新锐 Saronic 突破 <strong>93 亿美元</strong>。传统军工虽仍握有创纪录的硬件积压（RTX $340B、洛马 $292B、诺格 $109.6B），但软件与自主层的新增预算正被新势力大举切走。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若美欧军方在 2027–2028 年量产交付期发现防务初创公司在大规模军品质量体系、供应链抗毁性与售后保障上频繁延期，主记录订单将重新回流传统五大巨头。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断二：“可消耗无人集群”进入全军种建制化采购</span>
+            <span class="badge b-blue">跨域协同</span>
+          </div>
+          <p><strong>一手证据：</strong>美国防部 Replicator 计划在完成初期冲刺后，其“大规模低成本可消耗自主系统（ADA2）”理念已制度化融入各军种常规预算。空域以 CCA 无人僚机（单价目标仅为有人五代机的 1/4–1/3）为核心；海域方面，AUKUS Pillar 2 宣布首个标志性项目落地<strong>无人潜航器（UUV）先进载荷</strong>（计划 2027 年起部署），配合 Saronic 等低成本 USV 无人艇重构近海与海底基础设施威慑。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若复杂电磁干扰环境下边缘 AI 自主导航与协同识别的误判率居高不下，军方被迫回退至“人在回路”高频数据链控制，无人集群的规模乘数将大幅折损。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断三：高能激光（HEL）与高功率微波（HPM）是破解成本不对称的唯一数学解</span>
+            <span class="badge b-amber">攻防经济</span>
+          </div>
+          <p><strong>一手证据：</strong>面对数万美元级巡飞弹与千元级 FPV，传统防空导弹的攻防成本比高达 50:1 至 1000:1。2025–2026 年，20–30 kW 级车载高能激光与宽波束高功率微波（如 Epirus Leonidas 系列）已走出实验室步入批量列装合同，将单次拦截边际电费成本压降至<strong>数美元级别</strong>；其中 HPM 凭借单脉冲覆盖蜂群、不受雾霾雨雪衰减的特性，成为反饱和集群的核心装备，且防护需求正外溢至 AI 数据中心、电网与能源枢纽。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若高功率微波的便携供电/热管理瓶颈导致野战机动性受限，或对手采用廉价光纤制导（全免疫电磁干扰）与抗烧蚀涂层，定向能单次有效拦截率将承压。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断四：低轨防务星座（PWSA/Starshield）成为战场 AI 指管的神经中枢</span>
+            <span class="badge b-purple">天基底座</span>
+          </div>
+          <p><strong>一手证据：</strong>美国太空发展局（SDA）通过“每两年一迭代”的螺旋模式加速推进扩散型作战太空架构（PWSA），Tranche 1/2 传输层与跟踪层陆续入轨，Tranche 3 已授出 72 颗导弹跟踪卫星合同，通过激光星间链路打通传感器到 F-35/陆军 TITAN 地面站的秒级闭合。同时，SpaceX Starshield 与 NRO 机密 MILNET 架构深度介入，推动天基传输层从“军方定制昂贵大星”向“商业衍生低轨抗毁星群”演进。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若反卫星（ASAT）电子干扰、太空碎片风险或美军内部关于开放架构（SDA）与商业专网（MILNET）的预算路线之争导致星座组网延迟，跨域 JADC2 闭环将被削弱。</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">研究边界与合规声明</div>
+        本报告严格立足于<strong>公开产业研究、防务经济学、财务数据与全球监管政策分析</strong>，所有数据均源自 SIPRI、美欧日官方公开预算文件、上市公司财报及主流商业/防务媒体披露，不涉及任何非公开军事技术参数或敏感涉密信息。
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="chapter" id="sec2">
+      <div class="chapter-eyebrow">Section 02 · Software-Defined Defense vs. Legacy Primes</div>
+      <h2>软件定义防务新势力 vs 传统军工巨头：估值逻辑与产业链重构</h2>
+      <p>传统军工巨头（Lockheed Martin、RTX、Northrop Grumman、General Dynamics、BAE Systems）的商业模式本质上是“政府出资研发（Cost-Plus）+ 长期低风险交付硬件”，研发费用率通常仅为 2%–4%，估值长期锚定在 15–20 倍市盈率。而以 Anduril、Palantir、Shield AI、Helsing 为代表的新一代“软件定义防务”公司彻底反转了商业逻辑：<strong>先以风险资本自研通用自主软件操作系统与模块化低成本硬件，再以固定价格（Fixed-Price）快速交付并按软件订阅/持续升级模式变现。</strong></p>
+
+      <h3>2.1 2026 年防务科技超级独角兽与传统巨头全景对比</h3>
+      <p>2026 年，防务科技领域呈现罕见的“双轨繁荣”：一方面，传统巨头凭借弹药补库（PAC-3、GMLRS、155mm 炮弹）与战略平台（F-35、B-21）录得历史最高在手订单；另一方面，新势力通过自研自主架构与并购传感器/雷达厂商（进入垂直整合期），牢牢占据了新增软件、AI 指管与低成本无人系统的定价权。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>企业名称</th>
+              <th>阵营属性</th>
+              <th>2026 年最新估值 / 财务与在手订单基准</th>
+              <th>核心产品栈与主记录突破</th>
+              <th>核心护城河与转型痛点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Anduril Industries</strong></td>
+              <td><span class="badge b-teal">软件定义龙头</span></td>
+              <td><strong>$610 亿估值</strong><br>（2026年5月 $5B H轮，Thrive/a16z 领投）</td>
+              <td>Lattice 自主操作系统、Fury 无人僚机（中标空军 CCA Inc.1）、陆军 Project Linchpin、Ghost/Altius 无人机与超大型无人潜航器。</td>
+              <td>全栈垂直整合+软件优先+Arsenal 规模化制造工厂；需证明高估值下数千架级硬件交付的良率与利润率。</td>
+            </tr>
+            <tr>
+              <td><strong>Palantir (PLTR)</strong></td>
+              <td><span class="badge b-blue">上市 AI 标杆</span></td>
+              <td><strong>二级市场防务 AI 估值锚</strong><br>（Gotham / Foundry / AIP 持续高速扩张）</td>
+              <td>美军 Project Maven 人工智能目标识别、陆军 TITAN 地面情报站、Open DAGIR 与 CDAO 数据底座核心供应商。</td>
+              <td>深度嵌入美欧情报与作战数据管道，客户切换成本极高；纯软件模式需与硬件平台商持续结盟。</td>
+            </tr>
+            <tr>
+              <td><strong>Shield AI</strong></td>
+              <td><span class="badge b-teal">自主飞控领军</span></td>
+              <td><strong>$288 亿估值</strong><br>（2026 年完成 $1B H 轮融资）</td>
+              <td>Hivemind 自主 AI 飞行员软件（无 GPS/无通信拒止环境下自主协同）、V-BAT 垂直起降无人机、深度切入美空军无人战机自主层。</td>
+              <td>拒止环境边缘自主算法壁垒极高，通过并购雷达/硬件补齐生态；面临大厂自研飞控竞争。</td>
+            </tr>
+            <tr>
+              <td><strong>Helsing（欧洲）</strong></td>
+              <td><span class="badge b-purple">欧洲防务 AI</span></td>
+              <td><strong>~$180 亿估值</strong><br>（2026年年中完成 $1.8B 融资）</td>
+              <td>欧洲本土战场 AI 感知、电子战软件与 HX-2 自主巡飞弹，深度绑定德英法及乌克兰前线实战迭代。</td>
+              <td>天然契合欧盟 SAFE 65% 本土化规则，占据欧洲主权防务 AI 生态位；跨国标准碎片化仍存挑战。</td>
+            </tr>
+            <tr>
+              <td><strong>Saronic</strong></td>
+              <td><span class="badge b-blue">海上无人新锐</span></td>
+              <td><strong>$93 亿+ 估值</strong></td>
+              <td>Corsair 等系列低成本自主无人水面艇（USV），专为太平洋与中东高强度海上分布式威慑打造。</td>
+              <td>切入海军低成本造船与自主集群空白；受限于海军传统船厂利益与测试认证周期。</td>
+            </tr>
+            <tr>
+              <td><strong>Lockheed Martin (LMT)</strong></td>
+              <td><span class="badge b-gray">传统军工巨头</span></td>
+              <td><strong>在手订单 $2,920 亿</strong><br>（2026Q3 单季营收 $20.7B，+11% YoY）</td>
+              <td>F-35、PAC-3/GMLRS/JASSM 精确制导弹药、宙斯盾系统；正将 AI 与自主协同嵌入有人/无人编组。</td>
+              <td>重型平台与弹药绝对霸主；固定价格研发项目偶发超支，软件迭代速度慢于硅谷新锐。</td>
+            </tr>
+            <tr>
+              <td><strong>RTX Corp. (RTX)</strong></td>
+              <td><span class="badge b-gray">传统军工巨头</span></td>
+              <td><strong>在手订单 $3,400 亿</strong><br>（2026 全年营收指引 $97.0B–$97.5B）</td>
+              <td>雷神防空反导雷达/爱国者/标准导弹、高功率微波与定向能系统、柯林斯航电与普惠发动机。</td>
+              <td>民航后市场+防空反导双轮驱动，现金流稳健；防空拦截弹产能扩充受制于固体火箭发动机与供应链。</td>
+            </tr>
+            <tr>
+              <td><strong>Northrop Grumman (NOC)</strong></td>
+              <td><span class="badge b-gray">传统军工巨头</span></td>
+              <td><strong>在手订单 $1,096 亿</strong><br>（战略威慑与太空业务稳健增长）</td>
+              <td>B-21 隐身轰炸机、哨兵洲际导弹、SDA 低轨防务卫星星座、先进机载雷达与无人侦察平台。</td>
+              <td>高端隐身、天基传感与战略威慑垄断地位稳固；但在低成本可消耗无人平台性价比上承压。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- SVG Chart 1: Valuation & Backlog Comparison -->
+      <div class="chart-box">
+        <div class="chart-title">图 1：2026 年防务科技独角兽估值跃升 vs 传统军工巨头在手订单规模（十亿美元）</div>
+        <div class="chart-sub">左侧：一级市场防务科技独角兽最新估值（$B）；右侧：美国三大传统军工巨头在手订单（Backlog，$B）</div>
+        <svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="防务企业估值与订单对比图">
+          <rect x="0" y="0" width="760" height="250" fill="#f8fafc" rx="6"/>
+          <!-- Left Panel: Defense Tech Unicorns -->
+          <text x="190" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#0f766e">防务科技独角兽估值（2026，$B）</text>
+          <line x1="380" y1="15" x2="380" y2="235" stroke="#cbd5e1" stroke-dasharray="4 4"/>
+
+          <!-- Anduril 61 -->
+          <text x="105" y="64" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Anduril</text>
+          <rect x="115" y="49" width="215" height="22" fill="#0f766e" rx="4"/>
+          <text x="336" y="64" font-size="11.5" font-weight="700" fill="#0f766e">$61.0B</text>
+
+          <!-- Shield AI 28.8 -->
+          <text x="105" y="106" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Shield AI</text>
+          <rect x="115" y="91" width="102" height="22" fill="#0d9488" rx="4"/>
+          <text x="223" y="106" font-size="11.5" font-weight="700" fill="#0d9488">$28.8B</text>
+
+          <!-- Helsing 18.0 -->
+          <text x="105" y="148" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Helsing (EU)</text>
+          <rect x="115" y="133" width="64" height="22" fill="#6d28d9" rx="4"/>
+          <text x="185" y="148" font-size="11.5" font-weight="700" fill="#6d28d9">$18.0B</text>
+
+          <!-- Saronic 9.3 -->
+          <text x="105" y="190" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Saronic</text>
+          <rect x="115" y="175" width="33" height="22" fill="#0284c7" rx="4"/>
+          <text x="154" y="190" font-size="11.5" font-weight="700" fill="#0284c7">$9.3B+</text>
+          <text x="190" y="226" text-anchor="middle" font-size="10.5" fill="#64748b">估值锚：软件订阅 + 自主硬件放量预期</text>
+
+          <!-- Right Panel: Legacy Primes Backlog -->
+          <text x="570" y="26" text-anchor="middle" font-size="13" font-weight="700" fill="#334155">传统军工巨头在手订单（2026，$B）</text>
+
+          <!-- RTX 340 -->
+          <text x="485" y="72" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">RTX Corp.</text>
+          <rect x="495" y="57" width="204" height="24" fill="#334155" rx="4"/>
+          <text x="705" y="73" font-size="11.5" font-weight="700" fill="#334155">$340B</text>
+
+          <!-- Lockheed 292 -->
+          <text x="485" y="124" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Lockheed</text>
+          <rect x="495" y="109" width="175" height="24" fill="#475569" rx="4"/>
+          <text x="676" y="125" font-size="11.5" font-weight="700" fill="#475569">$292B</text>
+
+          <!-- Northrop 109.6 -->
+          <text x="485" y="176" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">Northrop</text>
+          <rect x="495" y="161" width="66" height="24" fill="#64748b" rx="4"/>
+          <text x="567" y="177" font-size="11.5" font-weight="700" fill="#64748b">$109.6B</text>
+          <text x="570" y="226" text-anchor="middle" font-size="10.5" fill="#64748b">收入锚：长周期硬件交付 + 弹药补库</text>
+        </svg>
+        <div class="chart-note">注：RTX 在手订单含民航（Collins/P&amp;W）与防务（Raytheon）双板块，比例约各占一半；独角兽估值为 2026 年最新一级市场融资投后估值。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="chapter" id="sec3">
+      <div class="chapter-eyebrow">Section 03 · Cross-Domain Autonomous Swarms</div>
+      <h2>空中、海上与地面无人集群协同：CCA、USV/UUV 与自主巡飞</h2>
+      <p>无人系统的价值并非单台设备的“去人化”，而在于通过边缘 AI 自主与战术网状协同，实现<strong>“以低成本分布式数量优势，抵消对手昂贵集中式平台的质量优势”</strong>。2026 年，空、海、陆三域均已形成清晰的代表性装备谱系。</p>
+
+      <h3>3.1 空域：协同作战飞机（CCA）改写空战成本函数</h3>
+      <p>美国空军推出的 <strong>CCA（Collaborative Combat Aircraft，协同作战飞机）</strong>计划旨在为 F-35 与下一代有人战机配备 1,000 架以上的喷气式无人僚机，承担前出侦察、电子压制、诱饵与分布式防空导弹载机任务。在 CCA Increment 1 中，Anduril（<em>Fury</em> 机型）与通用原子（General Atomics）击败传统巨头拿下工程制造与开发合同，目标单价控制在约 <strong>2,000 万–3,000 万美元</strong>（仅为有人五代机全周期成本的零头），同时采用开放式自主架构（Autonomy Government Reference Architecture），允许 Shield AI（Hivemind）等第三方自主飞控软件像“手机 App”一样解耦升级。</p>
+
+      <h3>3.2 海域：USV 无人艇集群与 AUKUS Pillar 2 水下无人潜航器</h3>
+      <p>在黑海实战中，低成本自杀式无人艇（USV）以数百万美元总成本重创数亿美元级大型水面舰艇，彻底颠覆了近海制海权逻辑。2026 年，美军与印太盟友加速推进分布式海上无人架构：一方面，以 Saronic 为代表的厂商批量生产具备自主编队、抗浪与隐身特征的中小型 USV，用于海峡封锁、护航与前出传感；另一方面，<strong>AUKUS Pillar 2</strong> 正式敲定首个标志性联合交付项目——面向 <strong>无人潜航器（UUV）</strong>的先进模块化载荷与赋能系统（计划 2027 年起服役），重点用于关键海底光缆/能源管道防护与印太近海隐蔽侦察。</p>
+
+      <h3>3.3 陆域与近距空域：从人工 FPV 到抗干扰边缘 AI 自主巡飞</h3>
+      <p>近距战场正经历从“飞手遥控 FPV”向“全自主终端锁定”的代际跨越。面对高强度全频段电子干扰（压制 GPS 与图传链路），2025–2026 年战场演化出两条并行技术路径：一是物理层抗干扰的<strong>光纤制导 FPV</strong>（完全免疫电子战压制，但航程受限在 10–25 公里）；二是算法层的<strong>机载边缘视觉/光流导航 + 终端 AI 自动目标识别（ATR）</strong>，如 Helsing 的 HX-2 与多款低成本巡飞弹在最后 1–3 公里切断外部通信后自主完成目标锁定，使单名操作员可同时指挥数十架无人机执行饱和突防。</p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="chapter" id="sec4">
+      <div class="chapter-eyebrow">Section 04 · Counter-UAS &amp; Directed Energy Economics</div>
+      <h2>反无人机（C-UAS）与定向能/电子战攻防经济学</h2>
+      <p>如果说低成本无人机改写了进攻端的成本曲线，那么<strong>反无人机（Counter-UAS）与定向能武器（Directed Energy Weapons, DEW）</strong>就是 2026–2030 年全球防务预算弹性最大的刚需板块。现代防空的核心矛盾已从“能不能打下来”演变为<strong>“调整后防卫成本比（Adjusted Defense Cost Fraction）”</strong>——即防卫方拦截一次攻击的总成本与进攻方发起该次攻击成本的比值。</p>
+
+      <!-- SVG Chart 2: Cost Asymmetry Ladder -->
+      <div class="chart-box">
+        <div class="chart-title">图 2：现代空袭与反无人机拦截手段的单次交战成本阶梯对比（美元，对数尺度示意）</div>
+        <div class="chart-sub">传统防空导弹相对廉价无人机存在 50× 至 1,000× 的成本倒挂；定向能激光与高功率微波将边际拦截成本压至个位数美元</div>
+        <svg viewBox="0 0 760 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="攻防成本不对称对比图">
+          <rect x="0" y="0" width="760" height="265" fill="#f8fafc" rx="6"/>
+          <!-- Scale: log10($1 to $10,000,000) -> 7 decades, x from 170 to 695 (75px per decade) -->
+          <line x1="170" y1="225" x2="695" y2="225" stroke="#cbd5e1" stroke-width="1.2"/>
+          <!-- Vertical grid lines -->
+          <line x1="170" y1="30" x2="170" y2="225" stroke="#e2e8f0"/><text x="170" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$1</text>
+          <line x1="245" y1="30" x2="245" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="245" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$10</text>
+          <line x1="320" y1="30" x2="320" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="320" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$100</text>
+          <line x1="395" y1="30" x2="395" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="395" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$1K</text>
+          <line x1="470" y1="30" x2="470" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="470" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$10K</text>
+          <line x1="545" y1="30" x2="545" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="545" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$100K</text>
+          <line x1="620" y1="30" x2="620" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="620" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$1M</text>
+          <line x1="695" y1="30" x2="695" y2="225" stroke="#e2e8f0" stroke-dasharray="3 3"/><text x="695" y="242" text-anchor="middle" font-size="10.5" fill="#64748b">$10M</text>
+
+          <!-- Row 1: Patriot / SM-6 ($3M-$4M -> log~6.55 -> x=661) -->
+          <text x="160" y="53" text-anchor="end" font-size="11.5" font-weight="600" fill="#be123c">传统远程防空弹 (Patriot)</text>
+          <rect x="170" y="40" width="492" height="18" fill="#be123c" rx="3"/>
+          <text x="668" y="53" font-size="11" font-weight="700" fill="#be123c">$3M–$4M+</text>
+
+          <!-- Row 2: Medium SAM ($300K-$1M -> x=585..620) -->
+          <text x="160" y="85" text-anchor="end" font-size="11.5" font-weight="600" fill="#b45309">中近程导弹 (NASAMS等)</text>
+          <rect x="170" y="72" width="430" height="18" fill="#d97706" rx="3"/>
+          <text x="606" y="85" font-size="11" font-weight="700" fill="#b45309">$300K–$1M</text>
+
+          <!-- Row 3: Shahed One-Way Drone ($20K-$50K -> log~4.5 -> x=508) -->
+          <text x="160" y="117" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">进攻端：远程巡飞弹</text>
+          <rect x="170" y="104" width="338" height="18" fill="#475569" rx="3"/>
+          <text x="514" y="117" font-size="11" font-weight="700" fill="#334155">$20K–$50K（进攻基准）</text>
+
+          <!-- Row 4: Interceptor Drone / Guided Rocket ($5K-$25K -> x=460) -->
+          <text x="160" y="149" text-anchor="end" font-size="11.5" font-weight="600" fill="#0284c7">低成本拦截无人机/制导火箭</text>
+          <rect x="170" y="136" width="305" height="18" fill="#0284c7" rx="3"/>
+          <text x="481" y="149" font-size="11" font-weight="700" fill="#0284c7">$5K–$25K</text>
+
+          <!-- Row 5: Tactical FPV ($500-$2K -> log~3.0 -> x=395) -->
+          <text x="160" y="181" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f172a">进攻端：战术 FPV 无人机</text>
+          <rect x="170" y="168" width="225" height="18" fill="#64748b" rx="3"/>
+          <text x="401" y="181" font-size="11" font-weight="700" fill="#334155">$500–$2,000</text>
+
+          <!-- Row 6: HEL / HPM ($1-$10 -> x=230) -->
+          <text x="160" y="213" text-anchor="end" font-size="11.5" font-weight="700" fill="#0f766e">高能激光 / 高功率微波</text>
+          <rect x="170" y="200" width="60" height="18" fill="#0f766e" rx="3"/>
+          <text x="236" y="213" font-size="11" font-weight="700" fill="#0f766e">$1–$10 / 次（边际电费，反杀成本比）</text>
+        </svg>
+        <div class="chart-note">注：定向能系统前期装备采购成本高（单套常在数百万至数千万美元），但其核心经济价值在于将高频次拦截的边际耗材成本趋近于零，避免防空弹药库被廉价蜂群耗尽。</div>
+      </div>
+
+      <h3>4.1 高能激光（HEL）vs 高功率微波（HPM）：技术互补与分层防空</h3>
+      <p>2026 年的实战与试验共识表明，不存在单一“银弹”反无人机武器，最优解是<strong>“外层电子战/廉价拦截机 + 中层高能激光点杀 + 近层高功率微波面杀蜂群 + 末端近防炮/导弹兜底”</strong>的分层架构：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>反制路线</th>
+              <th>杀伤机理</th>
+              <th>单次边际成本</th>
+              <th>抗饱和蜂群能力</th>
+              <th>环境/物理局限与 2026 列装状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>高能激光（HEL）</strong></td>
+              <td>高密度光束聚焦烧蚀无人机翼面、导引头或电池（点杀）</td>
+              <td><strong>$1–$10</strong>（燃油发电）</td>
+              <td><span class="badge b-amber">较弱（逐个驻留）</span><br>单个目标需照射 2–5 秒</td>
+              <td>受浓雾、暴雨、沙尘大气衰减明显；20–30 kW 车载系统已进入早期量产合同与前线实测，50–100 kW+ 持续攻关散热。</td>
+            </tr>
+            <tr>
+              <td><strong>高功率微波（HPM）</strong></td>
+              <td>宽波束锥形高能电磁脉冲瞬时烧毁内部微电子与飞控芯片（面杀）</td>
+              <td><strong>$1–$5</strong>（电能脉冲）</td>
+              <td><span class="badge b-green">极强（单脉冲清群）</span><br>无需逐个精确瞄准</td>
+              <td>全天候抗雨雾能力强；需注意己方敏感电子设备电磁兼容（EMC）与作用距离限制，成为反饱和蜂群首选增量。</td>
+            </tr>
+            <tr>
+              <td><strong>廉价拦截无人机 / 制导火箭</strong></td>
+              <td>高速动能撞击（如 Anduril Roadrunner 等可回收架构或一次性拦截机）</td>
+              <td><strong>$5,000–$25,000</strong></td>
+              <td><span class="badge b-blue">中-高（可集群对冲）</span></td>
+              <td>全天候、不受视距地形死角限制；需配合 AI 雷达火控网络实现低成本批量补给。</td>
+            </tr>
+            <tr>
+              <td><strong>软杀伤电子战（EW）</strong></td>
+              <td>压制 GNSS 导航信号与遥控图传链路或协议诱骗接管</td>
+              <td><strong>近乎为零</strong></td>
+              <td><span class="badge b-blue">中（对遥控型有效）</span></td>
+              <td>对<strong>光纤制导 FPV</strong> 及<strong>机载视觉全自主无人机</strong>完全失效，倒逼防空向硬杀伤定向能与动能拦截回归。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout blue">
+        <div class="callout-title">新增长极：从前线军用向“民用关键基础设施防护”外溢</div>
+        2026 年北约推出“反无人机快速采购市场（Counter-Drone Marketplace）”跳过繁琐国别招标的同时，一个极具商业潜力的民用增量正在成型：<strong>GW 级 AI 算力数据中心、超高压变电站、液化天然气（LNG）接收站、民用枢纽机场与海底电缆登陆站</strong>极易遭受廉价商用无人机破坏。非动能反制与低附带损伤的 HPM/射频探测系统正加快向能源、科技巨头与国土安全预算渗透。
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="chapter" id="sec5">
+      <div class="chapter-eyebrow">Section 05 · LEO Defense Constellations &amp; JADC2</div>
+      <h2>低轨防务星座与战场 AI 指挥控制（JADC2 / CJADC2）</h2>
+      <p>大规模跨域无人集群之所以能形成战斗力而非“无头苍蝇”，底层依赖两大数字基建：一是覆盖全球、抗干扰、低时延的<strong>低轨防务星座传输与传感网</strong>，二是打通陆海空天电的<strong>全域联合指挥控制（JADC2 / CJADC2）AI 数据层</strong>。</p>
+
+      <h3>5.1 SDA PWSA 螺旋迭代：Tranche 0 到 Tranche 3 的架构演进</h3>
+      <p>美国太空发展局（SDA）彻底抛弃了过去“耗资数十亿美元、研发十年、单颗高轨大星”的传统航天模式，改用<strong>扩散型作战太空架构（PWSA）</strong>：通过每两年发射一批（Tranche）数百颗低成本低轨小卫星，构建由<strong>传输层（Transport Layer，激光星间链路光网格）</strong>与<strong>跟踪层（Tracking Layer，红外高超声速导弹预警）</strong>组成的抗毁星座。</p>
+      <p>截至 2026 年，Tranche 0 验证与 Tranche 1 区域初始作战能力已陆续落地；Tranche 2 正在向近全球持久化覆盖与战术数据链直连（如经由 Link 16 直连 F-35 战机与陆军 TITAN 地面站）推进；面向下一阶段的 <strong>Tranche 3</strong> 已授出 <strong>72 颗跟踪层卫星</strong>合同并配合加速导弹防御计划（AMDT3），实现对高超声速滑翔飞行器的全球立体连续追踪，同时地面站向全球分布式企业级接入点（GEPs）演进。</p>
+
+      <h3>5.2 商业巨型星座的深度介入：Starshield / MILNET 与开放架构之争</h3>
+      <p>2025–2026 年防务航天最深远的战略博弈，在于美军内部关于“继续通过 SDA 多供应商招标建设专用传输层”还是“直接依托 SpaceX 商业衍生 <strong>Starshield</strong>（如国家侦察局 NRO 的机密 <strong>MILNET</strong> 架构）”的路线权衡。借助猎鹰九号与星舰极低的单位发射成本，商业衍生防务星群在组网速度、单星成本与在轨快速补网能力上对传统航天巨头形成降维打击。在更宏大的“金穹（Golden Dome）”全域防空反导构想下，未来格局正走向<strong>“定制化高精度导弹跟踪载荷（传统航天+新锐分工） × 高容量商业衍生低轨光网骨干（Starshield/PWSA 融合）”</strong>的混合架构。</p>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="chapter" id="sec6">
+      <div class="chapter-eyebrow">Section 06 · Interactive Defense Economics Calculators</div>
+      <h2>攻防交换比与无人系统单机成本交互测算器</h2>
+      <p>现代高技术防务本质上是工业产能与边际成本的数学对抗。以下两套交互模型分别用于量化评估<strong>多梯次反无人机防空的攻防成本比（Exchange Ratio）</strong>，以及<strong>低成本无人平台（CCA / USV / 自主巡飞弹）在莱特学习曲线下的量产降本路径</strong>。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">反无人机攻防交换比（Defense-to-Offense Cost Ratio）</div>
+          <div class="f-expr">CostRatio = [N_att × (p_dew × C_dew + p_kin × C_kin + p_sam × C_sam) + C_leak] ÷ (N_att × C_att)</div>
+          <div class="f-desc">其中 C_att 为进攻无人机单价；p_dew / p_kin / p_sam 为定向能、廉价拦截器、传统防空弹承担的拦截权重；C_leak 为漏防目标造成的预期资产损失。比值 &lt; 1 代表防卫方占优。</div>
+        </div>
+        <div class="formula-box alt">
+          <div class="f-label">无人系统量产学习曲线（Wright's Law）</div>
+          <div class="f-expr">UnitCost(Q) = C₁ × Q^[log₂(LR)] + (NRE ÷ Q)</div>
+          <div class="f-desc">其中 C₁ 为首架/首批次基准制造单价，Q 为累计交付量，LR 为学习率（典型航空/无人制造为 82%–90%，即产量翻倍单价下降 10%–18%），NRE 为软件与研发摊销。</div>
+        </div>
+      </div>
+
+      <!-- Interactive Calculator 1: C-UAS Exchange Ratio -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：反无人机（C-UAS）攻防交换比与多梯次拦截成本模型</div>
+          <div class="calc-tag">调节蜂群规模、定向能（HEL/HPM）与传统导弹分担比例，实时测算防卫方单波次拦截账单</div>
+        </div>
+        <div class="preset-bar" id="cuas-presets">
+          <button class="preset-btn active" data-cpreset="legacy">传统导弹防空（无定向能，成本严重倒挂）</button>
+          <button class="preset-btn" data-cpreset="hybrid">2026 分层防空（定向能 60% + 廉价拦截 35%）</button>
+          <button class="preset-btn" data-cpreset="hpm">2028 HPM/HEL 成熟部署（定向能 88% 拦截）</button>
+          <button class="preset-btn" data-cpreset="fpv">前线战术 FPV 蜂群（$1,500 单价极限冲击）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>单波次来袭数量 <span id="v1-num">40 架</span></label>
+            <input type="range" id="in1-num" min="5" max="200" step="5" value="40">
+          </div>
+          <div class="ctrl">
+            <label>来袭无人机单价 <span id="v1-catt">$35,000</span></label>
+            <input type="range" id="in1-catt" min="1000" max="100000" step="1000" value="35000">
+          </div>
+          <div class="ctrl">
+            <label>定向能(HEL/HPM)占比 <span id="v1-pdew">0%</span></label>
+            <input type="range" id="in1-pdew" min="0" max="95" step="5" value="0">
+          </div>
+          <div class="ctrl">
+            <label>廉价拦截机占比 <span id="v1-pkin">20%</span></label>
+            <input type="range" id="in1-pkin" min="0" max="95" step="5" value="20">
+          </div>
+          <div class="ctrl">
+            <label>传统导弹单发成本 <span id="v1-csam">$1,200K</span></label>
+            <input type="range" id="in1-csam" min="300" max="4000" step="100" value="1200">
+          </div>
+          <div class="ctrl">
+            <label>廉价拦截器单价 <span id="v1-ckin">$15K</span></label>
+            <input type="range" id="in1-ckin" min="2" max="50" step="1" value="15">
+          </div>
+          <div class="ctrl">
+            <label>导弹每目标消耗数 <span id="v1-salvo">1.5 枚</span></label>
+            <input type="range" id="in1-salvo" min="1.0" max="2.5" step="0.5" value="1.5">
+          </div>
+          <div class="ctrl">
+            <label>定向能单次折旧+电费 <span id="v1-cdew">$500</span></label>
+            <input type="range" id="in1-cdew" min="10" max="5000" step="50" value="500">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">进攻方总成本</div>
+            <div class="calc-out-val" id="out1-att">$1.40M</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">防卫方拦截总成本</div>
+            <div class="calc-out-val danger" id="out1-def">$57.72M</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">防卫 / 进攻成本比</div>
+            <div class="calc-out-val danger" id="out1-ratio">41.2 : 1</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">传统导弹兜底比例</div>
+            <div class="calc-out-val warn" id="out1-psam">80%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单架平均拦截成本</div>
+            <div class="calc-out-val blue" id="out1-avg">$1,443K</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="out1-verdict">说明：传统导弹占比 = max(0%, 100% − 定向能占比 − 廉价拦截机占比)；若定向能与廉价拦截机之和超过 100%，系统按比例归一化。</div>
+      </div>
+
+      <!-- Interactive Calculator 2: Unmanned System Learning Curve -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：无人平台（CCA / USV / 自主巡飞弹）规模量产与学习曲线单机成本模型</div>
+          <div class="calc-tag">检验“软件定义 + 模块化批量制造”如何通过采购规模压低单机全摊销成本</div>
+        </div>
+        <div class="preset-bar" id="uav-presets">
+          <button class="preset-btn active" data-upreset="cca">空军 CCA 无人僚机（目标 $20M–$30M）</button>
+          <button class="preset-btn" data-upreset="usv">海军中小型 USV 无人艇（$1.5M–$3M）</button>
+          <button class="preset-btn" data-upreset="loiter">自主 AI 巡飞弹（大规模量产 $30K–$60K）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>首台基准制造成本 <span id="v2-c1">$45.0M</span></label>
+            <input type="range" id="in2-c1" min="0.1" max="60.0" step="0.5" value="45.0">
+          </div>
+          <div class="ctrl">
+            <label>累计采购规模 Q <span id="v2-qty">300 架</span></label>
+            <input type="range" id="in2-qty" min="10" max="5000" step="10" value="300">
+          </div>
+          <div class="ctrl">
+            <label>制造学习率 LR <span id="v2-lr">86%</span></label>
+            <input type="range" id="in2-lr" min="78" max="96" step="1" value="86">
+          </div>
+          <div class="ctrl">
+            <label>一次性研发软件 NRE <span id="v2-nre">$800M</span></label>
+            <input type="range" id="in2-nre" min="10" max="3000" step="10" value="800">
+          </div>
+        </div>
+        <div class="calc-outputs four">
+          <div class="calc-out">
+            <div class="calc-out-label">第 Q 台边际制造成本</div>
+            <div class="calc-out-val highlight" id="out2-marg">$13.06M</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单台 NRE 摊销成本</div>
+            <div class="calc-out-val" id="out2-nre">$2.67M</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">全摊销均价（含研发）</div>
+            <div class="calc-out-val blue" id="out2-avg">$19.50M</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">相对首台降本幅度</div>
+            <div class="calc-out-val highlight" id="out2-drop">-56.7%</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="out2-verdict">模型口径：采用莱特学习曲线累计均值近似，突出说明“批量采购规模”对摊薄 AI 软件与飞控 NRE 研发费用的决定性杠杆。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="chapter" id="sec7">
+      <div class="chapter-eyebrow">Section 07 · Global Defense Budgets &amp; Compliance Boundaries</div>
+      <h2>欧美日及亚太军费结构重塑与出口/伦理合规边界</h2>
+      <p>据斯德哥尔摩国际和平研究所（SIPRI）统计口径，全球军费支出已逼近 <strong>2.9 万亿美元</strong>历史峰值。2026 年的显著特征不仅是军费总量扩张，更是<strong>采购结构与区域本土化规则的系统性重写</strong>——欧美日均已把“自主无人系统、防空反导与本土防务工业韧性”确立为未来 5–10 年最高优先级。</p>
+
+      <!-- SVG Chart 3: Regional Defense Budget Shift -->
+      <div class="chart-box">
+        <div class="chart-title">图 3：2026 年欧美日核心防务战略预算与自主无人系统采购重点格局</div>
+        <div class="chart-sub">三大阵营同步确立“快速采购 + 本土化供应链 + 无人与防空优先”的新财年框架</div>
+        <svg viewBox="0 0 760 205" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="欧美日防务预算结构图">
+          <rect x="0" y="0" width="760" height="205" fill="#f8fafc" rx="6"/>
+          <!-- Box 1: US -->
+          <rect x="20" y="20" width="230" height="165" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+          <rect x="20" y="20" width="230" height="32" fill="#0f766e" rx="8"/>
+          <text x="135" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">美国 · FY26–27 国防框架</text>
+          <text x="34" y="75" font-size="12" font-weight="700" fill="#0f172a">• Replicator 制度化转常</text>
+          <text x="34" y="96" font-size="11.5" fill="#334155">  全军种规模采购可消耗无人</text>
+          <text x="34" y="118" font-size="12" font-weight="700" fill="#0f172a">• CCA / PWSA / Golden Dome</text>
+          <text x="34" y="139" font-size="11.5" fill="#334155">  空军僚机 + 低轨反导星网</text>
+          <text x="34" y="164" font-size="11" font-weight="600" fill="#0f766e">特征：固定价格 + 硅谷新锐入列</text>
+
+          <!-- Box 2: EU -->
+          <rect x="265" y="20" width="230" height="165" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+          <rect x="265" y="20" width="230" height="32" fill="#0284c7" rx="8"/>
+          <text x="380" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">欧盟 · ReArm Europe / SAFE</text>
+          <text x="279" y="75" font-size="12" font-weight="700" fill="#0f172a">• €150B 联合采购长期贷款</text>
+          <text x="279" y="96" font-size="11.5" fill="#334155">  面向防空、无人机与弹药</text>
+          <text x="279" y="118" font-size="12" font-weight="700" fill="#0f172a">• ≥65% 本土化硬性红线</text>
+          <text x="279" y="139" font-size="11.5" fill="#334155">  部件源自 EU/EEA/乌克兰</text>
+          <text x="279" y="164" font-size="11" font-weight="600" fill="#0284c7">特征：重塑欧洲本土防务底座</text>
+
+          <!-- Box 3: Japan & Indo-Pacific -->
+          <rect x="510" y="20" width="230" height="165" fill="#ffffff" stroke="#cbd5e1" rx="8"/>
+          <rect x="510" y="20" width="230" height="32" fill="#6d28d9" rx="8"/>
+          <text x="625" y="41" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">日本与亚太 · 2026.12 新规</text>
+          <text x="524" y="75" font-size="12" font-weight="700" fill="#0f172a">• 日本五年核心 ¥66.3 万亿</text>
+          <text x="524" y="96" font-size="11.5" fill="#334155">  (FY27–31 约 $411B，+50%)</text>
+          <text x="524" y="118" font-size="12" font-weight="700" fill="#0f172a">• 2031 广义防卫目标 3% GDP</text>
+          <text x="524" y="139" font-size="11.5" fill="#334155">  + AUKUS Pillar 2 UUV 2027落地</text>
+          <text x="524" y="164" font-size="11" font-weight="600" fill="#6d28d9">特征：远程防区外+海上无人化</text>
+        </svg>
+        <div class="chart-note">数据源自 2026 年 12 月日本政府公告、欧盟委员会 SAFE 条例、美国防部预算及 AUKUS 部长级声明。</div>
+      </div>
+
+      <h3>7.1 出口管制、供应链隔离与 AI 致命自主武器伦理边界</h3>
+      <p>高速扩张的防务科技赛道同时伴随着全球最严苛的合规与地缘护栏：其一，美国 <strong>ITAR / EAR 出口管制</strong>与欧盟 SAFE <strong>65% 欧洲本土成分上限</strong>导致跨大西洋供应链出现结构性壁垒，迫使 Anduril、Shield AI 等美企在欧洲和澳洲设立本地合资工厂，而 Helsing 等欧洲本土冠军则借机获得天然保护伞；其二，针对商用民用无人机零部件（电池、电调、飞控、碳纤维、红外传感器）的“去风险化”供应链审查已覆盖美欧所有军品合同；其三，围绕<strong>致命自主武器系统（LAWS）</strong>的国际治理与美军 DoD Directive 3000.09（要求对致命武力使用保持“适当人类判断”）构成了不可逾越的合规底线——当前主流合规设计均强调“导航与目标识别边缘自主，但致命击发授权保留在人类指挥链闭环内”。</p>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="chapter" id="sec8">
+      <div class="chapter-eyebrow">Section 08 · 2027–2028 Tracking Dashboard &amp; Falsification Checklist</div>
+      <h2>2027–2028 关键跟踪仪表盘与反证清单</h2>
+      <p>防务科技一级市场估值在 2026 年已充分计入“软件重构万亿军工”的乐观预期。未来 24 个月是从“高估值融资故事”转向“大规模实装交付与现金流兑现”的严苛大考期，建议按季度跟踪以下 6 项核心信号。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>跟踪维度</th>
+              <th>核心可观测指标</th>
+              <th>2026 年 12 月基线</th>
+              <th>2027–2028 乐观兑现阈值</th>
+              <th>警戒/证伪阈值</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>空军 CCA 批产落地</strong></td>
+              <td>CCA Increment 1 首飞验证进度与量产采购单价</td>
+              <td>Anduril Fury 进入工程制造与提前验证</td>
+              <td>2027 年完成编队实测并获批 ≥150 架低速初产（LRIP），单价 ≤$30M</td>
+              <td>单机成本飙升超 $45M 逼近 F-35，或自主协同软件测试反复推迟</td>
+            </tr>
+            <tr>
+              <td><strong>定向能反无人机列装</strong></td>
+              <td>美欧陆/海军 HEL (50kW+) 与 HPM 系统批量订单规模</td>
+              <td>20–30 kW 激光与 HPM 步入早期生产合同</td>
+              <td>单个项目年化订单突破 $1B，野战可用率 ≥90%</td>
+              <td>散热/供电故障频发，防空预算被迫回流传统拦截导弹扩产</td>
+            </tr>
+            <tr>
+              <td><strong>防务独角兽 IPO 与盈利</strong></td>
+              <td>Anduril / Shield AI / Helsing 营收增速与毛利率</td>
+              <td>一级估值分别达 $61B / $28.8B / $18B</td>
+              <td>头部厂商年营收突破 $3B–$5B 且实现正向自由现金流，开启 IPO 窗口</td>
+              <td>营收过度依赖单一原型合同，固定价格硬件交付导致毛利率跌破 25%</td>
+            </tr>
+            <tr>
+              <td><strong>低轨防务星座组网</strong></td>
+              <td>SDA PWSA Tranche 2/3 入轨率与 MILNET 融合</td>
+              <td>Tranche 3 授出 72 颗跟踪层卫星合同</td>
+              <td>2027–2028 年按期实现全球光网格闭环与战术机直连实测</td>
+              <td>供应链瓶颈或发射延期导致 Tranche 2 滞后 &gt;12 个月</td>
+            </tr>
+            <tr>
+              <td><strong>欧盟 SAFE 资金拨付</strong></td>
+              <td>€150B 贷款实际签约率与跨国联合采购落地速度</td>
+              <td>框架获批，65% 本土化细则确立</td>
+              <td>2027 年签约额度超 60%，拉动欧洲本土防空与无人机产能翻倍</td>
+              <td>成员国因本土份额博弈陷入扯皮，资金拨付严重低于预期</td>
+            </tr>
+            <tr>
+              <td><strong>印太无人海战实装</strong></td>
+              <td>AUKUS Pillar 2 UUV 2027 部署与日本 FY27 无人采购</td>
+              <td>AUKUS 首签 UUV 载荷；日本发布 ¥66.3T 规划</td>
+              <td>2027 年 AUKUS UUV 按期服役，日本无人防卫采购占比翻倍</td>
+              <td>跨国出口管制与技术共享磨合受阻，项目退化为小规模联合演习</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">反证情景 01 · 估值泡沫与交付滑坡</div>
+          <h4>软件估值倍数遭遇重资产制造现实反噬</h4>
+          <p>一级市场给予 Anduril（$61B）与 Shield AI（$28.8B）远高于传统军工的市销率倍数，核心隐含假设是其“软件驱动+高毛利+爆发式放量”。一旦进入数千架级硬件量产期，供应链短缺、军品严苛质检与固定价格合同超支风险将全面暴露；若毛利率向传统硬件制造（15%–20%）回归，高估值将面临剧烈杀估值。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>2027 年 Anduril Arsenal 工厂实际产能爬坡速度与披露的硬件/软件收入拆分比例。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 02 · 财政紧缩与地缘缓和</div>
+          <h4>欧美主权债务压力倒逼军费增速回落</h4>
+          <p>当前全球逼近 2.9 万亿美元的军费高景气高度依赖紧迫地缘危机支撑。若 2027–2028 年东欧或中东局势出现实质性长期停火，叠加欧美高利率下的主权债务利息压力，国会与欧盟财政部可能削减高风险前沿无人研发预算，优先维持存量人员与传统核心威慑维护。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>美国 FY2028 国防授权法案（NDAA）研发与采购增速、欧盟主要成员国实际国防支出占 GDP 比例。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 03 · 反制技术反向迭代</div>
+          <h4>低成本硬抗干扰与电子战反杀边缘自主</h4>
+          <p>若进攻方普遍采用极廉价光纤制导或抗电磁脉冲屏蔽壳体削弱高功率微波（HPM）的杀伤半径，或防卫方部署极低成本的声学/毫米波雷达+近防弹幕拦截网大幅压低传统动能拦截成本，高端昂贵的定向能与复杂 AI 集群的边际性价比优势将被拉平。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>2027 年实战环境下 HPM/HEL 对抗屏蔽型巡飞弹的真实单次毁伤概率（Pk）。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 04 · 传统巨头反扑与生态锁定</div>
+          <h4>五大巨头凭借系统集成权收编自主软件层</h4>
+          <p>洛马、RTX 与诺格手握总计超 7,400 亿美元在手订单与深厚的军方认证体系。若传统巨头通过加速并购中小型 AI/无人初创公司、全面开放自有有人平台的数字化接口，可能重新把新势力挤压回“二级软件分包商”角色，阻断其成为新一代主承包商的上升通道。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>CCA Increment 2 及美海军下一代无人艇主承包商中标名单中，新势力 vs 传统巨头的份额变化。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="chapter" id="sec9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威参考来源</h2>
+      <ol class="ref-list">
+        <li><strong>SIPRI (Stockholm International Peace Research Institute)</strong>：全球军费支出年度数据库与军工企业百强报告（全球军费逼近 $2.9T 趋势追踪）。 <a href="https://www.sipri.org/" target="_blank" rel="noopener">https://www.sipri.org/</a></li>
+        <li><strong>U.S. Department of Defense (DoD) / Space Development Agency (SDA)</strong>：PWSA Tranche 0–3 卫星星座采购公告（含 Tranche 3 72 颗跟踪层合同与 AMDT3）、Replicator 计划及 FY2026–FY2027 国防预算文件。 <a href="https://www.sda.mil/" target="_blank" rel="noopener">https://www.sda.mil/</a></li>
+        <li><strong>European Commission / NATO</strong>：<em>ReArm Europe / Readiness 2030</em> 与 <strong>SAFE（Security Action For Europe，€150B 联合贷款与 65% 本土化条例）</strong>官方文件及北约反无人机采购框架。 <a href="https://defence-industry-space.ec.europa.eu/" target="_blank" rel="noopener">https://defence-industry-space.ec.europa.eu/</a></li>
+        <li><strong>AUKUS Defense Ministers Joint Statement / Australian Department of Defence</strong>：AUKUS Pillar 2 首个标志性项目（无人潜航器 UUV 先进载荷，2027 年部署）官方披露。 <a href="https://www.defence.gov.au/" target="_blank" rel="noopener">https://www.defence.gov.au/</a></li>
+        <li><strong>Japan Ministry of Defense / Cabinet Secretariat</strong>：2026 年 12 月公布 FY2027–FY2031 五年核心防务预算（¥66.3 万亿 / 广义安全 ¥90 万亿 / 2031 3% GDP 目标）官方简报。 <a href="https://www.mod.go.jp/en/" target="_blank" rel="noopener">https://www.mod.go.jp/en/</a></li>
+        <li><strong>Anduril Industries</strong>：2026 年 5 月 $5B H 轮融资（$61B 估值）、Lattice OS、美国空军 CCA Increment 1（Fury）与陆军 Project Linchpin 官方新闻室。 <a href="https://www.anduril.com/" target="_blank" rel="noopener">https://www.anduril.com/</a></li>
+        <li><strong>Palantir Technologies (NASDAQ: PLTR)</strong>：2025–2026 年 SEC 财报、Project Maven / Army TITAN / Open DAGIR 与 AIP 防务合同披露。 <a href="https://investors.palantir.com/" target="_blank" rel="noopener">https://investors.palantir.com/</a></li>
+        <li><strong>Shield AI &amp; Helsing</strong>：Shield AI $1B H 轮融资（$28.8B 估值）与 Hivemind 自主飞控进展；Helsing $1.8B 融资（~$18B 估值）与欧洲防务 AI 部署披露。 <a href="https://shield.ai/" target="_blank" rel="noopener">https://shield.ai/</a></li>
+        <li><strong>Lockheed Martin (NYSE: LMT)</strong>：2026 年第三季度财报（单季营收 $20.7B，+11% YoY；创纪录在手订单 $292B）及自主协同平台进展。 <a href="https://investors.lockheedmartin.com/" target="_blank" rel="noopener">https://investors.lockheedmartin.com/</a></li>
+        <li><strong>RTX Corporation (NYSE: RTX)</strong>：2026 年财报与全年调整后营收指引（$97.0B–$97.5B；在手订单 $340B）及反无人机/定向能产品线更新。 <a href="https://investors.rtx.com/" target="_blank" rel="noopener">https://investors.rtx.com/</a></li>
+        <li><strong>Northrop Grumman (NYSE: NOC)</strong>：2026 年财报（创纪录在手订单 $109.6B）及 B-21、太空跟踪层与自主传感业务披露。 <a href="https://investor.northropgrumman.com/" target="_blank" rel="noopener">https://investor.northropgrumman.com/</a></li>
+        <li><strong>U.S. Army / Epirus / Breaking Defense</strong>：反无人机成本不对称研究、高能激光（HEL）与高功率微波（HPM）反蜂群测试及列装进展。 <a href="https://www.army.mil/" target="_blank" rel="noopener">https://www.army.mil/</a></li>
+      </ol>
+      <div class="footer-note">本报告基于截至 2026 年 12 月 13 日的公开一手披露与防务经济学模型编制，所有交互测算器输出均为敏感性分析工具，不构成具体投资建议。</div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy for TOC
+  const sections = document.querySelectorAll('section.chapter');
+  const navLinks = document.querySelectorAll('.toc a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -65% 0px' });
+  sections.forEach(s => observer.observe(s));
+
+  // 2. Calculator 1: C-UAS Exchange Ratio
+  const cuasPresets = {
+    legacy: { num: 40,  catt: 35000, pdew: 0,  pkin: 20, csam: 1200, ckin: 15, salvo: 1.5, cdew: 500 },
+    hybrid: { num: 40,  catt: 35000, pdew: 60, pkin: 35, csam: 1200, ckin: 15, salvo: 1.5, cdew: 500 },
+    hpm:    { num: 60,  catt: 35000, pdew: 88, pkin: 10, csam: 1200, ckin: 12, salvo: 1.5, cdew: 200 },
+    fpv:    { num: 100, catt: 1500,  pdew: 85, pkin: 15, csam: 500,  ckin: 4,  salvo: 1.0, cdew: 100 }
+  };
+
+  const cEls = {
+    num: document.getElementById('in1-num'),
+    catt: document.getElementById('in1-catt'),
+    pdew: document.getElementById('in1-pdew'),
+    pkin: document.getElementById('in1-pkin'),
+    csam: document.getElementById('in1-csam'),
+    ckin: document.getElementById('in1-ckin'),
+    salvo: document.getElementById('in1-salvo'),
+    cdew: document.getElementById('in1-cdew')
+  };
+
+  function fmtUSD(val) {
+    if (val >= 1e6) return '$' + (val / 1e6).toFixed(2) + 'M';
+    if (val >= 1e3) return '$' + (val / 1e3).toFixed(1) + 'K';
+    return '$' + Math.round(val).toLocaleString();
+  }
+
+  function updateCUAS() {
+    const N = parseInt(cEls.num.value, 10);
+    const catt = parseFloat(cEls.catt.value);
+    let pdew = parseFloat(cEls.pdew.value);
+    let pkin = parseFloat(cEls.pkin.value);
+    const csam = parseFloat(cEls.csam.value) * 1000;
+    const ckin = parseFloat(cEls.ckin.value) * 1000;
+    const salvo = parseFloat(cEls.salvo.value);
+    const cdew = parseFloat(cEls.cdew.value);
+
+    document.getElementById('v1-num').textContent = N + ' 架';
+    document.getElementById('v1-catt').textContent = '$' + catt.toLocaleString();
+    document.getElementById('v1-pdew').textContent = pdew + '%';
+    document.getElementById('v1-pkin').textContent = pkin + '%';
+    document.getElementById('v1-csam').textContent = '$' + Math.round(csam / 1000).toLocaleString() + 'K';
+    document.getElementById('v1-ckin').textContent = '$' + Math.round(ckin / 1000) + 'K';
+    document.getElementById('v1-salvo').textContent = salvo.toFixed(1) + ' 枚';
+    document.getElementById('v1-cdew').textContent = '$' + cdew.toLocaleString();
+
+    let psam = Math.max(0, 100 - pdew - pkin);
+    let wDew = pdew / 100;
+    let wKin = pkin / 100;
+    let wSam = psam / 100;
+    if (wDew + wKin > 1) {
+      const sum = wDew + wKin;
+      wDew /= sum;
+      wKin /= sum;
+      wSam = 0;
+    }
+
+    const totalAtt = N * catt;
+    const avgDef = wDew * cdew + wKin * ckin + wSam * csam * salvo;
+    const totalDef = N * avgDef;
+    const ratio = totalDef / totalAtt;
+
+    document.getElementById('out1-att').textContent = fmtUSD(totalAtt);
+    const defEl = document.getElementById('out1-def');
+    defEl.textContent = fmtUSD(totalDef);
+    defEl.className = 'calc-out-val ' + (ratio <= 1.0 ? 'highlight' : (ratio <= 5.0 ? 'warn' : 'danger'));
+
+    const ratioEl = document.getElementById('out1-ratio');
+    ratioEl.textContent = ratio.toFixed(2) + ' : 1';
+    ratioEl.className = 'calc-out-val ' + (ratio <= 1.0 ? 'highlight' : (ratio <= 5.0 ? 'warn' : 'danger'));
+
+    document.getElementById('out1-psam').textContent = Math.round(wSam * 100) + '%';
+    document.getElementById('out1-avg').textContent = fmtUSD(avgDef);
+
+    const verdict = document.getElementById('out1-verdict');
+    if (ratio <= 1.0) {
+      verdict.innerHTML = '<strong>攻防经济学评估（防卫方实现成本反转）：</strong>防卫/进攻成本比降至 <strong>' + ratio.toFixed(2) + ' : 1</strong>，定向能（' + Math.round(wDew * 100) + '%）与低成本拦截器有效化解饱和攻击，防卫方在长期消耗战中占据财政优势。';
+    } else if (ratio <= 5.0) {
+      verdict.innerHTML = '<strong>攻防经济学评估（过渡期可控区间）：</strong>成本比为 <strong>' + ratio.toFixed(2) + ' : 1</strong>，虽然单次拦截仍略高于来袭成本，但相比纯导弹防御已节省 85%+ 费用，且保护了高价值核心资产。';
+    } else {
+      verdict.innerHTML = '<strong>攻防经济学评估（严重成本倒挂，不可持续）：</strong>传统防空导弹兜底比例（' + Math.round(wSam * 100) + '%）将防卫成本推高至来袭成本的 <strong>' + ratio.toFixed(1) + ' 倍</strong>，防卫方将面临弹药库耗尽与财政不可持续风险。';
+    }
+  }
+
+  Object.values(cEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#cuas-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateCUAS();
+  }));
+  document.querySelectorAll('#cuas-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#cuas-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = cuasPresets[btn.dataset.cpreset];
+      Object.keys(p).forEach(k => { cEls[k].value = p[k]; });
+      updateCUAS();
+    });
+  });
+
+  // 3. Calculator 2: Unmanned System Learning Curve
+  const uavPresets = {
+    cca:    { c1: 45.0, qty: 300,  lr: 86, nre: 800 },
+    usv:    { c1: 4.5,  qty: 400,  lr: 85, nre: 120 },
+    loiter: { c1: 0.2,  qty: 3000, lr: 84, nre: 40 }
+  };
+
+  const uEls = {
+    c1: document.getElementById('in2-c1'),
+    qty: document.getElementById('in2-qty'),
+    lr: document.getElementById('in2-lr'),
+    nre: document.getElementById('in2-nre')
+  };
+
+  function fmtM(mVal) {
+    if (mVal >= 1.0) return '$' + mVal.toFixed(2) + 'M';
+    return '$' + Math.round(mVal * 1000).toLocaleString() + 'K';
+  }
+
+  function updateUAV() {
+    const c1 = parseFloat(uEls.c1.value); // $M
+    const Q = parseInt(uEls.qty.value, 10);
+    const lr = parseFloat(uEls.lr.value) / 100;
+    const nre = parseFloat(uEls.nre.value); // $M
+
+    document.getElementById('v2-c1').textContent = fmtM(c1);
+    document.getElementById('v2-qty').textContent = Q.toLocaleString() + ' 架/艘';
+    document.getElementById('v2-lr').textContent = Math.round(lr * 100) + '%';
+    document.getElementById('v2-nre').textContent = '$' + nre.toLocaleString() + 'M';
+
+    const b = Math.log(lr) / Math.log(2);
+    const margCost = c1 * Math.pow(Q, b);
+    // Cumulative average manufacturing cost integral approximation: C1 * Q^b / (1 + b)
+    const avgMfg = Math.min(c1, margCost / (1 + b));
+    const nrePerUnit = nre / Q;
+    const totalAvg = avgMfg + nrePerUnit;
+    const dropPct = ((totalAvg - c1) / c1) * 100;
+
+    document.getElementById('out2-marg').textContent = fmtM(margCost);
+    document.getElementById('out2-nre').textContent = fmtM(nrePerUnit);
+    document.getElementById('out2-avg').textContent = fmtM(totalAvg);
+
+    const dropEl = document.getElementById('out2-drop');
+    dropEl.textContent = (dropPct <= 0 ? '' : '+') + dropPct.toFixed(1) + '%';
+    dropEl.className = 'calc-out-val ' + (dropPct <= -30 ? 'highlight' : (dropPct <= 0 ? 'blue' : 'warn'));
+
+    const verdict = document.getElementById('out2-verdict');
+    verdict.innerHTML = '<strong>量产经济学结论：</strong>在 <strong>' + Q.toLocaleString() + '</strong> 台采购规模与 ' + Math.round(lr * 100) + '% 学习率下，边际制造成本降至 <strong>' + fmtM(margCost) + '</strong>，单台软件与研发摊销压低至 <strong>' + fmtM(nrePerUnit) + '</strong>，全摊销均价 <strong>' + fmtM(totalAvg) + '</strong>。';
+  }
+
+  Object.values(uEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#uav-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateUAV();
+  }));
+  document.querySelectorAll('#uav-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#uav-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = uavPresets[btn.dataset.upreset];
+      Object.keys(p).forEach(k => { uEls[k].value = p[k]; });
+      updateUAV();
+    });
+  });
+
+  updateCUAS();
+  updateUAV();
+})();
+</script>
+</body>
+</html>

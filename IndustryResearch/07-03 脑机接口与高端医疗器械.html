@@ -1,0 +1,1425 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>脑机接口与高端医疗器械｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #4f46e5;
+    --primary-light: #eef2ff;
+    --primary-border: #c7d2fe;
+    --accent: #0d9488;
+    --accent-light: #f0fdfa;
+    --accent-border: #99f6e4;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 48%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(13, 148, 136, 0.2);
+    border: 1px solid rgba(94, 234, 212, 0.35);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 16.5px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #a5b4fc; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 232px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.teal { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 6px; border-top: 1px dashed var(--border); line-height: 1.5; }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 16.5px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+  }
+  .formula-box.teal .f-expr { color: #5eead4; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.5; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    margin: 18px 0 22px;
+  }
+  .calc-box.teal {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border-color: var(--accent-border);
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary); }
+  .calc-box.teal .calc-title { color: var(--accent); }
+  .calc-tag { font-size: 11.5px; color: var(--text-muted); }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.four { grid-template-columns: repeat(4, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .ctrl label span { color: var(--primary); font-weight: 700; }
+  .calc-box.teal .ctrl label span { color: var(--accent); }
+  .ctrl input[type="range"] {
+    width: 100%;
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+  .calc-box.teal .ctrl input[type="range"] {
+    accent-color: var(--accent);
+  }
+  .ctrl select {
+    width: 100%;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .res-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+  }
+  .res-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 4px; }
+  .res-val { font-size: 19px; font-weight: 800; color: var(--text); line-height: 1.2; }
+  .res-sub { font-size: 11px; color: var(--text-muted); margin-top: 3px; }
+  .calc-insight {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: rgba(255,255,255,0.75);
+    border-radius: 6px;
+    padding: 10px 12px;
+    border: 1px dashed var(--primary-border);
+  }
+  .calc-box.teal .calc-insight { border-color: var(--accent-border); }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 10px;
+    font-size: 13.3px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 12.5px;
+  }
+  .ref-list a {
+    color: var(--primary);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .stage-grid, .trend-grid, .formula-grid { grid-template-columns: 1fr; }
+    .calc-controls, .calc-controls.four { grid-template-columns: repeat(2, 1fr); }
+    .calc-results { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .calc-controls, .calc-controls.four, .calc-results { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">医疗 · 硬科技深度研报 · 2026.12.13 V2 新增基线</div>
+    <h1>脑机接口与高端医疗器械：BCI 商业化破冰、手术机器人寡头重塑与 AI 诊疗支付闭环</h1>
+    <p class="hero-sub">2025–2026 年是全球高端医疗器械与神经工程的分水岭。中国博睿康率先拿下全球首款侵入式 BCI 三类证并打通医保价格立项，Neuralink 获批美国首个植入式 BCI 关键临床；美敦力 Hugo 攻入美国普外科打破达芬奇 25 年垄断，国产手术机器人双雄海外放量并迈过盈利拐点；超 1,700 款 FDA AI 医疗器械正借 CMS NTAP 与床旁半导体化重塑医院采购逻辑。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">30+ 例<span>/ 首张注册证</span></div>
+        <div class="kpi-label">Neuralink 累计植入超 30 人并获 FDA LINK 关键临床批件；中国博睿康 NEO-ONE SCI 于 2026.3 获全球首张侵入式 BCI 三类证（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">$101 亿<span>FY2025</span></div>
+        <div class="kpi-label">直觉外科全年营收首破百亿美元（耗材占比约 60%），但美敦力 Hugo 于 2026.11 获批美国普外科，直击 350 万台年手术池（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">400+ 台<span>/ 首次盈利</span></div>
+        <div class="kpi-label">微创机器人图迈全球累计订单突破 400 台并在 2026H1 实现半年度盈利；精锋医疗 2026.1 港股上市，H1 营收翻倍至 3.19 亿元（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">1,700+ 款<span>FDA 获批</span></div>
+        <div class="kpi-label">FDA 累计批准 AI/ML 医疗器械突破 1,700 款（放射科占约 76%），Aidoc 等借 CMS NTAP 附加支付迈过医院采购 ROI 门槛（公开披露）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec-1" class="active">01 · 行业拐点与核心判断</a></li>
+      <li><a href="#sec-2">02 · BCI 技术路线与工程权衡</a></li>
+      <li><a href="#sec-3">03 · 中美 BCI 临床与商业化竞速</a></li>
+      <li><a href="#sec-4">04 · 手术机器人竞争与耗材 UE</a></li>
+      <li><a href="#sec-5">05 · AI 医疗影像与便携诊断闭环</a></li>
+      <li><a href="#sec-6">06 · 中美欧监管与医保支付对比</a></li>
+      <li><a href="#sec-7">07 · 单机回本与 UE 交互测算</a></li>
+      <li><a href="#sec-8">08 · 产业链价值分配与上游壁垒</a></li>
+      <li><a href="#sec-9">09 · 2027–2028 跟踪仪表盘与信源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 学术临床 / 测算假设<br>
+      独立单文件离线可浏览
+    </div>
+  </nav>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section id="sec-1" class="chapter">
+      <div class="chapter-eyebrow">01 · EXECUTIVE THESIS</div>
+      <h2>行业拐点与核心判断：从“技术演示与单一垄断”迈向“支付闭环与多强博弈”</h2>
+      <p>过去十年，高端医疗器械与前沿神经工程领域长期存在两条割裂的叙事线：一端是脑机接口（BCI）与 AI 医疗软件的“高技术演示、低商业变现”，另一端则是腔镜手术机器人由直觉外科（Intuitive Surgical）维持长达四分之一个世纪的“全球单极垄断”。截至 <strong>2026 年 12 月</strong>，这两条叙事线同步发生结构性改写：决定企业估值与市占率的核心变量，已经从单纯的“工程参数领先”彻底转向<strong>“三类医疗器械确证注册 + 医院单机单位经济性（UE） + 医保/商保独立编码支付”</strong>三大硬门槛的协同闭环。</p>
+
+      <div class="callout teal">
+        <div class="callout-title">核心研判（2026年12月基准）</div>
+        2026 年标志着医疗硬科技进入<strong>“临床与账本双验证”</strong>阶段：侵入式 BCI 不再停留在科研概念，中国借医保前瞻性价格立项率先跑通商业挂网，美国则跨入 FDA 关键性注册临床；腔镜手术机器人正式告别单一寡头时代，美敦力 Hugo 与中国双雄（微创机器人、精锋医疗）从高端普外与出海性价比两端切入，倒逼行业比拼<strong>全生命周期耗材成本与医院开机率</strong>；AI 医疗诊断则告别“免费送算法”的内卷，借助 CMS NTAP 附加支付与床旁芯片化硬件（如 Ultrasound-on-Chip）建立可持续的软件经常性收入（ARR）。
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核心判断维度</th>
+              <th>2025–2026 一手证据（公开披露）</th>
+              <th>可能推翻判断的反证 / 2027–2028 跟踪信号</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. 侵入式 BCI 步入商业化与关键临床元年</strong></td>
+              <td>2026 年 3 月中国博睿康 NEO-ONE SCI 获批全球首张侵入式 BCI 三类证，挂网价约 47.5 万元/套并斩获超 70 套订单；2026 年底 Neuralink 植入突破 30 人并获 FDA 首个植入式 BCI 关键临床（LINK Pivotal Study）许可。</td>
+              <td>若 2027–2028 年长期植入随访（≥24 个月）中出现电极界面胶质瘢痕阻抗激增、信号漂移或导线回缩率超预期，或者高自付额压制真实植入渗透率，商业化爬坡将显著放缓。</td>
+            </tr>
+            <tr>
+              <td><strong>2. 美国软组织手术机器人 25 年垄断正式松动</strong></td>
+              <td>美敦力 Hugo 于 2025 年 12 月获 FDA 泌尿外科 510(k) 批准，并于 2026 年 11 月再获美国腹部普外科适应症批准，覆盖约 350 万台/年美国软组织手术池；直觉外科则以超 2,000 台 da Vinci 5 装机和力反馈耗材构筑防线。</td>
+              <td>若 Hugo 在美国大型医疗集团（IDN）中的单机年手术量显著低于达芬奇（例如 &lt;200 台/年），或美敦力在耗材捆绑与术者培训生态上难以撬动存量习惯，其市占率提升将慢于预期。</td>
+            </tr>
+            <tr>
+              <td><strong>3. 国产手术机器人跨过“出海放量 + 盈利拐点”</strong></td>
+              <td>微创机器人图迈截至 2026 年 11 月全球订单破 400 台（海外超 200 台），2026H1 率先实现半年度净利润转正（2,800–4,000 万元）；精锋医疗 2026 年 1 月港股上市，2026H1 营收同比大增 113.8% 至 3.19 亿元，毛利率 64.1%。</td>
+              <td>若国内医保 DRG/DIP 控费进一步压降机器人手术开机费或耗材加成，同时海外市场遭遇欧盟 MDR 续证趋严或本地贸易保护壁垒，国产厂商的毛利率与应收账款周转将承压。</td>
+            </tr>
+            <tr>
+              <td><strong>4. AI 医疗器械从“获证数量战”转向“支付变现战”</strong></td>
+              <td>FDA 累计批准 AI/ML 医疗器械超 1,700 款（2025 年单年新增约 335 款创纪录）；Aidoc CARE Body CT Multi-Triage 获 2026 年 10 月生效的 CMS NTAP 附加支付；Butterfly Network 靠 iQ3 与软件订阅实现 2026Q3 营收同比 +52%、调整后毛利率 73%。</td>
+              <td>若 CMS NTAP 到期后（通常 2–3 年）商业保险未跟进永久 CPT 编码，或大型影像设备商（GE/西门子/联影）将基础分诊 AI 彻底免费内置于设备主机，独立医疗 AI SaaS 公司将面临估值重构。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：脑机接口与高端医疗器械四大细分赛道商业化成熟度与支付闭环象限（2026年12月）</div>
+        <div class="chart-sub">横轴：临床注册与大规模装机成熟度；纵轴：医保/商保独立支付闭环清晰度（气泡大小示意 2026–2030 潜在增量营收池；综合公开披露与行业评估）</div>
+        <svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="高端医疗器械与脑机接口商业化象限图">
+          <rect x="0" y="0" width="760" height="360" fill="#ffffff" rx="8"/>
+          <rect x="70" y="25" width="320" height="145" fill="#f8fafc"/>
+          <rect x="390" y="25" width="330" height="145" fill="#eef2ff" opacity="0.65"/>
+          <rect x="70" y="170" width="320" height="140" fill="#fffbeb" opacity="0.55"/>
+          <rect x="390" y="170" width="330" height="140" fill="#f0fdfa" opacity="0.65"/>
+          <line x1="70" y1="170" x2="720" y2="170" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+          <line x1="390" y1="25" x2="390" y2="310" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+          <line x1="70" y1="310" x2="720" y2="310" stroke="#334155" stroke-width="1.8"/>
+          <line x1="70" y1="25" x2="70" y2="310" stroke="#334155" stroke-width="1.8"/>
+          <text x="82" y="44" font-size="11.5" fill="#64748b" font-weight="600">支付政策先行 · 临床放量爬坡区</text>
+          <text x="530" y="44" font-size="11.5" fill="#4f46e5" font-weight="700">核心现金牛 · 规模放量与耗材复购区</text>
+          <text x="82" y="298" font-size="11.5" fill="#b45309" font-weight="600">前沿工程攻坚 · 确证临床推进区</text>
+          <text x="530" y="298" font-size="11.5" fill="#0d9488" font-weight="600">技术成熟 · 支付变现破局区</text>
+          <text x="395" y="342" text-anchor="middle" font-size="12.5" fill="#334155" font-weight="700">临床注册与医院端大规模装机成熟度 →</text>
+          <text x="22" y="170" text-anchor="middle" font-size="12.5" fill="#334155" font-weight="700" transform="rotate(-90 22 170)">医保 / 商保支付闭环与医院 ROI 确定性 →</text>
+
+          <!-- 1. Multi-port Surgical Robotics -->
+          <circle cx="615" cy="90" r="42" fill="#4f46e5" opacity="0.2" stroke="#4f46e5" stroke-width="2"/>
+          <circle cx="615" cy="90" r="5" fill="#4f46e5"/>
+          <text x="615" y="78" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">多孔/单孔手术机器人</text>
+          <text x="615" y="94" text-anchor="middle" font-size="10.5" fill="#3730a3">dV5 / Hugo / 图迈 / 精锋</text>
+          <text x="615" y="108" text-anchor="middle" font-size="10" fill="#475569">耗材复购主导 · 多强竞速</text>
+
+          <!-- 2. Portable Ultrasound + Embedded AI -->
+          <circle cx="525" cy="212" r="32" fill="#0d9488" opacity="0.22" stroke="#0d9488" stroke-width="2"/>
+          <text x="525" y="205" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">床旁便携超声 + AI</text>
+          <text x="525" y="220" text-anchor="middle" font-size="10" fill="#115e59">Butterfly iQ3 / 掌超</text>
+          <text x="525" y="233" text-anchor="middle" font-size="9.5" fill="#475569">硬件+SaaS高毛利</text>
+
+          <!-- 3. AI Imaging Triage & CDS -->
+          <circle cx="635" cy="242" r="30" fill="#6366f1" opacity="0.2" stroke="#4338ca" stroke-width="1.8"/>
+          <text x="635" y="235" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">AI 影像分诊 / CDS</text>
+          <text x="635" y="250" text-anchor="middle" font-size="10" fill="#4338ca">Aidoc / Viz.ai / 联影</text>
+          <text x="635" y="263" text-anchor="middle" font-size="9.5" fill="#475569">借 NTAP 破局收费</text>
+
+          <!-- 4. Semi-invasive / China Approved BCI -->
+          <circle cx="290" cy="122" r="30" fill="#0d9488" opacity="0.2" stroke="#0f766e" stroke-width="2"/>
+          <text x="290" y="114" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">半侵入/微创 BCI</text>
+          <text x="290" y="129" text-anchor="middle" font-size="10" fill="#115e59">博睿康 / Precision / Synchron</text>
+          <text x="290" y="142" text-anchor="middle" font-size="9.5" fill="#475569">中国获证挂网 · 医保立项</text>
+
+          <!-- 5. High-bandwidth Invasive BCI -->
+          <circle cx="205" cy="232" r="34" fill="#d97706" opacity="0.2" stroke="#b45309" stroke-width="2"/>
+          <text x="205" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">高通量侵入式 BCI</text>
+          <text x="205" y="239" text-anchor="middle" font-size="10" fill="#92400e">Neuralink / Paradromics / 脑虎</text>
+          <text x="205" y="252" text-anchor="middle" font-size="9.5" fill="#475569">FDA 关键试验 / 高精度解码</text>
+        </svg>
+        <div class="chart-note">注：位置反映截至 2026年12月 的全球临床验证与支付闭环相对坐标。侵入式 BCI 在中国因国家医保局前瞻立项与博睿康首证获批，支付路径已率先破冰；AI 影像软件虽获证数量最多，但独立支付闭环仍处于爬坡期。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="sec-2" class="chapter">
+      <div class="chapter-eyebrow">02 · BCI ARCHITECTURE &amp; ENGINEERING TRADEOFFS</div>
+      <h2>脑机接口（BCI）技术路线分化：信号带宽、手术创伤与长期生物相容性的三角约束</h2>
+      <p>脑机接口的底层工程本质，是在<strong>“神经信号时空分辨率（信息传输速率 ITR）”</strong>与<strong>“手术侵入创伤及长期异物反应”</strong>之间寻找最优帕累托前沿。人类大脑皮层拥有约 160 亿个神经元，神经电信号在穿透软脑膜、硬脑膜、颅骨与头皮时会发生指数级衰减与空间混叠。因此，全球 BCI 产业在 2025–2026 年已清晰分化为四大工程路径：<strong>皮层内穿透式（Intracortical）、硬膜下/硬膜外皮层表面式（ECoG / 半侵入式）、血管介入式（Endovascular）以及非侵入式（EEG/fNIRS）</strong>。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">高通量侵入式（皮层内穿透电极）</div>
+            <span class="badge b-purple">最高带宽 · 单神经元级</span>
+          </div>
+          <p>以 <strong>Neuralink（N1 植入体，64 根柔性微丝/1,024 通道）</strong>、<strong>Paradromics（Connexus 刚性微电极阵列）</strong>及国内<strong>脑虎科技、阶梯医疗</strong>为代表。微电极直接刺入运动或语言皮层内部，捕获单个神经元的动作电位（Spike），可支撑高精度二维/三维光标连续控制、实时合成语音（目标接近自然语速）及结合功能性电刺激（FES）的精细手部抓握。</p>
+          <div class="card-meta"><strong>核心工程挑战：</strong>脑组织随呼吸脉动产生的微位移导致电极回缩或界面炎症（胶质瘢痕包裹），以及全植入电池热管理与长期密封可靠性。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">半侵入式与血管介入式（微创平衡派）</div>
+            <span class="badge b-teal">更快过审 · 商业化先行</span>
+          </div>
+          <p>包括<strong>硬膜外/硬膜下薄膜阵列</strong>（如中国<strong>博睿康 NEO</strong> 置于硬膜外、美国 <strong>Precision Neuroscience Layer 7</strong> 经微米级颅骨缝贴附皮层表面，含 1,024 电极）与<strong>血管内支架电极</strong>（<strong>Synchron Stentrode</strong> 经颈静脉推送至运动皮层旁静脉窦）。不刺穿脑实质，大幅降低出血、感染与神经元损伤风险，且更易通过神经介入科或常规神经外科标准化推广。</p>
+          <div class="card-meta"><strong>核心工程挑战：</strong>捕获信号以局部场电位（LFP / ECoG）为主，单点空间分辨率低于皮层内 Spike，复杂精细自由度控制依赖更强的后端 AI 解码大模型补偿。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：全球四大 BCI 技术路径的“信号带宽 vs 手术创伤与监管周期”工程权衡</div>
+        <div class="chart-sub">对比维度：单通道空间分辨率、可实现的典型交互任务、手术复杂度及当前商业化进度（基于公开临床文献与产品规格整理）</div>
+        <svg viewBox="0 0 760 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BCI四大技术路径工程权衡图">
+          <rect x="0" y="0" width="760" height="275" fill="#ffffff" rx="8"/>
+          <!-- Col 1 -->
+          <rect x="16" y="16" width="174" height="243" rx="8" fill="#f5f3ff" stroke="#ddd6fe" stroke-width="1.5"/>
+          <rect x="16" y="16" width="174" height="34" rx="8" fill="#6d28d9"/>
+          <text x="103" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">皮层内侵入式</text>
+          <text x="26" y="68" font-size="11" font-weight="700" fill="#0f172a">代表：Neuralink / Paradromics</text>
+          <text x="26" y="84" font-size="10.5" fill="#475569">国内：脑虎科技 / 阶梯医疗</text>
+          <text x="26" y="108" font-size="10.5" fill="#334155">• 信号：单神经元 Spike</text>
+          <text x="26" y="125" font-size="10.5" fill="#334155">• 带宽：最高（1,024+ 通道）</text>
+          <text x="26" y="142" font-size="10.5" fill="#334155">• 任务：高速光标/语音/FES</text>
+          <text x="26" y="164" font-size="10.5" fill="#be123c">• 手术：需机器人/开颅置入</text>
+          <rect x="26" y="186" width="154" height="60" rx="6" fill="#ffffff" stroke="#ede9fe"/>
+          <text x="103" y="205" text-anchor="middle" font-size="10.5" font-weight="700" fill="#5b21b6">2026 状态</text>
+          <text x="103" y="221" text-anchor="middle" font-size="10" fill="#475569">FDA 关键试验启动</text>
+          <text x="103" y="236" text-anchor="middle" font-size="10" fill="#475569">长期稳定性核心大考</text>
+
+          <!-- Col 2 -->
+          <rect x="200" y="16" width="174" height="243" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+          <rect x="200" y="16" width="174" height="34" rx="8" fill="#0d9488"/>
+          <text x="287" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">皮层表面/硬膜外</text>
+          <text x="210" y="68" font-size="11" font-weight="700" fill="#0f172a">代表：博睿康 / Precision</text>
+          <text x="210" y="84" font-size="10.5" fill="#475569">微创贴附 · 不刺穿脑组织</text>
+          <text x="210" y="108" font-size="10.5" fill="#334155">• 信号：高密度 ECoG</text>
+          <text x="210" y="125" font-size="10.5" fill="#334155">• 带宽：中高（可达千通道）</text>
+          <text x="210" y="142" font-size="10.5" fill="#334155">• 任务：抓握代偿/皮层标测</text>
+          <text x="210" y="164" font-size="10.5" fill="#0f766e">• 手术：微缝/硬膜外可逆</text>
+          <rect x="210" y="186" width="154" height="60" rx="6" fill="#ffffff" stroke="#ccfbf1"/>
+          <text x="287" y="205" text-anchor="middle" font-size="10.5" font-weight="700" fill="#115e59">2026 状态</text>
+          <text x="287" y="221" text-anchor="middle" font-size="10" fill="#475569">博睿康率先获 NMPA 证</text>
+          <text x="287" y="236" text-anchor="middle" font-size="10" fill="#475569">Precision 获 510(k) 短期证</text>
+
+          <!-- Col 3 -->
+          <rect x="384" y="16" width="174" height="243" rx="8" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.5"/>
+          <rect x="384" y="16" width="174" height="34" rx="8" fill="#2563eb"/>
+          <text x="471" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">血管介入式 BCI</text>
+          <text x="394" y="68" font-size="11" font-weight="700" fill="#0f172a">代表：Synchron Stentrode</text>
+          <text x="394" y="84" font-size="10.5" fill="#475569">免开颅 · 神经介入导管</text>
+          <text x="394" y="108" font-size="10.5" fill="#334155">• 信号：血管内 LFP 场电位</text>
+          <text x="394" y="125" font-size="10.5" fill="#334155">• 带宽：中低（约 16 电极）</text>
+          <text x="394" y="142" font-size="10.5" fill="#334155">• 任务：点击/发消息/家居</text>
+          <text x="394" y="164" font-size="10.5" fill="#1d4ed8">• 手术：常规血管支架术式</text>
+          <rect x="394" y="186" width="154" height="60" rx="6" fill="#ffffff" stroke="#dbeafe"/>
+          <text x="471" y="205" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1e40af">2026 状态</text>
+          <text x="471" y="221" text-anchor="middle" font-size="10" fill="#475569">COMMAND 临床推进</text>
+          <text x="471" y="236" text-anchor="middle" font-size="10" fill="#475569">易规模化但需防血栓</text>
+
+          <!-- Col 4 -->
+          <rect x="568" y="16" width="176" height="243" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+          <rect x="568" y="16" width="176" height="34" rx="8" fill="#475569"/>
+          <text x="656" y="38" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">非侵入式 BCI</text>
+          <text x="578" y="68" font-size="11" font-weight="700" fill="#0f172a">代表：脑电帽 / 消费级头环</text>
+          <text x="578" y="84" font-size="10.5" fill="#475569">医疗康复 + 消费睡眠/专注</text>
+          <text x="578" y="108" font-size="10.5" fill="#334155">• 信号：头皮 EEG / fNIRS</text>
+          <text x="578" y="125" font-size="10.5" fill="#334155">• 带宽：低（颅骨衰减严重）</text>
+          <text x="578" y="142" font-size="10.5" fill="#334155">• 任务：卒中康复/睡眠监测</text>
+          <text x="578" y="164" font-size="10.5" fill="#475569">• 手术：零创伤即戴即用</text>
+          <rect x="578" y="186" width="156" height="60" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="656" y="205" text-anchor="middle" font-size="10.5" font-weight="700" fill="#334155">2026 状态</text>
+          <text x="656" y="221" text-anchor="middle" font-size="10" fill="#475569">中国医保适配费 ~960元</text>
+          <text x="656" y="236" text-anchor="middle" font-size="10" fill="#475569">已广泛进入康复科收费</text>
+        </svg>
+      </div>
+
+      <h3>全球核心 BCI 企业技术路线与临床进度全景矩阵（截至 2026年12月）</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>企业名称</th>
+              <th>植入路径与核心硬件</th>
+              <th>核心临床适应症</th>
+              <th>截至 2026 年 12 月临床与监管里程碑（公开披露）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Neuralink</strong><br><span class="badge b-purple">美国</span></td>
+              <td>皮层内穿透式；N1 植入体（64 根柔性微丝/1,024 电极）+ R1 手术机器人自动缝合</td>
+              <td>ALS/脊髓损伤致高位截瘫（PRIME/LINK）、言语重建（VOICE）</td>
+              <td>累计植入突破 <strong>30 名受试者</strong>；2026 年底获 FDA 批准启动美国首个植入式 BCI 关键性临床试验（<strong>LINK Pivotal Study</strong>）；成功完成首例<strong>经硬膜穿刺（Transdural）</strong>免切开硬脑膜手术。</td>
+            </tr>
+            <tr>
+              <td><strong>Paradromics</strong><br><span class="badge b-blue">美国</span></td>
+              <td>高数据速率皮层内穿透式；Connexus 全植入无线 BCI（单神经元动作电位解码）</td>
+              <td>严重失语症语音重建与重度运动功能障碍</td>
+              <td>获 FDA IDE 批准开展 <strong>Connect-One</strong> 早期可行性试验；2026 年中在密歇根大学医院完成首例人体长期植入，受试者可独立合成语音与发消息；FDA 已批准其<strong>全美范围招募扩容</strong>及个人消费电子设备直连。</td>
+            </tr>
+            <tr>
+              <td><strong>Precision Neuroscience</strong><br><span class="badge b-teal">美国</span></td>
+              <td>半侵入式皮层表面薄膜；Layer 7 Cortical Interface（微米级颅骨缝贴附，1,024 电极）</td>
+              <td>术中高精度皮层功能标测、重度瘫痪长期解码</td>
+              <td>已获 <strong>FDA 510(k) 批准</strong>用于开颅手术中最多 30 天的临时临床神经记录与标测，同时持续推进长期植入人体临床数据积累。</td>
+            </tr>
+            <tr>
+              <td><strong>Synchron</strong><br><span class="badge b-blue">美国/澳</span></td>
+              <td>血管介入式；Stentrode 支架电极经颈静脉送入运动皮层旁静脉窦，无需开颅</td>
+              <td>ALS、卒中、脊髓损伤重度瘫痪患者数字设备操控</td>
+              <td>美国与国际多中心 <strong>COMMAND</strong> 临床持续推进，多名植入者已实现日常免手控发短信、网银操作与智能家居交互。</td>
+            </tr>
+            <tr>
+              <td><strong>博睿康（Neuracle）</strong><br><span class="badge b-green">中国</span></td>
+              <td>微创硬膜外无线植入；<strong>NEO-ONE SCI</strong>（体内机不进入脑实质，体外无线供电解码）</td>
+              <td>颈段脊髓损伤所致高位截瘫手部运动功能代偿</td>
+              <td><strong>2026 年 3 月获 NMPA 三类医疗器械注册证</strong>（全球首款获批上市的侵入式 BCI），迅速获得国家医保编码，已完成数十省挂网（约 <strong>47.5 万元/套</strong>），在手及意向订单超 70 套。</td>
+            </tr>
+            <tr>
+              <td><strong>脑虎科技（MicroNeuro）</strong><br><span class="badge b-purple">中国</span></td>
+              <td>高通量柔性皮层电极 + 脑机接口-功能性电刺激（BCI-FES）闭环系统</td>
+              <td>高位截瘫运动重建、语言解码与神经外科术中标测</td>
+              <td>全植入系统进入国家药监局创新审评绿色通道；2026 年 4 月公布最新临床突破，高位截瘫患者通过 BCI-FES 意念实现自主进食、握笔书写与绘画，全链路时延极低。</td>
+            </tr>
+            <tr>
+              <td><strong>阶梯医疗（StairMed）</strong><br><span class="badge b-amber">中国</span></td>
+              <td>超柔性微纳侵入式电极系统（极低机械模量降低免疫炎症反应）</td>
+              <td>脊髓损伤运动控制与神经系统重症康复</td>
+              <td>在国内侵入式长期植入临床案例数量上保持行业第一梯队，2026 年加速推进面向脊髓损伤适应症的确证性临床试验，重点验证多年期信号稳定性。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="sec-3" class="chapter">
+      <div class="chapter-eyebrow">03 · US-CHINA BCI COMMERCIALIZATION RACE</div>
+      <h2>中美 BCI 临床与商业化竞速：美国抢占高带宽注册高地，中国率先跑通医保定价闭环</h2>
+      <p>2025–2026 年全球脑机接口呈现罕见的<strong>“中美双路径竞速”</strong>格局：美国依托私营风险资本与顶尖神经工程团队，在单神经元高通量解码、自动手术机器人与 FDA 突破性器械审评上建立先发优势；而中国则依托<strong>国家医保局前瞻性价格立项 + NMPA 创新器械绿色通道 + 顶级三甲医院临床队列</strong>的制度合力，率先在全球走完了“产品获批—医保赋码—省级挂网—开出商业处方”的全链路闭环。</p>
+
+      <h3>中国破冰：国家医保局前瞻性“价格立项”与博睿康商业化首年</h3>
+      <p>创新医疗器械长期面临“即便拿到药监局注册证，但因医院没有对应收费项目而无法进院”的制度死结。<strong>2025 年 3 月</strong>，中国国家医保局印发《神经系统类医疗服务价格项目立项指南（试行）》，在全国层面首次为脑机接口单独立项，统一设立<strong>“侵入式脑机接口置入费”、“侵入式脑机接口取出费”与“非侵入式脑机接口适配费”</strong>三大核心收费条目（公开披露）。随后湖北、浙江、上海等省市率先落地定价；至 <strong>2026 年 4 月</strong>，国家医保局通报全国多数省份已明确政府指导价——其中<strong>侵入式脑机接口置入费集中在单次 6,000 元～6,600 元，非侵入式适配费集中在 960 元左右</strong>（公开披露）。</p>
+      <p>制度铺路与产品冲线在 2026 年形成共振：2026 年 3 月，清华大学医学院团队与博睿康联合转化的 <strong>NEO-ONE SCI</strong> 获 NMPA 批准上市，成为全球首款商业化侵入式 BCI 产品。该系统采用微创硬膜外无线方案，将体内电极紧贴运动皮层外侧硬脑膜，规避了直接刺穿脑组织的长期炎症风险，配套气动手套帮助高位截瘫患者重建自主抓握能力。2026 年下半年，该产品已在数十个省份完成挂网，挂网定价约 <strong>47.5 万元/套</strong>，累计获得超 70 套在手及意向订单（公开披露）。</p>
+
+      <div class="callout warn">
+        <div class="callout-title">关键商业化洞察：医疗服务费立项 ≠ 耗材全额报销</div>
+        必须清晰区分“手术服务收费立项”与“高值耗材纳入医保报销目录”两个阶段。当前各省 6,000–6,600 元的政府指导价覆盖的是医院神经外科的<strong>置入手术劳务费</strong>，让医院可以合法合规开展临床应用；而高达 47.5 万元的 BCI 植入体套组本身，短期内仍主要依赖患者自费、商业健康险（惠民保/高端医疗险）以及残联/慈善基金补贴。能否在 2027–2028 年通过真实世界卫生经济学（HTA）数据证明其可显著降低截瘫患者终身照护成本，进而进入商保特药械清单或地方医保谈判，将直接决定侵入式 BCI 从“百例级”跨入“万例级”的放量斜率。
+      </div>
+
+      <h3>美国加速：Neuralink 迈入 FDA 关键临床与 Paradromics 语音重建突围</h3>
+      <p>在大洋彼岸，美国 FDA 坚持严格的分阶段临床验证（早期可行性研究 EFS → 关键性有效性试验 Pivotal Study → 上市前批准 PMA）。<strong>Neuralink</strong> 在 2026 年实现了两项决定性跨越：一是临床规模突破 <strong>30 例植入者</strong>，验证了 R1 机器人手术的可复制性与多中心扩张能力，并成功完成首例<strong>经硬膜（Transdural）微丝穿刺</strong>手术，避免切开硬脑膜从而大幅缩短术程与降低感染风险；二是在 2026 年底获得 FDA 批准启动 <strong>LINK Pivotal Study</strong>，针对 ALS 致重度瘫痪人群收集商业化 PMA 所需的确证性有效性数据（公开披露）。</p>
+      <p>与此同时，高通量竞争对手 <strong>Paradromics</strong> 走出差异化路线——精准切入重度失语患者的实时语音重建。2026 年中完成首例人体长期植入后，其 Connexus 系统展现出优异的语音合成与数字通信能力，且此前动物实验已验证超 4 年的长期信号稳定性，并获 FDA 批准开放全美范围患者招募（公开披露）。结合 Precision Neuroscience 借 510(k) 切入术中标测现金流、Synchron 走血管介入低门槛路径，美国 BCI 已形成“高带宽重度医疗 + 微创普及型医疗”的双层梯队。</p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="sec-4" class="chapter">
+      <div class="chapter-eyebrow">04 · SURGICAL ROBOTICS RESHAPING &amp; CONSUMABLES UE</div>
+      <h2>高端手术机器人竞争重塑：da Vinci 5 护城河、Hugo 破冰与国产双雄盈利拐点</h2>
+      <p>如果说 BCI 代表医疗硬科技的远期星辰大海，那么<strong>腔镜手术机器人</strong>则是当下全球体量最大、商业模式最成熟的百亿美元级现金牛赛道。其经典商业飞轮为<strong>“高价设备装机（Razor）+ 限次使用专用耗材（Blades）+ 年度维保服务”</strong>。然而在 2025–2026 年，这一长达 25 年由直觉外科一家独大的赛道，迎来了前所未有的三方角力。</p>
+
+      <h3>1. 直觉外科（Intuitive Surgical）：百亿营收底座与 da Vinci 5 换代防御</h3>
+      <p>根据直觉外科披露的 2025 财年年报与 2026 年运营更新，公司 2025 年总营收首次突破百亿美元大关，达到 <strong>101 亿美元</strong>（同比增长 21%），其中仪器与耗材（I&amp;A）收入达 <strong>60.2 亿美元</strong>（占比约 60%，同比 +19%），系统设备收入 24.7 亿美元（公开披露）。截至 2025 年底，全球达芬奇累计装机量达 <strong>11,106 台</strong>，全年完成约 <strong>315.3 万台</strong>手术（同比 +18%），平均每台手术贡献耗材收入约 <strong>1,800–1,900 美元</strong>（公开披露）。</p>
+      <p>面对竞争威胁，直觉外科以第五代平台 <strong>da Vinci 5（dV5）</strong>发起主动换代：dV5 新增术者端力反馈（Force Feedback）、算力提升万倍及集成气腹机，显著提升单机开机效率。2025 年全年直觉外科共放置 870 台 dV5（年底累计 1,231 台），至 2026 年全球 dV5 装机量已突破 <strong>2,000 台</strong>，且 dV5 已承担美国超过四分之一的达芬奇手术量（公开披露）。通过力反馈专用器械升级，直觉外科成功对冲了部分成熟术式的耗材降价压力。</p>
+
+      <h3>2. 美敦力（Medtronic）Hugo：25 年来首个攻入美国普外科的软组织挑战者</h3>
+      <p>过去二十余年，多款试图挑战达芬奇的海外机器人因研发延期或临床受挫折戟沉沙。<strong>2025 年 12 月</strong>，美敦力 <strong>Hugo RAS</strong> 率先斩获美国 FDA 泌尿外科 510(k) 许可，成为 2000 年以来首款在美国获批的大型跨国械企软组织手术机器人；紧接着在 <strong>2026 年 11 月</strong>，FDA 进一步批准 Hugo 用于<strong>上/下腹部普外科手术</strong>，涵盖胆囊切除、胃旁路减重、腹壁疝/腹股沟疝修补、小肠切除与阑尾切除等高频术式（公开披露）。这一适应症扩容直接覆盖美国每年约 <strong>350 万台</strong>软组织手术（占美国全部软组织手术池半数以上）。凭借美敦力在传统腹腔镜耗材、能量器械与吻合器领域的庞大医院采购绑定能力，Hugo 具备以“整包折扣”切入美国二三线医疗集团的现实筹码。</p>
+
+      <h3>3. 国产双雄：微创机器人率先盈利，精锋医疗上市翻倍</h3>
+      <p>中国手术机器人企业在 2025–2026 年彻底摆脱了“仅靠国内招投标、持续巨额亏损”的旧标签，跑通了<strong>“欧洲/拉美高毛利出海 + 国内三甲规模化装机”</strong>的增长双引擎：</p>
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">微创机器人（02252.HK）· 图迈 Toumai</div>
+            <span class="badge b-green">率先实现半年度盈利</span>
+          </div>
+          <p>截至 <strong>2026 年 11 月</strong>，图迈腔镜手术机器人全球累计商业化订单正式突破 <strong>400 台</strong>（其中海外商业化订单超 200 台，覆盖欧洲西班牙/比利时及拉美巴西/阿根廷等 70 余国，并出现多起海外医院复购）。财务端，公司 2025 年实现营收约 <strong>5.51 亿元</strong>（同比 +114.2%）；2026 年上半年海外收入暴增超 450%，并率先实现<strong>半年度净利润盈利（2,800 万～4,000 万元）</strong>（公开披露）。</p>
+          <div class="card-meta">国内三甲医院覆盖率超 90%，百强医院占比达 23%；远程手术与多科室全覆盖成为差异化标签。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">精锋医疗（02675.HK）· 多孔 + 单孔矩阵</div>
+            <span class="badge b-blue">2026.1 港股上市 · 营收翻倍</span>
+          </div>
+          <p>精锋医疗于 <strong>2026 年 1 月 8 日</strong>正式登陆港交所主板。2026 年上半年实现营收 <strong>3.19 亿元人民币</strong>（同比 +113.8%），毛利 2.05 亿元，整体毛利率稳居 <strong>64.1%</strong>，净亏损大幅收窄至 1,925 万元，逼近盈亏平衡（公开披露）。依托 2025 年 3 月获批的欧盟 CE-MDR 认证，公司多孔与单孔机器人已在海内外约 <strong>200 家医院</strong>大规模临床应用，加速拓展波兰、西班牙等欧洲市场。</p>
+          <div class="card-meta">“多孔 + 单孔 + 支气管镜”多元矩阵构筑科室协同，单孔机器人成为妇科与泌尿微创增量抓手。</div>
+        </div>
+      </div>
+
+      <h3>4. 行业深层矛盾：医院单台耗材 UE 压力与 DRG/DIP 控费博弈</h3>
+      <p>尽管装机量高歌猛进，但医院 CFO 视角下的账本正在趋紧。以中国公立三甲医院为例，在全面推行 DRG/DIP 按病种付费背景下，传统腹腔镜胆囊或前列腺手术的医保定额支付标准相对固定，而机器人手术往往额外增加 <strong>1.5 万～3.5 万元人民币</strong>的专用耗材与开机费。若缺乏地方医保的专项加成或商保/患者自费承接，医院极易陷入“装机越贵、单台耗材越贵，科室做一台亏一台”的悖论。这正是国产手术机器人与美敦力 Hugo 的核心破局点——通过将设备购置价压低至进口旗舰的 50%–65%、并将单台专用耗材成本压降 30%–45%，帮助医院将单机投资回收期从 6–8 年缩短至 3–4 年以内。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>厂商 / 代表机型</th>
+              <th>全球装机 / 订单规模（公开披露）</th>
+              <th>核心营收与盈利状态</th>
+              <th>单台耗材与医院 UE 特征</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>直觉外科 · da Vinci 5 / Xi</strong></td>
+              <td>全球累计装机 11,106 台（2025年底）；dV5 2026 年破 2,000 台</td>
+              <td>FY2025 营收 $101 亿（+21%），I&amp;A 占约 60%，极高盈利能力</td>
+              <td>单台耗材均价约 $1,800–$1,900；高开机率（~285 台/年/机）摊薄高昂设备采购价，力反馈器械进一步锁定高值术式。</td>
+            </tr>
+            <tr>
+              <td><strong>美敦力 · Hugo RAS</strong></td>
+              <td>欧美亚拉美多国商用；2026.11 获美国普外 510(k) 扩容</td>
+              <td>依托美敦力医疗外科板块庞大现金流支撑，处于美国商业放量初期</td>
+              <td>模块化独立机械臂设计降低手术室改造成本；可通过绑定美敦力传统能量器械/吻合器为 IDN 医院提供整包降本方案。</td>
+            </tr>
+            <tr>
+              <td><strong>微创机器人 · 图迈 Toumai</strong></td>
+              <td>截至 2026.11 全球累计商业化订单破 400 台（海外超 200 台）</td>
+              <td>FY2025 营收 5.51 亿元（+114%）；2026H1 首次实现半年度盈利</td>
+              <td>设备与耗材性价比显著优于进口，海外高毛利市场拉升整体毛利率，国内适配 DRG 控费下的成本敏感型三甲医院。</td>
+            </tr>
+            <tr>
+              <td><strong>精锋医疗 · MP1000 / SP1000</strong></td>
+              <td>海内外约 200 家医院临床应用；获 CE-MDR 认证出海欧洲</td>
+              <td>2026.1 港股上市；2026H1 营收 3.19 亿元（+113.8%），毛利率 64.1%</td>
+              <td>多孔与单孔协同覆盖普外/泌尿/妇科，亏损收窄至 1,925 万元，单孔术式具备更强的患者自费意愿与差异化定价权。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="sec-5" class="chapter">
+      <div class="chapter-eyebrow">05 · AI MEDICAL IMAGING &amp; PORTABLE DIAGNOSTICS</div>
+      <h2>AI 医疗影像、临床辅助决策与便携诊断：跨过“1,700 证”之后，支付与芯片化破局</h2>
+      <p>截至 2026 年底，美国 FDA 累计批准的 AI/ML 赋能医疗器械（FDA 部分数字健康框架已开始引入“Super Intelligence / SI”等新分类表述）已突破 <strong>1,700 款</strong>（公开统计区间约 1,614–1,709 款），其中 2025 年单年新增约 <strong>335 款</strong>创下历史新高（公开披露）。从结构上看，约 <strong>96%</strong> 通过 510(k) 实质等同路径快速获批，约 <strong>76%</strong> 集中在放射影像科（CT/MRI/X 光）。</p>
+      <p>但数量爆发的背面，是长达五年的商业化困境：单点肺结节或脑卒中 AI 软件难以独立向医院收取高额年费。2025–2026 年，行业终于跑通了两条真正具备可持续造血能力的商业化路径：<strong>路径 A 是借 CMS NTAP 附加支付与多模态全院平台打通“医院财务正 ROI”</strong>；<strong>路径 B 是将 AI 深度耦合进低成本半导体便携诊断硬件，用“硬件铺量 + 订阅 SaaS”替代传统大型设备</strong>。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">路径 A：CMS NTAP 附加支付与全院级多模态 AI</div>
+            <span class="badge b-blue">支付破冰 · 平台整合</span>
+          </div>
+          <p>在美国住院预付费系统（IPPS）下，<strong>CMS 新技术附加支付（NTAP）</strong>允许临床价值显著的创新 AI 影像分诊软件获得独立于标准 DRG 之外的额外报销（上限可达技术成本的 65%）。例如，<strong>Aidoc 的 CARE Body CT Multi-Triage</strong> 已获批自 <strong>2026 年 10 月 1 日</strong>起享受 CMS NTAP 支付资格，结合专用 ICD-10-PCS 编码，使医院在急诊多病种 CT 自动分诊中直接收回软件成本（公开披露）。</p>
+          <div class="card-meta">在中国市场，纯独立 AI 软件公司承压明显，而以<strong>联影智能（UII）</strong>为代表的设备系 AI 平台（依托“元智”多模态医疗大模型与 AI PACS 深度绑定 CT/MR/MI 主机及手术导航）成为医院全院级智能化采购的主流选择。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">路径 B：床旁便携半导体超声 + 嵌入式 AI 订阅</div>
+            <span class="badge b-teal">高毛利 SaaS 转型</span>
+          </div>
+          <p><strong>Butterfly Network（NYSE: BFLY）</strong>在 2025–2026 年验证了“半导体芯片替代压电晶体 + AI 降低超声操作门槛”的财务拐点。凭借第三代全身单探头掌上超声 <strong>Butterfly iQ3</strong> 及企业级云软件（Compass AI）与第三方 AI 市场（Butterfly Garden），公司 <strong>2026 年第三季度实现营收 3,260 万美元（同比大增 52%）</strong>，调整后毛利率跃升至创纪录的 <strong>73%</strong>，全年营收指引上调至 <strong>1.23 亿～1.26 亿美元</strong>（公开披露）。</p>
+          <div class="card-meta">通过将芯片级超声技术对外授权（Embedded 模式）并叠加高频云端 AI 扫查引导与自动文档生成，便携诊断正从一次性卖探头升级为高黏性经常性软件收入。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section id="sec-6" class="chapter">
+      <div class="chapter-eyebrow">06 · GLOBAL REGULATORY &amp; REIMBURSEMENT COMPARISON</div>
+      <h2>美中欧监管审评与医保支付体系对比：制度剪刀差如何重塑全球商业化顺序</h2>
+      <p>在高端医疗器械与脑机接口领域，监管与支付制度并非被动背景板，而是直接决定企业“先在哪里赚钱、拿什么临床数据、定什么价格”的核心变量。对比美国（FDA + CMS/商保）、中国（NMPA + 国家医保局/DRG）与欧盟（CE-MDR），三大市场的制度特征在 2026 年呈现显著分化：</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>维度</th>
+              <th>美国（FDA + CMS / 商业保险）</th>
+              <th>中国（NMPA + 国家医保局 / DRG）</th>
+              <th>欧盟（CE-MDR + 各国医保）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>植入式 BCI 审评与支付</strong></td>
+              <td>突破性器械加速沟通，但严格要求 EFS → 关键性试验 → PMA；目前尚无永久植入 BCI 获 PMA，支付依赖未来 CMS 覆盖与商保高值谈判。</td>
+              <td>创新医疗器械特别审查 + <strong>国家医保局前瞻性价格立项</strong>（置入费 6,000–6,600 元）；博睿康率先获三类证并挂网（47.5 万/套），跑通临床准入但耗材仍需商保/自费破局。</td>
+              <td>MDR 临床评价门槛高、公告机构排期长；多以学术临床试验为主，商业化节奏慢于中美。</td>
+            </tr>
+            <tr>
+              <td><strong>手术机器人准入与定价</strong></td>
+              <td>510(k)（如 Hugo 泌尿/普外）或 De Novo；医院按 DRG 打包收款，靠缩短住院日、降低并发症及吸引高端商保患者实现单机盈利。</td>
+              <td>NMPA 三类证审评高效，且取消部分甲类大型医用设备配置证限制后采购提速；但面临 DRG/DIP 控费与地方开机费限价，倒逼国产设备与耗材性价比升级。</td>
+              <td>CE-MDR 成为中国手术机器人出海首选高毛利跳板（微创图迈、精锋均已获证并在西欧/东欧商业化放量）。</td>
+            </tr>
+            <tr>
+              <td><strong>AI 影像与 CDS 变现路径</strong></td>
+              <td>超 1,700 款获批；借助 <strong>CMS NTAP</strong>（住院附加支付）与 CPT III 类码逐步建立独立收费闭环，急诊卒中/创伤分诊 ROI 最明确。</td>
+              <td>NMPA 三类 AI 证数量领先，但独立软件按次收费渠道窄；主要通过“打包进大型影像设备招投标”或“区域医共体信息化预算”变现。</td>
+              <td>叠加 EU AI Act 高风险医疗 AI 合规要求，中小独立 AI 厂商合规成本上升，利好大型设备巨头与头部合规平台。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section id="sec-7" class="chapter">
+      <div class="chapter-eyebrow">07 · HOSPITAL PAYBACK &amp; UNIT ECONOMICS MODELING</div>
+      <h2>医院单机回本周期与 BCI 支付弹性：核心经济性公式与交互式测算</h2>
+      <p>高端医疗器械能否从“科研标杆医院的门面采购”走向“数千家常规医院的复购刚需”，最终取决于医院财务科与科室主任的静态投资回收期（Payback Period）以及单台手术的净边际贡献。下面列出手术机器人医院端账本与厂商端单机全生命周期价值（LTV）的核心计算框架（均为测算假设模型）：</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">核心公式 1：医院手术机器人静态回本周期（年）</div>
+          <div class="f-expr">回本周期 = 设备购置总价 ÷ [ 年手术量 × (单台收费增量 − 单台耗材成本) − 年维保与折旧外运维费 ]</div>
+          <div class="f-desc">当单台手术净边际贡献低于 6,000 元或年开机量不足 150 台时，高价进口设备在 DRG 控费环境下极易出现回本周期超过 7 年的财务警报。</div>
+        </div>
+        <div class="formula-box teal">
+          <div class="f-label">核心公式 2：厂商单机 5 年全生命周期总营收（LTV）</div>
+          <div class="f-expr">单机 5 年 LTV = 设备出厂售价 + 5 × (年手术量 × 单台耗材出厂价 + 年维保费)</div>
+          <div class="f-desc">直觉外科模式的核心护城河在于：当单机年手术量达到 280–350 台时，5 年耗材与维保复购收入可达设备首销价格的 1.5–2.2 倍，构建极高粘性的现金流复利。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：不同年手术量下，进口旗舰 vs 国产旗舰手术机器人的医院静态回本周期对比（测算假设）</div>
+        <div class="chart-sub">假设口径：进口旗舰采购价 2,200 万元（单台耗材成本 1.6 万元、年维保 150 万元）；国产旗舰采购价 1,250 万元（单台耗材成本 1.0 万元、年维保 75 万元）；医院单台机器人手术收费/增量收入统一按 2.8 万元测算</div>
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="手术机器人医院回本周期对比柱状图">
+          <rect x="0" y="0" width="760" height="270" fill="#ffffff" rx="8"/>
+          <!-- Y-axis grid -->
+          <line x1="72" y1="220" x2="710" y2="220" stroke="#334155" stroke-width="1.5"/>
+          <line x1="72" y1="175" x2="710" y2="175" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="72" y1="130" x2="710" y2="130" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="72" y1="85" x2="710" y2="85" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="72" y1="40" x2="710" y2="40" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <!-- Y labels (0 to 12 years, 15px per year) -->
+          <text x="64" y="224" text-anchor="end" font-size="11" fill="#64748b">0 年</text>
+          <text x="64" y="179" text-anchor="end" font-size="11" fill="#64748b">3 年</text>
+          <text x="64" y="134" text-anchor="end" font-size="11" fill="#64748b">6 年</text>
+          <text x="64" y="89" text-anchor="end" font-size="11" fill="#64748b">9 年</text>
+          <text x="64" y="44" text-anchor="end" font-size="11" fill="#64748b">12 年</text>
+
+          <!-- Healthy threshold line at 4 years (y = 220 - 60 = 160) -->
+          <line x1="72" y1="160" x2="710" y2="160" stroke="#0d9488" stroke-width="1.5" stroke-dasharray="6,3"/>
+          <text x="706" y="155" text-anchor="end" font-size="10.5" font-weight="700" fill="#0d9488">医院财务健康警戒线（4.0 年）</text>
+
+          <!-- Group 1: 200 cases/yr -> Import: 2200/(200*1.2 - 150)=24.4yr(cap 12); Domestic: 1250/(200*1.8 - 75)=4.4yr -->
+          <rect x="115" y="40" width="44" height="180" rx="3" fill="#c7d2fe"/>
+          <text x="137" y="34" text-anchor="middle" font-size="11" font-weight="700" fill="#4338ca">&gt;12 年</text>
+          <rect x="165" y="154" width="44" height="66" rx="3" fill="#0d9488"/>
+          <text x="187" y="148" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">4.4 年</text>
+          <text x="162" y="240" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">200 台/年</text>
+          <text x="162" y="255" text-anchor="middle" font-size="10" fill="#64748b">常规三甲起步</text>
+
+          <!-- Group 2: 300 cases/yr -> Import: 2200/(300*1.2 - 150)=10.5yr; Domestic: 1250/(300*1.8 - 75)=2.7yr -->
+          <rect x="275" y="63" width="44" height="157" rx="3" fill="#818cf8"/>
+          <text x="297" y="57" text-anchor="middle" font-size="11" font-weight="700" fill="#4338ca">10.5 年</text>
+          <rect x="325" y="180" width="44" height="40" rx="3" fill="#0d9488"/>
+          <text x="347" y="174" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">2.7 年</text>
+          <text x="322" y="240" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">300 台/年</text>
+          <text x="322" y="255" text-anchor="middle" font-size="10" fill="#64748b">全球均值水平</text>
+
+          <!-- Group 3: 450 cases/yr -> Import: 2200/(450*1.2 - 150)=5.6yr; Domestic: 1250/(450*1.8 - 75)=1.7yr -->
+          <rect x="435" y="136" width="44" height="84" rx="3" fill="#4f46e5"/>
+          <text x="457" y="130" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">5.6 年</text>
+          <rect x="485" y="195" width="44" height="25" rx="3" fill="#0d9488"/>
+          <text x="507" y="189" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">1.7 年</text>
+          <text x="482" y="240" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">450 台/年</text>
+          <text x="482" y="255" text-anchor="middle" font-size="10" fill="#64748b">区域医学中心</text>
+
+          <!-- Group 4: 600 cases/yr -> Import: 2200/(600*1.2 - 150)=3.9yr; Domestic: 1250/(600*1.8 - 75)=1.2yr -->
+          <rect x="595" y="162" width="44" height="58" rx="3" fill="#4f46e5"/>
+          <text x="617" y="156" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">3.9 年</text>
+          <rect x="645" y="202" width="44" height="18" rx="3" fill="#0d9488"/>
+          <text x="667" y="196" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">1.2 年</text>
+          <text x="642" y="240" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">600 台/年</text>
+          <text x="642" y="255" text-anchor="middle" font-size="10" fill="#64748b">头部高负荷三甲</text>
+
+          <!-- Legend -->
+          <rect x="490" y="20" width="12" height="12" fill="#4f46e5" rx="2"/>
+          <text x="508" y="30" font-size="11" fill="#334155">进口旗舰机型回本周期</text>
+          <rect x="625" y="20" width="12" height="12" fill="#0d9488" rx="2"/>
+          <text x="643" y="30" font-size="11" fill="#334155">国产旗舰机型回本周期</text>
+        </svg>
+        <div class="chart-note">数据属性：测算假设模型。可见在 200–300 台/年的常规三甲医院负荷下，设备购置价与单台耗材成本的剪刀差会急剧放大医院的财务回收期差距，请在下方交互测算器中自由调节参数。</div>
+      </div>
+
+      <!-- INTERACTIVE CALCULATOR 1 -->
+      <div class="calc-box" id="calc-robot">
+        <div class="calc-header">
+          <div class="calc-title">交互式测算器 1：高端手术机器人医院单机回本周期与耗材 UE 测算器</div>
+          <div class="calc-tag">测算假设模型 · 切换预设机型或拖动滑块实时重算</div>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label for="r-preset">预设机型模板</label>
+            <select id="r-preset">
+              <option value="dv5">进口旗舰（参考 da Vinci 5）</option>
+              <option value="hugo">欧美挑战者（参考 Medtronic Hugo）</option>
+              <option value="cn">国产旗舰（参考 图迈 / 精锋）</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <label for="r-capex">设备采购总价（万元） <span id="r-capex-val">2,200 万元</span></label>
+            <input type="range" id="r-capex" min="600" max="3000" step="50" value="2200">
+          </div>
+          <div class="ctrl">
+            <label for="r-vol">单机年手术量（台/年） <span id="r-vol-val">320 台</span></label>
+            <input type="range" id="r-vol" min="80" max="750" step="10" value="320">
+          </div>
+          <div class="ctrl">
+            <label for="r-fee">医院单台手术收费/增量（元） <span id="r-fee-val">28,000 元</span></label>
+            <input type="range" id="r-fee" min="12000" max="45000" step="1000" value="28000">
+          </div>
+          <div class="ctrl">
+            <label for="r-cons">单台专用耗材采购成本（元） <span id="r-cons-val">15,500 元</span></label>
+            <input type="range" id="r-cons" min="5000" max="26000" step="500" value="15500">
+          </div>
+          <div class="ctrl">
+            <label for="r-maint">年均维保与配套运维费（万元） <span id="r-maint-val">150 万元</span></label>
+            <input type="range" id="r-maint" min="30" max="240" step="10" value="150">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="res-card">
+            <div class="res-label">单台手术净边际贡献</div>
+            <div class="res-val" id="r-out-margin">12,500 元</div>
+            <div class="res-sub">扣除专用耗材后留存</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">医院单机年净现金流</div>
+            <div class="res-val" id="r-out-cf">250.0 万元</div>
+            <div class="res-sub">扣除年维保运维费后</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">医院静态投资回本周期</div>
+            <div class="res-val" id="r-out-payback">8.8 年</div>
+            <div class="res-sub" id="r-out-status">回本偏慢，依赖高开机率</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">厂商单机 5 年耗材+维保 LTV</div>
+            <div class="res-val" id="r-out-ltv">3,230 万元</div>
+            <div class="res-sub" id="r-out-ratio">为设备首销价的 1.47×</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="r-insight">
+          <strong>实时解读：</strong>在 320 台/年手术量与 15,500 元/台耗材成本下，医院年净现金流约 250.0 万元，静态回本周期为 8.8 年。但从厂商视角看，5 年耗材与维保复购收入高达 3,230 万元（达到设备首销价的 1.47 倍），印证了“设备是入口、耗材是现金牛”的产业铁律。
+        </div>
+      </div>
+
+      <!-- INTERACTIVE CALCULATOR 2 -->
+      <div class="calc-box teal" id="calc-bci">
+        <div class="calc-header">
+          <div class="calc-title">交互式测算器 2：侵入式 BCI 商业化放量与支付弹性测算器</div>
+          <div class="calc-tag">测算假设模型 · 评估定价、商保/医保报销比例对患者自付额与厂商营收的影响</div>
+        </div>
+        <div class="calc-controls four">
+          <div class="ctrl">
+            <label for="b-price">BCI 植入套组终端挂网价 <span id="b-price-val">47.5 万元</span></label>
+            <input type="range" id="b-price" min="10" max="80" step="2.5" value="47.5">
+          </div>
+          <div class="ctrl">
+            <label for="b-reimb">商保 / 医保综合报销比例 <span id="b-reimb-val">30%</span></label>
+            <input type="range" id="b-reimb" min="0" max="85" step="5" value="30">
+          </div>
+          <div class="ctrl">
+            <label for="b-cases">年商业化植入例数 <span id="b-cases-val">300 例</span></label>
+            <input type="range" id="b-cases" min="50" max="5000" step="50" value="300">
+          </div>
+          <div class="ctrl">
+            <label for="b-cogs">单套硬件+电极+配套 COGS <span id="b-cogs-val">11.0 万元</span></label>
+            <input type="range" id="b-cogs" min="3" max="25" step="1" value="11">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="res-card">
+            <div class="res-label">患者端预计自付金额</div>
+            <div class="res-val" id="b-out-oop">33.9 万元</div>
+            <div class="res-sub">含 0.65 万元手术置入费参考</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">厂商年化产品营收</div>
+            <div class="res-val" id="b-out-rev">1.43 亿元</div>
+            <div class="res-sub">按终端挂网口径估算</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">厂商产品毛利率</div>
+            <div class="res-val" id="b-out-gm">76.8%</div>
+            <div class="res-sub">未扣除临床推广与研发费</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">渗透率阶段评估</div>
+            <div class="res-val" id="b-out-stage">高端自费/商保导入期</div>
+            <div class="res-sub" id="b-out-note">自付 &gt;20 万制约大众放量</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="b-insight">
+          <strong>模型提示：</strong>以博睿康首批挂网价（47.5 万元/套）为基准，若报销比例维持在 30%，患者自付仍达 33.9 万元，目标客群高度集中于高净值及商业重疾险覆盖人群；一旦通过规模化降本将套组价格压至 20–25 万元且商保/医保综合报销提升至 60% 以上，患者自付将落入 10 万元以内，有望引爆千例至万例级脊髓损伤与卒中康复放量。
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section id="sec-8" class="chapter">
+      <div class="chapter-eyebrow">08 · VALUE CHAIN &amp; UPSTREAM MOATS</div>
+      <h2>产业链价值分配与核心壁垒：上游精密器件“卖水人”与下游临床生态护城河</h2>
+      <p>在高端医疗器械与脑机接口的长期投资逻辑中，下游整机品牌面临临床试验失败、集采降价与院端准入的多重博弈，而<strong>上游高壁垒底层器件</strong>（尤其是同时具备生物相容性、微纳加工精度与医疗级可靠性认证的环节）往往掌握极高的毛利率与议价权。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>细分赛道</th>
+              <th>高壁垒上游核心环节</th>
+              <th>工程难点与国产化现状</th>
+              <th>价值捕获特征</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>脑机接口（BCI）</strong></td>
+              <td>柔性微纳电极阵列（聚酰亚胺/帕瑞林）、超低功耗神经信号采集 ASIC 芯片、钛合金/陶瓷气密封装、无线经皮供电线圈</td>
+              <td>电极需在微米尺度兼顾极低阻抗与 5–10 年抗腐蚀/抗胶质包裹；神经 ASIC 需在毫瓦级功耗下实现千通道低噪声放大与片上脉冲检测（Spike Sorting）。</td>
+              <td>当前多由头部 BCI 整机企业垂直自研；随着行业标准化，具备医疗级 MEMS 晶圆代工与专用神经芯片能力的上游供应商将成为稀缺“卖水人”。</td>
+            </tr>
+            <tr>
+              <td><strong>手术机器人</strong></td>
+              <td>空心杯微特电机、高精度谐波/行星减速器、3D 荧光电子内窥镜（4K/CMOS）、六维力/力矩传感器、高强度钨丝牵引绳</td>
+              <td>核心传动与 3D 光学系统占整机 BOM 超 50%；国内在空心杯电机、微型减速器与 4K 3D 内窥镜光学模组上已实现大规模国产替代，助力图迈/精锋将整机毛利率拉升至 60%+。</td>
+              <td>力反馈（Force Feedback）成为 da Vinci 5 后的新一代标配，高精度微型力传感器与耐高温高压灭菌（Autoclave）微型执行器迎来增量替代窗口。</td>
+            </tr>
+            <tr>
+              <td><strong>便携诊断与 AI 影像</strong></td>
+              <td>CMUT/PMUT 硅基超声换能器芯片、高端 CT 探测器/球管、端侧低功耗 AI 推理模块、全院级多模态数据底座</td>
+              <td>Butterfly Network 验证了硅基 CMOS 超声芯片替代传统手工切割压电陶瓷的规模化降本潜力；大型影像硬件仍由 GPS（GE/飞利浦/西门子）与联影主导。</td>
+              <td>单点算法壁垒快速贬值，价值高度向“半导体传感芯片 + 临床工作流闭环 + 医保计费编码”三位一体的平台型企业集中。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section id="sec-9" class="chapter">
+      <div class="chapter-eyebrow">09 · 2027–2028 TRACKING DASHBOARD &amp; SOURCES</div>
+      <h2>2027–2028 关键跟踪仪表盘、反证清单与一手权威信源</h2>
+      <p>面向 2027–2028 年，建议产业研究与投资跟踪彻底告别“单次实验室演示新闻”，转而聚焦以下四大可量化的商业与临床硬指标：</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 01</div>
+          <h4>侵入式 BCI 长期耐久性与商业化放量斜率</h4>
+          <p>博睿康商业化首年（2026–2027）的实际植入完成率与商保覆盖进度，将检验中国 47.5 万元定价体系的真实承接力；Neuralink LINK Pivotal Study 与 Paradromics Connect-One 的多中心入组速度，将决定 FDA 首个侵入式 BCI PMA 获批时间表。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若首批商业化/关键试验植入者在 12–24 个月随访中出现 &gt;15% 的电极失效或严重感染取出率，行业估值将面临剧烈回调。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 02</div>
+          <h4>美敦力 Hugo 在美国普外科的真实装机与开机率</h4>
+          <p>2026 年 11 月获批美国普外后，2027 年将是 Hugo 检验其商业攻势的第一个完整财年。需紧盯美敦力是否披露 Hugo 季度装机量、单机年手术量以及对直觉外科美国普外科手术增速的边际分流。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若直觉外科 2027 年全球手术量增速仍稳居 15% 以上且单台耗材均价未见明显折让，说明 dV5 换代护城河远超市场预期。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 03</div>
+          <h4>国产手术机器人海外复购与耗材收入占比</h4>
+          <p>微创机器人（已实现半年度盈利）与精锋医疗（2026H1 营收翻倍）进入“从卖设备向卖耗材切换”的关键期。2027–2028 年的核心质量指标不再只是设备订单台数，而是<strong>耗材及服务收入占总营收比例能否突破 25%–30%</strong>。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若设备订单增长但耗材收入滞后，意味着海外或国内医院“买而不用”（单机年开机量 &lt;100 台），长期商业飞轮尚未闭环。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 04</div>
+          <h4>AI 医疗器械的 CMS 永久编码与硬件嵌入式 ARR</h4>
+          <p>Aidoc 等头部公司获 CMS NTAP 后，2027–2028 年的关键考验在于能否转化为永久 CPT 报销编码；便携超声（Butterfly iQ3 等）能否维持 70%+ 毛利率并实现正向自由现金流，将决定医疗 AI 硬件化的估值上限。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若基础影像分诊功能全面被大型 CT/MRI 整机厂商免费赠送，独立医疗 AI 软件的续费率与客单价将承压。</div>
+        </div>
+      </div>
+
+      <h3>一手参考资料与权威信源（可验证链接）</h3>
+      <ol class="ref-list">
+        <li>Neuralink Official Updates &amp; ClinicalTrials.gov (2025–2026): PRIME Study, VOICE Trial, Transdural Insertion &amp; FDA LINK Pivotal Study — <a href="https://neuralink.com/" target="_blank" rel="noopener">https://neuralink.com/</a> / <a href="https://clinicaltrials.gov/" target="_blank" rel="noopener">https://clinicaltrials.gov/</a></li>
+        <li>Paradromics Newsroom (2025–2026): FDA IDE Approval for Connect-One EFS, First Human Implantation at University of Michigan Health &amp; Nationwide Expansion — <a href="https://www.paradromics.com/news" target="_blank" rel="noopener">https://www.paradromics.com/news</a></li>
+        <li>Precision Neuroscience &amp; Synchron Clinical Updates (2025–2026): Layer 7 Cortical Interface FDA 510(k) Clearance &amp; COMMAND Endovascular BCI Study — <a href="https://precisionneuro.io/" target="_blank" rel="noopener">https://precisionneuro.io/</a> / <a href="https://synchron.com/" target="_blank" rel="noopener">https://synchron.com/</a></li>
+        <li>中国国家医疗保障局（NHSA，2025年3月 &amp; 2026年4月）：《神经系统类医疗服务价格项目立项指南（试行）》及全国脑机接口政府指导价落地进展 — <a href="https://www.nhsa.gov.cn/" target="_blank" rel="noopener">https://www.nhsa.gov.cn/</a></li>
+        <li>国家药品监督管理局（NMPA，2026年3月）：博睿康“植入式脑机接口手部运动功能代偿系统（NEO-ONE SCI）”三类医疗器械注册批准 — <a href="https://www.nmpa.gov.cn/" target="_blank" rel="noopener">https://www.nmpa.gov.cn/</a></li>
+        <li>Intuitive Surgical, Inc. SEC Form 10-K &amp; Investor Releases (FY2025–2026): $10.1B Full-Year Revenue, 11,106 Installed Base, 3.153M Procedures &amp; da Vinci 5 Rollout — <a href="https://isrg.intuitive.com/" target="_blank" rel="noopener">https://isrg.intuitive.com/</a> / <a href="https://www.sec.gov/" target="_blank" rel="noopener">https://www.sec.gov/</a></li>
+        <li>Medtronic Newsroom (December 2025 &amp; November 2026): U.S. FDA 510(k) Clearances for Hugo™ Robotic-Assisted Surgery System in Urology and General Surgery — <a href="https://news.medtronic.com/" target="_blank" rel="noopener">https://news.medtronic.com/</a></li>
+        <li>上海微创医疗机器人（集团）股份有限公司（02252.HK，2025–2026）：2025年报（营收 5.51 亿元）、2026年中期业绩（首次半年度盈利）及图迈全球订单突破 400 台公告 — <a href="https://www.medbotsurgical.com/" target="_blank" rel="noopener">https://www.medbotsurgical.com/</a></li>
+        <li>深圳市精锋医疗科技股份有限公司（02675.HK，2026年1月 &amp; 2026年中期）：港交所主板上市公告及 2026 年中期业绩（营收 3.19 亿元，毛利率 64.1%）— <a href="https://www.edgemed.cn/" target="_blank" rel="noopener">https://www.edgemed.cn/</a></li>
+        <li>U.S. FDA Center for Devices and Radiological Health (2025–2026): Artificial Intelligence and Machine Learning (AI/ML)-Enabled Medical Devices List — <a href="https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-and-machine-learning-aiml-enabled-medical-devices" target="_blank" rel="noopener">https://www.fda.gov/medical-devices/software-medical-device-samd/...</a></li>
+        <li>Centers for Medicare &amp; Medicaid Services (CMS, FY2026–2027 IPPS Final Rule) &amp; Aidoc News: New Technology Add-on Payment (NTAP) for AI Imaging Triage — <a href="https://www.cms.gov/" target="_blank" rel="noopener">https://www.cms.gov/</a> / <a href="https://www.aidoc.com/" target="_blank" rel="noopener">https://www.aidoc.com/</a></li>
+        <li>Butterfly Network, Inc. Investor Relations (Q3 2026): $32.6M Quarterly Revenue (+52% YoY), 73% Adjusted Gross Margin &amp; FY2026 Revenue Guidance ($123M–$126M) — <a href="https://ir.butterflynetwork.com/" target="_blank" rel="noopener">https://ir.butterflynetwork.com/</a></li>
+        <li>联影智能（United Imaging Intelligence）：元智医疗多模态大模型与全院级 AI 影像平台公开资料 — <a href="https://www.uii-ai.com/" target="_blank" rel="noopener">https://www.uii-ai.com/</a></li>
+      </ol>
+
+      <div class="footer-note">
+        本报告基于截至 2026年12月13日 公开可验证资料整理与行业建模测算，仅作产业研究参考，不构成任何医疗建议或证券投资建议。
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy TOC highlight
+  const sections = Array.from(document.querySelectorAll('section.chapter'));
+  const navLinks = Array.from(document.querySelectorAll('.toc a'));
+  function updateToc() {
+    let currentId = sections[0] ? sections[0].id : '';
+    const scrollPos = window.scrollY + 120;
+    for (const sec of sections) {
+      if (sec.offsetTop <= scrollPos) currentId = sec.id;
+    }
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', updateToc, { passive: true });
+  updateToc();
+
+  // 2. Calculator 1: Surgical Robot Hospital Payback & Vendor LTV
+  const rPreset = document.getElementById('r-preset');
+  const rCapex = document.getElementById('r-capex');
+  const rVol = document.getElementById('r-vol');
+  const rFee = document.getElementById('r-fee');
+  const rCons = document.getElementById('r-cons');
+  const rMaint = document.getElementById('r-maint');
+
+  const robotPresets = {
+    dv5:  { capex: 2200, vol: 320, fee: 28000, cons: 15500, maint: 150 },
+    hugo: { capex: 1650, vol: 280, fee: 26000, cons: 12000, maint: 100 },
+    cn:   { capex: 1250, vol: 260, fee: 25000, cons: 9500,  maint: 70  }
+  };
+
+  function updateRobotCalc() {
+    const capex = Number(rCapex.value);     // 万元
+    const vol = Number(rVol.value);         // 台/年
+    const fee = Number(rFee.value);         // 元/台
+    const cons = Number(rCons.value);       // 元/台
+    const maint = Number(rMaint.value);     // 万元/年
+
+    const marginPerCase = fee - cons; // 元
+    const annualCF = (vol * marginPerCase) / 10000 - maint; // 万元
+    const payback = annualCF > 0 ? capex / annualCF : 99;
+    const vendor5YrLtv = 5 * ((vol * cons) / 10000 + maint); // 万元
+    const ltvRatio = vendor5YrLtv / capex;
+
+    document.getElementById('r-capex-val').textContent = capex.toLocaleString('en-US') + ' 万元';
+    document.getElementById('r-vol-val').textContent = vol + ' 台';
+    document.getElementById('r-fee-val').textContent = fee.toLocaleString('en-US') + ' 元';
+    document.getElementById('r-cons-val').textContent = cons.toLocaleString('en-US') + ' 元';
+    document.getElementById('r-maint-val').textContent = maint + ' 万元';
+
+    document.getElementById('r-out-margin').textContent = marginPerCase.toLocaleString('en-US') + ' 元';
+    document.getElementById('r-out-cf').textContent = annualCF.toFixed(1) + ' 万元';
+    document.getElementById('r-out-payback').textContent = annualCF <= 0 ? '无法回本' : (payback > 20 ? '>20 年' : payback.toFixed(1) + ' 年');
+    document.getElementById('r-out-ltv').textContent = Math.round(vendor5YrLtv).toLocaleString('en-US') + ' 万元';
+    document.getElementById('r-out-ratio').textContent = '为设备首销价的 ' + ltvRatio.toFixed(2) + '×';
+
+    const statusEl = document.getElementById('r-out-status');
+    const insightEl = document.getElementById('r-insight');
+    if (annualCF <= 0) {
+      statusEl.textContent = '现金流为负 · 运营亏损';
+      insightEl.innerHTML = '<strong>实时解读：</strong>警报——当前参数下，单台手术净边际贡献仅 ' + marginPerCase.toLocaleString('en-US') + ' 元，年度毛利甚至无法覆盖 ' + maint + ' 万元的维保运维费。医院必须提高年开机量或压降单台耗材采购价。';
+    } else if (payback <= 4.0) {
+      statusEl.textContent = '财务健康 · 具备扩机动力';
+      insightEl.innerHTML = '<strong>实时解读：</strong>在 ' + vol + ' 台/年负荷下，医院年净现金流达 ' + annualCF.toFixed(1) + ' 万元，静态回本周期仅 ' + payback.toFixed(1) + ' 年（优于 4 年健康警戒线）。同时厂商 5 年耗材与维保复购高达 ' + Math.round(vendor5YrLtv).toLocaleString('en-US') + ' 万元，实现医院与厂商双赢。';
+    } else if (payback <= 7.0) {
+      statusEl.textContent = '回本可控 · 依赖科室增量';
+      insightEl.innerHTML = '<strong>实时解读：</strong>当前静态回本周期为 ' + payback.toFixed(1) + ' 年，处于常规三甲医院可接受中枢。若能在普外、泌尿、妇科多科室排班将年手术量提升 20%–30%，回本周期将快速压入 4 年以内。';
+    } else {
+      statusEl.textContent = '回本偏长 · 采购决策承压';
+      insightEl.innerHTML = '<strong>实时解读：</strong>在 ' + vol + ' 台/年手术量与 ' + cons.toLocaleString('en-US') + ' 元/台耗材成本下，静态回本周期达 ' + payback.toFixed(1) + ' 年。在 DRG/DIP 控费环境下，此类项目较难通过非头部医院的 CFO 审批，凸显国产或挑战者机型降价降耗材的竞争优势。';
+    }
+  }
+
+  rPreset.addEventListener('change', function() {
+    const p = robotPresets[this.value];
+    if (p) {
+      rCapex.value = p.capex;
+      rVol.value = p.vol;
+      rFee.value = p.fee;
+      rCons.value = p.cons;
+      rMaint.value = p.maint;
+      updateRobotCalc();
+    }
+  });
+  [rCapex, rVol, rFee, rCons, rMaint].forEach(el => el.addEventListener('input', updateRobotCalc));
+  updateRobotCalc();
+
+  // 3. Calculator 2: Invasive BCI Commercialization & Payment Elasticity
+  const bPrice = document.getElementById('b-price');
+  const bReimb = document.getElementById('b-reimb');
+  const bCases = document.getElementById('b-cases');
+  const bCogs = document.getElementById('b-cogs');
+
+  function updateBciCalc() {
+    const price = Number(bPrice.value);     // 万元
+    const reimb = Number(bReimb.value) / 100;
+    const cases = Number(bCases.value);     // 例/年
+    const cogs = Number(bCogs.value);       // 万元
+
+    const surgeryFee = 0.65; // 万元，参考国家医保局各省置入费 6000-6600 元
+    const oop = price * (1 - reimb) + surgeryFee;
+    const revYi = (price * cases) / 10000; // 亿元
+    const gm = price > 0 ? ((price - cogs) / price) * 100 : 0;
+
+    document.getElementById('b-price-val').textContent = price.toFixed(1) + ' 万元';
+    document.getElementById('b-reimb-val').textContent = Math.round(reimb * 100) + '%';
+    document.getElementById('b-cases-val').textContent = cases.toLocaleString('en-US') + ' 例';
+    document.getElementById('b-cogs-val').textContent = cogs.toFixed(1) + ' 万元';
+
+    document.getElementById('b-out-oop').textContent = oop.toFixed(1) + ' 万元';
+    document.getElementById('b-out-rev').textContent = revYi.toFixed(2) + ' 亿元';
+    document.getElementById('b-out-gm').textContent = gm.toFixed(1) + '%';
+
+    const stageEl = document.getElementById('b-out-stage');
+    const noteEl = document.getElementById('b-out-note');
+    const insEl = document.getElementById('b-insight');
+
+    if (oop <= 12) {
+      stageEl.textContent = '大众普惠放量期';
+      noteEl.textContent = '自付落入中产家庭可承受区间';
+      insEl.innerHTML = '<strong>模型提示：</strong>当前患者预计自付已降至 ' + oop.toFixed(1) + ' 万元，具备向全国数千至上万名高位截瘫与重症卒中患者普及的支付基础；厂商年化营收达 ' + revYi.toFixed(2) + ' 亿元，产品毛利率 ' + gm.toFixed(1) + '%，商业化步入良性循环。';
+    } else if (oop <= 25) {
+      stageEl.textContent = '商保协同成长阶段';
+      noteEl.textContent = '依赖惠民保/重疾险特械补充';
+      insEl.innerHTML = '<strong>模型提示：</strong>患者自付约 ' + oop.toFixed(1) + ' 万元，叠加地方惠民保或残联专项补贴后可实现数百至千例级稳步放量，厂商年营收约 ' + revYi.toFixed(2) + ' 亿元（毛利率 ' + gm.toFixed(1) + '%）。';
+    } else {
+      stageEl.textContent = '高端自费导入期';
+      noteEl.textContent = '自付 >25 万制约大众渗透率';
+      insEl.innerHTML = '<strong>模型提示：</strong>当前患者自付高达 ' + oop.toFixed(1) + ' 万元，短期内主要面向高净值家庭或高端医疗险人群。建议重点跟踪 2027–2028 年规模化降本与商保/医保目录谈判进展，将自付压降至 15 万元以下以打开需求弹性。';
+    }
+  }
+
+  [bPrice, bReimb, bCases, bCogs].forEach(el => el.addEventListener('input', updateBciCalc));
+  updateBciCalc();
+})();
+</script>
+</body>
+</html>

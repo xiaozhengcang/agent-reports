@@ -1,0 +1,1412 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>电网现代化与 AIDC 供配电散热｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #f0fdfa;
+    --primary-border: #99f6e4;
+    --accent: #0284c7;
+    --accent-light: #f0f9ff;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1922 0%, #10373c 50%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(20, 184, 166, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.3);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 850px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #5eead4; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 228px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.blue { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #5eead4;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+    line-height: 1.45;
+  }
+  .formula-box.alt .f-expr { color: #7dd3fc; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend / Signal cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); line-height: 1.55; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.8px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary-dark); }
+  .calc-tag { font-size: 11.8px; color: var(--text-muted); }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .preset-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.three { grid-template-columns: repeat(3, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.2px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+  .ctrl label span { color: var(--primary-dark); font-weight: 700; white-space: nowrap; }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+  }
+  .calc-outputs.four { grid-template-columns: repeat(4, 1fr); }
+  .calc-outputs.three { grid-template-columns: repeat(3, 1fr); }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .calc-out-label { font-size: 11.2px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary); }
+  .calc-out-val.blue { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-verdict {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: 6px;
+    padding: 9px 12px;
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    padding: 9px 0 9px 30px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li:last-child { border-bottom: none; }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .ref-list a {
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+  }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .calc-controls { grid-template-columns: repeat(2, 1fr); }
+    .calc-outputs, .calc-outputs.four { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .formula-grid, .stage-grid, .trend-grid, .two-col,
+    .calc-controls, .calc-controls.three, .calc-outputs, .calc-outputs.four, .calc-outputs.three {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">能源与算力基建深度专题 · 2026.12.13 V2 新增基线</div>
+    <h1>电网现代化与 AIDC 供配电散热：AI 算力竞赛的终极物理底座</h1>
+    <p class="hero-sub">当 AI 芯片按摩尔定律每 18 个月翻倍演进，而大型电力变压器与重型燃机交期长达 3–5 年，全球算力扩张的第一瓶颈已从“缺卡”彻底切换为“缺电、缺并网、缺兆瓦级液冷与 800V 直流供电架构”。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">485 → 945 <span>TWh</span></div>
+        <div class="kpi-label">IEA 测算全球数据中心用电量从 2025 年近乎翻倍攀升至 2030 年</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">&gt; 120 <span>GW</span></div>
+        <div class="kpi-label">GE Vernova 燃气轮机在手订单与槽位预订总规模（排产直达 2030–2031）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">5 万亿+ <span>RMB</span></div>
+        <div class="kpi-label">中国“十五五”全国电网固定资产预计投资（国家电网计划投资达 4 万亿元）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">~$14.65 <span>B</span></div>
+        <div class="kpi-label">Vertiv 2026 全年营收指引中值（2026Q3 营收同比飙升超 60%，液冷与 800V 爆发）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec1" class="active">01 核心判断与并网危机</a></li>
+      <li><a href="#sec2">02 欧美排队与中国算电协同</a></li>
+      <li><a href="#sec3">03 变配电与燃机供给瓶颈</a></li>
+      <li><a href="#sec4">04 800V HVDC 与 SST 重构</a></li>
+      <li><a href="#sec5">05 液冷革命与兆瓦级散热</a></li>
+      <li><a href="#sec6">06 单MW供电与液冷UE测算</a></li>
+      <li><a href="#sec7">07 2027–2028跟踪仪表盘</a></li>
+      <li><a href="#sec8">08 反证清单与核心风险</a></li>
+      <li><a href="#sec9">09 一手资料与权威来源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 权威预测 / 工程测算<br>
+      内置工具：4 张 SVG 图表 + 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section class="chapter" id="sec1">
+      <div class="chapter-eyebrow">Section 01 · Executive Summary</div>
+      <h2>核心判断与 2026 全球电力危机：算力的尽头是电网与热力学</h2>
+      <p>过去二十年，欧美成熟电力系统的负荷增速几乎停滞（年均不足 1%），电网投资长期以存量维护为主。2025 至 2026 年，生成式 AI 训练集群（十万卡至百万卡级）与高并发推理的爆发，彻底打破了全球电力供需平衡。国际能源署（IEA）《Energy and AI》报告显示，2025 年全球数据中心耗电量已跃升至约 <strong>485 TWh</strong>，预计 2030 年将近乎翻倍至约 <strong>945 TWh</strong>；美国独立研究机构 Grid Strategies 汇总联邦监管申报数据亦指出，美国未来 5 年全国峰值负荷增长预期已骤增至 <strong>166 GW 以上</strong>。面对“硅基指数扩张”与“重电线性扩产”的尖锐错配，全球能源与算力基建正在发生四重结构性重构。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断一：欧美并网队列严重拥堵，“带电即溢价”成常态</span>
+            <span class="badge b-red">供需失衡</span>
+          </div>
+          <p><strong>一手证据：</strong>美国德州 ERCOT 大负荷接入申请飙升至 <strong>170–180 GW+</strong>（接近其约 91.1 GW 历史峰值的两倍）；英国 NESO 需求并网队列从 2024 年底 41 GW 暴增至 2025 年中 <strong>125 GW</strong>，其中数据中心独占约 <strong>73 GW</strong>（超过英国冬季 ~45 GW 全网峰值）。欧美大型智算中心常规并网等待期已拉长至 5–7 年，倒逼超大规模云厂大规模转向“表后自备电源（BTM 燃机/微电网）”与存量核电直连。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 ERCOT“Batch Zero”与英国 TMO4+ 强制挤水分后实际有效负荷降幅超 60%，且模型推理能效大幅跃升，并网恐慌溢价将阶段性回落。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断二：变压器与重型燃机进入 5 年超级卖方周期</span>
+            <span class="badge b-teal">业绩兑现</span>
+          </div>
+          <p><strong>一手证据：</strong>全球大型电力变压器（LPT/GSU）供给缺口徘徊在约 <strong>30%</strong>，交付周期拉长至 <strong>120–160+ 周</strong>；H/J 级重型燃气轮机交期达 <strong>48–72 个月</strong>。截至 2026 年，GE Vernova 燃机在手订单与槽位预订突破 <strong>120 GW</strong>，Siemens Energy 燃机服务订单达 ~69 GW/€73B（Book-to-Bill ~2.65）且电网技术订单超 <strong>€51B</strong>，Eaton 电气业务总在手订单破 <strong>$20B</strong>。产能刚性赋予龙头极强议价权与毛利扩张空间。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 2028–2029 年美欧本土扩产（如西门子夏洛特工厂）与亚太出海产能集中释放，同时云厂 CapEx 放缓，设备商 Book-to-Bill 跌破 1.0 将触发周期见顶。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断三：兆瓦级机柜引爆 800V HVDC 与 SST 架构革命</span>
+            <span class="badge b-blue">技术换代</span>
+          </div>
+          <p><strong>一手证据：</strong>面向 NVIDIA Blackwell 至 Rubin 世代单机柜功率冲向 <strong>1 MW–2 MW</strong> 的极限密度，传统 54V 机柜母排与多级 AC/DC 转换在铜耗重量与转换损耗上已触及物理天花板。NVIDIA 联合 OCP、Vertiv、Eaton、台达与光宝全面推进 <strong>800V 高压直流（HVDC）“从电网到芯片”</strong>及液冷固态变压器（SST）架构，大幅削减铜缆用量并原生接入储能/超级电容以平抑 GPU 训练毫秒级脉冲负荷。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 800V 直流断路器安全规范与多厂商互操作标准推进缓慢，或客户仍以 100–200 kW 中高密机柜为主，传统 480V AC / 400V HVDC 方案生命期将延长。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断四：液冷进入千亿刚需元年，中国“算电协同”走出差异化路径</span>
+            <span class="badge b-green">中国优势</span>
+          </div>
+          <p><strong>一手证据：</strong>液冷龙头 Vertiv 2026Q3 营收同比暴增超 60% 至 ~$4.3B、全年指引中值达 <strong>~$14.65B</strong>；台达/光宝推出 2.1–3 MW 液冷 CDU。中国则依托“十五五”超 <strong>5 万亿元</strong>全国电网投资（国家电网 4 万亿元、新增约 15 回特高压直流），以<strong>“算电协同”</strong>将十万卡智算集群向西北绿电富集区（如宁夏中卫）疏导，配合英维克 Coolinside 全链条液冷与间接蒸发冷却，构建出极具成本竞争力的低 PUE 算力底座。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若跨区算力网络时延制约东部低延迟推理业务西移，或液冷系统发生大规模漏液/冷却液环保合规（PFAS）事故，技术渗透节奏将受扰动。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：全球数据中心用电量飙升与欧美核心电网并网排队严重倒挂（2025–2030）</div>
+        <div class="chart-sub">左图：IEA 全球数据中心耗电量预测（TWh）；右图：ERCOT 与英国 NESO 需求并网申请规模对比各自历史全网最高峰值负荷（GW）</div>
+        <svg viewBox="0 0 820 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全球数据中心用电预测与欧美并网队列对比">
+          <rect x="0" y="0" width="820" height="270" fill="#f8fafc" rx="6"/>
+          <!-- Left Panel: IEA Power -->
+          <text x="24" y="26" font-size="13" font-weight="700" fill="#0f172a">全球数据中心年耗电量（IEA 口径，TWh）</text>
+          <line x1="56" y1="60" x2="380" y2="60" stroke="#e2e8f0"/>
+          <line x1="56" y1="110" x2="380" y2="110" stroke="#e2e8f0"/>
+          <line x1="56" y1="160" x2="380" y2="160" stroke="#e2e8f0"/>
+          <line x1="56" y1="215" x2="380" y2="215" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <text x="48" y="64" font-size="10.5" fill="#64748b" text-anchor="end">1,000</text>
+          <text x="48" y="114" font-size="10.5" fill="#64748b" text-anchor="end">650</text>
+          <text x="48" y="164" font-size="10.5" fill="#64748b" text-anchor="end">350</text>
+          <text x="48" y="218" font-size="10.5" fill="#64748b" text-anchor="end">0</text>
+
+          <rect x="92" y="142" width="66" height="73" rx="4" fill="#0284c7"/>
+          <text x="125" y="135" font-size="12" font-weight="800" fill="#0284c7" text-anchor="middle">~485 TWh</text>
+          <text x="125" y="234" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">2025 年</text>
+          <text x="125" y="249" font-size="10" fill="#64748b" text-anchor="middle">双位数激增起点</text>
+
+          <rect x="235" y="68" width="66" height="147" rx="4" fill="#0f766e"/>
+          <text x="268" y="60" font-size="12" font-weight="800" fill="#0f766e" text-anchor="middle">~945 TWh</text>
+          <text x="268" y="234" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">2030E</text>
+          <text x="268" y="249" font-size="10" fill="#0f766e" font-weight="600" text-anchor="middle">近乎翻倍（+95%）</text>
+
+          <!-- Arrow -->
+          <path d="M 168 128 Q 202 88 228 84" stroke="#b45309" stroke-width="2" fill="none" stroke-dasharray="4,3"/>
+          <text x="196" y="96" font-size="10.5" font-weight="700" fill="#b45309" text-anchor="middle">约 2.0×</text>
+
+          <!-- Divider -->
+          <line x1="406" y1="18" x2="406" y2="255" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+          <!-- Right Panel: Queue vs Peak Load -->
+          <text x="428" y="26" font-size="13" font-weight="700" fill="#0f172a">并网排队申请 vs 全网历史峰值负荷（GW）</text>
+          <line x1="432" y1="215" x2="798" y2="215" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <!-- ERCOT pair -->
+          <rect x="462" y="135" width="44" height="80" rx="3" fill="#64748b"/>
+          <text x="484" y="128" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">91.1</text>
+          <rect x="512" y="57" width="44" height="158" rx="3" fill="#be123c"/>
+          <text x="534" y="50" font-size="11" font-weight="800" fill="#be123c" text-anchor="middle">180+</text>
+          <text x="509" y="234" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">美国 ERCOT</text>
+          <text x="509" y="249" font-size="10" fill="#be123c" text-anchor="middle">排队 ≈ 峰值 2.0×</text>
+
+          <!-- UK NESO pair -->
+          <rect x="618" y="175" width="44" height="40" rx="3" fill="#64748b"/>
+          <text x="640" y="168" font-size="11" font-weight="700" fill="#475569" text-anchor="middle">~45</text>
+          <rect x="668" y="105" width="44" height="110" rx="3" fill="#b45309"/>
+          <text x="690" y="98" font-size="11" font-weight="800" fill="#b45309" text-anchor="middle">125</text>
+          <rect x="718" y="150" width="44" height="65" rx="3" fill="#0f766e"/>
+          <text x="740" y="143" font-size="11" font-weight="800" fill="#0f766e" text-anchor="middle">73</text>
+          <text x="690" y="234" font-size="11.5" font-weight="700" fill="#0f172a" text-anchor="middle">英国 NESO</text>
+          <text x="690" y="249" font-size="10" fill="#b45309" text-anchor="middle">总排队 125 / DC 占 73 GW</text>
+
+          <!-- Legend -->
+          <rect x="620" y="42" width="10" height="10" fill="#64748b" rx="2"/><text x="635" y="51" font-size="10" fill="#334155">全网历史峰值</text>
+          <rect x="710" y="42" width="10" height="10" fill="#be123c" rx="2"/><text x="725" y="51" font-size="10" fill="#334155">大负荷总排队</text>
+        </svg>
+        <div class="chart-note">资料来源：IEA《Energy and AI》（2025/2026）、ERCOT 负荷接入报告与德州审计数据、英国 Ofgem / NESO 需求并网队列统计（2025–2026）。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="chapter" id="sec2">
+      <div class="chapter-eyebrow">Section 02 · Regional Grid Bottlenecks &amp; Compute-Power Synergy</div>
+      <h2>欧美并网排队危机与中国“特高压 + 算电协同”制度对比</h2>
+      <p>全球三大算力核心区在面对 AI 电力冲击时，呈现出截然不同的制度承压能力与破局路径。欧美电网受限于跨区输电审批冗长、高度碎片化的市场化分摊机制以及数十年历史欠账，陷入严重的并网排队与电价外溢危机；中国则凭借国家电网统筹规划与“沙戈荒”大基地特高压通道，率先系统性落地<strong>“算电协同”</strong>工程范式。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>区域 / 电网主体</th>
+              <th>核心负荷冲击规模</th>
+              <th>并网瓶颈与电价/费率外溢</th>
+              <th>2025–2026 核心政策与市场改革</th>
+              <th>AIDC 破局路径</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>美国 PJM</strong><br>（北弗吉尼亚“数据中心走廊”、俄亥俄等）</td>
+              <td>预计 2025–2030 年仅数据中心即新增约 <strong>30 GW</strong> 刚性负荷。</td>
+              <td>容量拍卖出清价格屡创历史飙升纪录，引发居民与工商业用户对数十亿美元电网扩建费率分摊的强烈政治博弈。</td>
+              <td>推进并网队列改革与强制财务承诺门槛；围绕“大型共址负荷（Co-located Load）”接入核电/气电展开联邦（FERC）规则重塑。</td>
+              <td>核电直连 PPA、表后燃机（BTM）、分布式储能削峰及跨区迁移至中西部。</td>
+            </tr>
+            <tr>
+              <td><strong>美国 ERCOT</strong><br>（德克萨斯州独立电网）</td>
+              <td>数据中心与加密矿场等大负荷申请飙升至 <strong>170–180 GW+</strong>，远超 ~91.1 GW 全网历史峰值。</td>
+              <td>投机性重复报装泛滥，叠加夏季极热可靠性、水资源消耗与局部阻塞担忧，引发州级严格介入。</td>
+              <td>启动严格审查与 <strong>“Batch Zero”</strong> 核验机制，强力清退缺乏真实资金与土地落地的“幽灵项目”，筛选具备实力的多 GW 真实区块。</td>
+              <td>依托低价天然气发展自备气电（BTM）+ 配合 ERCOT 需求响应与大型储能。</td>
+            </tr>
+            <tr>
+              <td><strong>英国 NESO &amp; 欧洲 TenneT</strong><br>（伦敦、法兰克福、阿姆斯特丹）</td>
+              <td>英国需求队列由 41 GW 飙至 <strong>125 GW</strong>（数据中心占 <strong>73 GW / ~315 项目</strong>）；荷兰/德国 TenneT 输电全面告急。</td>
+              <td>大型数据中心常规并网排期直逼 2030 年代；荷兰阿姆斯特丹与爱尔兰都柏林等核心枢纽实施严苛容量限额。</td>
+              <td>英国 Ofgem/NESO 推行 <strong>TMO4+ 队列改革</strong>、里程碑考核及拟议高达 <strong>£712,500/MW</strong> 的承诺保证金，并配套《数据中心契约》。</td>
+              <td>转向北欧水电/核电富集区、签署灵活可中断并网协议、园区自带构网型储能。</td>
+            </tr>
+            <tr>
+              <td><strong>中国国家电网 / 南方电网</strong><br>（全国算力枢纽节点）</td>
+              <td>预计 2030 年全国数据中心用电量突破 <strong>7,000 亿 kWh</strong>（占全社会用电超 <strong>5%</strong>）。</td>
+              <td>东部负荷中心土地与能耗指标趋紧，西北风光大基地存在阶段性消纳压力（弃电率抬头）。</td>
+              <td>“十五五”（2026–2030）全国电网投资预计超 <strong>5 万亿元</strong>（国家电网达 <strong>4 万亿元</strong>，较“十四五”增 ~40%），新增约 <strong>15 回特高压直流</strong>，西电东送超 4.2 亿 kW。</td>
+              <td><strong>国家级“算电协同”</strong>：如宁夏中卫云基地 50 万 kW 光伏直配十万卡集群 + 绿电微网 + 间接蒸发/液冷。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">深度洞察：为什么欧美“幽灵排队”反而放大了上游设备商的真实景气？</div>
+        <p>尽管 ERCOT 180 GW 与英国 73 GW 数据中心排队中存在大量跨区重复报装的投机水分，但在“谁先拿到变压器、开关柜与航改燃机，谁就先点亮 GPU 集群赚取 Token 收入”的博弈下，超大规模云厂（Hyperscalers）与主权 AI 基金正被迫采取<strong>“锁定长期框架协议 + 预付槽位定金”</strong>的采购策略。这导致即使宏观队列最终核减一半，流向 GE Vernova、Siemens Energy、Eaton、Vertiv 等核心设备龙头的已签合同依然具备极高的履约刚性与多年期可见度。</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="chapter" id="sec3">
+      <div class="chapter-eyebrow">Section 03 · Heavy Electrical &amp; Gas Turbine Super-Cycle</div>
+      <h2>变电、配电与燃机调峰的全球供给瓶颈：谁握有定价权？</h2>
+      <p>如果说数据中心内部机电设备是 12–18 个月的扩产周期，那么横亘在电厂与 AIDC 园区之间的<strong>大型电力变压器（LPT / GSU）、高压组合电器（GIS）以及重型/航改燃气轮机</strong>则是典型的 3–5 年重资产供给瓶颈。其底层物理约束在于<strong>取向硅钢（GOES）产能、单晶高温合金叶片铸造产能、资深手工绕线技工短缺以及高压试验大厅扩建周期</strong>。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：2026 全球核心电网与调峰设备交付周期与头部龙头在手订单规模</div>
+        <div class="chart-sub">左图：关键重电设备当前典型交付周期区间（月）；右图：全球四大核心电力/机电巨头 2025–2026 公开在手订单与营收体量对比</div>
+        <svg viewBox="0 0 820 265" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全球电力设备交付周期与龙头在手订单">
+          <rect x="0" y="0" width="820" height="265" fill="#f8fafc" rx="6"/>
+          <!-- Left: Lead times (months) -->
+          <text x="20" y="26" font-size="13" font-weight="700" fill="#0f172a">核心重电设备交付周期（月）</text>
+          <line x1="142" y1="45" x2="142" y2="225" stroke="#94a3b8"/>
+          <line x1="142" y1="225" x2="390" y2="225" stroke="#94a3b8"/>
+          <text x="142" y="242" font-size="10" fill="#64748b" text-anchor="middle">0</text>
+          <text x="224" y="242" font-size="10" fill="#64748b" text-anchor="middle">24个月</text>
+          <text x="306" y="242" font-size="10" fill="#64748b" text-anchor="middle">48个月</text>
+          <text x="388" y="242" font-size="10" fill="#64748b" text-anchor="middle">72个月</text>
+
+          <!-- Bar 1: Heavy Gas Turbine 48-72m -->
+          <text x="134" y="75" font-size="11.5" font-weight="600" fill="#334155" text-anchor="end">H/J级重型燃机</text>
+          <rect x="142" y="62" width="164" height="16" rx="3" fill="#fecdd3"/>
+          <rect x="306" y="62" width="82" height="16" rx="3" fill="#be123c"/>
+          <text x="310" y="56" font-size="10.5" font-weight="700" fill="#be123c">48–72 个月</text>
+
+          <!-- Bar 2: LPT/GSU 28-40m (120-160+ weeks) -->
+          <text x="134" y="122" font-size="11.5" font-weight="600" fill="#334155" text-anchor="end">大型变压器 LPT/GSU</text>
+          <rect x="142" y="109" width="96" height="16" rx="3" fill="#fde68a"/>
+          <rect x="238" y="109" width="46" height="16" rx="3" fill="#b45309"/>
+          <text x="242" y="103" font-size="10.5" font-weight="700" fill="#b45309">120–160+ 周</text>
+
+          <!-- Bar 3: Aeroderivative 24-48m -->
+          <text x="134" y="169" font-size="11.5" font-weight="600" fill="#334155" text-anchor="end">航改/中型燃机</text>
+          <rect x="142" y="156" width="82" height="16" rx="3" fill="#bae6fd"/>
+          <rect x="224" y="156" width="82" height="16" rx="3" fill="#0284c7"/>
+          <text x="228" y="150" font-size="10.5" font-weight="700" fill="#0284c7">24–48 个月</text>
+
+          <!-- Bar 4: MV Switchgear 12-24m -->
+          <text x="134" y="212" font-size="11.5" font-weight="600" fill="#334155" text-anchor="end">中压开关/配电柜</text>
+          <rect x="142" y="199" width="42" height="16" rx="3" fill="#99f6e4"/>
+          <rect x="184" y="199" width="42" height="16" rx="3" fill="#0f766e"/>
+          <text x="190" y="193" font-size="10.5" font-weight="700" fill="#0f766e">12–24 个月</text>
+
+          <!-- Divider -->
+          <line x1="412" y1="18" x2="412" y2="250" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+          <!-- Right: Backlog Highlights -->
+          <text x="432" y="26" font-size="13" font-weight="700" fill="#0f172a">全球核心重电/机电龙头 2026 订单与指引实证</text>
+
+          <rect x="432" y="46" width="368" height="44" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="444" y="64" font-size="12" font-weight="800" fill="#0f766e">GE Vernova（燃机与电网）</text>
+          <text x="444" y="81" font-size="11.2" fill="#334155">燃机订单 + 槽位预订超 120 GW，产能排期锁至 2030–2031 年</text>
+
+          <rect x="432" y="99" width="368" height="44" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="444" y="117" font-size="12" font-weight="800" fill="#0284c7">Siemens Energy（燃机服务 + 电网技术）</text>
+          <text x="444" y="134" font-size="11.2" fill="#334155">燃机订单 ~69 GW / €73B（BtB ~2.65）；电网部门订单超 €51B</text>
+
+          <rect x="432" y="152" width="368" height="44" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="444" y="170" font-size="12" font-weight="800" fill="#b45309">Eaton（电网到芯片电气底座）</text>
+          <text x="444" y="187" font-size="11.2" fill="#334155">电气总订单破 $20B（BtB 1.2–1.3），2025 板块利润率创纪录 24.9%</text>
+
+          <rect x="432" y="205" width="368" height="44" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="444" y="223" font-size="12" font-weight="800" fill="#6d28d9">思源电气（中国主网一次设备 + 出海）</text>
+          <text x="444" y="240" font-size="11.2" fill="#334155">深度承接国网 4 万亿特高压，以更快交期切入北美/海外变压器与开关缺口</text>
+        </svg>
+        <div class="chart-note">资料来源：GE Vernova、Siemens Energy、Eaton 2025–2026 公开财报与业绩说明会，Wood Mackenzie 变压器供需追踪，思源电气公开披露。</div>
+      </div>
+
+      <h3>中国电力设备出海：为什么欧美 3 年交期打开了历史性替代窗口？</h3>
+      <p>当欧美本土变压器与高压开关交期拉长至 2.5–3 年以上，大量独立发电商、数据中心开发商以及中东、拉美、欧洲公用事业机构被迫在全球范围内寻找具备同等高压认证且交期减半的替代供应商。以<strong>思源电气</strong>为代表的中国民营一次设备龙头（覆盖变压器、GIS 组合电器、罐式断路器、电抗器及预制舱变电站），在吃满国内“十五五” 4 万亿元特高压与主网投资红利的同时，凭借高柔性制造与交付速度优势，正在加速切入北美及全球海外变电市场，成为这一轮全球重电超级周期中最具弹性的“Alpha 受益者”。</p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="chapter" id="sec4">
+      <div class="chapter-eyebrow">Section 04 · 800V HVDC &amp; Solid-State Transformer</div>
+      <h2>机柜级 800V 高压直流（HVDC）与固态变压器（SST）重构</h2>
+      <p>进入数据中心围墙之内，一场同样剧烈的电气拓扑革命正在上演。传统云计算数据中心单机柜功率仅 10–30 kW，采用“中压 10–35 kV → 工频变压器降压至 480V AC → UPS 双变换 → 列头柜 → 机柜内 AC/DC 转 54V DC → 主板 DC/DC 转 12V/0.8V”的多级供电链路。然而，随着 NVIDIA Blackwell 至 Rubin 世代将单机柜功率密度推向 <strong>600 kW 甚至 1 MW–2 MW</strong>，传统 54V 低压配电瞬间触及欧姆定律的物理死结。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">大功率母排铜耗与电流缩放定律（P = V × I，P_loss = I² × R）</div>
+          <div class="f-expr">I = P / V ； P_loss ∝ (P / V)² × R</div>
+          <div class="f-desc">在同等 1 MW 机柜功率下，将机柜直流母线电压从 54V 抬升至 <strong>800V</strong>（电压提高约 14.8 倍），传导电流降至原来的 1/14.8，同等截面积下的铜线电阻发热损耗骤降超过 <strong>200 倍</strong>，大幅削减铜排重量与空间占用。</div>
+        </div>
+        <div class="formula-box alt">
+          <div class="f-label">端到端供电效率与转换层级缩减</div>
+          <div class="f-expr">η_total = η_MV/DC × η_DC/DC(800→48/12V) × η_VRM</div>
+          <div class="f-desc">800V HVDC 配合固态变压器（SST）可砍掉传统 UPS 双变换与多级工频整流环节，将电网到芯片的整体供电效率提升 <strong>3%–5%</strong>；对一座 100 MW 智算园区而言，每年即可节省数千万度电耗与对应的制冷负荷。</div>
+        </div>
+      </div>
+
+      <h3>三代 AIDC 供配电架构核心对比</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>对比维度</th>
+              <th>传统 480V AC + 54V 机柜架构</th>
+              <th>新一代 800V HVDC 集中整流架构</th>
+              <th>终极形态：中压直转 SST + 800V HVDC</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>适配单机柜功率</strong></td>
+              <td>10 kW – 120 kW（&gt;200 kW 铜排过重）</td>
+              <td><strong>300 kW – 1 MW+</strong>（匹配 Rubin 及未来世代）</td>
+              <td><strong>1 MW – 2 MW+</strong> 超高密度 AI 工厂</td>
+            </tr>
+            <tr>
+              <td><strong>供电链路层级</strong></td>
+              <td>中压 AC → 工频变 → UPS → PDU → 54V PSU（4–5 级）</td>
+              <td>中压 AC → 工频变 → 800V 集中整流/母线 → 机柜 DC-DC（3 级）</td>
+              <td>中压 10–35 kV AC → <strong>液冷 SST 直接输出 800V DC</strong>（2 级）</td>
+            </tr>
+            <tr>
+              <td><strong>铜缆用量与占地</strong></td>
+              <td>铜耗极大，UPS 电池室占用大量白空间</td>
+              <td>机柜侧铜排用量锐减，节省机房面积</td>
+              <td>取消笨重工频铜铁变压器，占地缩减 <strong>30%–50%</strong></td>
+            </tr>
+            <tr>
+              <td><strong>动态脉冲负荷平抑</strong></td>
+              <td>弱（易触发电网谐波与电压暂降）</td>
+              <td>强（800V 直流母线原生并联 BBU 锂电/超级电容）</td>
+              <td><strong>极强</strong>（SiC 高频电力电子毫秒级主动调节与储能协同）</td>
+            </tr>
+            <tr>
+              <td><strong>2025–2026 核心推手与进展</strong></td>
+              <td>存量数据中心绝对主力，向 400V/800V 过渡</td>
+              <td><strong>NVIDIA + OCP 白皮书</strong>定型；<strong>Vertiv</strong> 发布 800 VDC 全栈框架；<strong>台达/光宝</strong>推出 660 kW–1 MW+ 800V 电源柜（98% 效率 PSU + 内嵌 BBU）</td>
+              <td><strong>Eaton</strong> 推出液冷固态变压器（SST）与高密度中压开关方案；中国电力电子厂商加速 SiC 模块化 SST 示范验证</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：从传统多级 AC 配电向 800V HVDC / 液冷 SST“电网到芯片”架构重构</div>
+        <div class="chart-sub">对比传统交流双变换链路（上）与 800V HVDC + SST + 直流微网储能直连链路（下）的转换层级与空间效率演进</div>
+        <svg viewBox="0 0 820 235" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="传统AC与800V HVDC及SST供电链路对比">
+          <rect x="0" y="0" width="820" height="235" fill="#f8fafc" rx="6"/>
+          <!-- Top: Legacy AC -->
+          <text x="20" y="28" font-size="12.5" font-weight="700" fill="#be123c">传统架构（4–5 级转换 · 效率 ~88%–90% · 1MW 级铜耗触顶）</text>
+          <rect x="20" y="42" width="108" height="44" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+          <text x="74" y="61" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">中压 10–35kV</text>
+          <text x="74" y="76" font-size="10" fill="#64748b" text-anchor="middle">市电/变电站</text>
+
+          <line x1="128" y1="64" x2="154" y2="64" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="154" y="42" width="110" height="44" rx="5" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="209" y="61" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">工频变压器</text>
+          <text x="209" y="76" font-size="10" fill="#64748b" text-anchor="middle">降至 480V AC</text>
+
+          <line x1="264" y1="64" x2="290" y2="64" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="290" y="42" width="122" height="44" rx="5" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="351" y="61" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">AC-DC-AC UPS</text>
+          <text x="351" y="76" font-size="10" fill="#64748b" text-anchor="middle">双变换损耗大</text>
+
+          <line x1="412" y1="64" x2="438" y2="64" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="438" y="42" width="122" height="44" rx="5" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="499" y="61" font-size="11" font-weight="700" fill="#be123c" text-anchor="middle">PDU / 机柜 PSU</text>
+          <text x="499" y="76" font-size="10" fill="#64748b" text-anchor="middle">AC 转 54V DC</text>
+
+          <line x1="560" y1="64" x2="586" y2="64" stroke="#94a3b8" stroke-width="2"/>
+          <rect x="586" y="42" width="214" height="44" rx="5" fill="#0f172a"/>
+          <text x="693" y="61" font-size="11.5" font-weight="700" fill="#fda4af" text-anchor="middle">54V 重型铜排 → GPU 集群</text>
+          <text x="693" y="76" font-size="10" fill="#cbd5e1" text-anchor="middle">电流过大，难以支撑 1MW 机柜</text>
+
+          <!-- Divider -->
+          <line x1="20" y1="108" x2="800" y2="108" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+          <!-- Bottom: 800V HVDC + SST -->
+          <text x="20" y="132" font-size="12.5" font-weight="700" fill="#0f766e">下一代 800V HVDC / 液冷 SST 架构（2–3 级直转 · 效率 93%–95%+ · 原生兼容储能平抑脉冲）</text>
+          <rect x="20" y="148" width="115" height="52" rx="5" fill="#ffffff" stroke="#99f6e4"/>
+          <text x="77" y="170" font-size="11" font-weight="700" fill="#0f172a" text-anchor="middle">中压 10–35kV</text>
+          <text x="77" y="186" font-size="10" fill="#0f766e" text-anchor="middle">电网 / BTM 燃机</text>
+
+          <line x1="135" y1="174" x2="170" y2="174" stroke="#0f766e" stroke-width="2.5"/>
+          <rect x="170" y="148" width="185" height="52" rx="5" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+          <text x="262" y="170" font-size="11.5" font-weight="800" fill="#0f766e" text-anchor="middle">液冷 SST / 800V 集中整流柜</text>
+          <text x="262" y="186" font-size="10" fill="#334155" text-anchor="middle">SiC 电力电子直出 800V DC（98%效率）</text>
+
+          <line x1="355" y1="174" x2="395" y2="174" stroke="#0f766e" stroke-width="2.5"/>
+          <rect x="395" y="148" width="170" height="52" rx="5" fill="#f0f9ff" stroke="#0284c7" stroke-width="1.5"/>
+          <text x="480" y="170" font-size="11.5" font-weight="800" fill="#0284c7" text-anchor="middle">800V 直流母线 + BBU/超容</text>
+          <text x="480" y="186" font-size="10" fill="#334155" text-anchor="middle">毫秒级缓冲 GPU 训练功率脉冲</text>
+
+          <line x1="565" y1="174" x2="600" y2="174" stroke="#0f766e" stroke-width="2.5"/>
+          <rect x="600" y="148" width="200" height="52" rx="5" fill="#0f172a"/>
+          <text x="700" y="170" font-size="11.5" font-weight="700" fill="#5eead4" text-anchor="middle">机柜 DC-DC → 1–2MW 算力</text>
+          <text x="700" y="186" font-size="10" fill="#cbd5e1" text-anchor="middle">电源同步液冷，铜耗与占地锐减</text>
+        </svg>
+        <div class="chart-note">资料来源：NVIDIA / OCP 800 VDC 技术白皮书、Vertiv 800 VDC 参考架构、Eaton 液冷 SST 发布及台达/光宝 2025–2026 公开产品规格整理。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="chapter" id="sec5">
+      <div class="chapter-eyebrow">Section 05 · Liquid Cooling Revolution &amp; Megawatt Thermal</div>
+      <h2>液冷散热革命与兆瓦级机柜热管理：风冷时代的终结</h2>
+      <p>热力学规律决定了输入 GPU 集群的每一瓦电能几乎 100% 转化为废热。传统风冷的物理经济极限约在单机柜 30–50 kW；当单颗 AI 加速器热设计功耗（TDP）突破 1,000–1,400 W 甚至更高、整柜密度跨过 120–600 kW 迈向 1 MW 时，空气极低的比热容已彻底失效，<strong>直接芯片液冷（DLC）在 2025–2026 年正式从“小众试点”跃迁为全球新建 AIDC 的默认标配</strong>。更关键的是，随着 800V 机柜电源密度飙升，<strong>“供电与散热融合”</strong>成为新趋势——整流柜、电源架与 DC-DC 转换器本身也开始引入液冷流道。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>散热技术路线</th>
+              <th>单机柜散热上限</th>
+              <th>典型系统 PUE</th>
+              <th>核心优势与工程痛点</th>
+              <th>2026 商用成熟度与代表方案</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>传统风冷 + 间接蒸发冷却</strong></td>
+              <td>≤ 40–50 kW</td>
+              <td>1.25 – 1.45（西北自然冷源可下探至 ~1.18）</td>
+              <td>运维生态最成熟；但在超高热流密度芯片表面存在局部热点，风机功耗随风量立方暴增。</td>
+              <td><span class="badge b-gray">存量主力</span> 仅用于通用云/中小密推理，或作为液冷辅助冷源（如英维克 XFlex 5.0）。</td>
+            </tr>
+            <tr>
+              <td><strong>单相冷板式液冷（Single-Phase DLC）</strong></td>
+              <td>100 kW – 300 kW+</td>
+              <td><strong>1.10 – 1.18</strong></td>
+              <td>兼容标准机柜形态、产业链最全（冷板/UQD 快接头/Manifold/CDU）；需重点防控接头渗漏与冷却液腐蚀结垢。</td>
+              <td><span class="badge b-green">绝对主流</span> Vertiv、台达/光宝（2.1–3 MW L2L CDU）、英维克 Coolinside 全链条方案（累计交付超 500 MW）。</td>
+            </tr>
+            <tr>
+              <td><strong>泵驱两相冷板式液冷（Two-Phase DLC）</strong></td>
+              <td><strong>500 kW – 1 MW+</strong></td>
+              <td><strong>1.08 – 1.15</strong></td>
+              <td>利用工质汽化潜热，传热系数较单相高数倍、芯片均温性极佳、漏液即挥发不短路；但两相流压降控制与制冷剂环保合规要求高。</td>
+              <td><span class="badge b-blue">加速突破</span> 面向 Rubin 之后超千瓦级芯片的核心升级路线，英维克等头部厂商已率先推出量产级系统。</td>
+            </tr>
+            <tr>
+              <td><strong>浸没式液冷（单相/两相）</strong></td>
+              <td>200 kW – 500 kW+</td>
+              <td><strong>1.05 – 1.12</strong></td>
+              <td>整机无风扇、100% 液体带热、PUE 极致；但需重构服务器与光模块（防冷却液渗入）、承重翻倍、运维吊装复杂且两相氟化液面临 PFAS 环保监管。</td>
+              <td><span class="badge b-amber">细分渗透</span> 适用于超算、特定矿机或极高能效要求的定制化智算基地。</td>
+            </tr>
+            <tr>
+              <td><strong>无水冷 / 闭式干冷（Zero-Water）</strong></td>
+              <td>配合高进液温度冷板（40–45°C）</td>
+              <td>WUE ≈ 0（PUE 略高 0.03–0.05）</td>
+              <td>应对欧美及干旱地区严苛的水资源审批红线；高进液温度使闭式干冷器无需蒸发耗水即可直接向大气排热。</td>
+              <td><span class="badge b-teal">政策驱动</span> 微软、AWS、Meta 新建园区核心环保指标，大幅拉动干冷器与闭式循环 CDU 需求。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout blue">
+        <div class="callout-title">产业链核心受益标的：从“单品售卖”迈向“兆瓦级 CDU + 全链条交付”</div>
+        <p>在液冷放量初期，市场曾担忧冷板与快接头沦为低毛利标准件。但 2026 年的业绩实证表明，当冷却分配单元（CDU）功率从 100 kW 跃升至 <strong>2.1–3.0 MW 液-液（L2L）级</strong>，且需与 800V 供电柜深度联调时，具备<strong>全链条防漏验证、兆瓦级热交换集成与全球交付能力</strong>的龙头享有极强壁垒。北美标杆 <strong>Vertiv</strong> 2026Q3 营收同比大增超 60% 至 ~$4.3B、全年营收指引中值升至 ~$14.65B；中国龙头 <strong>英维克</strong> 依托全链条 Coolinside 液冷（累计交付超 500 MW）、泵驱两相冷板技术突破及宁夏中卫等国家级算电协同大单，成为国内液冷规模化落地的核心领跑者。</p>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="chapter" id="sec6">
+      <div class="chapter-eyebrow">Section 06 · AIDC Unit Economics &amp; Interactive Calculators</div>
+      <h2>AIDC 单 MW 供配电与液冷 CapEx / PUE 交互测算</h2>
+      <p>对超大规模云厂与第三方 IDC 运营商而言，AIDC 基础设施的经济账由两大核心变量主导：一是<strong>单 MW 非 IT 机电基础设施 CapEx</strong>（涵盖变配电、备电、液冷温控与土建），二是<strong>长达 10–15 年的运营期电费 OpEx（受 PUE 与电价主导）</strong>。更重要的是，在欧美并网排队 3–5 年的现实下，<strong>“早一年通电上线赚取 GPU 算力租金的时间价值”</strong>，往往远高于自备表后电源（BTM 燃机/储能）的额外造价溢价。</p>
+
+      <!-- CALCULATOR 1 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：AIDC 单 MW 供配电与液冷 CapEx / PUE 综合经济性测算器</div>
+          <div class="calc-tag">口径：行业工程敏感性模型（货币单位：万美元 / USD）</div>
+        </div>
+        <div class="preset-bar" id="aidc-presets">
+          <button class="preset-btn active" data-aidc="air">传统风冷（30 kW/柜 · PUE 1.38）</button>
+          <button class="preset-btn" data-aidc="dlc">主流冷板液冷（130 kW/柜 · PUE 1.15）</button>
+          <button class="preset-btn" data-aidc="hvdc">800V HVDC+两相液冷（600 kW/柜 · PUE 1.10）</button>
+          <button class="preset-btn" data-aidc="west">中国西北算电协同（液冷+间接蒸发 · 低电价）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>园区 IT 负载规模 <span id="va-mw">100 MW</span></label>
+            <input type="range" id="ina-mw" min="10" max="500" step="10" value="100">
+          </div>
+          <div class="ctrl">
+            <label>单 MW 机电 CapEx <span id="va-capex">$9.5 M</span></label>
+            <input type="range" id="ina-capex" min="5.0" max="15.0" step="0.5" value="9.5">
+          </div>
+          <div class="ctrl">
+            <label>设计运行 PUE <span id="va-pue">1.38</span></label>
+            <input type="range" id="ina-pue" min="1.06" max="1.50" step="0.01" value="1.38">
+          </div>
+          <div class="ctrl">
+            <label>综合用电电价 <span id="va-elec">$0.085/kWh</span></label>
+            <input type="range" id="ina-elec" min="0.035" max="0.160" step="0.005" value="0.085">
+          </div>
+        </div>
+        <div class="calc-outputs five">
+          <div class="calc-out">
+            <div class="calc-out-label">机电设施总 CapEx</div>
+            <div class="calc-out-val blue" id="outa-capex">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">总市电接入容量</div>
+            <div class="calc-out-val" id="outa-grid">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">年总电费支出</div>
+            <div class="calc-out-val warn" id="outa-opex">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">相对风冷年省电费</div>
+            <div class="calc-out-val highlight" id="outa-save">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">液冷增量回本周期</div>
+            <div class="calc-out-val" id="outa-pb">--</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="outa-verdict">调整 IT 规模、PUE 与电价，观察不同供电与液冷架构的全生命周期经济性差异。</div>
+      </div>
+
+      <!-- CALCULATOR 2 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：表后自备电源（BTM 燃机/微网）vs 电网排队时间价值权衡</div>
+          <div class="calc-tag">核心逻辑：提前通电释放的算力毛利 vs 自备电源一次性 CapEx 溢价</div>
+        </div>
+        <div class="calc-controls three">
+          <div class="ctrl">
+            <label>排队可提前通电年数 <span id="vb-yr">2.5 年</span></label>
+            <input type="range" id="inb-yr" min="0.5" max="5.0" step="0.5" value="2.5">
+          </div>
+          <div class="ctrl">
+            <label>BTM 自备电源单 MW 溢价 <span id="vb-btm">$2.2 M/MW</span></label>
+            <input type="range" id="inb-btm" min="1.0" max="4.0" step="0.2" value="2.2">
+          </div>
+          <div class="ctrl">
+            <label>单 MW 算力年净现金流 <span id="vb-rev">$1.8 M/MW·年</span></label>
+            <input type="range" id="inb-rev" min="0.8" max="4.0" step="0.2" value="1.8">
+          </div>
+        </div>
+        <div class="calc-outputs three">
+          <div class="calc-out">
+            <div class="calc-out-label">提前投产释放价值（每 MW）</div>
+            <div class="calc-out-val highlight" id="outb-gain">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">净时间套利收益（每 MW）</div>
+            <div class="calc-out-val blue" id="outb-net">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">100 MW 园区净增益</div>
+            <div class="calc-out-val warn" id="outb-100">--</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="outb-verdict">测算为什么北美超大规模云厂宁愿支付高溢价抢购航改燃机与自备发电设备。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="chapter" id="sec7">
+      <div class="chapter-eyebrow">Section 07 · 2027–2028 Tracking Dashboard</div>
+      <h2>2027–2028 关键跟踪仪表盘：景气度延续还是产能见顶？</h2>
+      <p>电网现代化与 AIDC 供配电散热是一条高业绩兑现度的硬科技赛道，但也具有显著的资本开支周期属性。建议按季度紧盯以下 8 项高频可观测指标，精准捕捉周期拐点与结构分化。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>跟踪维度</th>
+              <th>核心观测指标</th>
+              <th>2026 年底基线</th>
+              <th>高景气延续信号</th>
+              <th>见顶/证伪预警信号</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>北美电力市场</strong></td>
+              <td>PJM 容量拍卖价格与 ERCOT“Batch Zero”实际落地容量</td>
+              <td>PJM 拍卖价创高；ERCOT 队列 170–180 GW+ 核查中</td>
+              <td>核减投机后实际签订并网购电协议（ESA）容量维持高速增长</td>
+              <td>大负荷费率分摊裁决迫使云厂大面积撤单，容量拍卖价格腰斩</td>
+            </tr>
+            <tr>
+              <td><strong>英国/欧洲队列</strong></td>
+              <td>NESO TMO4+ 改革后实际获批并网的数据中心 GW</td>
+              <td>队列 125 GW（数据中心占 73 GW），引入高额承诺金</td>
+              <td>2027 年完成队列出清，战略级智算项目并网周期缩短至 3 年内</td>
+              <td>欧洲环保/电力审批持续僵化，欧洲 AI 算力投资全面流向北美/中东</td>
+            </tr>
+            <tr>
+              <td><strong>重型燃机景气</strong></td>
+              <td>GE Vernova / Siemens Energy 订单槽位与 Book-to-Bill</td>
+              <td>GEV &gt;120 GW；西门子 BtB ~2.65、交期 48–72 个月</td>
+              <td>2027 年 BtB 持续 &gt;1.3，服务毛利率与燃气轮机 ASP 稳步上行</td>
+              <td>BtB 连续两季跌破 1.0，出现云厂取消槽位预订或转售现象</td>
+            </tr>
+            <tr>
+              <td><strong>变压器交期</strong></td>
+              <td>北美 LPT/GSU 交付周期与取向硅钢价格</td>
+              <td>全球缺口 ~30%，交期 120–160+ 周</td>
+              <td>交期维持 100 周以上，思源电气等出海龙头海外营收增速 &gt;30%</td>
+              <td>2028 年交期快速回落至 60 周以内，欧美对非本土变压器加征重税</td>
+            </tr>
+            <tr>
+              <td><strong>800V HVDC 渗透</strong></td>
+              <td>NVIDIA Rubin 世代 800V 机柜电源与 SST 批量部署率</td>
+              <td>Vertiv / Eaton / 台达 / 光宝完成参考架构与样机定型</td>
+              <td>2027H2 起超大规模云厂新建园区 800V HVDC 占比突破 25%</td>
+              <td>直流保护标准分歧导致大厂延后切换，仍沿用 480V AC 过渡方案</td>
+            </tr>
+            <tr>
+              <td><strong>液冷龙头成色</strong></td>
+              <td>Vertiv 营收增速/订单与英维克液冷交付规模</td>
+              <td>Vertiv 2026 指引 ~$14.65B；英维克累计交付超 500 MW</td>
+              <td>Vertiv 有机增速维持 20%+，泵驱两相冷板液冷进入规模商用</td>
+              <td>冷板/CDU 竞争者大量涌入引发价格战，行业毛利率下滑超 5 pct</td>
+            </tr>
+            <tr>
+              <td><strong>中国特高压招标</strong></td>
+              <td>国家电网 2027 年特高压直流核准开工回次与招标额</td>
+              <td>“十五五”国网计划投 4 万亿元、新增约 15 回特高压直流</td>
+              <td>2027 年核准开工 3–4 回特高压直流，柔直渗透率显著提升</td>
+              <td>特高压核准节奏慢于规划，电网投资向配网倾斜导致主网设备增速放缓</td>
+            </tr>
+            <tr>
+              <td><strong>算电协同实效</strong></td>
+              <td>西北大型智算集群（如宁夏中卫）上架率与绿电直供比例</td>
+              <td>十万卡集群与光伏配套密集投运</td>
+              <td>西部集群上架率 &gt;75%，绿电直供降低算力综合电费 30% 以上</td>
+              <td>东西部网络时延与需求错配导致西部算力集群出现空置率上升</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="chapter" id="sec8">
+      <div class="chapter-eyebrow">Section 08 · Counter-Evidence &amp; Risk Checklist</div>
+      <h2>反证清单与核心风险提示：超级周期背后的五大暗礁</h2>
+      <p>电网与 AIDC 基础设施的景气度建立在“AI 算力持续高增 + 硬件供给长期刚性”的双重假设之上。以下四类核心反证风险一旦共振，将对板块估值与盈利预期形成剧烈冲击。</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">风险 01 · AI 算力 CapEx 消化期与能效跃升</div>
+          <h4>算法效率飞跃或云厂 ROI 承压引发“排队退单潮”</h4>
+          <p>当前北美电网 170–180 GW 的排队数据包含显著的乐观外推与重复报装。如果 2027–2028 年间大模型架构（如稀疏专家模型、低比特量化与专用推理 ASIC）使单位 Token 功耗大幅下降，或者头部云厂商因 AI 商业化变现滞后而阶段性缩减数据中心 CapEx，上游燃机、变压器与液冷的新增订单可能遭遇剧烈的“牛鞭效应”反噬。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>微软、谷歌、Meta、亚马逊四大云厂季度 CapEx 指引同比增速是否跌破 15%，以及第三方 IDC 租约签约率变化。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 02 · 2028–2029 全球产能集中释放</div>
+          <h4>变压器、开关与液冷 CDU 扩产潮终结卖方红利</h4>
+          <p>高毛利与长交期正吸引全球资本大规模扩建变压器工厂、燃气轮机铸造线与液冷 CDU 产线。历史经验表明，重电与机电制造行业的产能一旦在 2028–2029 年集中达产，若恰好撞上需求增速换挡，行业将迅速从“溢价抢货”切换为“库存去化与毛利率回归”。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>Eaton、Vertiv 与思源电气的在手订单环比增速、毛利率季度变化以及冷板/CDU 行业招标单价走势。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 03 · 工程可靠性与环保监管红线</div>
+          <h4>液冷漏液事故、PFAS 禁用与社区反数据中心浪潮</h4>
+          <p>单机柜价值高达数百万美元的 AI 服务器集群对液冷系统的零泄漏要求近乎苛刻，任何批次快接头失效都可能引发巨额赔偿与客户信任危机；同时，两相液冷涉及的氟化冷却液正面临欧美严苛的 PFAS 环保禁令；此外，德州、弗吉尼亚与欧洲多地社区对数据中心“推高居民电价、抢占水资源与燃气污染”的政治抵制正在升温。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>美国州级立法是否对数据中心征收专项电力基建附加费或强制无水冷审批，以及欧盟 PFAS 豁免清单动态。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 04 · 地缘关税与供应链本地化壁垒</div>
+          <h4>欧美贸易保护主义限制中国电力与液冷设备出海</h4>
+          <p>电网与数据中心被欧美列为国家关键基础设施（Critical Infrastructure）。尽管当前供给严重短缺迫使部分海外客户转向中国供应商，但美国关税加码、FEOC 实体限制以及网络安全审查，随时可能抬高中国变压器、开关与液冷组件进入北美核心云厂供应链的合规门槛。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>中国电力设备与温控企业在墨西哥、东南亚或欧洲本土化建厂的产能爬坡进度及北美直接营收占比变化。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="chapter" id="sec9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威参考来源</h2>
+      <ol class="ref-list">
+        <li><strong>International Energy Agency (IEA)</strong>: <em>Energy and AI Special Report</em>（2025 年全球数据中心耗电量 ~485 TWh，预计 2030 年攀升至 ~945 TWh）。 <a href="https://www.iea.org/" target="_blank" rel="noopener">https://www.iea.org/</a></li>
+        <li><strong>PJM Interconnection</strong>: <em>Long-Term Load Forecast &amp; Capacity Market Auction Reports (2025–2030)</em>（数据中心驱动约 30 GW 新增负荷与排队机制改革）。 <a href="https://www.pjm.com/" target="_blank" rel="noopener">https://www.pjm.com/</a></li>
+        <li><strong>ERCOT (Electric Reliability Council of Texas)</strong>: <em>Large Load Interconnection Queue &amp; Batch Zero Verification Reports</em>（170–180 GW+ 大负荷申请与约 91.1 GW 历史峰值对比）。 <a href="https://www.ercot.com/" target="_blank" rel="noopener">https://www.ercot.com/</a></li>
+        <li><strong>Grid Strategies &amp; NERC</strong>: <em>U.S. 5-Year Peak Load Growth Forecast Updates (&gt;166 GW) &amp; Long-Term Reliability Assessment</em>。 <a href="https://www.nerc.com/" target="_blank" rel="noopener">https://www.nerc.com/</a></li>
+        <li><strong>Ofgem &amp; UK NESO (National Energy System Operator)</strong>: <em>TMO4+ Connections Reform &amp; Great Britain Demand Queue Reports</em>（125 GW 总需求排队、数据中心占 ~73 GW 与 £712,500/MW 拟议承诺金）。 <a href="https://www.neso.energy/" target="_blank" rel="noopener">https://www.neso.energy/</a></li>
+        <li><strong>国家能源局 / 国家电网</strong>：《“十五五”新型电力系统与电网投资规划》（全国电网固定资产投资预计超 5 万亿元、国家电网计划投资 4 万亿元、新增约 15 回特高压直流及西电东送超 4.2 亿千瓦）。 <a href="https://www.nea.gov.cn/" target="_blank" rel="noopener">https://www.nea.gov.cn/</a></li>
+        <li><strong>GE Vernova (NYSE: GEV)</strong>: <em>Investor Updates &amp; Gas Power Backlog Disclosures</em>（燃机订单与槽位预订超 120 GW，产能排期锁至 2030–2031 年）。 <a href="https://www.gevernova.com/" target="_blank" rel="noopener">https://www.gevernova.com/</a></li>
+        <li><strong>Siemens Energy (ETR: ENR)</strong>: <em>FY2025/2026 Financial Results — Gas Services (~69 GW / €73B Backlog, BtB ~2.65) &amp; Grid Technologies (&gt;€51B Backlog)</em>。 <a href="https://www.siemens-energy.com/" target="_blank" rel="noopener">https://www.siemens-energy.com/</a></li>
+        <li><strong>Eaton Corporation (NYSE: ETN)</strong>: <em>Financial Results (&gt;$20B Electrical Backlog, 24.9% Record Segment Margin) &amp; Liquid-Cooled Solid-State Transformer (SST) 800 VDC Solutions</em>。 <a href="https://www.eaton.com/" target="_blank" rel="noopener">https://www.eaton.com/</a></li>
+        <li><strong>Vertiv Holdings Co. (NYSE: VRT)</strong>: <em>Q3 2026 Financial Results (~$4.3B Net Sales, +60%+ YoY; ~$14.65B FY26 Guidance Midpoint) &amp; 800 VDC Reference Architecture</em>。 <a href="https://www.vertiv.com/" target="_blank" rel="noopener">https://www.vertiv.com/</a></li>
+        <li><strong>NVIDIA &amp; Open Compute Project (OCP)</strong>: <em>800 VDC Architecture for Next-Generation Megawatt AI Factories</em>（Blackwell / Rubin 兆瓦级机柜供配电白皮书）。 <a href="https://www.nvidia.com/" target="_blank" rel="noopener">https://www.nvidia.com/</a></li>
+        <li><strong>Delta Electronics（台达电）&amp; LITEON（光宝科技）</strong>: <em>800 VDC In-Row Power Racks (660 kW–1 MW+, 98% PSU + BBU) &amp; 2.1–3.0 MW L2L CDU Product Releases</em>。 <a href="https://www.deltaww.com/" target="_blank" rel="noopener">https://www.deltaww.com/</a></li>
+        <li><strong>英维克（Shenzhen Envicool, 002837.SZ）</strong>：Coolinside 全链条液冷系统（累计交付超 500 MW）、泵驱两相冷板式液冷及宁夏中卫算电协同项目公开披露。 <a href="https://www.envicool.com/" target="_blank" rel="noopener">https://www.envicool.com/</a></li>
+        <li><strong>思源电气（Sieyuan Electric, 002028.SZ）</strong>：特高压主网一次设备（变压器/GIS/开关）及北美/海外电网出海业务公开披露。 <a href="https://www.sieyuan.com/" target="_blank" rel="noopener">https://www.sieyuan.com/</a></li>
+      </ol>
+      <div class="footer-note">本报告基于截至 2026 年 12 月 13 日的公开一手披露、企业财报与行业工程基准编制，所有交互测算器结果均为敏感性分析模型，不构成具体证券投资建议。</div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy for TOC
+  const sections = document.querySelectorAll('section.chapter');
+  const navLinks = document.querySelectorAll('.toc a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -65% 0px' });
+  sections.forEach(s => observer.observe(s));
+
+  // 2. Calculator 1: AIDC Power & Liquid Cooling CapEx / PUE
+  const aidcPresets = {
+    air:  { mw: 100, capex: 9.5,  pue: 1.38, elec: 0.085 },
+    dlc:  { mw: 100, capex: 10.5, pue: 1.15, elec: 0.085 },
+    hvdc: { mw: 100, capex: 11.2, pue: 1.10, elec: 0.085 },
+    west: { mw: 100, capex: 7.5,  pue: 1.12, elec: 0.045 }
+  };
+
+  const aEls = {
+    mw: document.getElementById('ina-mw'),
+    capex: document.getElementById('ina-capex'),
+    pue: document.getElementById('ina-pue'),
+    elec: document.getElementById('ina-elec')
+  };
+
+  function updateAIDC() {
+    const mw = parseFloat(aEls.mw.value);
+    const capexPerMW = parseFloat(aEls.capex.value); // $M/MW
+    const pue = parseFloat(aEls.pue.value);
+    const elec = parseFloat(aEls.elec.value); // $/kWh
+
+    document.getElementById('va-mw').textContent = mw + ' MW';
+    document.getElementById('va-capex').textContent = '$' + capexPerMW.toFixed(1) + ' M';
+    document.getElementById('va-pue').textContent = pue.toFixed(2);
+    document.getElementById('va-elec').textContent = '$' + elec.toFixed(3) + '/kWh';
+
+    const totalCapexM = mw * capexPerMW; // $M
+    const gridMW = mw * pue;
+    // Assume 85% average IT load factor across 8760 hours/yr
+    const annualKWh = mw * 1000 * pue * 8760 * 0.85;
+    const annualOpexM = (annualKWh * elec) / 1e6;
+
+    // Baseline air-cooling PUE = 1.38, baseline CapEx = $9.5M/MW
+    const baseOpexM = (mw * 1000 * 1.38 * 8760 * 0.85 * elec) / 1e6;
+    const annualSaveM = baseOpexM - annualOpexM;
+    const extraCapexM = Math.max(0, (capexPerMW - 9.5) * mw);
+
+    document.getElementById('outa-capex').textContent = totalCapexM >= 1000
+      ? '$' + (totalCapexM / 1000).toFixed(2) + ' B'
+      : '$' + Math.round(totalCapexM).toLocaleString() + ' M';
+    document.getElementById('outa-grid').textContent = gridMW.toFixed(1) + ' MW';
+    document.getElementById('outa-opex').textContent = '$' + annualOpexM.toFixed(1) + ' M/年';
+
+    const saveEl = document.getElementById('outa-save');
+    if (annualSaveM > 0.1) {
+      saveEl.textContent = '+$' + annualSaveM.toFixed(1) + ' M/年';
+      saveEl.className = 'calc-out-val highlight';
+    } else if (annualSaveM < -0.1) {
+      saveEl.textContent = '-$' + Math.abs(annualSaveM).toFixed(1) + ' M/年';
+      saveEl.className = 'calc-out-val danger';
+    } else {
+      saveEl.textContent = '基准风冷';
+      saveEl.className = 'calc-out-val';
+    }
+
+    const pbEl = document.getElementById('outa-pb');
+    if (annualSaveM > 0.1 && extraCapexM > 0) {
+      const pb = extraCapexM / annualSaveM;
+      pbEl.textContent = pb.toFixed(1) + ' 年';
+      pbEl.className = 'calc-out-val ' + (pb <= 4.0 ? 'highlight' : 'warn');
+    } else if (annualSaveM > 0.1 && extraCapexM === 0) {
+      pbEl.textContent = '即刻回本';
+      pbEl.className = 'calc-out-val highlight';
+    } else {
+      pbEl.textContent = '--';
+      pbEl.className = 'calc-out-val';
+    }
+
+    const verdict = document.getElementById('outa-verdict');
+    if (pue <= 1.18) {
+      verdict.innerHTML = '<strong>能效评估（高性价比液冷区间）：</strong>在 PUE <strong>' + pue.toFixed(2) + '</strong> 下，100 MW 等效园区较传统风冷（PUE 1.38）每年节省非 IT 电力支出约 <strong>$' + annualSaveM.toFixed(1) + 'M</strong>，且同等市电指标下可多塞入约 <strong>' + Math.round((1.38 / pue - 1) * 100) + '%</strong> 的有效 GPU 算力负载。';
+    } else {
+      verdict.innerHTML = '<strong>能效评估（高 PUE 挤压算力容量）：</strong>当前 PUE <strong>' + pue.toFixed(2) + '</strong> 意味着超过 ' + Math.round((pue - 1) / pue * 100) + '% 的宝贵电网配额消耗在制冷与配电损耗上；在高电价与并网稀缺区域，升级冷板液冷与 800V 直流供电具有极强经济必然性。';
+    }
+  }
+
+  Object.values(aEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#aidc-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateAIDC();
+  }));
+
+  document.querySelectorAll('#aidc-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#aidc-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = aidcPresets[btn.dataset.aidc];
+      Object.keys(p).forEach(k => { aEls[k].value = p[k]; });
+      updateAIDC();
+    });
+  });
+
+  // 3. Calculator 2: BTM Gas/Microgrid Time-to-Power Value
+  const bEls = {
+    yr: document.getElementById('inb-yr'),
+    btm: document.getElementById('inb-btm'),
+    rev: document.getElementById('inb-rev')
+  };
+
+  function updateBTM() {
+    const yr = parseFloat(bEls.yr.value);
+    const btm = parseFloat(bEls.btm.value);
+    const rev = parseFloat(bEls.rev.value);
+
+    document.getElementById('vb-yr').textContent = yr.toFixed(1) + ' 年';
+    document.getElementById('vb-btm').textContent = '$' + btm.toFixed(1) + ' M/MW';
+    document.getElementById('vb-rev').textContent = '$' + rev.toFixed(1) + ' M/MW·年';
+
+    const gain = yr * rev;
+    const net = gain - btm;
+    const net100 = net * 100;
+
+    document.getElementById('outb-gain').textContent = '$' + gain.toFixed(2) + ' M';
+    const netEl = document.getElementById('outb-net');
+    netEl.textContent = (net >= 0 ? '+$' : '-$') + Math.abs(net).toFixed(2) + ' M';
+    netEl.className = 'calc-out-val ' + (net >= 0 ? 'highlight' : 'danger');
+    document.getElementById('outb-100').textContent = (net100 >= 0 ? '+$' : '-$') + Math.abs(Math.round(net100)).toLocaleString() + ' M';
+
+    const verdict = document.getElementById('outb-verdict');
+    if (net > 0.5) {
+      verdict.innerHTML = '<strong>投资结论（强烈倾向表后自备电源 BTM）：</strong>提前 <strong>' + yr.toFixed(1) + ' 年</strong> 通电所释放的单 MW 算力现金流（$' + gain.toFixed(2) + 'M）远超自备燃机/微网溢价（$' + btm.toFixed(1) + 'M），100 MW 园区净时间套利高达 <strong>$' + Math.round(net100).toLocaleString() + 'M</strong>，这正是北美抢购燃机槽位的底层财务逻辑。';
+    } else if (net >= 0) {
+      verdict.innerHTML = '<strong>投资结论（边缘平衡区）：</strong>自备电源的时间套利收益略高于设备溢价，需结合天然气燃料价格与当地环保碳排审批难度综合决策。';
+    } else {
+      verdict.innerHTML = '<strong>投资结论（优先等待常规电网接入）：</strong>当前提前通电时间较短或算力单位租金偏低，难以覆盖自备电源 CapEx 溢价，建议优先选择具备现成变电余量的绿电枢纽。';
+    }
+  }
+
+  Object.values(bEls).forEach(el => el.addEventListener('input', updateBTM));
+
+  updateAIDC();
+  updateBTM();
+})();
+</script>
+</body>
+</html>

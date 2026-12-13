@@ -1,0 +1,1357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI 端侧硬件与空间计算｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #4f46e5;
+    --primary-light: #eef2ff;
+    --primary-border: #c7d2fe;
+    --accent: #0d9488;
+    --accent-light: #f0fdfa;
+    --accent-border: #99f6e4;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 48%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(13, 148, 136, 0.2);
+    border: 1px solid rgba(94, 234, 212, 0.35);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 16.5px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #a5b4fc; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 232px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.teal { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 14px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 6px; border-top: 1px dashed var(--border); line-height: 1.5; }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 16.5px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+  }
+  .formula-box.teal .f-expr { color: #5eead4; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.5; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    margin: 18px 0 22px;
+  }
+  .calc-box.teal {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border-color: var(--accent-border);
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary); }
+  .calc-box.teal .calc-title { color: var(--accent); }
+  .calc-tag { font-size: 11.5px; color: var(--text-muted); }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.four { grid-template-columns: repeat(4, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .ctrl label span { color: var(--primary); font-weight: 700; }
+  .calc-box.teal .ctrl label span { color: var(--accent); }
+  .ctrl input[type="range"] {
+    width: 100%;
+    accent-color: var(--primary);
+    cursor: pointer;
+  }
+  .calc-box.teal .ctrl input[type="range"] {
+    accent-color: var(--accent);
+  }
+  .ctrl select {
+    width: 100%;
+    padding: 6px 8px;
+    border-radius: 6px;
+    border: 1px solid var(--border-strong);
+    background: #fff;
+    font-size: 13px;
+    color: var(--text);
+  }
+  .calc-results {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .res-card {
+    background: #ffffff;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+  }
+  .res-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 4px; }
+  .res-val { font-size: 19px; font-weight: 800; color: var(--text); line-height: 1.2; }
+  .res-sub { font-size: 11px; color: var(--text-muted); margin-top: 3px; }
+  .calc-insight {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: rgba(255,255,255,0.75);
+    border-radius: 6px;
+    padding: 10px 12px;
+    border: 1px dashed var(--primary-border);
+  }
+  .calc-box.teal .calc-insight { border-color: var(--accent-border); }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    position: relative;
+    padding-left: 32px;
+    margin-bottom: 10px;
+    font-size: 13.3px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-weight: 700;
+    color: var(--primary);
+    font-size: 12.5px;
+  }
+  .ref-list a {
+    color: var(--primary);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  /* Responsive */
+  @media (max-width: 960px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .stage-grid, .trend-grid, .formula-grid { grid-template-columns: 1fr; }
+    .calc-controls, .calc-controls.four { grid-template-columns: repeat(2, 1fr); }
+    .calc-results { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .calc-controls, .calc-controls.four, .calc-results { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">消费电子 · 硬科技深度研报 · 2026.12.13 V2 新增基线</div>
+    <h1>AI 端侧硬件与空间计算：眼镜接棒物理入口、头显路线重构与光学芯片降本竞速</h1>
+    <p class="hero-sub">2025–2026 年，手机之后的新一代个人计算入口完成了关键的“形态大分化”：重度 VR/MR 头显因重量与高价受限于专业与极客圈层，而“轻量化 AI 眼镜 + 无屏生物传感可穿戴”率先跑通千万级出货与十亿美元级订阅营收。围绕 Micro-LED、碳化硅（SiC）光波导、高通 AR1/XR2+ 与多模态 AI Agent 的供应链与生态决战已经全面打响。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">700万+ 副<span>FY2025</span></div>
+        <div class="kpi-label">依视路陆逊梯卡 2025 年智能眼镜销量突破 700 万副（同比增至 3 倍），Meta Ray-Ban Display 首发需求超预期 300%+（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">100万+ 台<span>雷鸟破百万</span></div>
+        <div class="kpi-label">雷鸟创新至 2026Q3 全球累计出货破百万台成全球第二；中国智能眼镜 2026H1 销量 90.9 万台（同比 +85.5%）并纳入国补（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">$10–11B<span>双百亿估值</span></div>
+        <div class="kpi-label">Oura 年营收破 10 亿美元（估值 110 亿美元）；Whoop 2026.3 融资 5.75 亿美元（估值 101 亿美元，年化预订额 11 亿美元）（公开披露）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">$1,799<span>vs $3,499</span></div>
+        <div class="kpi-label">三星 Galaxy XR（Project Moohan）以 $1,799 首发 Android XR，直击 Apple Vision Pro M5（$3,499）的半价带（公开披露）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <nav class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec-1" class="active">01 · 行业拐点与核心判断</a></li>
+      <li><a href="#sec-2">02 · AI 眼镜全球与本土竞速</a></li>
+      <li><a href="#sec-3">03 · 轻量化空间计算头显重构</a></li>
+      <li><a href="#sec-4">04 · AI 可穿戴健康与随身硬件</a></li>
+      <li><a href="#sec-5">05 · 光学、芯片与电池三角约束</a></li>
+      <li><a href="#sec-6">06 · 交互范式与端云算力协同</a></li>
+      <li><a href="#sec-7">07 · BOM 成本与订阅 UE 测算</a></li>
+      <li><a href="#sec-8">08 · 产业链价值分配与护城河</a></li>
+      <li><a href="#sec-9">09 · 2027–2028 跟踪仪表盘与信源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 供应链拆解 / 测算假设<br>
+      独立单文件离线可浏览
+    </div>
+  </nav>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section id="sec-1" class="chapter">
+      <div class="chapter-eyebrow">01 · EXECUTIVE THESIS</div>
+      <h2>行业拐点与核心判断：重头显遇冷，AI 眼镜与无屏可穿戴接棒“后手机时代”物理入口</h2>
+      <p>智能手机统治个人计算近二十年，其本质壁垒在于“全天候随身 + 多模态传感器集群 + 应用生态闭环”。当生成式 AI 在 2024–2026 年从文本对话框进化为具备实时视觉、语音与环境记忆的 <strong>Multimodal Agent</strong> 时，手机“需要掏出、解锁、点按”的交互摩擦反而成为 AI 感知真实世界的瓶颈。然而，市场在 2025–2026 年用真金白银给出了一次残酷而清晰的形态筛选：<strong>任何试图以 500g 以上封闭式头显强行替代手机/PC 的路线均遭遇增长天花板，而“25–50g 轻量化 AI 眼镜”与“零屏幕全天候健康/随身传感硬件”成为真正跑通大众放量的两大赢家</strong>。</p>
+
+      <div class="callout teal">
+        <div class="callout-title">核心研判（2026年12月基准）</div>
+        2026 年是 AI 端侧硬件从“尝鲜配件”迈向“独立新品类”的确认年：<strong>AI 眼镜</strong>已跨越千万台级全球年出货门槛，产品重心正从“无屏音频+第一人称拍摄”加速跃迁至<strong>“单/双目轻显示 HUD + 神经/手势微交互 + AI Agent 随身助理”</strong>；<strong>无屏可穿戴</strong>（Oura / Whoop）证明了“精准连续生物数据 + AI 健康洞察 + 高复购订阅制”可支撑百亿美元估值；而决定 2027–2028 年格局的胜负手，在于<strong>Micro-LED + 光波导的 BOM 降本斜率</strong>、<strong>配镜时尚渠道掌控力</strong>，以及<strong>硬件毛利能否覆盖云端多模态推理 Token 成本</strong>。
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核心判断维度</th>
+              <th>2025–2026 一手证据（公开披露）</th>
+              <th>可能推翻判断的反证 / 2027–2028 跟踪信号</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. AI 眼镜跑通千万级放量，正式步入“有显元年”</strong></td>
+              <td>依视路陆逊梯卡 2025 年售出超 700 万副智能眼镜（同比增至 3 倍）；Meta 于 2025.9 推出带单目彩色显示与 EMG 腕带的 Ray-Ban Display（$799），美国首销需求超预期 300%+；中国 2026H1 销量 90.9 万台（同比 +85.5%），雷鸟累计出货破百万台。</td>
+              <td>若带显示 AI 眼镜因重量（&gt;50g）、续航不足 4 小时、户外可视性差或近视配镜成本过高，导致 2027 年退货率居高不下与日活留存滑坡，行业可能退回纯音频/拍摄形态。</td>
+            </tr>
+            <tr>
+              <td><strong>2. 空间计算头显进入“高价收缩、开放破局”期</strong></td>
+              <td>Apple Vision Pro 于 2025 年底升级 M5 芯片与 120Hz，但维持 $3,499 售价致大众渗透仍受限，倒逼苹果重估头显路线图；三星 Galaxy XR（Project Moohan）以 $1,799 首发 Android XR + Gemini，成为开放阵营标杆。</td>
+              <td>若苹果在 2027–2028 年推出定价 $1,500–$2,000、重量压低至 350g 以内的轻量化空间计算新品，或杀手级空间办公/娱乐应用爆发，头显市场有望二次重启。</td>
+            </tr>
+            <tr>
+              <td><strong>3. 健康可穿戴跑通“硬件 + 高粘性订阅”双百亿估值</strong></td>
+              <td>Oura 2025 年营收破 10 亿美元（付费会员超 500 万，估值 110 亿美元）；Whoop 2026 年 3 月完成 5.75 亿美元 G 轮融资（估值 101 亿美元，2025 年化预订额 11 亿美元并实现正向经营现金流），5.0/MG 引入 FDA 认证 ECG 与分层会员。</td>
+              <td>若苹果、三星将同等精度的连续无创血压/代谢/长寿评分免费集成进 Apple Watch 与 Galaxy Ring 且不收月费，独立健康可穿戴品牌的订阅续费率将面临严峻分流。</td>
+            </tr>
+            <tr>
+              <td><strong>4. OpenAI + Jony Ive 引领“去屏幕随身 AI 硬件”悬念</strong></td>
+              <td>OpenAI 2025 年中以约 65 亿美元收购 Jony Ive 团队 <em>io</em>，硬件设计于 2026 年中定型，但 2026 年底确认正式发布与商业出货顺延至 2027 年初，明确规避早期 AI Pin 失败陷阱。</td>
+              <td>若 2027 年初发布的 OpenAI 硬件在独立联网续航、端云延迟或高频使用场景上仍无法摆脱对智能手机的依赖，随身无屏 AI 硬件可能重演“高预期低留存”魔咒。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：AI 端侧硬件与空间计算五大形态的“全天候佩戴率 vs 信息交互带宽”象限（2026年12月）</div>
+        <div class="chart-sub">横轴：全天候日常佩戴舒适度与社交接受度；纵轴：视觉/空间/多模态交互信息带宽（气泡大小示意 2026–2030 潜在年出货规模；综合公开数据与行业评估）</div>
+        <svg viewBox="0 0 760 360" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI端侧硬件五大形态象限图">
+          <rect x="0" y="0" width="760" height="360" fill="#ffffff" rx="8"/>
+          <rect x="70" y="25" width="320" height="145" fill="#f8fafc"/>
+          <rect x="390" y="25" width="330" height="145" fill="#eef2ff" opacity="0.65"/>
+          <rect x="70" y="170" width="320" height="140" fill="#fffbeb" opacity="0.55"/>
+          <rect x="390" y="170" width="330" height="140" fill="#f0fdfa" opacity="0.65"/>
+          <line x1="70" y1="170" x2="720" y2="170" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+          <line x1="390" y1="25" x2="390" y2="310" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="5,4"/>
+          <line x1="70" y1="310" x2="720" y2="310" stroke="#334155" stroke-width="1.8"/>
+          <line x1="70" y1="25" x2="70" y2="310" stroke="#334155" stroke-width="1.8"/>
+          <text x="82" y="44" font-size="11.5" fill="#64748b" font-weight="600">极致沉浸 · 居家/办公场景受限区</text>
+          <text x="530" y="44" font-size="11.5" fill="#4f46e5" font-weight="700">终极主战场 · 轻量化全天候入口区</text>
+          <text x="82" y="298" font-size="11.5" fill="#b45309" font-weight="600">形态探索期 · 场景验证区</text>
+          <text x="530" y="298" font-size="11.5" fill="#0d9488" font-weight="600">高频刚需 · 无感陪伴与订阅变现区</text>
+          <text x="395" y="342" text-anchor="middle" font-size="12.5" fill="#334155" font-weight="700">全天候日常佩戴舒适度与社交接受度 →</text>
+          <text x="22" y="170" text-anchor="middle" font-size="12.5" fill="#334155" font-weight="700" transform="rotate(-90 22 170)">视觉呈现与多模态交互带宽 →</text>
+
+          <!-- 1. Display AI/AR Glasses -->
+          <circle cx="520" cy="95" r="38" fill="#4f46e5" opacity="0.2" stroke="#4f46e5" stroke-width="2"/>
+          <circle cx="520" cy="95" r="5" fill="#4f46e5"/>
+          <text x="520" y="83" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">带显示 AI/AR 眼镜</text>
+          <text x="520" y="99" text-anchor="middle" font-size="10.5" fill="#3730a3">Ray-Ban Display / 雷鸟 / Rokid</text>
+          <text x="520" y="113" text-anchor="middle" font-size="10" fill="#475569">光学降本冲刺主战场</text>
+
+          <!-- 2. Audio/Camera AI Glasses -->
+          <circle cx="635" cy="195" r="42" fill="#0d9488" opacity="0.22" stroke="#0d9488" stroke-width="2"/>
+          <circle cx="635" cy="195" r="5" fill="#0d9488"/>
+          <text x="635" y="183" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">无屏拍摄/音频 AI 眼镜</text>
+          <text x="635" y="199" text-anchor="middle" font-size="10.5" fill="#115e59">Ray-Ban Meta / 小米 / 夸克</text>
+          <text x="635" y="213" text-anchor="middle" font-size="10" fill="#475569">千万级出货基本盘</text>
+
+          <!-- 3. Health Rings & Straps -->
+          <circle cx="615" cy="272" r="28" fill="#0f766e" opacity="0.18" stroke="#0f766e" stroke-width="1.8"/>
+          <text x="615" y="269" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">无屏健康指环/腕带</text>
+          <text x="615" y="284" text-anchor="middle" font-size="10" fill="#115e59">Oura 4 / Whoop 5.0</text>
+
+          <!-- 4. Spatial Computing Headsets -->
+          <circle cx="195" cy="82" r="32" fill="#6d28d9" opacity="0.2" stroke="#6d28d9" stroke-width="2"/>
+          <text x="195" y="75" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">空间计算 MR 头显</text>
+          <text x="195" y="90" text-anchor="middle" font-size="10" fill="#5b21b6">Vision Pro M5 / Galaxy XR</text>
+          <text x="195" y="103" text-anchor="middle" font-size="9.5" fill="#475569">高算力 · 专业/居家沉浸</text>
+
+          <!-- 5. Ambient AI Companion -->
+          <circle cx="275" cy="238" r="26" fill="#d97706" opacity="0.2" stroke="#b45309" stroke-width="1.8"/>
+          <text x="275" y="234" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">去屏幕随身 AI 伴侣</text>
+          <text x="275" y="249" text-anchor="middle" font-size="10" fill="#92400e">OpenAI + io（2027初）</text>
+        </svg>
+        <div class="chart-note">注：智能手机因屏幕交互与重量平衡处于成熟稳态；AI 端侧硬件的核心演进方向是在“不增加人体佩戴负担”的前提下，持续向右上方（高佩戴率 + 高视觉/多模态信息带宽）迁徙。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="sec-2" class="chapter">
+      <div class="chapter-eyebrow">02 · AI GLASSES GLOBAL &amp; CHINA RACE</div>
+      <h2>AI 眼镜竞速：Meta“一超”迈入显示时代，Android XR 与中国四强全面围剿</h2>
+      <p>2025–2026 年，智能眼镜正式完成了从“极客 AR 玩具”到“主流消费电子品类”的蜕变。根据 IDC、Omdia 等行业机构口径，<strong>2025 年全球 AI 眼镜出货量跃升至约 870 万～1,450 万台区间</strong>（不同机构对纯音频与带摄像头统计口径略有差异），而中国市场年出货量达 250 万～290 万台，同比暴增 80%–120%（公开披露）。步入 2026 年，增长势头进一步加速，全球市场呈现出<strong>“海外 Meta 一超领跑、Android XR 联盟反攻、中国四强贴身肉搏”</strong>的三极格局。</p>
+
+      <h3>1. 海外阵营：Meta 与依视路陆逊梯卡统治 70%–80% 份额，Display 版引爆需求</h3>
+      <p>Meta 与全球眼镜巨头<strong>依视路陆逊梯卡（EssilorLuxottica）</strong>的合作被证明是消费电子史上最成功的跨界渠道绑定之一。依视路陆逊梯卡披露，<strong>2025 年全年 Ray-Ban 与 Oakley 智能眼镜销量突破 700 万副</strong>，达到此前年销量的三倍，推动 Meta 占据全球智能眼镜约 <strong>70%–80%</strong> 的压倒性份额，出货体量甚至反超 Meta 自身的 Quest VR 头显产品线（公开披露）。</p>
+      <p>更具里程碑意义的动作发生在 <strong>2025 年 9 月</strong>：Meta 正式推出消费级带显示 AI 眼镜 <strong>Meta Ray-Ban Display</strong>（9 月 30 日开售，定价 <strong>799 美元</strong>，套装内含用于手势与神经微信号操控的 <strong>Meta Neural Band</strong> 肌电腕带）。该产品在镜片内集成全彩单目 HUD 光波导显示，可实现实时翻译字幕、步行导航、消息预览与 AI 视觉问答。其美国市场初期需求超出内部预测 <strong>300% 以上</strong>，一度迫使 Meta 推迟部分海外市场铺货节奏，并推动上游光学引擎与 Lumus 等光波导供应链在 2026 年大幅扩产（公开披露）。</p>
+      <p>面对 Meta 的先发垄断，<strong>谷歌（Google）</strong>联合高通推出统一空间计算与眼镜操作系统 <strong>Android XR</strong>，以深度内置的 <strong>Gemini 多模态大模型</strong>为核心卖点，迅速拉拢<strong>三星（Samsung）</strong>以及 <strong>Gentle Monster、Warby Parker</strong> 等时尚眼镜品牌结成开放生态联盟，在 2026 年正式向 Meta 的封闭硬件体系发起正面反击（公开披露）。</p>
+
+      <h3>2. 中国阵营：国补催化 + 百镜大战，雷鸟、Rokid、小米、阿里夸克四强成型</h3>
+      <p>2026 年，中国消费电子“以旧换新”国家补贴政策首次将<strong>智能眼镜纳入补贴清单（享 15%、最高 500 元补贴）</strong>，极大降低了千元至两千元级 AI 眼镜的尝鲜门槛。洛图科技数据显示，<strong>2026 年上半年中国智能眼镜全渠道销量达 90.9 万台，同比大涨 85.5%</strong>（公开披露）。与海外 Meta 一家独大不同，中国市场形成了“光学 AR 原生派”与“手机/互联网巨头派”并驾齐驱的四强格局：</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>代表品牌 / 阵营</th>
+              <th>核心产品线与路线</th>
+              <th>2025–2026 市场份额与出货里程碑（公开披露）</th>
+              <th>核心护城河与生态打法</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Meta × EssilorLuxottica</strong><br><span class="badge b-purple">全球霸主</span></td>
+              <td>Ray-Ban Meta（无屏）+ <strong>Meta Ray-Ban Display</strong>（$799 单目彩显 + EMG 腕带）</td>
+              <td>2025 年销量超 700 万副，全球市占率约 70%–80%；Display 版美国首销超预期 300%+。</td>
+              <td>全球顶级时尚眼镜设计与线下配镜零售网络 + Llama 多模态大模型 + 自研 EMG 肌电交互。</td>
+            </tr>
+            <tr>
+              <td><strong>Google Android XR 联盟</strong><br><span class="badge b-blue">开放生态</span></td>
+              <td>Android XR 轻量化眼镜（三星 / Gentle Monster / Warby Parker 合作款）</td>
+              <td>2026 年生态硬件陆续面世，与三星 Galaxy XR 头显共用底层 OS 与应用生态。</td>
+              <td>Gemini 实时多模态视觉理解 + Google Maps/Translate 原生服务 + 时尚眼镜品牌联名。</td>
+            </tr>
+            <tr>
+              <td><strong>雷鸟创新（RayNeo）</strong><br><span class="badge b-green">中国领跑</span></td>
+              <td>AR 观影 + 拍摄 AI 眼镜 + 轻量化有显 AI 眼镜（自研光引擎与波导）</td>
+              <td>截至 2026Q3 <strong>全球累计出货量突破 100 万台</strong>（全球第二）；2026H1 中国线上销量份额第一（18.9%），AR 细分份额近 28.5%。</td>
+              <td>全链路自研光学 + 自建光学产线，在 Micro-LED 与光波导成本控制、良率爬坡上具备先发优势。</td>
+            </tr>
+            <tr>
+              <td><strong>Rokid（乐奇）</strong><br><span class="badge b-teal">有显标杆</span></td>
+              <td>Rokid Glasses / Rokid Color + Rokid Ring 交互戒指（带显示光波导）</td>
+              <td>2026H1 中国线上智能眼镜销量榜第二（16.7% 份额）；带显示 AI 眼镜细分出货稳居全球与国内前列。</td>
+              <td>主打实时翻译、演讲提词与轻办公商务场景，高客单价与海外政商及极客圈层口碑突出。</td>
+            </tr>
+            <tr>
+              <td><strong>小米（Xiaomi）</strong><br><span class="badge b-amber">规模走量</span></td>
+              <td>小米 AI 眼镜 / Pro 系列（无屏第一人称 Vlog 拍摄 + 小爱/大模型）</td>
+              <td>全球智能眼镜出货量稳居行业前列，中国无屏拍摄 AI 眼镜核心走量主力。</td>
+              <td>极致供应链整合压低千元级门槛 + 庞大手机存量用户 + 人车家全生态无缝联动。</td>
+            </tr>
+            <tr>
+              <td><strong>阿里（夸克 / 千问）</strong><br><span class="badge b-blue">超级助理</span></td>
+              <td>夸克 AI 眼镜 S1 / G1 及千问 AI 眼镜双线布局（空间显示 + 拍摄）</td>
+              <td>2025 年底发布后迅速冲入第一梯队，部分统计周期阿里系线上总份额超 17%，多次登顶电商大促 XR 热卖榜。</td>
+              <td>深度打通通义千问大模型、支付宝“看一下支付”、高德实景导航与淘宝识图比价闭环。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="sec-3" class="chapter">
+      <div class="chapter-eyebrow">03 · SPATIAL COMPUTING HEADSETS REALIGNMENT</div>
+      <h2>轻量化空间计算头显：Apple Vision Pro 守高地，Samsung Galaxy XR 半价破局</h2>
+      <p>与 AI 眼镜的狂飙突进形成鲜明对比，全封闭式混合现实（MR）与空间计算头显在 2025–2026 年经历了深刻的现实主义回调。行业共识已经彻底明确：在光学模组与电池无法将整机重量压降至 200g 以内之前，头显不可能取代笔记本电脑成为大众全天候设备，而是定位为<strong>“高端空间生产力巨幕 + 专业仿真/医疗/设计工具 + 沉浸式影音娱乐终端”</strong>。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">Apple Vision Pro（M5 迭代版）</div>
+            <span class="badge b-gray">$3,499 · 路线图校准</span>
+          </div>
+          <p>2025 年底，苹果推出搭载 <strong>M5 芯片</strong>的 Vision Pro 刷新版，将 Micro-OLED 屏幕刷新率提升至 <strong>120Hz</strong>，并标配受力更均衡的 Dual Knit Band 头带，进一步强化了空间渲染算力与 Mac 虚拟超宽屏办公体验（公开披露）。</p>
+          <p>然而，<strong>3,499 美元</strong>的起售价与偏重的佩戴体验，使其依然难以突破小众极客与企业级客户圈层。多方供应链与行业追踪显示，低于预期的消费级普及速度已促使苹果在 2026 年重新校准内部空间计算硬件路线图，将更多研发资源向更轻量化、更亲民的眼镜/轻头显形态倾斜（公开披露）。</p>
+          <div class="card-meta">核心护城河：visionOS 顶级空间 UI 交互、Mac 生态无缝串流与最高规格硅基 OLED 显示素质。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">Samsung Galaxy XR（Project Moohan）</div>
+            <span class="badge b-blue">$1,799 · Android XR 首发旗舰</span>
+          </div>
+          <p>由三星、谷歌与高通三方联合打造的 <strong>Samsung Galaxy XR（原代号 Project Moohan）</strong>于 <strong>2025 年 10 月 21 日正式发布、10 月 31 日开售</strong>，起售价定在 <strong>1,799 美元</strong>——恰好卡位 Apple Vision Pro 的半价区间（公开披露）。</p>
+          <p>硬件上配备双 4K Micro-OLED 显示屏与高通 <strong>Snapdragon XR2+ Gen 2</strong> 芯片；软件上作为 <strong>Android XR</strong> 首发标杆，原生兼容海量 Android 应用生态并深度融合 <strong>Google Gemini 多模态 AI</strong>（支持全视角圈选搜索、实时空间问答与语音控制桌面布局）。三星以此确立了空间计算底座，并在 2026 年顺势向轻量化 Android XR 智能眼镜延伸（公开披露）。</p>
+          <div class="card-meta">核心策略：用半价硬件 + 开放 Android 生态 + Gemini AI 入口，破解封闭高价头显的“无应用可用”僵局。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="sec-4" class="chapter">
+      <div class="chapter-eyebrow">04 · AI HEALTH WEARABLES &amp; AMBIENT COMPANIONS</div>
+      <h2>AI 可穿戴健康与随身新硬件：百亿美元订阅帝国与 OpenAI 硬件供应链动向</h2>
+      <p>在“眼镜”与“头显”之外，2025–2026 年 AI 端侧硬件最令人瞩目的商业奇迹，诞生于看似最克制的<strong>“无屏幕生物传感可穿戴”</strong>赛道。Oura 与 Whoop 用十亿美元级别的年收入证明：用户并不总需要另一块屏幕来分散注意力，但极度愿意为<strong>“24 小时无感采集的生理信号 + AI 长寿/恢复洞察”</strong>持续支付高毛利年度订阅费。</p>
+
+      <h3>1. Oura Health 与 Whoop：估值双双站上百亿美元，商业模式殊途同归</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>指标维度</th>
+              <th>Oura Health（Oura Ring 4）</th>
+              <th>Whoop（Whoop 5.0 / Whoop MG）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>最新估值与资本动态</strong></td>
+              <td>E 轮后估值达 <strong>110 亿美元</strong>；曾探讨 150–160 亿美元 IPO 目标，后暂缓上市节奏（公开披露）。</td>
+              <td>2026 年 3 月完成 <strong>5.75 亿美元 G 轮融资</strong>（Collaborative Fund 领投），估值跃升至 <strong>101 亿美元</strong>（公开披露）。</td>
+            </tr>
+            <tr>
+              <td><strong>营收 / 预订规模</strong></td>
+              <td>2025 全年营收突破 <strong>10 亿美元</strong>，2026 年中滚动 12 个月（TTM）营收站上 12–14 亿美元区间。</td>
+              <td>2025 年预订额同比暴增 <strong>103%</strong>，年底年化预订运行率达 <strong>11 亿美元</strong>，并实现正向经营现金流。</td>
+            </tr>
+            <tr>
+              <td><strong>硬件形态与技术升级</strong></td>
+              <td><strong>Oura Ring 4</strong>：全钛/陶瓷无屏智能戒指，采用新一代 Smart Sensing 架构（信号通路翻倍），主打睡眠、女性健康与长寿追踪。</td>
+              <td><strong>Whoop 5.0 &amp; MG</strong>：14 天+ 超长续航无屏腕带/体带，引入与 Buck 研究所合作的生理年龄（Whoop Age），MG 版具备 <strong>FDA 认证 ECG</strong> 与血压趋势监测。</td>
+            </tr>
+            <tr>
+              <td><strong>变现模型与会员规模</strong></td>
+              <td>“硬件销售（约 80%）+ 月度订阅（约 20%，$5.99/月）”双轮驱动；全球付费会员突破 <strong>500 万</strong>（女性用户占比超 70%）。</td>
+              <td><strong>纯硬件绑定订阅制</strong>（不单卖硬件）：WHOOP One（~$199/年）、Peak（~$239/年）、Life/MG（~$359/年），叠加血液检测等增值服务。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>2. OpenAI × Jony Ive（io）：65 亿美元豪赌“第三台设备”，剑指 2027 年初</h3>
+      <p>在无屏随身 AI 伴侣方向，早期创业公司（如 Humane AI Pin、Rabbit R1）因算力延迟高、电池发热严重且场景被手机完全覆盖而折戟，但科技巨头并未放弃对“手机与笔记本之后的第三台核心计算设备”的探索。<strong>2025 年中，OpenAI 以约 65 亿美元估值收购前苹果首席设计师 Jony Ive 创立的硬件设计公司 <em>io</em></strong>，迅速成为全球消费电子供应链最受关注的变量（公开披露）。</p>
+      <p>根据 2026 年底的公开进展，该项目的核心工业设计已于 <strong>2026 年中定型</strong>，但原定 2026 年底的公开亮相与商业出货时间表已正式顺延至 <strong>2027 年初</strong>（公开披露）。与早期笨重的胸针形态不同，OpenAI + io 的产品定位为<strong>完全无屏的环境感知计算伴侣（Ambient Computing Companion）</strong>，强调极致的自然对话流、上下文持续记忆与桌面/随身无缝切换。其成败将成为检验“大模型厂商能否自建消费级硬件入口、绕开苹果/谷歌应用商店税”的终极试金石。</p>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="sec-5" class="chapter">
+      <div class="chapter-eyebrow">05 · OPTICS, SILICON &amp; BATTERY TRIANGLE</div>
+      <h2>核心光学显示、端侧芯片与电池的物理三角约束：25–50g 眼镜的工程极限</h2>
+      <p>为什么智能眼镜在过去十年屡战屡败，直到 2025–2026 年才真正跨越可用性门槛？根源在于消费级眼镜必须同时满足<strong>三大近乎违背物理直觉的刚性约束</strong>：整机重量必须压入 <strong>25g–50g</strong>（接近普通光学镜框）、单次充电需支撑半天至全天日常交互（电池容量受限于镜腿空间，通常仅 150–300mAh）、且户外阳光下（环境亮度 10,000+ 尼特）显示文字与图标依然清晰锐利。这决定了<strong>光学显示方案</strong>与<strong>低功耗主控芯片</strong>是整机技术壁垒与 BOM 成本的绝对核心。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：AI/AR 眼镜三大光学显示路线的工程性能与量产成本权衡（2026年12月供应链基准）</div>
+        <div class="chart-sub">光波导的光效通常仅为 0.1%–1%，导致前端微显示屏必须具备百万尼特级入眼亮度潜力，同时折射率直接决定单层视场角（FOV）上限</div>
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="AI眼镜三大光学路线对比图">
+          <rect x="0" y="0" width="760" height="270" fill="#ffffff" rx="8"/>
+          <!-- Col 1 -->
+          <rect x="18" y="18" width="228" height="234" rx="8" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+          <rect x="18" y="18" width="228" height="34" rx="8" fill="#475569"/>
+          <text x="132" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">路线 A：Micro-OLED + BirdBath</text>
+          <text x="32" y="72" font-size="11" font-weight="700" fill="#0f172a">定位：分体式观影 / 空间巨幕</text>
+          <text x="32" y="94" font-size="10.8" fill="#334155">• 优势：全彩高对比度、画质成熟，</text>
+          <text x="40" y="110" font-size="10.8" fill="#334155">BOM 成本低且供应链完善</text>
+          <text x="32" y="132" font-size="10.8" fill="#be123c">• 瓶颈：光学模组厚重（&gt;70g），</text>
+          <text x="40" y="148" font-size="10.8" fill="#be123c">透光率偏低，不适合全天候日常佩戴</text>
+          <rect x="32" y="172" width="200" height="64" rx="6" fill="#ffffff" stroke="#e2e8f0"/>
+          <text x="132" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">成熟度：高（成熟现金牛）</text>
+          <text x="132" y="208" text-anchor="middle" font-size="10" fill="#64748b">典型场景：差旅观影、掌机外接屏</text>
+          <text x="132" y="224" text-anchor="middle" font-size="10" fill="#64748b">亦用于 MR 头显双 4K 方案</text>
+
+          <!-- Col 2 -->
+          <rect x="266" y="18" width="228" height="234" rx="8" fill="#f0fdfa" stroke="#99f6e4" stroke-width="1.5"/>
+          <rect x="266" y="18" width="228" height="34" rx="8" fill="#0d9488"/>
+          <text x="380" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">路线 B：Micro-LED + 玻璃/树脂波导</text>
+          <text x="280" y="72" font-size="11" font-weight="700" fill="#0f172a">定位：2025–2027 主流轻量化 AI 眼镜</text>
+          <text x="280" y="94" font-size="10.8" fill="#334155">• 优势：光引擎体积 &lt;1cc、百万尼特</text>
+          <text x="288" y="110" font-size="10.8" fill="#334155">高亮，整机可压至 35–48g 日常形态</text>
+          <text x="280" y="132" font-size="10.8" fill="#b45309">• 瓶颈：单绿已平价量产，但全彩</text>
+          <text x="288" y="148" font-size="10.8" fill="#b45309">Micro-LED 良率与传统波导彩虹纹待优化</text>
+          <rect x="280" y="172" width="200" height="64" rx="6" fill="#ffffff" stroke="#ccfbf1"/>
+          <text x="380" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#115e59">成熟度：2026 商业放量主力</text>
+          <text x="380" y="208" text-anchor="middle" font-size="10" fill="#475569">单色版终端已下探至 2,000–4,000 元</text>
+          <text x="380" y="224" text-anchor="middle" font-size="10" fill="#475569">代表：雷鸟 / Rokid / 夸克有显款</text>
+
+          <!-- Col 3 -->
+          <rect x="514" y="18" width="228" height="234" rx="8" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+          <rect x="514" y="18" width="228" height="34" rx="8" fill="#4f46e5"/>
+          <text x="628" y="40" text-anchor="middle" font-size="12.5" font-weight="700" fill="#ffffff">路线 C：全彩 Micro-LED + 碳化硅波导</text>
+          <text x="528" y="72" font-size="11" font-weight="700" fill="#0f172a">定位：全天候真 AR 终极形态</text>
+          <text x="528" y="94" font-size="10.8" fill="#334155">• 优势：SiC 超高折射率（n ≈ 2.6–2.7）</text>
+          <text x="536" y="110" font-size="10.8" fill="#334155">单层实现 ~70° 大 FOV 并消除彩虹纹</text>
+          <text x="528" y="132" font-size="10.8" fill="#be123c">• 瓶颈：光学级 SiC 晶圆生长与微纳</text>
+          <text x="536" y="148" font-size="10.8" fill="#be123c">蚀刻极贵，产能爬坡周期长</text>
+          <rect x="528" y="172" width="200" height="64" rx="6" fill="#ffffff" stroke="#e0e7ff"/>
+          <text x="628" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">成熟度：原型验证 → 2028+ 降本</text>
+          <text x="628" y="208" text-anchor="middle" font-size="10" fill="#475569">标杆：Meta Orion 原型机验证可行性</text>
+          <text x="628" y="224" text-anchor="middle" font-size="10" fill="#475569">国内 SiC 与树脂波导正加速国产替代</text>
+        </svg>
+      </div>
+
+      <h3>端侧芯片与算力分层：高通 AR1 垄断高端，国产低功耗芯片切入千元走量带</h3>
+      <p>在主控芯片侧，AI 眼镜与空间计算头显已经分化出清晰的三级算力架构（基于 2025–2026 年供应链拆解与公开信息）：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>芯片平台层级</th>
+              <th>代表型号</th>
+              <th>估算批量单价 / BOM 影响</th>
+              <th>核心算力特征与适配形态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>旗舰轻量化眼镜 SoC</strong></td>
+              <td><strong>高通 Snapdragon AR1 Gen 1 / 迭代平台</strong></td>
+              <td>批量采购约 <strong>$55–$65/颗</strong>（占无屏 AI 眼镜整机 BOM 的 30%–50%）</td>
+              <td>专为镜腿极小热设计功耗打造，集成双 ISP（1,200 万像素级第一人称防抖拍摄）、端侧低功耗 NPU、Wi-Fi 7/蓝牙，是 Meta Ray-Ban 与高端 AI 眼镜的事实标准。</td>
+            </tr>
+            <tr>
+              <td><strong>高算力空间计算 SoC</strong></td>
+              <td><strong>高通 Snapdragon XR2+ Gen 2 / Apple M5 + R1</strong></td>
+              <td>芯片及配套散热/电源管理成本远高于 AR1 平台</td>
+              <td>支持双眼 4K 90–120Hz 渲染、12 路以上并发摄像头 SLAM 空间追踪与手眼协同，仅适配头显（Galaxy XR / Vision Pro）或带外置计算盒的真 AR 眼镜。</td>
+            </tr>
+            <tr>
+              <td><strong>性价比端侧 / 双芯架构</strong></td>
+              <td><strong>恒玄（BES）+ ISP / 紫光展锐 / 联发科方案</strong></td>
+              <td>显著低于高通 AR1，助力无屏/轻显眼镜压入 999–1,999 元价位</td>
+              <td>采用“低功耗蓝牙音频 MCU + 外挂轻量 ISP/协处理器”或国产集成 SoC，牺牲部分本地复杂算力换取更长待机续航与极致成本，成为中国百镜大战走量核心。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section id="sec-6" class="chapter">
+      <div class="chapter-eyebrow">06 · INTERACTION PARADIGMS &amp; EDGE-CLOUD AI</div>
+      <h2>交互范式演进与端云协同：Always-On 视觉、EMG 肌电腕带与端侧 NPU 分工</h2>
+      <p>硬件形态轻量化之后，决定 AI 眼镜日活留存（DAU/MAU）的核心瓶颈转向<strong>“无尴尬感的隐秘交互”</strong>与<strong>“实时多模态响应延迟”</strong>。在公共场合频繁大声唤醒语音助手存在显著的社交摩擦（Social Friction），而镜腿触控板难以完成复杂菜单点选。2025–2026 年行业探索出三大破局方向：</p>
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">肌电（EMG）腕带与智能戒指微手势</div>
+            <span class="badge b-purple">隐秘精准操控</span>
+          </div>
+          <p><strong>Meta Neural Band</strong> 随 Ray-Ban Display 正式走向消费级量产，通过检测手腕表面微弱的神经肌肉电信号，用户只需在口袋里或桌下轻微捏合手指、滑动拇指即可实现低延迟光标选择、回复消息甚至手写输入（公开披露）。国内阵营（如 Rokid Ring）则以低成本 IMU/光学智能戒指切入，配合语音实现无声翻页与确认。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <div class="card-title">端侧 NPU 隐私过滤 + 云端多模态推理</div>
+            <span class="badge b-teal">时延与功耗最优解</span>
+          </div>
+          <p>受限于镜腿 150–300mAh 微型电池，眼镜端无法直接运行大参数量多模态模型。主流架构已确立为<strong>“三层算力接力”</strong>：眼镜端 NPU 仅负责极低功耗的语音唤醒（KWS）、环境降噪、人脸/隐私打码与关键帧抽样；复杂图像预处理与本地 1B–3B 小模型由蓝牙/Wi-Fi 直连的<strong>智能手机</strong>分担；高阶跨模态推理、实时翻译与 Agent 工具调用交由<strong>云端大模型</strong>在 500–800ms 内返回结果。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section id="sec-7" class="chapter">
+      <div class="chapter-eyebrow">07 · BOM COST &amp; SUBSCRIPTION UNIT ECONOMICS</div>
+      <h2>AI 眼镜 BOM 成本拆解与订阅服务 UE：硬件毛利与云端 Token 账本交互测算</h2>
+      <p>与传统消费电子“卖完硬件即锁定一次性利润”不同，AI 端侧硬件天然带有<strong>持续性的云端多模态推理成本（Token + 图像/视频流编码成本）</strong>。如果厂商以“微利甚至硬件微亏”的价格抢占市占率，却没有跑通付费订阅、生态服务抽成或广告变现，那么<strong>用户日活越高、多模态视觉调用越频繁，厂商单台设备的全生命周期亏损反而越大</strong>。以下为核心单位经济性（UE）核算模型（测算假设）：</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">核心公式 1：AI 眼镜整机硬件毛利（美元/台）</div>
+          <div class="f-expr">硬件毛利 = 终端出厂净价 − (光学显示 + 主控芯片 + 传感/存储/电池/结构 + 组装良率损耗)</div>
+          <div class="f-desc">在带显示 AR/AI 眼镜中，光学显示（40%–43%）与计算主控（30%–35%）合计吞噬超 70% BOM，光学良率提升 10 个百分点直接决定整机盈亏。</div>
+        </div>
+        <div class="formula-box teal">
+          <div class="f-label">核心公式 2：24 个月全生命周期单台净贡献（LTV 净额）</div>
+          <div class="f-expr">24M 单台净贡献 = 硬件毛利 + 24 × (付费订阅率 × 月费 × 85% − 日均 AI 视觉调用 × 30 × 单次云端成本)</div>
+          <div class="f-desc">当单台设备日均发起 20 次以上多模态视觉问答时，24 个月云端推理累计成本可达 $15–$40+；低毛利走量机型必须靠端侧压缩与分层订阅对冲。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：三类主流 AI 眼镜 BOM 成本结构拆分对比（2026年供应链估算基准，美元/台）</div>
+        <div class="chart-sub">基于 2025–2026 年公开供应链拆解区间建模：无屏拍摄 AI 眼镜（~$165）、单色 Micro-LED 波导眼镜（~$310）、全彩微显+先进波导眼镜（~$480）</div>
+        <svg viewBox="0 0 760 255" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="三类AI眼镜BOM成本拆分对比图">
+          <rect x="0" y="0" width="760" height="255" fill="#ffffff" rx="8"/>
+          <!-- Axes -->
+          <line x1="165" y1="30" x2="165" y2="205" stroke="#334155" stroke-width="1.5"/>
+          <line x1="165" y1="205" x2="710" y2="205" stroke="#334155" stroke-width="1.5"/>
+          <!-- Scale: $500 = 500px (1px per $1) from x=165 to x=665 -->
+          <line x1="265" y1="30" x2="265" y2="205" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="365" y1="30" x2="365" y2="205" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="465" y1="30" x2="465" y2="205" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="565" y1="30" x2="565" y2="205" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <line x1="665" y1="30" x2="665" y2="205" stroke="#e2e8f0" stroke-dasharray="4,4"/>
+          <text x="165" y="222" text-anchor="middle" font-size="11" fill="#64748b">$0</text>
+          <text x="265" y="222" text-anchor="middle" font-size="11" fill="#64748b">$100</text>
+          <text x="365" y="222" text-anchor="middle" font-size="11" fill="#64748b">$200</text>
+          <text x="465" y="222" text-anchor="middle" font-size="11" fill="#64748b">$300</text>
+          <text x="565" y="222" text-anchor="middle" font-size="11" fill="#64748b">$400</text>
+          <text x="665" y="222" text-anchor="middle" font-size="11" fill="#64748b">$500</text>
+
+          <!-- Bar 1: Audio/Camera AI Glasses (~$165): Optics $0, Silicon $62, Sensor $28, Struct/Bat/Mem $55, Assm $20 -->
+          <text x="155" y="64" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">无屏拍摄 AI 眼镜</text>
+          <text x="155" y="80" text-anchor="end" font-size="10" fill="#64748b">参考 Ray-Ban / 小米</text>
+          <rect x="165" y="48" width="62" height="32" fill="#4f46e5"/>
+          <rect x="227" y="48" width="28" height="32" fill="#0d9488"/>
+          <rect x="255" y="48" width="55" height="32" fill="#64748b"/>
+          <rect x="310" y="48" width="20" height="32" fill="#cbd5e1"/>
+          <text x="338" y="69" font-size="12" font-weight="800" fill="#0f172a">~$165</text>
+
+          <!-- Bar 2: Mono Micro-LED + Waveguide (~$310): Optics $128, Silicon $65, Sensor $30, Struct/Bat/Mem $57, Assm $30 -->
+          <text x="155" y="122" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">单色波导 AI 眼镜</text>
+          <text x="155" y="138" text-anchor="end" font-size="10" fill="#64748b">单绿 Micro-LED+树脂/玻璃</text>
+          <rect x="165" y="106" width="128" height="32" fill="#6d28d9"/>
+          <rect x="293" y="106" width="65" height="32" fill="#4f46e5"/>
+          <rect x="358" y="106" width="30" height="32" fill="#0d9488"/>
+          <rect x="388" y="106" width="57" height="32" fill="#64748b"/>
+          <rect x="445" y="106" width="30" height="32" fill="#cbd5e1"/>
+          <text x="483" y="127" font-size="12" font-weight="800" fill="#0f172a">~$310</text>
+
+          <!-- Bar 3: Full-color Micro-LED + Advanced Waveguide (~$480): Optics $210, Silicon $95, Sensor $42, Struct/Bat/Mem $78, Assm $55 -->
+          <text x="155" y="180" text-anchor="end" font-size="12" font-weight="700" fill="#0f172a">全彩微显高端眼镜</text>
+          <text x="155" y="196" text-anchor="end" font-size="10" fill="#64748b">全彩光机+高折射波导+腕带</text>
+          <rect x="165" y="164" width="210" height="32" fill="#6d28d9"/>
+          <rect x="375" y="164" width="95" height="32" fill="#4f46e5"/>
+          <rect x="470" y="164" width="42" height="32" fill="#0d9488"/>
+          <rect x="512" y="164" width="78" height="32" fill="#64748b"/>
+          <rect x="590" y="164" width="55" height="32" fill="#cbd5e1"/>
+          <text x="653" y="185" font-size="12" font-weight="800" fill="#0f172a">~$480</text>
+
+          <!-- Legend -->
+          <rect x="165" y="236" width="11" height="11" fill="#6d28d9" rx="2"/>
+          <text x="180" y="245" font-size="10.5" fill="#334155">光学显示与波导</text>
+          <rect x="275" y="236" width="11" height="11" fill="#4f46e5" rx="2"/>
+          <text x="290" y="245" font-size="10.5" fill="#334155">主控 SoC 芯片</text>
+          <rect x="380" y="236" width="11" height="11" fill="#0d9488" rx="2"/>
+          <text x="395" y="245" font-size="10.5" fill="#334155">传感/摄像头/IMU</text>
+          <rect x="498" y="236" width="11" height="11" fill="#64748b" rx="2"/>
+          <text x="513" y="245" font-size="10.5" fill="#334155">存储/电池/镜框</text>
+          <rect x="608" y="236" width="11" height="11" fill="#cbd5e1" rx="2"/>
+          <text x="623" y="245" font-size="10.5" fill="#334155">组装与良率损耗</text>
+        </svg>
+        <div class="chart-note">数据属性：供应链拆解与行业测算假设。注：若采用早期碳化硅（SiC）单层大 FOV 波导，光学模组初期单价远超消费级常规区间，需待 2028 年后晶圆规模化放量方可下探。</div>
+      </div>
+
+      <!-- INTERACTIVE CALCULATOR 1 -->
+      <div class="calc-box" id="calc-bom">
+        <div class="calc-header">
+          <div class="calc-title">交互式测算器 1：AI 眼镜 BOM 成本结构与硬件毛利率测算器</div>
+          <div class="calc-tag">供应链测算假设模型 · 切换产品形态或拖动滑块实时重算</div>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label for="g-preset">预设产品形态</label>
+            <select id="g-preset">
+              <option value="audio">无屏拍摄 AI 眼镜（参考 Ray-Ban Meta）</option>
+              <option value="mono">单色光波导 AI 眼镜（主流有显款）</option>
+              <option value="color">全彩微显 + 高端波导（参考 Display 版）</option>
+            </select>
+          </div>
+          <div class="ctrl">
+            <label for="g-optics">光学显示与波导成本 <span id="g-optics-val">$125</span></label>
+            <input type="range" id="g-optics" min="0" max="320" step="5" value="125">
+          </div>
+          <div class="ctrl">
+            <label for="g-soc">主控 SoC 芯片成本 <span id="g-soc-val">$62</span></label>
+            <input type="range" id="g-soc" min="18" max="120" step="2" value="62">
+          </div>
+          <div class="ctrl">
+            <label for="g-other">传感/存储/电池/结构件 <span id="g-other-val">$88</span></label>
+            <input type="range" id="g-other" min="45" max="160" step="5" value="88">
+          </div>
+          <div class="ctrl">
+            <label for="g-yield">光学与整机综合良率 <span id="g-yield-val">82%</span></label>
+            <input type="range" id="g-yield" min="50" max="96" step="2" value="82">
+          </div>
+          <div class="ctrl">
+            <label for="g-msrp">终端零售指导价（MSRP） <span id="g-msrp-val">$499</span></label>
+            <input type="range" id="g-msrp" min="199" max="1199" step="20" value="499">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="res-card">
+            <div class="res-label">含良率损耗有效 BOM</div>
+            <div class="res-val" id="g-out-bom">$335</div>
+            <div class="res-sub" id="g-out-optshare">光学+芯片占 BOM 68%</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">品牌出厂净收入（估 80%）</div>
+            <div class="res-val" id="g-out-net">$399</div>
+            <div class="res-sub">扣除 20% 渠道与零售分成</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">单台硬件毛利额</div>
+            <div class="res-val" id="g-out-gp">$64</div>
+            <div class="res-sub">未扣除研发与云端推理成本</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">整机硬件毛利率</div>
+            <div class="res-val" id="g-out-gm">16.0%</div>
+            <div class="res-sub" id="g-out-status">微利走量 · 需服务补贴</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="g-insight">
+          <strong>实时解读：</strong>在 82% 综合良率下，单台有效 BOM 为 $335（光学与主控芯片合计占比 68%），对应 $499 终端零售价的硬件毛利率约 16.0%。这解释了为何 2026 年头部大厂普遍愿意接受低硬件毛利，以抢占用户全天候视觉入口并依赖后端订阅与生态变现。
+        </div>
+      </div>
+
+      <!-- INTERACTIVE CALCULATOR 2 -->
+      <div class="calc-box teal" id="calc-ue">
+        <div class="calc-header">
+          <div class="calc-title">交互式测算器 2：AI 眼镜“云端推理成本 vs 付费订阅”24 个月单台 UE 测算器</div>
+          <div class="calc-tag">揭示高日活多模态 AI 调用下的盈利生死线</div>
+        </div>
+        <div class="calc-controls four">
+          <div class="ctrl">
+            <label for="u-hwgp">单台硬件首销毛利 <span id="u-hwgp-val">$65</span></label>
+            <input type="range" id="u-hwgp" min="-50" max="220" step="5" value="65">
+          </div>
+          <div class="ctrl">
+            <label for="u-calls">用户日均多模态 AI 调用 <span id="u-calls-val">25 次/天</span></label>
+            <input type="range" id="u-calls" min="5" max="100" step="5" value="25">
+          </div>
+          <div class="ctrl">
+            <label for="u-subrate">付费 AI 订阅转化率 <span id="u-subrate-val">20%</span></label>
+            <input type="range" id="u-subrate" min="0" max="80" step="5" value="20">
+          </div>
+          <div class="ctrl">
+            <label for="u-subfee">订阅月费（美元/月） <span id="u-subfee-val">$6.0</span></label>
+            <input type="range" id="u-subfee" min="2" max="20" step="1" value="6">
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="res-card">
+            <div class="res-label">24 个月云端推理总成本</div>
+            <div class="res-val" id="u-out-cloud">$27.0</div>
+            <div class="res-sub">按 $0.0015/次多模态视觉均价</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">24 个月单台期望订阅毛利</div>
+            <div class="res-val" id="u-out-sub">$24.5</div>
+            <div class="res-sub">扣除 15% 支付与运营通道费</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">24 个月单台总净贡献</div>
+            <div class="res-val" id="u-out-ltv">$62.5</div>
+            <div class="res-sub">硬件毛利 + 订阅毛利 − 云成本</div>
+          </div>
+          <div class="res-card">
+            <div class="res-label">商业模型健康度</div>
+            <div class="res-val" id="u-out-grade">稳健正循环</div>
+            <div class="res-sub" id="u-out-note">订阅基本覆盖云端推理开销</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="u-insight">
+          <strong>模型提示：</strong>当前设置下，单台设备 24 个月云端推理开销约 $27.0，而 20% 转化率 × $6.0/月订阅可贡献约 $24.5 毛利，几乎完全对冲算力成本，使厂商得以保留 $62.5 的单台总净贡献。若硬件贴成本平价销售且订阅转化率为 0%，高频视觉 AI 用户将持续侵蚀现金流。
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section id="sec-8" class="chapter">
+      <div class="chapter-eyebrow">08 · VALUE CHAIN &amp; SUPPLY CHAIN MOATS</div>
+      <h2>产业链价值分配与核心壁垒：光学良率、眼镜渠道与生态闭环决定长期赢家</h2>
+      <p>从消费电子历史经验看，新品类爆发前三年往往呈现“整机百花齐放、上游核心器件与稀缺渠道率先赚取超额利润”的规律。在 AI 端侧硬件与空间计算产业链中，价值分配高度向以下三大不可替代环节倾斜：</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>产业链环节</th>
+              <th>核心壁垒与代表玩家</th>
+              <th>2026–2028 景气度与盈利特征</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. 微显示与光波导光学模组</strong></td>
+              <td>Micro-LED 微显示光引擎（JBD 等）、几何/衍射光波导（Lumus、水晶光电、歌尔光学、莫界科技等）、光学级碳化硅（SiC）衬底与微纳蚀刻</td>
+              <td><strong>最高技术弹性环节</strong>。占带显示 AI 眼镜 BOM 超 40%；随着 Meta Ray-Ban Display 需求大超预期与中国有显眼镜放量，良率领先的头部光机与波导厂迎来订单与毛利双击。</td>
+            </tr>
+            <tr>
+              <td><strong>2. 端侧低功耗 SoC 与传感芯片</strong></td>
+              <td>高通（AR1/XR2+ 绝对领先）、恒玄科技/紫光展锐（低功耗走量方案）、索尼（Micro-OLED 与轻量化 CMOS 图像传感器）</td>
+              <td><strong>最稳健“卖水人”</strong>。无论终端品牌谁胜出，均需采购低功耗主控与高动态范围微型摄像头；高通短期享有高毛利定价权，国产芯片在 1,500 元以下价位段份额持续提升。</td>
+            </tr>
+            <tr>
+              <td><strong>3. 眼镜时尚品牌与线下配镜渠道</strong></td>
+              <td>依视路陆逊梯卡（Ray-Ban / Oakley）、Gentle Monster、Warby Parker 及中国头部连锁视光渠道（博士眼镜等）</td>
+              <td><strong>最容易被科技圈低估的护城河</strong>。全球超半数成年人需要屈光矫正（近视/散光/老花），纯电商难以解决验光、瞳距定制与试戴舒适度问题，掌握配镜履约网络的品牌拥有极高溢价与复购率。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section id="sec-9" class="chapter">
+      <div class="chapter-eyebrow">09 · 2027–2028 TRACKING DASHBOARD &amp; SOURCES</div>
+      <h2>2027–2028 关键跟踪仪表盘、反证清单与一手权威信源</h2>
+      <p>面向 2027–2028 年，判断 AI 端侧硬件是否真正跨越“早期极客鸿沟”成为继智能手机之后的十亿级计算平台，需紧盯以下四大核心可验证指标：</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 01</div>
+          <h4>带显示 AI 眼镜的真实产能爬坡与留存率</h4>
+          <p>Meta Ray-Ban Display 在 2026 年底至 2027 年能否彻底解决光波导与光机产能瓶颈并铺开全球市场，以及雷鸟、Rokid、阿里夸克带显示机型的 90 天活跃留存率，将决定“有显 AI 眼镜”是短期尝鲜还是长期刚需。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若带显示机型因续航不足或配镜繁琐导致退货率 &gt;20%，市场出货主力将长期停留在无屏音频/拍摄形态，限制单机 ASP 提升。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 02</div>
+          <h4>OpenAI × Jony Ive 首款硬件（2027 年初）实机检验</h4>
+          <p>历经 65 亿美元收购与两年秘密打磨，OpenAI 首款去屏幕环境计算硬件将于 2027 年初接受市场大考。其工业设计、语音/环境理解延迟及独立于手机的高频价值，将重新定义整个 AI 随身硬件品类的估值体系。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若发售半年后复现 Humane AI Pin 式的高退货率与“手机 App 即可平替”的负面评价，资本市场对独立 AI 硬件创业公司的估值将全面收缩。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 03</div>
+          <h4>全彩 Micro-LED 与碳化硅（SiC）波导降本拐点</h4>
+          <p>紧盯 2027–2028 年全彩 Micro-LED 晶圆良率（量子点色转换/垂直堆叠路线）与高折射率树脂/SiC 波导单片成本变化。只有当全彩光学模组总价压降至 120 美元以内，全彩真 AR 眼镜才能真正进入 $399–$599 大众消费带。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若全彩 Micro-LED 与 SiC 蚀刻良率长期停滞，消费级眼镜在 2028 年前仍将只能妥协于单绿 HUD 或小视场角（&lt;30°）提示显示。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">SIGNAL 04</div>
+          <h4>苹果与 Android XR 轻量化眼镜战略落地</h4>
+          <p>谷歌联合三星、Gentle Monster、Warby Parker 打造的 Android XR 眼镜在 2026–2027 年的实际销量，以及苹果在重新校准 Vision Pro 路线图后何时正式发布轻量化 AI 眼镜，将决定全球智能眼镜是“Meta 独霸”还是“三足鼎立”。</p>
+          <div class="signal-line"><strong>反证红线：</strong>若 Android XR 眼镜生态碎片化导致体验不及 Ray-Ban Meta，而苹果持续推迟眼镜发布至 2028 年之后，Meta 将进一步固化其在消费级 AI 眼镜的绝对霸权。</div>
+        </div>
+      </div>
+
+      <h3>一手参考资料与权威信源（可验证链接）</h3>
+      <ol class="ref-list">
+        <li>Meta Newsroom &amp; Connect Releases (September 2025–2026): Meta Ray-Ban Display ($799) &amp; Meta Neural Band EMG Wristband Launch — <a href="https://about.fb.com/news/" target="_blank" rel="noopener">https://about.fb.com/news/</a> / <a href="https://www.meta.com/" target="_blank" rel="noopener">https://www.meta.com/</a></li>
+        <li>EssilorLuxottica Financial Disclosures (FY2025–2026): Over 7 Million Smart Glasses Sold in 2025 &amp; Meta Partnership Expansion — <a href="https://www.essilorluxottica.com/en/investors/" target="_blank" rel="noopener">https://www.essilorluxottica.com/en/investors/</a></li>
+        <li>Google Android XR &amp; Samsung Newsroom (October 2025–2026): Samsung Galaxy XR (Project Moohan, $1,799) Official Launch &amp; Android XR Eyewear Ecosystem — <a href="https://www.android.com/xr/" target="_blank" rel="noopener">https://www.android.com/xr/</a> / <a href="https://news.samsung.com/" target="_blank" rel="noopener">https://news.samsung.com/</a></li>
+        <li>Apple Newsroom (Late 2025): Apple Vision Pro Upgraded with M5 Chip, 120Hz Display &amp; Dual Knit Band ($3,499) — <a href="https://www.apple.com/newsroom/" target="_blank" rel="noopener">https://www.apple.com/newsroom/</a></li>
+        <li>Qualcomm Product Briefs (2025–2026): Snapdragon AR1 Platform &amp; Snapdragon XR2+ Gen 2 Platform Specifications — <a href="https://www.qualcomm.com/products/mobile/snapdragon/xr-vr-ar" target="_blank" rel="noopener">https://www.qualcomm.com/products/mobile/snapdragon/xr-vr-ar</a></li>
+        <li>IDC &amp; TrendForce Market Trackers (2025–2026): Global Smart Glasses Shipments, Meta Share &amp; Optical Waveguide Supply Chain Scaling — <a href="https://www.idc.com/" target="_blank" rel="noopener">https://www.idc.com/</a> / <a href="https://www.trendforce.com/" target="_blank" rel="noopener">https://www.trendforce.com/</a></li>
+        <li>洛图科技（RUNTO，2026年中期）及雷鸟创新/Rokid 公开披露：2026H1 中国智能眼镜全渠道销量（90.9 万台，同比 +85.5%）及雷鸟累计出货破百万台 — <a href="https://www.rayneo.com/" target="_blank" rel="noopener">https://www.rayneo.com/</a> / <a href="https://www.rokid.com/" target="_blank" rel="noopener">https://www.rokid.com/</a></li>
+        <li>Oura Health Official Press &amp; Industry Disclosures (2025–2026): Oura Ring 4 Smart Sensing, $1B+ FY2025 Revenue, 5M+ Members &amp; $11B Series E Valuation — <a href="https://ouraring.com/blog/" target="_blank" rel="noopener">https://ouraring.com/blog/</a></li>
+        <li>WHOOP Official Announcements (March 2026 &amp; 2025–2026): $575M Series G at $10.1B Valuation, $1.1B Annualized Bookings Run Rate &amp; WHOOP 5.0 / MG Launch — <a href="https://www.whoop.com/us/en/thelocker/" target="_blank" rel="noopener">https://www.whoop.com/us/en/thelocker/</a></li>
+        <li>OpenAI Official Announcements (2025–2026): Acquisition of Jony Ive's io ($6.5B) &amp; Ambient AI Hardware Roadmap to Early 2027 — <a href="https://openai.com/news/" target="_blank" rel="noopener">https://openai.com/news/</a></li>
+      </ol>
+
+      <div class="footer-note">
+        本报告基于截至 2026年12月13日 公开可验证资料整理与供应链建模测算，仅作产业研究参考，不构成任何消费推荐或证券投资建议。
+      </div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy TOC highlight
+  const sections = Array.from(document.querySelectorAll('section.chapter'));
+  const navLinks = Array.from(document.querySelectorAll('.toc a'));
+  function updateToc() {
+    let currentId = sections[0] ? sections[0].id : '';
+    const scrollPos = window.scrollY + 120;
+    for (const sec of sections) {
+      if (sec.offsetTop <= scrollPos) currentId = sec.id;
+    }
+    navLinks.forEach(a => {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  }
+  window.addEventListener('scroll', updateToc, { passive: true });
+  updateToc();
+
+  // 2. Calculator 1: AI Glasses BOM & Hardware Gross Margin
+  const gPreset = document.getElementById('g-preset');
+  const gOptics = document.getElementById('g-optics');
+  const gSoc = document.getElementById('g-soc');
+  const gOther = document.getElementById('g-other');
+  const gYield = document.getElementById('g-yield');
+  const gMsrp = document.getElementById('g-msrp');
+
+  const glassPresets = {
+    audio: { optics: 0,   soc: 60, other: 85,  yield: 92, msrp: 299 },
+    mono:  { optics: 125, soc: 62, other: 88,  yield: 82, msrp: 499 },
+    color: { optics: 210, soc: 90, other: 120, yield: 72, msrp: 799 }
+  };
+
+  function updateBomCalc() {
+    const optics = Number(gOptics.value);
+    const soc = Number(gSoc.value);
+    const other = Number(gOther.value);
+    const yld = Number(gYield.value) / 100;
+    const msrp = Number(gMsrp.value);
+
+    const rawBom = optics + soc + other;
+    const effBom = rawBom / yld;
+    const optSocShare = rawBom > 0 ? ((optics + soc) / rawBom) * 100 : 0;
+    const netRev = msrp * 0.80; // assume 20% retail/channel margin
+    const hwGp = netRev - effBom;
+    const hwGm = netRev > 0 ? (hwGp / netRev) * 100 : 0;
+
+    document.getElementById('g-optics-val').textContent = '$' + optics;
+    document.getElementById('g-soc-val').textContent = '$' + soc;
+    document.getElementById('g-other-val').textContent = '$' + other;
+    document.getElementById('g-yield-val').textContent = Math.round(yld * 100) + '%';
+    document.getElementById('g-msrp-val').textContent = '$' + msrp;
+
+    document.getElementById('g-out-bom').textContent = '$' + Math.round(effBom);
+    document.getElementById('g-out-optshare').textContent = '光学+芯片占裸 BOM ' + optSocShare.toFixed(0) + '%';
+    document.getElementById('g-out-net').textContent = '$' + Math.round(netRev);
+    document.getElementById('g-out-gp').textContent = (hwGp >= 0 ? '$' : '-$') + Math.abs(Math.round(hwGp));
+    document.getElementById('g-out-gm').textContent = hwGm.toFixed(1) + '%';
+
+    const statusEl = document.getElementById('g-out-status');
+    const insightEl = document.getElementById('g-insight');
+
+    if (hwGm >= 30) {
+      statusEl.textContent = '硬件盈利健康 · 具备独立造血';
+      insightEl.innerHTML = '<strong>实时解读：</strong>在 ' + Math.round(yld * 100) + '% 良率下，含损耗有效 BOM 约 $' + Math.round(effBom) + '，单台硬件毛利达 $' + Math.round(hwGp) + '（毛利率 ' + hwGm.toFixed(1) + '%）。此结构已接近成熟消费电子健康水平，可充分覆盖前期研发摊销与免费云端 AI 基础调用。';
+    } else if (hwGm >= 10) {
+      statusEl.textContent = '微利走量 · 依赖订阅/生态变现';
+      insightEl.innerHTML = '<strong>实时解读：</strong>当前含损耗有效 BOM 为 $' + Math.round(effBom) + '（光学与主控占裸 BOM ' + optSocShare.toFixed(0) + '%），硬件毛利率仅 ' + hwGm.toFixed(1) + '%（单台毛利 $' + Math.round(hwGp) + '）。厂商需通过配镜增值、AI 订阅或大厂生态交叉补贴平衡整体 ROI。';
+    } else {
+      statusEl.textContent = '硬件倒挂 / 强补贴抢入口';
+      insightEl.innerHTML = '<strong>实时解读：</strong>警报——当前有效 BOM（$' + Math.round(effBom) + '）已逼近或超过品牌出厂净收入（$' + Math.round(netRev) + '），单台硬件毛利仅 ' + (hwGp >= 0 ? '$' : '-$') + Math.abs(Math.round(hwGp)) + '。唯有大型互联网/平台巨头可承受此类战略亏损，中小硬件品牌必须提升良率或上调定位。';
+    }
+  }
+
+  gPreset.addEventListener('change', function() {
+    const p = glassPresets[this.value];
+    if (p) {
+      gOptics.value = p.optics;
+      gSoc.value = p.soc;
+      gOther.value = p.other;
+      gYield.value = p.yield;
+      gMsrp.value = p.msrp;
+      updateBomCalc();
+    }
+  });
+  [gOptics, gSoc, gOther, gYield, gMsrp].forEach(el => el.addEventListener('input', updateBomCalc));
+  updateBomCalc();
+
+  // 3. Calculator 2: 24-Month Cloud Inference vs Subscription UE
+  const uHwgp = document.getElementById('u-hwgp');
+  const uCalls = document.getElementById('u-calls');
+  const uSubrate = document.getElementById('u-subrate');
+  const uSubfee = document.getElementById('u-subfee');
+
+  function updateUeCalc() {
+    const hwgp = Number(uHwgp.value);
+    const calls = Number(uCalls.value);
+    const subrate = Number(uSubrate.value) / 100;
+    const subfee = Number(uSubfee.value);
+
+    // 24 months * 30 days = 720 days; assume $0.0015 blended multimodal vision/voice call cost
+    const cloudCost24m = calls * 720 * 0.0015;
+    const subGp24m = subrate * subfee * 24 * 0.85;
+    const totalLtv = hwgp + subGp24m - cloudCost24m;
+
+    document.getElementById('u-hwgp-val').textContent = (hwgp >= 0 ? '$' : '-$') + Math.abs(hwgp);
+    document.getElementById('u-calls-val').textContent = calls + ' 次/天';
+    document.getElementById('u-subrate-val').textContent = Math.round(subrate * 100) + '%';
+    document.getElementById('u-subfee-val').textContent = '$' + subfee.toFixed(1);
+
+    document.getElementById('u-out-cloud').textContent = '$' + cloudCost24m.toFixed(1);
+    document.getElementById('u-out-sub').textContent = '$' + subGp24m.toFixed(1);
+    document.getElementById('u-out-ltv').textContent = (totalLtv >= 0 ? '$' : '-$') + Math.abs(totalLtv).toFixed(1);
+
+    const gradeEl = document.getElementById('u-out-grade');
+    const noteEl = document.getElementById('u-out-note');
+    const insEl = document.getElementById('u-insight');
+
+    if (totalLtv >= 80) {
+      gradeEl.textContent = '优异高粘性复利';
+      noteEl.textContent = '参考 Oura/Whoop 级盈利模型';
+      insEl.innerHTML = '<strong>模型提示：</strong>24 个月单台总净贡献高达 $' + totalLtv.toFixed(1) + '（订阅毛利 $' + subGp24m.toFixed(1) + ' 充分覆盖 $' + cloudCost24m.toFixed(1) + ' 的云端多模态推理开销）。这是 AI 硬件从“一次性硬件估值”跃迁为“SaaS 平台估值”的理想状态。';
+    } else if (totalLtv >= 20) {
+      gradeEl.textContent = '稳健正循环';
+      noteEl.textContent = '硬件与订阅协同覆盖算力成本';
+      insEl.innerHTML = '<strong>模型提示：</strong>在日均 ' + calls + ' 次多模态调用下，24 个月云端算力开销约 $' + cloudCost24m.toFixed(1) + '，单台净贡献 $' + totalLtv.toFixed(1) + '。建议通过端侧小模型分流简单语音指令，并推出高阶翻译/长寿分析等分层会员进一步拉升订阅转化率。';
+    } else {
+      gradeEl.textContent = '算力吞噬利润警报';
+      noteEl.textContent = '高频日活反致单台现金流承压';
+      insEl.innerHTML = '<strong>模型提示：</strong>警报——单台 24 个月总净贡献仅 ' + (totalLtv >= 0 ? '$' : '-$') + Math.abs(totalLtv).toFixed(1) + '！高频多模态视觉调用产生 $' + cloudCost24m.toFixed(1) + ' 云端成本，而当前订阅毛利（$' + subGp24m.toFixed(1) + '）无法覆盖。必须提高付费转化率、限制免费视觉额度或压缩端侧推理成本。';
+    }
+  }
+
+  [uHwgp, uCalls, uSubrate, uSubfee].forEach(el => el.addEventListener('input', updateUeCalc));
+  updateUeCalc();
+})();
+</script>
+</body>
+</html>

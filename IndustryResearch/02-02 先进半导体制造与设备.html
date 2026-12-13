@@ -1,0 +1,1437 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>先进半导体制造与设备｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #3730a3;
+    --primary-bright: #4f46e5;
+    --primary-light: #eef2ff;
+    --primary-border: #c7d2fe;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --blue: #1d4ed8;
+    --blue-light: #eff6ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1120 0%, #172554 50%, #312e81 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #a5b4fc;
+    background: rgba(99, 102, 241, 0.18);
+    border: 1px solid rgba(165, 180, 252, 0.32);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 860px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #a5b4fc; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 228px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-bright);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary-bright);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary-bright);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.teal { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.01em;
+    margin-bottom: 8px;
+    line-height: 1.45;
+  }
+  .formula-box.teal .f-expr { color: #5eead4; }
+  .formula-box .f-desc { font-size: 13px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-indigo { background: #e0e7ff; color: #3730a3; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+
+  /* Trend / Thesis cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    line-height: 1.55;
+  }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-box.teal-theme {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border-color: #99f6e4;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary); }
+  .calc-box.teal-theme .calc-title { color: var(--accent); }
+  .calc-tag { font-size: 12px; color: var(--text-muted); }
+  .preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover, .preset-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .ctrl label span { color: var(--primary); font-weight: 700; }
+  .calc-box.teal-theme .ctrl label span { color: var(--accent); }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary-bright); cursor: pointer; }
+  .calc-box.teal-theme .ctrl input[type="range"] { accent-color: var(--accent); }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  .calc-out-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary-bright); }
+  .calc-out-val.teal { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-insight {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px dashed var(--primary-border);
+    border-radius: 6px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* Refs */
+  .ref-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .ref-list li {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 13px;
+    font-size: 12.8px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+  .ref-list a {
+    color: var(--primary-bright);
+    text-decoration: none;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+  .ref-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: var(--surface-soft);
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding: 16px 24px 40px;
+  }
+
+  @media (max-width: 960px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .formula-grid, .card-grid, .trend-grid, .two-col, .ref-list { grid-template-columns: 1fr; }
+    .calc-controls { grid-template-columns: 1fr; }
+    .calc-outputs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .calc-outputs { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">先进半导体制造与设备 · 深度行业研究 · 2026.12.13 V2 新增基线</div>
+    <h1>先进半导体制造与设备：2nm/A16、背面供电、High-NA EUV 与全球产能重构</h1>
+    <p class="hero-sub">2025–2026 年，全球半导体制造正式跨入“全环绕栅极（GAA）+ 背面供电网络（BSPD）+ 埃米级（Angstrom）”三重架构拐点。AI 算力与 HBM 需求将 2026 年全球晶圆厂设备（WFE）支出推升至 1,567 亿美元历史新高，台积电 N2 晶圆单价突破 3 万美元且年资本开支迈向 520–640 亿美元区间；与此同时，2026 年 12 月美国 BIS 将背面供电（BSPD）与配套 EDA 纳入管制，进一步重塑全球晶圆制造与国产替代的竞合边界。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">1,567 亿<span>美元 WFE</span></div>
+        <div class="kpi-label">SEMI 预测 2026 年全球晶圆厂设备支出同比暴增 34.1%（总设备达 1,820 亿美元）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">&gt;30,000<span>美元/片</span></div>
+        <div class="kpi-label">台积电 N2（2nm GAA）代工单价突破 3 万美元，2026 年 CapEx 扩张至 520–640 亿美元</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">430–450 亿<span>欧元营收</span></div>
+        <div class="kpi-label">ASML 2026 财年营收指引（FY25 为 326.7 亿欧元），High-NA EXE:5200 迈向量产线</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">2026.12<span>BIS BSPD 新规</span></div>
+        <div class="kpi-label">美国商务部将背面供电技术、EDA 及低温芯片设计纳入管制；北方华创与中微稳居全球前列</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="报告目录">
+    <div class="toc-title">研究目录</div>
+    <ul>
+      <li><a href="#sec-1" class="active">01 工艺跃迁：2nm/A16 与背面供电</a></li>
+      <li><a href="#sec-2">02 代工四极：TSMC/Intel/三星/Rapidus</a></li>
+      <li><a href="#sec-3">03 光刻霸权：EUV 与 High-NA 演进</a></li>
+      <li><a href="#sec-4">04 刻蚀/沉积/量检测与国产替代</a></li>
+      <li><a href="#sec-5">05 EDA 与硅 IP：多物理场整合时代</a></li>
+      <li><a href="#sec-6">06 晶圆厂 CapEx 与良率 UE 测算器</a></li>
+      <li><a href="#sec-7">07 出口管制与全球产能重构版图</a></li>
+      <li><a href="#sec-8">08 核心判断、反证与跟踪仪表盘</a></li>
+      <li><a href="#sec-9">09 一手资料与权威来源索引</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026 年 12 月 13 日<br>
+      口径区分：财报披露 / SEMI 统计 / 物理测算<br>
+      内含 3 张 SVG 图表与 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- Section 1 -->
+    <section class="chapter" id="sec-1">
+      <div class="chapter-eyebrow">Section 01 · Transistor &amp; Power Architecture</div>
+      <h2>工艺代际跃迁：GAA 纳米片、2nm/A16 与背面供电（BSPD）</h2>
+      <p>在 FinFET（鳍式场效应晶体管）主导半导体微缩超过十年后，3nm 至 2nm 代际成为逻辑制程的物理分水岭：当鳍片宽度缩至 5nm 以下，栅极对沟道的静电控制能力急剧衰减，漏电流（Leakage）与短沟道效应导致能耗失控。2025–2026 年，全球所有一线代工厂全面切换至 <strong>GAA 纳米片（Gate-All-Around Nanosheet）</strong> 晶体管结构——栅极四面包裹水平堆叠的多层超薄硅纳米片，既恢复了静电控制，又可通过调节纳米片宽度实现同一芯片上高性能（HPC）与低功耗（Mobile）单元的灵活共融。</p>
+      <p>然而，仅靠晶体管结构演进已不足以喂饱 1,000W+ 级 AI 训练加速卡的供电饥渴。传统芯片将电源轨与信号互连线全部堆叠在硅片正面的 15–20 层金属布线（BEOL）中，越靠近晶体管的底层金属线宽越细、电阻越高，造成严重的 <strong>IR 压降（IR Drop）与布线拥堵</strong>。由此催生了埃米时代最具颠覆性的第二大物理革新——<strong>背面供电网络（Backside Power Delivery Network，简称 BSPD / BSPDN）</strong>。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">瑞利光刻分辨率极限公式（物理底座）</div>
+          <div class="f-expr">CD = k<sub>1</sub> · λ / NA</div>
+          <div class="f-desc">波长 <em>λ</em> 固定为 13.5nm（EUV），当工艺因子 <em>k<sub>1</sub></em> 逼近 0.25 物理极限时，唯有将数值孔径 <em>NA</em> 从 0.33（Low-NA）提升至 0.55（High-NA），才能将单次曝光最小特征尺寸压缩至 ~8nm，避免昂贵的多重曝光（Multi-Patterning）。</div>
+        </div>
+        <div class="formula-box teal">
+          <div class="f-label">大芯片良率模型（Murphy / 负二项分布简化式）</div>
+          <div class="f-expr">Y = [ 1 + (D<sub>0</sub> · A<sub>die</sub>) / α ]<sup>−α</sup></div>
+          <div class="f-desc"><em>D<sub>0</sub></em> 为单位面积缺陷密度（defects/cm²），<em>A<sub>die</sub></em> 为单颗芯片面积（cm²），<em>α</em> 为缺陷聚集因子（通常取 2–4）。AI 芯片面积逼近光罩极限（~858 mm²）时，<em>D<sub>0</sub></em> 哪怕增加 0.05，良率与单颗良片成本都会出现非线性恶化。</div>
+        </div>
+      </div>
+
+      <h3>背面供电（BSPD）的三种技术路线与工程取舍</h3>
+      <p>BSPD 的核心思想是在完成正面晶体管与信号层制造后，将晶圆翻转并通过极精密的化学机械平坦化（CMP）将硅衬底减薄至亚微米级，再从晶圆背面刻蚀直连晶体管源/漏极的粗壮电源金属层，实现“正面走信号、背面走大电流”。这不仅能降低 30% 以上的 IR 压降，还能释放 10%–20% 的正面逻辑密度。但三家头部代工厂选择了截然不同的导入节奏与接触架构：</p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Intel PowerVia（18A / 14A）</span>
+            <span class="badge b-blue">最激进首发</span>
+          </div>
+          <p>在 <strong>Intel 18A</strong> 上同步首推 RibbonFET（GAA）与 PowerVia 背面供电（通过纳米级背面通孔直连 M0 触点），并在下一代 <strong>14A</strong> 升级为直接接触源/漏极的 <strong>PowerDirect</strong> 架构。</p>
+          <div class="card-meta">工程取舍：一次性消化两代架构变革，技术领先窗口显著，但早期良率爬坡与外部代工生态磨合难度最高。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">TSMC Super Power Rail（A16）</span>
+            <span class="badge b-green">最稳健解耦</span>
+          </div>
+          <p>台积电在 <strong>N2</strong> 上刻意只换 GAA 而不引入 BSPD 与 High-NA，优先确保良率与大客户量产爬坡；而在面向 HPC/AI 的 <strong>A16（1.6nm）</strong> 节点一步到位导入直连源/漏极的超级电轨（SPR）。</p>
+          <div class="card-meta">工程取舍：规避双重风险叠加，手机客户留在 N2/N2P，AI 超算客户（如 NVIDIA 下一代架构）精准对接 A16。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Samsung BSPDN（SF2Z）</span>
+            <span class="badge b-amber">埋入式电源轨</span>
+          </div>
+          <p>三星在 2nm 基准节点 SF2 爬坡后，计划于 <strong>2027 年量产 SF2Z</strong>，采用埋入式电源轨（Buried Power Rail）结合背面连接方案，并将 SF1.4 节点顺延至 2029 年以集中资源打磨 2nm 良率。</p>
+          <div class="card-meta">工程取舍：战略重心从“抢先命名”转向“稳态良率与大客户信任修复”。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">BSPD 对设备链的乘数拉动</span>
+            <span class="badge b-indigo">新增工艺步骤</span>
+          </div>
+          <p>背面供电并非免费午餐：它新增了<strong>晶圆临时/永久键合（Wafer Bonding）、超薄衬底减薄（Backside Grinding/CMP）、纳米级双面对准光刻（Overlay）以及背面深孔刻蚀与金属填充</strong>等数十道全新工序。</p>
+          <div class="card-meta">产业受益：直接推高单万片产能的刻蚀、沉积、CMP 与光学/电子束量检测设备投资强度。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="chapter" id="sec-2">
+      <div class="chapter-eyebrow">Section 02 · Leading-Edge Foundry Race</div>
+      <h2>晶圆代工四极竞逐：TSMC、Intel、Samsung 与 Rapidus</h2>
+      <p>截至 2026 年 12 月，全球先进逻辑代工的竞争格局呈现出“<strong>一超稳步扩张、二强奋力追赶、日本新军验证破冰</strong>”的清晰分层。台积电依托 N2 快速放量与 CoWoS 先进封装深度绑定，继续牢牢掌握全球绝大部分 AI 加速卡与旗舰手机 SoC 的代工利润；Intel 18A 已迈入大批量量产阶段并释放出 14A PDK 0.9 版本；三星 SF2 良率爬升至约 60% 区间；日本 Rapidus 则在北海道千岁市 IIM-1 工厂成功点亮 300mm 2nm GAA 晶体管原型。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>代工厂与核心节点</th>
+              <th>晶体管与供电架构</th>
+              <th>2026.12 量产 / 良率进展</th>
+              <th>关键客户与商业化定位</th>
+              <th>核心瓶颈与风险点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>TSMC N2 / A16 / A14</strong><br><span class="badge b-green">绝对龙头</span></td>
+              <td>N2：首代 GAA（无 BSPD）<br>A16：GAA + SPR 背面供电<br>A14：二代 GAA（2028）</td>
+              <td>N2 在新竹/高雄晶圆厂快速放量，迅速拉升先进制程营收占比；A16 已完成研发验证，大规模客户爬坡瞄准 <strong>2027 年</strong>。</td>
+              <td>N2/N2P 锁定苹果等旗舰移动与 HPC；A16 主攻超高功率密度 AI 芯片；单晶圆报价突破 <strong>30,000 美元</strong>。</td>
+              <td>海外建厂成本折旧压力、台湾本地电力与水资源约束、CoWoS 产能持续紧缺。</td>
+            </tr>
+            <tr>
+              <td><strong>Intel 18A / 14A</strong><br><span class="badge b-blue">复兴关键期</span></td>
+              <td>18A：RibbonFET + PowerVia<br>14A：RibbonFET 2 + PowerDirect（拟引入 High-NA）</td>
+              <td>18A 已进入大批量量产（支撑 Panther Lake 等内部旗舰处理器）；<strong>14A 发布 PDK 0.9</strong>，缺陷密度下降曲线媲美历史 22nm 节点，目标 2027 试产、2028 量产。</td>
+              <td>18A 以内部产品为主并拓展 18A-P/18A-PT 衍生版；14A 对标台积电 A14（预期 PPA 差距在 5% 以内），力争拿下大型外部 AI 客户。</td>
+              <td>代工事业部独立盈亏平衡压力大，若 14A 未能锁定重量级外部大单，重资产折旧将持续拖累现金流。</td>
+            </tr>
+            <tr>
+              <td><strong>Samsung SF2 / SF2Z</strong><br><span class="badge b-amber">稳态爬坡</span></td>
+              <td>SF2：2nm GAA（MBCFET）<br>SF2Z：2nm GAA + 背面供电（2027）</td>
+              <td>SF2 良率提升至约 <strong>60%</strong> 区间，已应用于自有旗舰移动处理器部分区域版本；战略性将 SF1.4 调整至 2029 年，集中巩固 2nm 平台稳定性。</td>
+              <td>兼顾移动（SF2/SF2P）与 HPC/AI（SF2X），试图依托“代工 + HBM 内存 + 先进封装”一站式打包方案争取二供订单。</td>
+              <td>高端客户（高通/英伟达）对先进逻辑良率一致性的历史顾虑仍需连续数季稳产来消除。</td>
+            </tr>
+            <tr>
+              <td><strong>Rapidus IIM-1 (2nm)</strong><br><span class="badge b-indigo">日本国家队</span></td>
+              <td>基于 IBM 联合研发之 2nm GAA 纳米片架构</td>
+              <td>北海道千岁 IIM-1 洁净室与先进设备入驻完毕，已成功验证 <strong>300mm 晶圆 2nm GAA 原型</strong>；2026 年底发布基于 NVIDIA Omniverse 的 <strong>Rapidus DREAM</strong> 数字孪生平台。</td>
+              <td>Rapidus Core 生态联盟扩充至 37 家以上企业，主打“单晶圆快速周转（RUMS）”差异化代工；标准试产瞄准 FY2027 末，大型 AI 芯片量产节奏微调至 <strong>FY2029 及以后</strong>。</td>
+              <td>高密度 SRAM 微缩集成挑战、缺乏大规模量产良率学习曲线与长期盈利客户池。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：2025–2029 全球先进逻辑代工四极路线图与关键技术导入节点</div>
+        <div class="chart-sub">对比 GAA 纳米片、背面供电（BSPD）与 High-NA EUV 在四大晶圆厂的量产爬坡时间窗口</div>
+        <svg viewBox="0 0 760 265" role="img" aria-label="先进制程四极路线图">
+          <rect x="20" y="14" width="720" height="236" fill="#ffffff" stroke="#e2e8f0" rx="8"/>
+          <!-- Year Grid -->
+          <line x1="150" y1="36" x2="150" y2="232" stroke="#e2e8f0"/>
+          <line x1="270" y1="36" x2="270" y2="232" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+          <line x1="390" y1="36" x2="390" y2="232" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+          <line x1="510" y1="36" x2="510" y2="232" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+          <line x1="630" y1="36" x2="630" y2="232" stroke="#f1f5f9" stroke-dasharray="4 4"/>
+
+          <text x="150" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748b">2025</text>
+          <text x="270" y="29" text-anchor="middle" font-size="11.5" font-weight="800" fill="#4f46e5">2026（当前）</text>
+          <text x="390" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748b">2027</text>
+          <text x="510" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748b">2028</text>
+          <text x="630" y="29" text-anchor="middle" font-size="11.5" font-weight="700" fill="#64748b">2029+</text>
+
+          <!-- Current time marker -->
+          <line x1="320" y1="36" x2="320" y2="232" stroke="#4f46e5" stroke-width="1.5" stroke-dasharray="3 3"/>
+
+          <!-- Row 1: TSMC -->
+          <text x="34" y="72" font-size="12.5" font-weight="800" fill="#0f172a">TSMC</text>
+          <rect x="210" y="54" width="140" height="26" fill="#4f46e5" rx="5"/>
+          <text x="280" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">N2（GAA 放量）</text>
+          <rect x="360" y="54" width="135" height="26" fill="#0f766e" rx="5"/>
+          <text x="427" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">A16（SPR 背面供电）</text>
+          <rect x="505" y="54" width="155" height="26" fill="#312e81" rx="5"/>
+          <text x="582" y="71" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">A14（二代 GAA）</text>
+
+          <!-- Row 2: Intel -->
+          <text x="34" y="122" font-size="12.5" font-weight="800" fill="#0f172a">Intel Foundry</text>
+          <rect x="200" y="104" width="190" height="26" fill="#1d4ed8" rx="5"/>
+          <text x="295" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">18A（GAA+PowerVia 量产）</text>
+          <rect x="400" y="104" width="230" height="26" fill="#0f766e" rx="5"/>
+          <text x="515" y="121" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">14A（PDK 0.9 → 2027 试产 / 2028 量产）</text>
+
+          <!-- Row 3: Samsung -->
+          <text x="34" y="172" font-size="12.5" font-weight="800" fill="#0f172a">Samsung</text>
+          <rect x="220" y="154" width="155" height="26" fill="#b45309" rx="5"/>
+          <text x="297" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">SF2（良率 ~60% 爬坡）</text>
+          <rect x="385" y="154" width="155" height="26" fill="#0f766e" rx="5"/>
+          <text x="462" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">SF2Z（背面供电量产）</text>
+          <rect x="550" y="154" width="140" height="26" fill="#64748b" rx="5"/>
+          <text x="620" y="171" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">SF1.4（延至 2029）</text>
+
+          <!-- Row 4: Rapidus -->
+          <text x="34" y="218" font-size="12.5" font-weight="800" fill="#0f172a">Rapidus</text>
+          <rect x="230" y="200" width="175" height="26" fill="#6366f1" rx="5"/>
+          <text x="317" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">IIM-1 2nm GAA 原型验证</text>
+          <rect x="415" y="200" width="125" height="26" fill="#818cf8" rx="5"/>
+          <text x="477" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">FY27 末标准试产</text>
+          <rect x="550" y="200" width="140" height="26" fill="#94a3b8" rx="5"/>
+          <text x="620" y="217" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">AI 芯片 FY29+ 量产</text>
+        </svg>
+        <div class="chart-note">数据来源：台积电、英特尔、三星电子及 Rapidus 2025–2026 公开技术论坛及业绩说明会信息整理。</div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="chapter" id="sec-3">
+      <div class="chapter-eyebrow">Section 03 · EUV &amp; High-NA Lithography</div>
+      <h2>极紫外光刻演进：ASML 的绝对垄断与 High-NA EUV 量产拐点</h2>
+      <p>作为全球唯一能够量产极紫外（EUV）光刻机的垄断霸主，ASML 构成了整个 7nm 以下逻辑芯片与先进 DRAM 制造的物理咽喉。在 AI 算力爆发驱动下，ASML 在 FY2025 实现营收 <strong>326.7 亿欧元</strong>（较 FY2024 的 282.6 亿欧元增长约 15.6%），并在 2026 年随先进逻辑（2nm/18A）与 HBM/DRAM 扩产需求共振，将 <strong>FY2026 营收指引大幅上调至 430–450 亿欧元</strong>区间，充分印证了光刻环节的强周期弹性与高议价权。</p>
+
+      <h3>从 Low-NA（0.33 NA）到 High-NA（0.55 NA）：EXE:5000 与 EXE:5200 商业化拆解</h3>
+      <p>当逻辑制程迈向 1.4nm（A14 / 14A）及以下、DRAM 迈向 1d/0a 节点时，传统 0.33 NA EUV（Twinscan NXE:3800E 等）必须依赖昂贵的双重/多重曝光（EUV Double Patterning），不仅掩膜版（Mask）成本飙升，套刻误差（Overlay）也难以控制。ASML 推出的 <strong>0.55 NA High-NA EUV</strong> 将分辨率推进至 8nm 级别，可将晶体管密度提升至 2.9 倍，并用单次曝光取代复杂的双次曝光流程。</p>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Twinscan EXE:5000（研发与早期试点）</span>
+            <span class="badge b-blue">已交付验证</span>
+          </div>
+          <p>首批 High-NA 系统（单台售价逾 3.5–3.8 亿美元）已率先交付英特尔等前沿客户并进入工艺研发与早期产线验证阶段，重点打磨非对称变形镜头（Anamorphic Optics，4×/8× 倍率）导致的半场（Half-Field）拼接成像与新型金属氧化物光刻胶（MOR）适配。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Twinscan EXE:5200（高产能大批量量产）</span>
+            <span class="badge b-indigo">HVM 主力机型</span>
+          </div>
+          <p>面向 2027–2028 年高产能大批量制造（HVM）设计，显著提升每小时晶圆吞吐量（WPH 迈向 175–200+ 片/小时）与套刻精度，使单次曝光的综合成本（CoO）在最关键金属层上正式跑赢 Low-NA 双重曝光，成为 Intel 14A 与后续 1.4nm 级逻辑/尖端 DRAM 扩产的核心资本开支项。</p>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">台积电的“成本纪律”与 High-NA 导入节奏博弈</div>
+        与英特尔押注 High-NA 抢跑不同，台积电对 High-NA 的大规模导入保持了极强的成本纪律：其 N2 与 A16 节点均继续依托成熟的 Low-NA EUV（如 NXE:3800E）配合精进的光学邻近校正（OPC）完成量产，以确保单晶圆毛利率与良率稳定性；High-NA 的真正规模化采购放量窗口将主要落在 2027–2029 年的 A14 后期演进与 1nm（A10）世代。这意味着 ASML 未来三年的增长引擎是“Low-NA 高吞吐量机型放量 + High-NA EXE:5200 渐进爬坡 + 存量装机服务收入（IBM）”的三重叠加。
+      </div>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="chapter" id="sec-4">
+      <div class="chapter-eyebrow">Section 04 · WFE Leaders &amp; China Localization</div>
+      <h2>刻蚀、沉积与量检测设备格局及中国国产替代深度进展</h2>
+      <p>根据国际半导体产业协会（SEMI）最新统计与预测，AI 驱动的先进逻辑、HBM 高带宽内存与先进封装扩产正在缔造半导体设备史上最强劲的超级周期：2025 年全球半导体制造设备总销售额增长 13.7% 至 <strong>1,330 亿美元</strong>，其中晶圆厂设备（WFE）达 <strong>1,157 亿美元</strong>（+11.0%）；<strong>2026 年全球设备总销售额预计飙升 35.1% 至创纪录的 1,820 亿美元</strong>，WFE 同比暴涨 34.1% 至 <strong>1,567 亿美元</strong>；并有望在 2027 年进一步迈向约 <strong>2,400 亿美元</strong>总规模。</p>
+
+      <h3>全球五大 WFE 龙头 FY2025–FY2026 业绩与护城河对比</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>设备龙头</th>
+              <th>核心垄断环节</th>
+              <th>FY2025 营收</th>
+              <th>FY2026 营收 / 指引</th>
+              <th>GAA / BSPD / HBM 时代增量引擎</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ASML（阿斯麦）</strong></td>
+              <td>EUV / High-NA EUV / 浸没式 DUV 光刻</td>
+              <td>326.7 亿欧元</td>
+              <td><strong>430–450 亿欧元</strong><br>（上调指引）</td>
+              <td>EUV 层数在 2nm 与 HBM DRAM 持续增加，EXE:5200 进入量产交付周期。</td>
+            </tr>
+            <tr>
+              <td><strong>Applied Materials（AMAT）</strong></td>
+              <td>PVD / CVD / 外延（Epi）/ 离子注入 / CMP</td>
+              <td>283.7 亿美元</td>
+              <td><strong>344.5 亿美元</strong><br>（同比 +21.4%）</td>
+              <td>GAA 硅锗外延、背面供电金属互连（钌/钼新材料）与混合键合（Hybrid Bonding）全套方案。</td>
+            </tr>
+            <tr>
+              <td><strong>Lam Research（泛林）</strong></td>
+              <td>介质/导体刻蚀（Etch）、电镀、ALD/CVD</td>
+              <td>184.4 亿美元</td>
+              <td><strong>232.3 亿美元</strong><br>（同比 +26.0%）</td>
+              <td>超高深宽比（HAR）3D NAND 刻蚀、GAA 选择性刻蚀、背面供电电镀与 HBM TSV 刻蚀核心受益者。</td>
+            </tr>
+            <tr>
+              <td><strong>Tokyo Electron（TEL）</strong></td>
+              <td>涂胶显影（Track 绝对垄断）、刻蚀、清洗</td>
+              <td>24,315.7 亿日元<br>（FY 止 3 月末）</td>
+              <td><strong>24,435.3 亿日元</strong><br>（FY26 止 2026.03）</td>
+              <td>绑定 EUV/High-NA 的涂胶显影 Track 系统市占率超 85%，低温刻蚀（Cryo Etch）切入下一代存储。</td>
+            </tr>
+            <tr>
+              <td><strong>KLA Corp.（科磊）</strong></td>
+              <td>光学/电子束晶圆检测与量测（Process Control）</td>
+              <td>约 122–125 亿美元</td>
+              <td><strong>135.8 亿美元</strong><br>（FY 止 2026.06）</td>
+              <td>2nm GAA 纳米片隐藏缺陷、BSPD 背面套刻与 CoWoS 先进封装检测令量检测强度（Intensity）创历史新高。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：SEMI 全球 WFE 市场超级周期（2025–2027）与国际五大设备商营收体量</div>
+        <div class="chart-sub">左图：SEMI 统计与预测之全球设备与 WFE 支出（亿美元）；右图：国际五大设备商 FY2026 营收折算对比（亿美元，按参考汇率估算展示量级）</div>
+        <svg viewBox="0 0 760 270" role="img" aria-label="全球WFE市场规模与五大设备龙头营收对比">
+          <!-- Left Panel: SEMI Market -->
+          <rect x="16" y="16" width="348" height="238" fill="#ffffff" stroke="#e2e8f0" rx="8"/>
+          <text x="32" y="38" font-size="12.5" font-weight="800" fill="#0f172a">SEMI 全球设备与 WFE 支出（亿美元）</text>
+          <line x1="48" y1="214" x2="342" y2="214" stroke="#cbd5e1"/>
+
+          <!-- Scale: 2500 -> 150px => 0.6px per 10亿美元 (0.06 per 1B) -->
+          <!-- 2025: Total 1330 (80px), WFE 1157 (69px) -->
+          <rect x="68" y="134" width="32" height="80" fill="#94a3b8" rx="3"/>
+          <text x="84" y="128" text-anchor="middle" font-size="10" fill="#475569">1,330</text>
+          <rect x="104" y="145" width="32" height="69" fill="#4f46e5" rx="3"/>
+          <text x="120" y="139" text-anchor="middle" font-size="10" font-weight="700" fill="#3730a3">1,157</text>
+          <text x="102" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">2025</text>
+
+          <!-- 2026: Total 1820 (109px), WFE 1567 (94px) -->
+          <rect x="166" y="105" width="32" height="109" fill="#94a3b8" rx="3"/>
+          <text x="182" y="99" text-anchor="middle" font-size="10" fill="#475569">1,820</text>
+          <rect x="202" y="120" width="32" height="94" fill="#4f46e5" rx="3"/>
+          <text x="218" y="114" text-anchor="middle" font-size="10" font-weight="700" fill="#3730a3">1,567</text>
+          <text x="200" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#4f46e5">2026E</text>
+
+          <!-- 2027: Total 2400 (144px), WFE ~2068 (124px) -->
+          <rect x="264" y="70" width="32" height="144" fill="#94a3b8" rx="3"/>
+          <text x="280" y="64" text-anchor="middle" font-size="10" fill="#475569">2,400</text>
+          <rect x="300" y="90" width="32" height="124" fill="#0f766e" rx="3"/>
+          <text x="316" y="84" text-anchor="middle" font-size="10" font-weight="700" fill="#0f766e">~2,068</text>
+          <text x="298" y="232" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">2027F</text>
+
+          <rect x="52" y="48" width="10" height="10" fill="#94a3b8" rx="2"/>
+          <text x="66" y="57" font-size="10.5" fill="#475569">设备总销售额</text>
+          <rect x="148" y="48" width="10" height="10" fill="#4f46e5" rx="2"/>
+          <text x="162" y="57" font-size="10.5" fill="#3730a3">WFE 晶圆厂设备</text>
+
+          <!-- Right Panel: Top 5 WFE FY2026 -->
+          <rect x="380" y="16" width="364" height="238" fill="#ffffff" stroke="#e2e8f0" rx="8"/>
+          <text x="396" y="38" font-size="12.5" font-weight="800" fill="#0f172a">国际五大设备商 FY2026 营收规模（原币/折算）</text>
+
+          <!-- Horizontal bars -->
+          <text x="396" y="76" font-size="11.5" font-weight="700" fill="#0f172a">ASML</text>
+          <rect x="460" y="62" width="215" height="20" fill="#4f46e5" rx="4"/>
+          <text x="682" y="76" font-size="11" font-weight="700" fill="#3730a3">€430–450 亿</text>
+
+          <text x="396" y="114" font-size="11.5" font-weight="700" fill="#0f172a">AMAT</text>
+          <rect x="460" y="100" width="165" height="20" fill="#1d4ed8" rx="4"/>
+          <text x="632" y="114" font-size="11" font-weight="700" fill="#1e40af">$344.5 亿</text>
+
+          <text x="396" y="152" font-size="11.5" font-weight="700" fill="#0f172a">Lam</text>
+          <rect x="460" y="138" width="112" height="20" fill="#0f766e" rx="4"/>
+          <text x="579" y="152" font-size="11" font-weight="700" fill="#0f766e">$232.3 亿</text>
+
+          <text x="396" y="190" font-size="11.5" font-weight="700" fill="#0f172a">TEL</text>
+          <rect x="460" y="176" width="78" height="20" fill="#6366f1" rx="4"/>
+          <text x="545" y="190" font-size="11" font-weight="700" fill="#4338ca">¥2.44 万亿</text>
+
+          <text x="396" y="228" font-size="11.5" font-weight="700" fill="#0f172a">KLA</text>
+          <rect x="460" y="214" width="66" height="20" fill="#b45309" rx="4"/>
+          <text x="533" y="228" font-size="11" font-weight="700" fill="#92400e">$135.8 亿</text>
+        </svg>
+        <div class="chart-note">数据来源：SEMI 全球半导体设备市场预测及 ASML、AMAT、Lam Research、TEL、KLA FY2026 官方财务报告/指引。</div>
+      </div>
+
+      <h3>中国半导体设备国产替代进展：从单点突破迈向全球前十</h3>
+      <p>在海外出口管制持续收紧与国内成熟/存储/先进封装晶圆厂密集扩产的双重催化下，中国本土半导体设备龙头在 2025–2026 年实现了跨越式体量跃升，正式跻身全球 WFE 核心供应商阵营：</p>
+      <p><strong>北方华创（NAURA）：</strong>作为中国平台型半导体设备龙头，2025 年全年营收达到约 <strong>394 亿元人民币（约合 55–56 亿美元）</strong>，同比大增约 31%，其核心的刻蚀与薄膜沉积两大产线均迈过百亿元门槛，全球 WFE 排名升至第 5–6 位。2026 年前三季度营收进一步达到约 <strong>314.7 亿元人民币</strong>，但受核心零部件供应链管控趋严与高强度研发验证投入影响，单季增速阶段性趋缓，正从“广度扩张”向“深水区核心工艺替代”攻坚。</p>
+      <p><strong>中微公司（AMEC）：</strong>凭借在全球具备竞争力的电容耦合（CCP）与电感耦合（ICP）等离子体刻蚀机，2025 年稳居全球设备商前 20 强（约第 13 位）；2026 年前三季度实现营业收入 <strong>103.3 亿元人民币</strong>（同比劲增约 28%），在逻辑、先进存储高深宽比刻蚀及 MOCVD/薄膜沉积新品类均实现强劲放量。</p>
+      <p><strong>整体短板客观评估：</strong>目前国产设备在去胶、清洗、热处理、CMP 及中高端刻蚀/薄膜沉积环节已具备较高的成熟制程与存储产线国产化率；但在<strong>浸没式 DUV/EUV 光刻机、尖端电子束/明场光学量检测、以及背面供电（BSPD）所需的亚纳米级键合与对准系统</strong>领域，与 ASML、KLA 等国际巨头仍存在显著代际鸿沟，这也是未来 3–5 年国家大基金三期与本土产业链攻坚的绝对重心。</p>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="chapter" id="sec-5">
+      <div class="chapter-eyebrow">Section 05 · EDA &amp; Silicon IP</div>
+      <h2>EDA 与硅 IP 底座：多物理场仿真整合与 AI 芯片设计范式</h2>
+      <p>如果说光刻与刻蚀设备是晶圆厂的“肉身”，那么电子设计自动化（EDA）软件与底层硅知识产权（IP）就是芯片的“神经系统”。随着 2nm/A16 芯片集成晶体管突破千亿级，且 2.5D/3D Chiplet 先进封装（如 CoWoS-L、Foveros）成为 AI 芯片标配，芯片设计已不再是单纯的二维电路布局布线，而是同时涉及<strong>电、热、机械应力、翘曲与电磁干扰的“系统级多物理场耦合”难题</strong>。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>厂商名称</th>
+              <th>FY2025 营收</th>
+              <th>FY2026 营收 / 指引</th>
+              <th>战略里程碑与核心壁垒</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Synopsys（新思科技）</strong><br><span class="badge b-indigo">EDA + 多物理场霸主</span></td>
+              <td>70.54 亿美元</td>
+              <td><strong>97.74 亿美元</strong><br>（同比约 +39%）</td>
+              <td><strong>2025 年 7 月 17 日正式完成对 Ansys 的世纪并购</strong>（获美 FTC 与中国 SAMR 放行），FY2026 Ansys 贡献营收 30.30 亿美元，合并后潜在市场空间（TAM）扩容至约 310 亿美元，构筑“硅片到系统（Silicon to Systems）”绝对护城河。</td>
+            </tr>
+            <tr>
+              <td><strong>Cadence（楷登电子）</strong><br><span class="badge b-blue">模拟/系统仿真强手</span></td>
+              <td>52.97 亿美元</td>
+              <td><strong>63.87–64.17 亿美元</strong><br>（上调增速指引至 ~21%）</td>
+              <td>依托模拟/混合信号设计绝对优势、Palladium 硬件仿真器爆发式出货（AI 芯片验证刚需）及自有系统级多物理场分析工具，实现高质量内生增长。</td>
+            </tr>
+            <tr>
+              <td><strong>Arm Holdings</strong><br><span class="badge b-green">计算架构底座</span></td>
+              <td>40.07 亿美元<br>（FY25 止 2025.03）</td>
+              <td><strong>49.20 亿美元</strong><br>（FY26 止 2026.03，+23%）</td>
+              <td>Armv9 架构与计算子系统（CSS）显著抬升单芯片版税率（Royalty Rate），在 AI 数据中心主机 CPU（如 NVIDIA Grace/Vera 及云厂商自研芯片）与端侧 AI 全面渗透。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>值得高度关注的是，2026 年 12 月美国 BIS 新规明确将<strong>背面供电（BSPD）配套 EDA 工具与低温芯片设计软件（Cryo-ECAD）</strong>纳入出口管制，直接凸显了 EDA 在大国芯片博弈中的“上游掐脖子”属性——哪怕晶圆厂拥有物理制造设备，若缺乏支持背面电轨寄生参数提取、热-电协同仿真与 IR 压降签核（Sign-off）的 EDA 工具链，2nm/埃米级芯片将根本无法流片。</p>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="chapter" id="sec-6">
+      <div class="chapter-eyebrow">Section 06 · Fab CapEx &amp; Wafer Unit Economics</div>
+      <h2>晶圆厂 CapEx 经济学与单晶圆成本 / 良率交互测算器</h2>
+      <p>先进半导体制造是人类工业史上资本密度最高的行业。为承接全球 AI 算力爆发，台积电 2025 年资本开支落在 <strong>400–420 亿美元</strong>区间，而 <strong>2026 年 CapEx 进一步猛增至 520–640 亿美元</strong>，创下单一制造企业年资本开支历史纪录。与此同时，先进节点晶圆代工价格呈阶梯式跃升：3nm 晶圆均价约 <strong>20,000 美元</strong>，而引入 GAA 架构的 <strong>N2（2nm）晶圆报价已突破 30,000 美元/片</strong>。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：逻辑制程代际演进中的单晶圆报价跃迁（5nm → 3nm → 2nm/A16）</div>
+        <div class="chart-sub">台积电各代际 300mm 晶圆估算代工单价（美元/片，基于公开行业追踪区间），单芯片成本越来越取决于良率与 Chiplet 拆分策略</div>
+        <svg viewBox="0 0 760 220" role="img" aria-label="先进节点单晶圆报价跃迁图">
+          <rect x="20" y="14" width="720" height="192" fill="#ffffff" stroke="#e2e8f0" rx="8"/>
+          <line x1="66" y1="168" x2="710" y2="168" stroke="#cbd5e1"/>
+          <line x1="66" y1="118" x2="710" y2="118" stroke="#f1f5f9"/>
+          <line x1="66" y1="68" x2="710" y2="68" stroke="#f1f5f9"/>
+
+          <text x="58" y="172" text-anchor="end" font-size="10.5" fill="#64748b">$0</text>
+          <text x="58" y="122" text-anchor="end" font-size="10.5" fill="#64748b">$15k</text>
+          <text x="58" y="72" text-anchor="end" font-size="10.5" fill="#64748b">$30k</text>
+
+          <!-- 7nm: ~10k -> 33px -->
+          <rect x="100" y="135" width="74" height="33" fill="#94a3b8" rx="4"/>
+          <text x="137" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#475569">~$10,000</text>
+          <text x="137" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">7nm (FinFET)</text>
+
+          <!-- 5nm: ~16k -> 53px -->
+          <rect x="235" y="115" width="74" height="53" fill="#6366f1" rx="4"/>
+          <text x="272" y="108" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">~$16,000</text>
+          <text x="272" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">5nm (EUV)</text>
+
+          <!-- 3nm: ~20k -> 67px -->
+          <rect x="370" y="101" width="74" height="67" fill="#4f46e5" rx="4"/>
+          <text x="407" y="94" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">~$20,000</text>
+          <text x="407" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">3nm (FinFET 终代)</text>
+
+          <!-- 2nm: >30k -> 102px -->
+          <rect x="505" y="66" width="74" height="102" fill="#0f766e" rx="4"/>
+          <text x="542" y="59" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f766e">&gt;$30,000</text>
+          <text x="542" y="186" text-anchor="middle" font-size="11.5" font-weight="800" fill="#0f172a">N2 (2nm GAA)</text>
+
+          <!-- A16: ~33k-35k est -> 114px -->
+          <rect x="618" y="54" width="74" height="114" fill="#be123c" rx="4"/>
+          <text x="655" y="47" text-anchor="middle" font-size="11" font-weight="800" fill="#be123c">~$33k–35k（估）</text>
+          <text x="655" y="186" text-anchor="middle" font-size="11.5" font-weight="700" fill="#be123c">A16 (GAA+BSPD)</text>
+        </svg>
+        <div class="chart-note">数据来源：公开半导体行业分析追踪数据整理（A16 报价为结合背面供电新增工序之行业估算区间，非台积电官方定价表）。</div>
+      </div>
+
+      <!-- Calculator 1 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：300mm 先进晶圆良率与单颗良片（Known Good Die）成本测算器</div>
+          <div class="calc-tag">基于 300mm 晶圆有效面积与负二项分布良率模型（α = 3），直观对比大单芯片与 Chiplet 拆分经济学</div>
+        </div>
+        <div class="preset-row">
+          <button class="preset-btn active" data-preset="n2ai">N2 大面积 AI 加速卡（800 mm²）</button>
+          <button class="preset-btn" data-preset="n2chiplet">N2 Chiplet 计算芯粒（250 mm²）</button>
+          <button class="preset-btn" data-preset="n2mobile">N2 旗舰手机 SoC（120 mm²）</button>
+          <button class="preset-btn" data-preset="n3ai">3nm 成熟良率 AI 芯片（800 mm²）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>单晶圆代工报价 <span id="v-wprice">$30,000</span></label>
+            <input type="range" id="in-wprice" min="12000" max="40000" step="1000" value="30000">
+          </div>
+          <div class="ctrl">
+            <label>单颗芯片面积（Die Size） <span id="v-die">800 mm²</span></label>
+            <input type="range" id="in-die" min="60" max="858" step="10" value="800">
+          </div>
+          <div class="ctrl">
+            <label>晶圆缺陷密度 D<sub>0</sub> <span id="v-d0">0.08 /cm²</span></label>
+            <input type="range" id="in-d0" min="0.03" max="0.30" step="0.01" value="0.08">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">单片晶圆总切出芯粒数</div>
+            <div class="calc-out-val" id="out-gross">68 颗</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">理论芯片良率（Yield）</div>
+            <div class="calc-out-val highlight" id="out-yield">56.1%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">有效良片数（Good Dies）</div>
+            <div class="calc-out-val teal" id="out-good">38 颗</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单颗良片裸片成本</div>
+            <div class="calc-out-val danger" id="out-diecost">$789</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="out-fab-insight">测算说明加载中...</div>
+      </div>
+
+      <!-- Calculator 2 -->
+      <div class="calc-box teal-theme">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：先进晶圆厂（Mega-Fab）CapEx 折旧与单晶圆盈亏平衡模型</div>
+          <div class="calc-tag">测算 2nm/18A 级新建晶圆厂在设备折旧、产能利用率与海外建厂溢价下的毛利率弹性</div>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>每万片月产能 CapEx <span id="v-capex">30 亿美元</span></label>
+            <input type="range" id="in-capex" min="15" max="45" step="1" value="30">
+          </div>
+          <div class="ctrl">
+            <label>晶圆厂产能利用率 <span id="v-util">85%</span></label>
+            <input type="range" id="in-util" min="50" max="100" step="5" value="85">
+          </div>
+          <div class="ctrl">
+            <label>平均晶圆售价（ASP） <span id="v-asp">$30,000</span></label>
+            <input type="range" id="in-asp" min="15000" max="38000" step="1000" value="30000">
+          </div>
+          <div class="ctrl">
+            <label>设备折旧年限 <span id="v-depr">5 年</span></label>
+            <input type="range" id="in-depr" min="4" max="8" step="1" value="5">
+          </div>
+          <div class="ctrl">
+            <label>单片变动运营成本（电/气/人工） <span id="v-opex">$6,500</span></label>
+            <input type="range" id="in-opex" min="3500" max="12000" step="500" value="6500">
+          </div>
+          <div class="ctrl">
+            <label>政府芯片法案补贴冲减率 <span id="v-sub">10%</span></label>
+            <input type="range" id="in-sub" min="0" max="30" step="2" value="10">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">单片晶圆折旧成本</div>
+            <div class="calc-out-val" id="fab-depr">$5,294</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单片晶圆完全制造成本</div>
+            <div class="calc-out-val highlight" id="fab-cost">$11,794</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">稳态晶圆制造毛利率</div>
+            <div class="calc-out-val teal" id="fab-gm">60.7%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">静态资本开支回收期</div>
+            <div class="calc-out-val" id="fab-payback">1.45 年</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="fab-insight">测算说明加载中...</div>
+      </div>
+
+      <p>这两套模型共同解释了全球半导体代工行业“赢家通吃”的残酷底层规律：当每万片 2nm 月产能的建厂资本开支攀升至 28–35 亿美元时，<strong>产能利用率（Utilization）与缺陷密度（D<sub>0</sub>）是决定生死的双杠杆</strong>。台积电之所以能维持 55%+ 的长期毛利率，正是因为其海量外部客户池保证了 85%–95% 的高稼动率并快速摊薄了 5 年期高额设备折旧；反之，任何稼动率低于 65% 的追赶者都将立即陷入巨额折旧亏损泥潭。</p>
+    </section>
+
+    <!-- Section 7 -->
+    <section class="chapter" id="sec-7">
+      <div class="chapter-eyebrow">Section 07 · Export Controls &amp; Global Footprint</div>
+      <h2>美日荷出口管制（含 BIS 2026.12 BSPD 新规）与全球产能重构</h2>
+      <p>地缘政治已从半导体产业的外生变量内化为决定产能选址、研发边界与估值中枢的长期底层约束。2025–2026 年，美国商务部工业与安全局（BIS）的出口管制策略完成了从“单点拦截算力芯片”向<strong>“全链条封锁云端远程算力 + 前瞻性卡死埃米级制造/设计工具”</strong>的立体升级：</p>
+
+      <div class="callout danger">
+        <div class="callout-title">2026 年底美国 BIS 三重关键管制节点复盘</div>
+        <strong>1. 2026 年 1 月定向审查机制调整：</strong>针对经修改的商用 AI 芯片（如 H200 / MI325X 特定合规版本）设立了严格的逐案许可与第三方安全测试审查路径。<br>
+        <strong>2. 2026 年 11 月“远程云端访问（Remote Access）”数据中心新规：</strong>首次通过域外管辖条款封堵“借道海外云端数据中心租赁受限算力（TPP 聚合阈值）”的漏洞，并同步加强东南亚、巴西等转运枢纽的目的地核查。<br>
+        <strong>3. 2026 年 12 月背面供电（BSPD）与量子/低温设计管制：</strong>将 2nm/埃米级核心工艺<strong>背面供电（BSPD）制造技术与配套 EDA 软件</strong>、低温芯片设计软件（Cryo-ECAD）及超稳光学谐振腔纳入严格全球许可管制，意在从源头延缓中国大陆自主跨越 2nm 供电与架构门槛。
+      </div>
+
+      <h3>全球晶圆产能多极化布局：台积电海外三大基地 2026 进展追踪</h3>
+      <p>在《美国芯片与科学法案》、日本经产省补贴与欧盟芯片法案的巨额财政杠杆驱动下，台积电加速推进台湾以外的全球制造网络重构，但也必须直面海外建厂成本高出台湾本土 30%–50% 的长期现实：</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>海外制造基地</th>
+              <th>规划节点与核心定位</th>
+              <th>2026 年底最新建设与量产状态</th>
+              <th>供应链与成本影响评估</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>美国亚利桑那（Fab 21）</strong><br><span class="badge b-blue">北美 AI 算力锚点</span></td>
+              <td>一期 4nm；二期 3nm；三期及南区规划 2nm / 埃米级与厂内先进封装</td>
+              <td>一期 4nm 已实现本土量产交付；<strong>二期 3nm 厂房与机电洁净室提前完工，2026 Q3/Q4 启动设备移入（Move-in）</strong>，量产节奏提前至 2027 年，围绕凤凰城形成 2,000 英亩级超级厂区。</td>
+              <td>精准承接苹果、英伟达、AMD、高通本土化采购需求，但人力与合规成本高企，依赖高阶节点溢价与补贴对冲毛利稀释。</td>
+            </tr>
+            <tr>
+              <td><strong>日本熊本（JASM）</strong><br><span class="badge b-green">东亚高效标杆</span></td>
+              <td>一厂 12/16/22/28nm；二厂战略升级规划引入 3nm 等更先进能力</td>
+              <td>一厂已顺利进入大批量稳态生产，服务索尼与日本车规/工业客户；二厂在强劲 AI 与车用需求推动下上调技术规格规划，推进设备与基建排期。</td>
+              <td>日本本土半导体材料（光刻胶/硅片）与设备（TEL/迪思科）配套完整、工程师文化高度契合，是台积电海外效率最高的样板基地。</td>
+            </tr>
+            <tr>
+              <td><strong>德国德累斯顿（ESMC）</strong><br><span class="badge b-amber">欧洲车规枢纽</span></td>
+              <td>台积电与博世、英飞凌、恩智浦合资，主打 28/16nm 与 22/12nm 车规/工业制程</td>
+              <td>2026 年全面推进土建结构与欧洲本地供应链工具对齐，按计划迈向本十年后期投产目标。</td>
+              <td>合资股权结构分摊了资本开支风险并提前锁定欧洲车企长单，但受欧洲能源价格与环保审批节奏制约。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 8 -->
+    <section class="chapter" id="sec-8">
+      <div class="chapter-eyebrow">Section 08 · Investment Thesis &amp; Tracking Signals</div>
+      <h2>核心判断、反证清单与 2027–2028 关键跟踪仪表盘</h2>
+      <p>以下 6 条核心产业判断综合了 2025–2026 年晶圆厂进度、设备商财报与 BIS 监管动态，并逐条给出可跟踪的<strong>证伪条件</strong>，以防范周期高点误判。</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <span class="trend-num">判断 01</span>
+          <h4>2026–2027 WFE 超级周期由“结构性工艺复杂度”而非单纯扩产驱动</h4>
+          <p><strong>一手证据：</strong>SEMI 预测 2026 年 WFE 暴增 34.1% 至 1,567 亿美元，GAA 纳米片、背面供电新增工序与 HBM 堆叠令每万片晶圆的设备投资强度创历史新高，ASML、AMAT、Lam、KLA 同步放量。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若北美四大云厂商（Hyperscalers）在 2027 H1 集体下调 AI 资本开支增速，引发 HBM 与 2nm 扩产排期推迟两季以上。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 02</span>
+          <h4>台积电在 2nm/A16 代际仍将维持 75%+ 先进逻辑市占率与强定价权</h4>
+          <p><strong>一手证据：</strong>N2 报价突破 3 万美元/片且快速放量，A16 解耦导入背面供电并叠加 CoWoS 封装垄断；Intel 18A 仍以内部芯片为主，三星 SF2 尚在 60% 良率爬坡期。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若 Intel 14A 在 2027–2028 年成功拿下英伟达或苹果级外部旗舰大单，或台积电海外多厂同步折旧导致综合毛利率跌破 50%。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 03</span>
+          <h4>量检测（KLA）与刻蚀/沉积（AMAT/Lam）在 BSPD 时代享有最高弹性</h4>
+          <p><strong>一手证据：</strong>背面供电大幅增加晶圆键合、亚微米减薄与背面深孔互连工序，隐藏缺陷检测与套刻测量需求激增；FY2026 AMAT 增 21.4%、Lam 增 26.0%、KLA 达 135.8 亿美元。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若多数 AI 芯片设计商因 A16 成本过高而选择停留在 N2P + 先进封装，导致背面供电渗透速度显著慢于预期。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 04</span>
+          <h4>EDA 已从“芯片设计软件”进化为“系统级多物理场操作系统”</h4>
+          <p><strong>一手证据：</strong>Synopsys 完成收购 Ansys 推动 FY2026 营收飙升至 97.74 亿美元（+39%），Cadence 上调全年增速至 ~21%；3D Chiplet 热-电-力学耦合仿真成为 AI 芯片流片刚需。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若开源 EDA 生态或 AI 自动生成电路工具大幅压低商业 EDA 席位单价，导致双寡头订阅续约增速回落至个位数。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 05</span>
+          <h4>中国半导体设备国产替代进入“深水区增速换挡、结构分化”阶段</h4>
+          <p><strong>一手证据：</strong>北方华创 2025 年营收破 394 亿元跻身全球前六，中微 2026 前三季度增 28% 破百亿；但 2026 Q3 零部件供应趋严与 12 月 BIS BSPD 新规使成熟制程红利趋缓，竞争转向高端工艺与核心零部件自主。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若国内成熟制程晶圆厂产能过剩引发资本开支大幅削减，且本土光刻/量检测核心突破进度滞后。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 06</span>
+          <h4>Chiplet 拆分是应对 3 万美元晶圆与 858 mm² 光罩极限的唯一经济解</h4>
+          <p><strong>一手证据：</strong>按良率模型测算，在 D<sub>0</sub>=0.08/cm² 下，将 800 mm² 单大芯片拆分为 250 mm² 芯粒可将裸片良率从 ~56% 跃升至 ~82%，显著对冲 N2/A16 单晶圆涨价冲击。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若先进封装（CoWoS-L / 混合键合）良率损失与互连功耗开销超过裸片良率节省收益。</div>
+        </div>
+      </div>
+
+      <h3>2027–2028 关键跟踪仪表盘</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核心跟踪维度</th>
+              <th>2026.12 基准状态</th>
+              <th>强化 / 看多触发阈值</th>
+              <th>证伪 / 预警阈值</th>
+              <th>跟踪频率</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>台积电 N2 放量与 A16 客户锁定</strong></td>
+              <td>N2 快速起量（单价 &gt;3 万美元）；A16 验证完成瞄准 2027 爬坡</td>
+              <td>2027 年 N2+A16 合计占台积电总营收突破 25%，且综合毛利率守住 53%+</td>
+              <td>大客户因成本敏感推迟切换 A16，导致 2027 年产能利用率低于 80%</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>Intel 14A 外部大客户定案</strong></td>
+              <td>18A 量产中；14A 发布 PDK 0.9，缺陷密度快速下降</td>
+              <td>2027 H1 官宣至少 1–2 家头部 AI/云大厂签署 14A 正式量产代工合约</td>
+              <td>14A 外部导入再度受挫，被迫削减 High-NA 采购并延后 2028 量产</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>ASML High-NA EXE:5200 订单</strong></td>
+              <td>FY2026 指引 430–450 亿欧元，EXE:5200 切入量产线</td>
+              <td>2027 年单季 High-NA 新增订单稳定超过 5–8 台，台积电启动批量下单</td>
+              <td>晶圆厂普遍选择 Low-NA 多重曝光延寿，导致 High-NA 交付排期后移</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>SEMI 全球 WFE 资本开支周期</strong></td>
+              <td>2026E 达 1,567 亿美元（+34.1%），2027F 持续扩张</td>
+              <td>HBM4 与 2nm 扩产接力，2027 年 WFE 实际落地突破 1,900 亿美元</td>
+              <td>存储价格转跌导致三星/海力士/美光削减 2027 年 DRAM 设备订单</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>BIS 管制与国产设备零部件韧性</strong></td>
+              <td>2026.12 新增 BSPD/EDA 管制；北方华创/中微稳居全球前列</td>
+              <td>国产核心零部件（射频电源、阀门、陶瓷件）自给率提升，设备毛利率企稳回升</td>
+              <td>二级制裁延伸至成熟制程关键耗材与备件，导致国内晶圆厂稼动率下滑</td>
+              <td>双月</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 9 -->
+    <section class="chapter" id="sec-9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威来源索引</h2>
+      <p>本报告所有晶圆厂技术节点、全球设备市场规模、龙头财报数据与出口管制条款均源自以下可验证的一手官方发布与行业权威机构文档：</p>
+      <ul class="ref-list">
+        <li><span class="ref-tag">行业</span>SEMI (2025–2026). <em>World Fab Forecast &amp; Total Semiconductor Manufacturing Equipment Sales Reports</em>.<br><a href="https://www.semi.org/en/news-media-press-releases" target="_blank" rel="noopener">https://www.semi.org/en/news-media-press-releases</a></li>
+        <li><span class="ref-tag">官方</span>TSMC Investor Relations &amp; Technology Symposium. <em>N2, A16 Super Power Rail, 2026 CapEx &amp; Arizona/JASM/ESMC Updates</em>.<br><a href="https://investor.tsmc.com/" target="_blank" rel="noopener">https://investor.tsmc.com/</a></li>
+        <li><span class="ref-tag">官方</span>Intel Foundry &amp; Newsroom. <em>Intel 18A High-Volume Manufacturing, PowerVia &amp; Intel 14A PDK 0.9 Roadmap</em>.<br><a href="https://www.intel.com/content/www/us/en/foundry/overview.html" target="_blank" rel="noopener">https://www.intel.com/content/www/us/en/foundry/overview.html</a></li>
+        <li><span class="ref-tag">官方</span>Rapidus Corporation. <em>IIM-1 2nm GAA Prototype Milestone, Rapidus Core &amp; Rapidus DREAM Digital Twin</em>.<br><a href="https://www.rapidus.inc/en/" target="_blank" rel="noopener">https://www.rapidus.inc/en/</a></li>
+        <li><span class="ref-tag">财报</span>ASML Investor Relations. <em>FY2025 Annual Report, FY2026 Revenue Guidance &amp; High-NA EUV EXE:5000 / EXE:5200 Updates</em>.<br><a href="https://www.asml.com/en/investors" target="_blank" rel="noopener">https://www.asml.com/en/investors</a></li>
+        <li><span class="ref-tag">财报</span>Applied Materials (AMAT) &amp; Lam Research Investor Relations. <em>FY2025 &amp; FY2026 Annual Financial Results</em>.<br><a href="https://ir.appliedmaterials.com/" target="_blank" rel="noopener">https://ir.appliedmaterials.com/</a> · <a href="https://investor.lamresearch.com/" target="_blank" rel="noopener">https://investor.lamresearch.com/</a></li>
+        <li><span class="ref-tag">财报</span>KLA Corporation &amp; Tokyo Electron (TEL) Investor Relations. <em>FY2026 Annual Earnings &amp; Process Control / Track Disclosures</em>.<br><a href="https://ir.kla.com/" target="_blank" rel="noopener">https://ir.kla.com/</a> · <a href="https://www.tel.com/ir/" target="_blank" rel="noopener">https://www.tel.com/ir/</a></li>
+        <li><span class="ref-tag">财报</span>Synopsys, Cadence &amp; Arm Holdings Investor Relations. <em>FY2026 Financial Results &amp; Synopsys-Ansys Acquisition Completion</em>.<br><a href="https://investor.synopsys.com/" target="_blank" rel="noopener">https://investor.synopsys.com/</a> · <a href="https://investors.arm.com/" target="_blank" rel="noopener">https://investors.arm.com/</a></li>
+        <li><span class="ref-tag">监管</span>U.S. Department of Commerce, Bureau of Industry and Security (BIS). <em>2026 Export Control Rules (Remote Access Data Centers &amp; Dec 2026 BSPD/EDA Controls)</em>.<br><a href="https://www.bis.gov/" target="_blank" rel="noopener">https://www.bis.gov/</a></li>
+        <li><span class="ref-tag">财报</span>北方华创（002371.SZ）与中微公司（688012.SH）2025 年报及 2026 年三季报公开财务披露、TrendForce 全球代工与设备追踪报告。<br><a href="https://www.trendforce.com/" target="_blank" rel="noopener">https://www.trendforce.com/</a></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<div class="footer-note">
+  《先进半导体制造与设备｜全球行业研究报告（2026年12月13日 V2 新增基线）》 · 纯静态离线单文件 HTML · 仅供产业研究与决策参考
+</div>
+
+<script>
+(function() {
+  // 1. Sidebar TOC Scroll Spy
+  const tocLinks = document.querySelectorAll('.toc a');
+  const sections = document.querySelectorAll('section.chapter');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          tocLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+    sections.forEach(sec => observer.observe(sec));
+  }
+
+  // 2. Calculator 1: 300mm Wafer Yield & Good Die Cost
+  const presets = {
+    n2ai:      { wprice: 30000, die: 800, d0: 0.08 },
+    n2chiplet: { wprice: 30000, die: 250, d0: 0.08 },
+    n2mobile:  { wprice: 30000, die: 120, d0: 0.08 },
+    n3ai:      { wprice: 20000, die: 800, d0: 0.05 }
+  };
+
+  const elWprice = document.getElementById('in-wprice');
+  const elDie    = document.getElementById('in-die');
+  const elD0     = document.getElementById('in-d0');
+
+  function updateWafer() {
+    const wprice = parseFloat(elWprice.value);
+    const dieMm2 = parseFloat(elDie.value);
+    const d0     = parseFloat(elD0.value);
+
+    document.getElementById('v-wprice').textContent = '$' + wprice.toLocaleString();
+    document.getElementById('v-die').textContent    = dieMm2 + ' mm²';
+    document.getElementById('v-d0').textContent     = d0.toFixed(2) + ' /cm²';
+
+    // 300mm wafer effective diameter ~294mm (3mm edge exclusion), area ~67,886 mm2
+    const dEff = 294;
+    const grossDies = Math.max(1, Math.floor((Math.PI * Math.pow(dEff / 2, 2)) / dieMm2 - (Math.PI * dEff) / Math.sqrt(2 * dieMm2)));
+
+    // Negative binomial yield model with alpha = 3
+    const alpha = 3.0;
+    const dieCm2 = dieMm2 / 100.0;
+    const yieldVal = Math.pow(1 + (d0 * dieCm2) / alpha, -alpha);
+    const goodDies = Math.max(1, Math.round(grossDies * yieldVal));
+    const dieCost = wprice / goodDies;
+
+    document.getElementById('out-gross').textContent = grossDies + ' 颗';
+    const yEl = document.getElementById('out-yield');
+    yEl.textContent = (yieldVal * 100).toFixed(1) + '%';
+    yEl.className = 'calc-out-val ' + (yieldVal >= 0.72 ? 'teal' : (yieldVal >= 0.50 ? 'warn' : 'danger'));
+
+    document.getElementById('out-good').textContent = goodDies + ' 颗';
+    const cEl = document.getElementById('out-diecost');
+    cEl.textContent = '$' + Math.round(dieCost).toLocaleString();
+    cEl.className = 'calc-out-val ' + (dieCost <= 150 ? 'teal' : (dieCost <= 500 ? 'highlight' : 'danger'));
+
+    const ins = document.getElementById('out-fab-insight');
+    if (dieMm2 >= 600 && yieldVal < 0.60) {
+      ins.textContent = '大芯片良率惩罚区：在 ' + dieMm2 + ' mm² 接近光罩极限面积下，D0=' + d0.toFixed(2) + '/cm² 使良率压低至 ' + (yieldVal * 100).toFixed(1) + '%，单颗裸片成本高达 $' + Math.round(dieCost).toLocaleString() + '。若拆分为 2 颗等面积 Chiplet，良率可显著跃升并大幅削减废片损耗。';
+    } else if (yieldVal >= 0.75) {
+      ins.textContent = '高良率甜点区：单晶圆可切出 ' + goodDies + ' 颗有效良片（良率 ' + (yieldVal * 100).toFixed(1) + '%），单颗裸片成本控制在 $' + Math.round(dieCost).toLocaleString() + '，充分摊薄 $' + wprice.toLocaleString() + ' 先进晶圆报价。';
+    } else {
+      ins.textContent = '量产爬坡过渡区：当前良率 ' + (yieldVal * 100).toFixed(1) + '%，单颗良片成本 $' + Math.round(dieCost).toLocaleString() + '。缺陷密度每压降 0.02/cm²，单颗芯片毛利空间将显著扩张。';
+    }
+  }
+
+  document.querySelectorAll('.preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = presets[btn.dataset.preset];
+      elWprice.value = p.wprice;
+      elDie.value    = p.die;
+      elD0.value     = p.d0;
+      updateWafer();
+    });
+  });
+
+  [elWprice, elDie, elD0].forEach(el => el.addEventListener('input', updateWafer));
+  updateWafer();
+
+  // 3. Calculator 2: Fab CapEx Depreciation & Margin
+  const fCapex = document.getElementById('in-capex');
+  const fUtil  = document.getElementById('in-util');
+  const fAsp   = document.getElementById('in-asp');
+  const fDepr  = document.getElementById('in-depr');
+  const fOpex  = document.getElementById('in-opex');
+  const fSub   = document.getElementById('in-sub');
+
+  function updateFab() {
+    const capexB = parseFloat(fCapex.value); // 亿美元 per 10k WSPM
+    const util   = parseFloat(fUtil.value) / 100;
+    const asp    = parseFloat(fAsp.value);
+    const deprY  = parseFloat(fDepr.value);
+    const opex   = parseFloat(fOpex.value);
+    const sub    = parseFloat(fSub.value) / 100;
+
+    document.getElementById('v-capex').textContent = capexB + ' 亿美元';
+    document.getElementById('v-util').textContent  = Math.round(util * 100) + '%';
+    document.getElementById('v-asp').textContent   = '$' + asp.toLocaleString();
+    document.getElementById('v-depr').textContent  = deprY + ' 年';
+    document.getElementById('v-opex').textContent  = '$' + opex.toLocaleString();
+    document.getElementById('v-sub').textContent   = Math.round(sub * 100) + '%';
+
+    // Net CapEx per 10k WSPM in USD
+    const netCapexUsd = capexB * 1e8 * (1 - sub);
+    const annualDeprUsd = netCapexUsd / deprY;
+    const annualWafers = 10000 * 12 * util;
+    const deprPerWafer = annualDeprUsd / annualWafers;
+    const totalCostPerWafer = deprPerWafer + opex;
+    const gm = (asp - totalCostPerWafer) / asp;
+    const annualEbitda = Math.max(1, (asp - opex) * annualWafers);
+    const paybackYears = netCapexUsd / annualEbitda;
+
+    document.getElementById('fab-depr').textContent = '$' + Math.round(deprPerWafer).toLocaleString();
+    document.getElementById('fab-cost').textContent = '$' + Math.round(totalCostPerWafer).toLocaleString();
+
+    const gmEl = document.getElementById('fab-gm');
+    gmEl.textContent = (gm * 100).toFixed(1) + '%';
+    gmEl.className = 'calc-out-val ' + (gm >= 0.50 ? 'teal' : (gm >= 0.30 ? 'warn' : 'danger'));
+
+    document.getElementById('fab-payback').textContent = paybackYears.toFixed(2) + ' 年';
+
+    const ins = document.getElementById('fab-insight');
+    if (gm >= 0.52) {
+      ins.textContent = '一线龙头高盈利区：在 ' + Math.round(util * 100) + '% 稼动率与 $' + asp.toLocaleString() + ' 单片售价下，稳态毛利率达 ' + (gm * 100).toFixed(1) + '%，现金流静态回收期仅 ' + paybackYears.toFixed(2) + ' 年，具备持续滚动投入下一代 High-NA/埃米级研发的自我造血能力。';
+    } else if (gm >= 0.30) {
+      ins.textContent = '海外建厂/追赶者承压区：受折旧与较高运营成本（$' + opex.toLocaleString() + '/片）挤压，毛利率落在 ' + (gm * 100).toFixed(1) + '%，需依赖政府补贴（当前 ' + Math.round(sub * 100) + '%）与提升外部大客户稼动率来修复资本回报。';
+    } else {
+      ins.textContent = '折旧倒挂预警：低稼动率或低 ASP 下，单片折旧高达 $' + Math.round(deprPerWafer).toLocaleString() + '，毛利率跌至 ' + (gm * 100).toFixed(1) + '%，新建先进晶圆厂将陷入严重现金消耗周期。';
+    }
+  }
+
+  [fCapex, fUtil, fAsp, fDepr, fOpex, fSub].forEach(el => el.addEventListener('input', updateFab));
+  updateFab();
+})();
+</script>
+</body>
+</html>

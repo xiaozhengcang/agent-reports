@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>量子计算（Quantum Computing）｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #f0fdfa;
+    --primary-border: #99f6e4;
+    --accent: #0284c7;
+    --accent-light: #f0f9ff;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1922 0%, #10373c 50%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(20, 184, 166, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.3);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #5eead4; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 228px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.blue { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #5eead4;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+    line-height: 1.45;
+  }
+  .formula-box.alt .f-expr { color: #7dd3fc; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend / Signal cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); line-height: 1.55; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.8px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary-dark); }
+  .calc-tag { font-size: 11.8px; color: var(--text-muted); }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .preset-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.three { grid-template-columns: repeat(3, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.2px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+  .ctrl label span { color: var(--primary-dark); font-weight: 700; white-space: nowrap; }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+  }
+  .calc-outputs.four { grid-template-columns: repeat(4, 1fr); }
+  .calc-outputs.three { grid-template-columns: repeat(3, 1fr); }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .calc-out-label { font-size: 11.2px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary); }
+  .calc-out-val.blue { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-verdict {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: 6px;
+    padding: 9px 12px;
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    padding: 9px 0 9px 30px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li:last-child { border-bottom: none; }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .ref-list a {
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+  }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .calc-controls { grid-template-columns: repeat(2, 1fr); }
+    .calc-outputs, .calc-outputs.four { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .formula-grid, .stage-grid, .trend-grid, .two-col,
+    .calc-controls, .calc-controls.three, .calc-outputs, .calc-outputs.four, .calc-outputs.three {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">前沿硬科技深度专题 · 2026.12.13 V2 新增基线</div>
+    <h1>量子计算：跨越逻辑比特纠错拐点，迈向早期容错与工程化竞争</h1>
+    <p class="hero-sub">当 Google Willow 证实“阈值以下”指数级抑错、IBM 与 QuEra 锁定 2028–2029 年百级逻辑比特交付、中国“祖冲之”与“九章”同步迈入商业云端，量子计算正彻底告别单纯比拼物理比特数的 NISQ 时代，进入“纠错效率 + 低温测控 + 资本耐力”的深水区。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">$12.6–13.3 <span>B</span></div>
+        <div class="kpi-label">2025 全球量子初创融资额（McKinsey，同比暴增约 6 倍，私募占比升至 ~97%）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">&gt; $1.0 <span>B</span></div>
+        <div class="kpi-label">2025 全球量子计算企业营收跨过十亿美元关口（预计 2028 年达 $4.4B）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">200–256 <span>LQ</span></div>
+        <div class="kpi-label">QuEra Libra（2028）与 IBM Starling（2029）锁定的首批百级逻辑比特系统</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">3,050 <span>光子</span></div>
+        <div class="kpi-label">中科大“九章四号”于 Nature 发表的超高效率单次探测光子数（8,176 模式）</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec1" class="active">01 核心判断与容错拐点</a></li>
+      <li><a href="#sec2">02 逻辑纠错与全球头部进展</a></li>
+      <li><a href="#sec3">03 五大物理路线深度对比</a></li>
+      <li><a href="#sec4">04 低温制冷与测控价值池</a></li>
+      <li><a href="#sec5">05 商业化时间表与云算力UE</a></li>
+      <li><a href="#sec6">06 后量子密码与主权博弈</a></li>
+      <li><a href="#sec7">07 2027–2028跟踪仪表盘</a></li>
+      <li><a href="#sec8">08 反证清单与核心风险</a></li>
+      <li><a href="#sec9">09 一手资料与权威来源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 学术基准 / 测算假设<br>
+      内置工具：4 张 SVG 图表 + 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section class="chapter" id="sec1">
+      <div class="chapter-eyebrow">Section 01 · Executive Summary</div>
+      <h2>核心判断与 2026 拐点：告别 NISQ，进入早期容错（Early Fault-Tolerant）时代</h2>
+      <p>过去十年，量子计算行业最大的估值分歧在于：有噪声的中等规模量子处理器（NISQ）能否在不经过大规模量子纠错（QEC）的情况下，直接在制药、材料与金融优化领域跑赢经典超算。截至 2026 年底，全球学术界与产业界已基本形成共识——<strong>纯 NISQ 难以产生可持续的商业算力溢价，唯有跨过纠错阈值、构建可编程逻辑量子比特（Logical Qubit），才能真正开启效用级（Utility-Scale）计算</strong>。2025 至 2026 年，行业在物理验证、资本结构与国家评估机制三个维度同时迎来历史性拐点。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断一：纠错跨过阈值，行业 KPI 全面转向逻辑比特</span>
+            <span class="badge b-teal">技术里程碑</span>
+          </div>
+          <p><strong>一手证据：</strong>Google 105 比特超导芯片 <strong>Willow</strong> 首次在实验中证明，当表面码网格从 3×3 扩展到 5×5 再到 7×7 时，逻辑错误率每升一阶几乎减半，实现“阈值以下（Below Threshold）”运行；紧随其后，Quantinuum 推出 98 物理比特 <strong>Helios</strong> 离子阱系统并生成数十个高保真逻辑比特，IBM 正式定档 2029 年推出 200 逻辑比特的 <strong>Starling</strong>，QuEra 公布 2028 年登陆 AWS 的 256 逻辑比特 <strong>Libra</strong>。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 2027–2028 年头部厂商在演示容错非克利福德门（如 T 门魔法态蒸馏）时逻辑错误率无法稳定压至 10⁻⁶ 以下，效用级时间表将整体后移 2–3 年。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断二：私募巨额资金接棒，估值向“全栈与工程化”集中</span>
+            <span class="badge b-green">公开披露</span>
+          </div>
+          <p><strong>一手证据：</strong>McKinsey 量子技术监测报告显示，2025 年全球量子初创企业融资飙升至 <strong>126 亿–133 亿美元</strong>（较 2024 年激增约 6 倍），其中私募与公开市场巨头交易占比升至约 <strong>97%</strong>（公共资金直接股权占比从 2024 年约 1/3 降至约 3%）。典型案例包括 PsiQuantum 完成 10 亿美元 E 轮、估值突破 <strong>105 亿美元</strong>；IonQ 将 2026 全年营收指引上调至 <strong>5 亿美元以上</strong>并深化晶圆代工垂直整合。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 2027 年高估值独角兽或上市公司收入中仍有超 70% 依赖政府研发合同而非企业商业复购，二级市场高倍数估值将面临剧烈回调。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断三：高码率 qLDPC 与可重构架构压缩物理开销</span>
+            <span class="badge b-blue">架构演进</span>
+          </div>
+          <p><strong>一手证据：</strong>传统近邻连接超导表面码通常需要约 1,000 个物理比特编码 1 个高可靠逻辑比特，导致百万物理比特的庞大工程门槛。2025–2026 年，以中性原子（QuEra）的全域原子搬运、离子阱（Quantinuum QCCD）的全连接内存环、以及 IBM 模块化耦合为代表，<strong>量子低密度奇偶校验码（qLDPC）</strong>将物理/逻辑编码开销压缩 5–10 倍，并结合 AI 实时解码器大幅降低了工程落地门槛。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 qLDPC 码在多逻辑门并行调度与实时经典解码延迟上遭遇严重瓶颈，工程实现复杂度可能抵消其比特数量优势。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断四：低温测控“卖铲人”与 PQC 安全迁移率先兑现现金流</span>
+            <span class="badge b-amber">确定性价值池</span>
+          </div>
+          <p><strong>一手证据：</strong>在通用容错量子计算机实现大规模盈利前，上游核心基建与防御侧已进入实质兑现期。稀释制冷机绝对龙头 <strong>Bluefors</strong> 于 2026 年底获得 11 亿欧元延续基金加持以扩建模块化大型制冷机；网络安全侧，NIST 已正式发布 <strong>FIPS 203/204/205</strong> 后量子密码标准，欧美联邦机构与全球大型金融机构已启动不可逆的加密基础设施替换周期。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若室温或液氮温区方案（如中性原子、离子阱或光量子）全面压倒毫开尔文超导路线，极低温稀释制冷机的长期 TAM 增速将显著放缓。</div>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：从 NISQ 到效用级容错计算（FTQC）的物理-逻辑比特演进与误差阈值拐点</div>
+        <div class="chart-sub">左图：表面码“阈值以下”码距扩张（d=3→5→7）实现逻辑错误率指数级下降示意（基于 Google Willow 公开机制）；右图：头部厂商已公布容错逻辑比特路线图节点</div>
+        <svg viewBox="0 0 820 275" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="量子纠错阈值拐点与逻辑比特路线图">
+          <rect x="0" y="0" width="820" height="275" fill="#f8fafc" rx="6"/>
+          <!-- Left panel -->
+          <text x="22" y="26" font-size="13" font-weight="700" fill="#0f172a">表面码码距扩张与逻辑错误率变化（概念对数尺度）</text>
+          <line x1="58" y1="55" x2="385" y2="55" stroke="#e2e8f0" stroke-width="1"/>
+          <line x1="58" y1="100" x2="385" y2="100" stroke="#e2e8f0" stroke-width="1"/>
+          <line x1="58" y1="145" x2="385" y2="145" stroke="#e2e8f0" stroke-width="1"/>
+          <line x1="58" y1="190" x2="385" y2="190" stroke="#e2e8f0" stroke-width="1"/>
+          <line x1="58" y1="228" x2="385" y2="228" stroke="#94a3b8" stroke-width="1.2"/>
+          <line x1="58" y1="48" x2="58" y2="228" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <text x="50" y="59" font-size="10.5" fill="#64748b" text-anchor="end">10⁻¹</text>
+          <text x="50" y="104" font-size="10.5" fill="#64748b" text-anchor="end">10⁻²</text>
+          <text x="50" y="149" font-size="10.5" fill="#64748b" text-anchor="end">10⁻³</text>
+          <text x="50" y="194" font-size="10.5" fill="#64748b" text-anchor="end">10⁻⁴</text>
+          <text x="50" y="232" font-size="10.5" fill="#64748b" text-anchor="end">10⁻⁶</text>
+
+          <text x="110" y="246" font-size="11" fill="#334155" text-anchor="middle">d=3 (3×3)</text>
+          <text x="200" y="246" font-size="11" fill="#334155" text-anchor="middle">d=5 (5×5)</text>
+          <text x="290" y="246" font-size="11" fill="#334155" text-anchor="middle">d=7 (7×7)</text>
+          <text x="368" y="246" font-size="11" fill="#0f766e" font-weight="700" text-anchor="middle">d=15+</text>
+
+          <!-- Above threshold (bad) -->
+          <polyline points="110,115 200,98 290,82 368,66" fill="none" stroke="#be123c" stroke-width="2.4" stroke-dasharray="5,4"/>
+          <circle cx="110" cy="115" r="4" fill="#be123c"/>
+          <circle cx="200" cy="98" r="4" fill="#be123c"/>
+          <circle cx="290" cy="82" r="4" fill="#be123c"/>
+          <text x="235" y="72" font-size="11" font-weight="600" fill="#be123c">高于阈值：比特越多噪声越大</text>
+
+          <!-- Below threshold (Willow Λ>2) -->
+          <polyline points="110,130 200,156 290,182 368,218" fill="none" stroke="#0f766e" stroke-width="3"/>
+          <circle cx="110" cy="130" r="4.5" fill="#0f766e"/>
+          <circle cx="200" cy="156" r="4.5" fill="#0f766e"/>
+          <circle cx="290" cy="182" r="4.5" fill="#0f766e"/>
+          <circle cx="368" cy="218" r="5" fill="#0284c7"/>
+          <text x="218" y="205" font-size="11" font-weight="700" fill="#0f766e">低于阈值（抑错因子 Λ &gt; 2）</text>
+          <text x="218" y="219" font-size="10.5" fill="#475569">每升一阶码距，逻辑错误率约减半</text>
+
+          <!-- Divider -->
+          <line x1="410" y1="18" x2="410" y2="255" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+          <!-- Right panel: Logical Qubit Roadmap -->
+          <text x="432" y="26" font-size="13" font-weight="700" fill="#0f172a">全球头部厂商容错逻辑比特（LQ）路线图</text>
+          <line x1="432" y1="228" x2="795" y2="228" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <!-- Bars -->
+          <rect x="448" y="188" width="56" height="40" rx="4" fill="#0284c7"/>
+          <text x="476" y="182" font-size="11.5" font-weight="700" fill="#0284c7" text-anchor="middle">数十 LQ</text>
+          <text x="476" y="244" font-size="10.5" fill="#334155" text-anchor="middle">2025–26</text>
+          <text x="476" y="258" font-size="10" fill="#64748b" text-anchor="middle">Quantinuum</text>
+          <text x="476" y="270" font-size="9.5" fill="#64748b" text-anchor="middle">Helios</text>
+
+          <rect x="530" y="138" width="56" height="90" rx="4" fill="#0f766e"/>
+          <text x="558" y="132" font-size="11.5" font-weight="700" fill="#0f766e" text-anchor="middle">256 LQ</text>
+          <text x="558" y="244" font-size="10.5" fill="#334155" text-anchor="middle">2028E</text>
+          <text x="558" y="258" font-size="10" fill="#64748b" text-anchor="middle">QuEra</text>
+          <text x="558" y="270" font-size="9.5" fill="#64748b" text-anchor="middle">Libra</text>
+
+          <rect x="612" y="152" width="56" height="76" rx="4" fill="#0d9488"/>
+          <text x="640" y="146" font-size="11.5" font-weight="700" fill="#0d9488" text-anchor="middle">200 LQ</text>
+          <text x="640" y="244" font-size="10.5" fill="#334155" text-anchor="middle">2029E</text>
+          <text x="640" y="258" font-size="10" fill="#64748b" text-anchor="middle">IBM</text>
+          <text x="640" y="270" font-size="9.5" fill="#64748b" text-anchor="middle">Starling</text>
+
+          <rect x="694" y="58" width="68" height="170" rx="4" fill="#6d28d9"/>
+          <text x="728" y="52" font-size="11.5" font-weight="700" fill="#6d28d9" text-anchor="middle">2,000 LQ</text>
+          <text x="728" y="244" font-size="10.5" fill="#334155" text-anchor="middle">2033E+</text>
+          <text x="728" y="258" font-size="10" fill="#64748b" text-anchor="middle">IBM Blue Jay</text>
+          <text x="728" y="270" font-size="9.5" fill="#64748b" text-anchor="middle">/ DARPA 目标</text>
+        </svg>
+        <div class="chart-note">资料来源：Google Quantum AI（Willow 论文与博客）、IBM Quantum Roadmap（Starling/Blue Jay）、Quantinuum（Helios 发布）、QuEra（Libra 路线图）、DARPA QBI 公开文档。注：不同路线逻辑比特错误率定义存在口径差异，图中纵轴为目标逻辑比特数量级示意。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="chapter" id="sec2">
+      <div class="chapter-eyebrow">Section 02 · Fault-Tolerant Milestones &amp; Leaders</div>
+      <h2>容错纠错拐点与全球头部玩家进展全览</h2>
+      <p>量子计算的核心数学矛盾在于量子态极易受环境退相干干扰。经典计算机单比特翻转错误率低于 10⁻¹⁸，而当前最顶尖的物理量子比特双比特门错误率仍在 10⁻⁴ 至 10⁻³ 之间。量子纠错（QEC）的本质，是用多个物理比特通过冗余纠缠编码为一个高可靠性的<strong>逻辑比特</strong>。2025–2026 年，全球头部厂商在纠错物理验证与工程路线图上完成了决定性分层。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">表面码逻辑错误率缩放定律（阈值以下核心判据）</div>
+          <div class="f-expr">ε_L ≈ C × (1 / Λ)^((d + 1) / 2)</div>
+          <div class="f-desc">当物理错误率 p 低于码阈值 p_th 时，抑错因子 Λ &gt; 1；码距 d 每增加 2（如 3→5→7），逻辑错误率 ε_L 按 1/Λ 倍指数级下降。Google Willow 实测 Λ 超过 2，正式确立工程可扩展性。</div>
+        </div>
+        <div class="formula-box alt">
+          <div class="f-label">纠错编码效率对比（物理比特开销）</div>
+          <div class="f-expr">N_phys = k_code × N_logical × (Overhead_T)</div>
+          <div class="f-desc">传统二维表面码在 10⁻⁶ 逻辑错误率下 k_code 约为 500–1,000 物理比特/逻辑比特；高码率 qLDPC 码（借助中性原子或模块化非近邻连接）可将单逻辑比特存储开销压缩至约 10–100 物理比特量级。</div>
+        </div>
+      </div>
+
+      <h3>全球七大标杆力量 2025–2026 关键突破</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>厂商 / 科研主体</th>
+              <th>核心物理路线</th>
+              <th>2025–2026 代表性硬件与实证指标</th>
+              <th>容错路线图与商业/融资节点</th>
+              <th>核心壁垒与短板</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Google Quantum AI</strong></td>
+              <td><span class="badge b-teal">超导 Transmon</span></td>
+              <td><strong>Willow（105 比特）</strong>：实现 3×3→5×5→7×7 表面码错误率逐级减半（低于阈值）；随机电路采样（RCS）不足 5 分钟完成经典超算需数十亿年任务。</td>
+              <td>持续推进长寿命单逻辑比特（10⁻⁶ 错误率）与逻辑门操作，依托内部 AI 解码器（AlphaQubit）优化实时纠错。</td>
+              <td>壁垒：顶格微纳工艺与 AI 解码；短板：二维近邻拓扑导致表面码物理比特开销偏高。</td>
+            </tr>
+            <tr>
+              <td><strong>IBM Quantum</strong></td>
+              <td><span class="badge b-teal">超导 + 模块化</span></td>
+              <td>在纽约波基普西量子数据中心部署实用级超导集群，将双变量循环 qLDPC 码与模块化耦合器纳入工程主干。</td>
+              <td>锁定 <strong>Starling（2029）</strong>：200 逻辑比特、执行 1 亿次门操作；<strong>Blue Jay（2033+）</strong>：2,000 逻辑比特、10 亿次门操作；入选 DARPA QBI 后期阶段。</td>
+              <td>壁垒：全球最成熟企业生态与 Qiskit 软件栈；短板：跨芯片低温微波互连良率待量产检验。</td>
+            </tr>
+            <tr>
+              <td><strong>Quantinuum</strong></td>
+              <td><span class="badge b-blue">离子阱 QCCD</span></td>
+              <td>推出 <strong>Helios（98 物理比特）</strong>，采用钡离子超精细能级与动态离子输运内存环，实现全连接拓扑与行业顶格单/双比特门保真度，生成数十个高编码比逻辑比特。</td>
+              <td>入选 DARPA QBI Stage B（提出 <strong>Lumos</strong> 效用级架构），推进 <strong>Apollo</strong> 容错系统，获微软与英伟达深度协同。</td>
+              <td>壁垒：全连接 + 超高保真度，最适合早期容错算法验证；短板：门速度较超导慢约 2–3 个数量级。</td>
+            </tr>
+            <tr>
+              <td><strong>QuEra Computing</strong></td>
+              <td><span class="badge b-purple">中性原子阵列</span></td>
+              <td>依托哈佛/MIT 体系，实现光镊可重构中性原子阵列与高码率 qLDPC 纠错验证；开源 <strong>PPVM</strong>（NVIDIA cuQuantum 加速）构建处理器数字孪生。</td>
+              <td>公布 <strong>Libra（2028）</strong>：面向 Amazon Braket 提供 <strong>256 逻辑比特</strong>与超低逻辑错误率，大幅压缩效用级时间表。</td>
+              <td>壁垒：室温激光操控（无需毫开尔文制冷）、天然支持任意非近邻耦合；短板：原子丢失补填与激光稳频工程复杂。</td>
+            </tr>
+            <tr>
+              <td><strong>IonQ (NYSE: IONQ)</strong></td>
+              <td><span class="badge b-blue">离子阱商业化</span></td>
+              <td>实现约 <strong>99.99%</strong> 级双比特门保真度，推进 64–100+ 至 256+ 物理比特阵列与 Tempo 企业级系统交付；布局量子网络（获 AFRL 750 万美元续约）。</td>
+              <td>将 2026 全年营收指引大幅上调至 <strong>5 亿美元以上</strong>，手握数十亿美元级累计预订，深化 SkyWater 晶圆代工垂直整合，入选 DARPA QBI 后期阶段。</td>
+              <td>壁垒：商业化订单与二级市场融资能力突出；短板：需证明多芯片光子互连在千比特级不降保真度。</td>
+            </tr>
+            <tr>
+              <td><strong>PsiQuantum</strong></td>
+              <td><span class="badge b-amber">硅光量子</span></td>
+              <td>坚持跳过 NISQ 阶段，直接依托 <strong>GlobalFoundries</strong> 纽约商业半导体产线量产硅光开关与单光子探测器，构建百万级光子容错系统。</td>
+              <td>完成 <strong>10 亿美元 E 轮</strong>（估值超 <strong>105 亿美元</strong>），落袋美国商务部 <strong>1 亿美元 CHIPS 补贴</strong>及国防部 OSC <strong>1.5 亿美元</strong>条件贷款，入选 DARPA QBI 后期阶段。</td>
+              <td>壁垒：借力成熟 CMOS 硅光晶圆厂与光纤模块化互联；短板：光子损耗容忍度极严，首台整机落地前验证黑箱期长。</td>
+            </tr>
+            <tr>
+              <td><strong>中科大（祖冲之 / 九章）</strong></td>
+              <td><span class="badge b-green">超导 + 光量子双线</span></td>
+              <td><strong>祖冲之 3.0</strong>（105 可读比特/182 耦合器）大幅刷新 RCS 基准，<strong>祖冲之 3.2</strong> 推进微波控制与纠错阈值验证；<strong>九章 4.0</strong> 登顶 <em>Nature</em>，集成 1,024 压缩态、8,176 模式、单次探测 <strong>3,050 光子</strong>（约 25 微秒求解 GBS）。</td>
+              <td>中电信量子集团与国盾量子推动祖冲之与九章系硬件走出实验室，接入商业云平台面向行业与科研客户开放远程算力。</td>
+              <td>壁垒：国内双路线并驾齐驱、底层原创能力处于世界第一梯队；短板：高端精密测控器件与极低温生态自主化仍需持续补链。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout blue">
+        <div class="callout-title">机构研判：九章 4.0 与祖冲之 3.0 的深层战略意义</div>
+        <p>过去两年，经典张量网络（Tensor Network）与矩阵乘积态（MPS）算法在超算集群上不断逼近并“反杀”早期量子优越性宣称。中科大<strong>九章 4.0</strong>将探测光子数从九章 3.0 的 255 个一举跃升至 <strong>3,050 个</strong>（超一个数量级），直接封死了当前经典张量网络近似模拟的逃逸路径；而<strong>祖冲之 3.0/3.2</strong> 与 Google Willow 同处 105 比特级并同步迈入纠错阈值验证与云端商用，标志着中美在量子硬件第一梯队已形成实质性的全技术栈对峙。</p>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="chapter" id="sec3">
+      <div class="chapter-eyebrow">Section 03 · Five Physical Modalities</div>
+      <h2>五大物理路线深度对比：没有“全能冠军”，只有工程权衡</h2>
+      <p>与经典计算最终统一于硅基 CMOS 不同，截至 2026 年底，量子计算仍处于“五强争霸”的架构分化期。每一条物理路线都在<strong>门操控速度、双比特门保真度、连接拓扑、工作温区与半导体制造兼容性</strong>五个维度上做出截然不同的工程取舍。理解这些物理约束，是判断未来十年供应链价值分配与公司胜率的前提。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>评估维度</th>
+              <th>超导（Superconducting）</th>
+              <th>离子阱（Trapped-Ion）</th>
+              <th>中性原子（Neutral Atom）</th>
+              <th>光量子（Photonic）</th>
+              <th>硅自旋（Silicon Spin）</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>代表玩家</strong></td>
+              <td>Google、IBM、中科大/国盾、Rigetti</td>
+              <td>Quantinuum、IonQ、AQT</td>
+              <td>QuEra、Atom Computing、Pasqal</td>
+              <td>PsiQuantum、Xanadu、中科大九章</td>
+              <td>Intel、Diraq、Quantum Motion</td>
+            </tr>
+            <tr>
+              <td><strong>工作温度</strong></td>
+              <td>极低温（~10–20 mK，需大型稀释制冷机）</td>
+              <td>室温或液氦浅低温（~4–10 K 真空腔）</td>
+              <td>室温真空腔（激光冷却原子至 μK）</td>
+              <td>芯片室温/浅低温，探测器需 ~2–4 K</td>
+              <td>~100 mK 至 <strong>&gt; 1 K</strong>（Diraq 已验证 &gt;1K 运行）</td>
+            </tr>
+            <tr>
+              <td><strong>双比特门速度</strong></td>
+              <td><strong>极快</strong>（20–60 纳秒）</td>
+              <td>较慢（10–200 微秒）</td>
+              <td>中等（0.2–2 微秒）</td>
+              <td><strong>光速级</strong>（纳秒级，受限于光开关）</td>
+              <td>快（0.1–1 微秒）</td>
+            </tr>
+            <tr>
+              <td><strong>双比特门保真度</strong></td>
+              <td>99.5%–99.8%（量产工艺已达阈值以下）</td>
+              <td><strong>行业最高</strong>（99.9%–99.99%）</td>
+              <td>99.5%–99.7%（近两年跃升极快）</td>
+              <td>受光子损耗与融合门成功率主导</td>
+              <td>99.5%–99.9%（单/双比特实验室已突破）</td>
+            </tr>
+            <tr>
+              <td><strong>连接拓扑与纠错</strong></td>
+              <td>二维近邻为主（表面码开销大，正向模块化 qLDPC 演进）</td>
+              <td><strong>全连接</strong>（QCCD 离子搬运，天然适配高码率纠错）</td>
+              <td><strong>动态可重构全连接</strong>（光镊搬运，高度适配 qLDPC）</td>
+              <td>光纤天然支持长程连接（适配融合型纠错 FBQC）</td>
+              <td>二维紧凑阵列（需解决纳米级布线扇出）</td>
+            </tr>
+            <tr>
+              <td><strong>CMOS 晶圆兼容性</strong></td>
+              <td>中等（特种约瑟夫森结，非标准 CMOS）</td>
+              <td>低–中（MEMS 离子阱 + 精密光学）</td>
+              <td>低（精密激光器、声光偏转器与真空光学）</td>
+              <td><strong>极高</strong>（GlobalFoundries 等标准硅光产线）</td>
+              <td><strong>最高</strong>（300mm 标准 FinFET/FD-SOI 晶圆线）</td>
+            </tr>
+            <tr>
+              <td><strong>核心扩展瓶颈</strong></td>
+              <td>毫开尔文制冷功率墙 + 千根同轴线 I/O 热负荷</td>
+              <td>单阱规模上限与多阱光子互连速率</td>
+              <td>原子丢失实时重装与大功率激光阵列稳频</td>
+              <td>单光子源确定性、光开关低损耗集成</td>
+              <td>大规模阵列均匀性、低温 Cryo-CMOS 集成</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：五大物理路线六维工程能力画像对比（2026 年底行业基准评估）</div>
+        <div class="chart-sub">基于 2025–2026 公开实测指标与制造供应链成熟度，对各路线在关键商业化维度上的相对优势进行 1–10 分制横向刻画</div>
+        <svg viewBox="0 0 820 290" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="五大物理路线六维能力对比矩阵">
+          <rect x="0" y="0" width="820" height="290" fill="#f8fafc" rx="6"/>
+          <!-- Header row -->
+          <text x="16" y="30" font-size="12.5" font-weight="700" fill="#0f172a">物理路线</text>
+          <text x="180" y="30" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">门速度</text>
+          <text x="295" y="30" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">双门保真度</text>
+          <text x="415" y="30" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">连接/qLDPC适配</text>
+          <text x="540" y="30" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">制冷/环境友好度</text>
+          <text x="665" y="30" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">CMOS量产兼容</text>
+          <text x="768" y="30" font-size="11.5" font-weight="700" fill="#0f766e" text-anchor="middle">2026商用成熟</text>
+          <line x1="16" y1="42" x2="804" y2="42" stroke="#cbd5e1" stroke-width="1.2"/>
+
+          <!-- Row 1: Superconducting -->
+          <text x="16" y="75" font-size="12.5" font-weight="700" fill="#0f766e">超导 Transmon</text>
+          <rect x="135" y="62" width="86" height="14" rx="3" fill="#0f766e"/><text x="226" y="73" font-size="10.5" fill="#0f172a">9.5</text>
+          <rect x="255" y="62" width="76" height="14" rx="3" fill="#0f766e"/><text x="336" y="73" font-size="10.5" fill="#0f172a">8.5</text>
+          <rect x="375" y="62" width="48" height="14" rx="3" fill="#94a3b8"/><text x="428" y="73" font-size="10.5" fill="#475569">5.5</text>
+          <rect x="500" y="62" width="32" height="14" rx="3" fill="#be123c"/><text x="537" y="73" font-size="10.5" fill="#be123c">3.5</text>
+          <rect x="625" y="62" width="54" height="14" rx="3" fill="#0284c7"/><text x="684" y="73" font-size="10.5" fill="#0f172a">6.0</text>
+          <text x="768" y="74" font-size="12" font-weight="800" fill="#0f766e" text-anchor="middle">9.0 ★</text>
+          <line x1="16" y1="90" x2="804" y2="90" stroke="#e2e8f0"/>
+
+          <!-- Row 2: Trapped Ion -->
+          <text x="16" y="122" font-size="12.5" font-weight="700" fill="#0284c7">离子阱 QCCD</text>
+          <rect x="135" y="109" width="36" height="14" rx="3" fill="#b45309"/><text x="176" y="120" font-size="10.5" fill="#b45309">4.0</text>
+          <rect x="255" y="109" width="88" height="14" rx="3" fill="#0f766e"/><text x="348" y="120" font-size="10.5" fill="#0f172a">9.8</text>
+          <rect x="375" y="109" width="84" height="14" rx="3" fill="#0f766e"/><text x="464" y="120" font-size="10.5" fill="#0f172a">9.5</text>
+          <rect x="500" y="109" width="68" height="14" rx="3" fill="#0284c7"/><text x="573" y="120" font-size="10.5" fill="#0f172a">7.5</text>
+          <rect x="625" y="109" width="42" height="14" rx="3" fill="#94a3b8"/><text x="672" y="120" font-size="10.5" fill="#475569">4.8</text>
+          <text x="768" y="121" font-size="12" font-weight="800" fill="#0284c7" text-anchor="middle">8.8 ★</text>
+          <line x1="16" y1="137" x2="804" y2="137" stroke="#e2e8f0"/>
+
+          <!-- Row 3: Neutral Atom -->
+          <text x="16" y="169" font-size="12.5" font-weight="700" fill="#6d28d9">中性原子阵列</text>
+          <rect x="135" y="156" width="58" height="14" rx="3" fill="#0284c7"/><text x="198" y="167" font-size="10.5" fill="#0f172a">6.5</text>
+          <rect x="255" y="156" width="74" height="14" rx="3" fill="#0f766e"/><text x="334" y="167" font-size="10.5" fill="#0f172a">8.2</text>
+          <rect x="375" y="156" width="86" height="14" rx="3" fill="#0f766e"/><text x="466" y="167" font-size="10.5" fill="#0f172a">9.6</text>
+          <rect x="500" y="156" width="82" height="14" rx="3" fill="#0f766e"/><text x="587" y="167" font-size="10.5" fill="#0f172a">9.2</text>
+          <rect x="625" y="156" width="38" height="14" rx="3" fill="#94a3b8"/><text x="668" y="167" font-size="10.5" fill="#475569">4.2</text>
+          <text x="768" y="168" font-size="12" font-weight="800" fill="#6d28d9" text-anchor="middle">8.2</text>
+          <line x1="16" y1="184" x2="804" y2="184" stroke="#e2e8f0"/>
+
+          <!-- Row 4: Photonic -->
+          <text x="16" y="216" font-size="12.5" font-weight="700" fill="#b45309">硅光量子</text>
+          <rect x="135" y="203" width="84" height="14" rx="3" fill="#0f766e"/><text x="224" y="214" font-size="10.5" fill="#0f172a">9.3</text>
+          <rect x="255" y="203" width="54" height="14" rx="3" fill="#b45309"/><text x="314" y="214" font-size="10.5" fill="#b45309">6.0</text>
+          <rect x="375" y="203" width="76" height="14" rx="3" fill="#0f766e"/><text x="456" y="214" font-size="10.5" fill="#0f172a">8.5</text>
+          <rect x="500" y="203" width="72" height="14" rx="3" fill="#0284c7"/><text x="577" y="214" font-size="10.5" fill="#0f172a">8.0</text>
+          <rect x="625" y="203" width="82" height="14" rx="3" fill="#0f766e"/><text x="712" y="214" font-size="10.5" fill="#0f172a">9.2</text>
+          <text x="768" y="215" font-size="12" font-weight="800" fill="#b45309" text-anchor="middle">7.0</text>
+          <line x1="16" y1="231" x2="804" y2="231" stroke="#e2e8f0"/>
+
+          <!-- Row 5: Silicon Spin -->
+          <text x="16" y="263" font-size="12.5" font-weight="700" fill="#334155">硅基自旋 CMOS</text>
+          <rect x="135" y="250" width="72" height="14" rx="3" fill="#0284c7"/><text x="212" y="261" font-size="10.5" fill="#0f172a">8.0</text>
+          <rect x="255" y="250" width="72" height="14" rx="3" fill="#0284c7"/><text x="332" y="261" font-size="10.5" fill="#0f172a">8.0</text>
+          <rect x="375" y="250" width="52" height="14" rx="3" fill="#94a3b8"/><text x="432" y="261" font-size="10.5" fill="#475569">5.8</text>
+          <rect x="500" y="250" width="58" height="14" rx="3" fill="#0284c7"/><text x="563" y="261" font-size="10.5" fill="#0f172a">6.5</text>
+          <rect x="625" y="250" width="88" height="14" rx="3" fill="#0f766e"/><text x="718" y="261" font-size="10.5" fill="#0f172a">9.8</text>
+          <text x="768" y="262" font-size="12" font-weight="800" fill="#334155" text-anchor="middle">6.5</text>
+        </svg>
+        <div class="chart-note">注：评分基于 2026 年底公开学术基准与工程量产成熟度综合赋权（满分为 10 分），用于横向刻画工程取舍特征，非单一胜率预测。</div>
+      </div>
+
+      <h3>为什么硅自旋与光量子是 2030 年后的“长期黑马”？</h3>
+      <p>如果仅看 2026–2029 年的早期容错窗口，<strong>超导、离子阱与中性原子</strong>三足鼎立的格局已基本锁定。但一旦跨过 10 万至 100 万物理比特门槛，半导体制造经济学将接管战场。<strong>硅基自旋量子比特</strong>（Intel 22nm FinFET 工艺、澳大利亚/美国企业 Diraq 依托比利时 imec 300mm 晶圆产线）在 2025–2026 年取得了关键工程突破：Diraq 成功在 300mm 商业晶圆上制造出 8 比特线性阵列且未损失相干性，并验证了在 <strong>1 K 以上高温</strong>（相比超导 15 mK 制冷功率高出百倍以上）维持高保真操作的能力。这意味着未来可将数百万硅自旋比特与 Cryo-CMOS 控制电路集成在单颗指甲盖大小的芯片上，一旦良率与均匀性闭环，其边际扩展成本将呈现断崖式优势。</p>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="chapter" id="sec4">
+      <div class="chapter-eyebrow">Section 04 · Cryogenic &amp; Control Supply Chain</div>
+      <h2>低温制冷与测控产业链价值池：谁先赚到确定性的钱？</h2>
+      <p>无论最终哪一家整机厂商赢得 2030 年后的容错桂冠，当前所有在研及商用超导、硅自旋、光量子探测器系统，都必须重金采购上游的<strong>极低温稀释制冷机、高精度量子测控电子学系统、低温互连同轴线/放大器以及精密激光光学件</strong>。在 100–1,000 物理比特级超导量子计算机的整机硬件 BOM 中，量子芯片本身的流片成本往往仅占 10%–15%，而<strong>稀释制冷机与测控电子学合计占据了 65%–75% 的核心价值池</strong>。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>产业链环节</th>
+              <th>典型单系统 BOM 占比（估算）</th>
+              <th>全球核心龙头与 2025–2026 动态</th>
+              <th>中国国产替代进展</th>
+              <th>核心技术壁垒与演进方向</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>毫开尔文稀释制冷机（DR）</strong></td>
+              <td><strong>30%–40%</strong></td>
+              <td><strong>Bluefors</strong>（全球绝对龙头，2026 年底获 €11 亿延续基金支持大型模块化冷箱扩张）、<strong>Oxford Instruments NanoScience</strong>、Maybell</td>
+              <td>本源量子、国盾量子、中船鹏力超低温等已实现 10 mK 级稀释制冷机工程化交付</td>
+              <td>大冷量脉管机、模块化多罐拼接（如 Bluefors KIDE）、氦-3 稀缺同位素循环管理</td>
+            </tr>
+            <tr>
+              <td><strong>室温量子测控电子学</strong></td>
+              <td><strong>25%–35%</strong></td>
+              <td><strong>Quantum Machines</strong>、<strong>Qblox</strong>、Zurich Instruments（Rohde &amp; Schwarz）、Keysight</td>
+              <td>国盾量子（ez-Q Engine）、中微达信、本源测控等已支撑百比特级整机联调</td>
+              <td>纳秒级超低延迟反馈（实时纠错解码必备）、高通道密度、多机箱亚纳秒同步</td>
+            </tr>
+            <tr>
+              <td><strong>低温微波器件与互连（I/O）</strong></td>
+              <td><strong>10%–15%</strong></td>
+              <td>Low Noise Factory（HEMT 放大器）、Delft Circuits（柔性低温排线）、Coax Co.</td>
+              <td>国内微电子所、特种线缆与低温放大器厂商处于加速验证期</td>
+              <td>突破“千线入罐”热漏与空间墙，向高密度低温柔性带状线与光互连演进</td>
+            </tr>
+            <tr>
+              <td><strong>Cryo-CMOS 低温控制芯片</strong></td>
+              <td><strong>新兴增量环节</strong></td>
+              <td><strong>Intel</strong>（Horse Ridge 系列）、<strong>Diraq</strong>（推进毫开尔文 CMOS 原生控制）、imec</td>
+              <td>高校与头部实验室开展 4K 低温 CMOS 电路流片验证</td>
+              <td>在 4K 甚至 mK 温区将功耗压至毫瓦级，彻底消除室温到冷盘的数千根同轴线</td>
+            </tr>
+            <tr>
+              <td><strong>精密激光与真空光学（离子/中性原子）</strong></td>
+              <td><strong>占非超导整机 50%+</strong></td>
+              <td>Toptica、M Squared、Coherent、Hamamatsu</td>
+              <td>国内光电所与光纤激光企业正切入窄线宽稳频激光与声光偏转器</td>
+              <td>超窄线宽稳频、多通道并行声光调制、光子集成电路（PIC）小型化替代分立光路</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：突破“千线入罐”I/O 瓶颈——从室温同轴线向 Cryo-CMOS 低温集成演进</div>
+        <div class="chart-sub">对比当前主流超导/自旋系统的室温测控布线架构（左）与下一代 4K/mK 级 Cryo-CMOS 集成架构（右）的硬件热负荷与成本结构变化</div>
+        <svg viewBox="0 0 820 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="稀释制冷机I/O瓶颈与Cryo-CMOS架构演进">
+          <rect x="0" y="0" width="820" height="250" fill="#f8fafc" rx="6"/>
+          <!-- Left: Legacy Wiring -->
+          <text x="200" y="26" font-size="13" font-weight="700" fill="#be123c" text-anchor="middle">当前瓶颈：千根同轴线直连架构（1,000 比特级遇墙）</text>
+          <rect x="40" y="44" width="320" height="42" rx="6" fill="#ffffff" stroke="#cbd5e1"/>
+          <text x="200" y="69" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">300 K 室温机柜：Quantum Machines / Qblox 测控阵列</text>
+          <!-- Many dense red lines -->
+          <g stroke="#be123c" stroke-width="1.3" opacity="0.75">
+            <line x1="80" y1="86" x2="80" y2="180"/><line x1="100" y1="86" x2="100" y2="180"/>
+            <line x1="120" y1="86" x2="120" y2="180"/><line x1="140" y1="86" x2="140" y2="180"/>
+            <line x1="160" y1="86" x2="160" y2="180"/><line x1="180" y1="86" x2="180" y2="180"/>
+            <line x1="200" y1="86" x2="200" y2="180"/><line x1="220" y1="86" x2="220" y2="180"/>
+            <line x1="240" y1="86" x2="240" y2="180"/><line x1="260" y1="86" x2="260" y2="180"/>
+            <line x1="280" y1="86" x2="280" y2="180"/><line x1="300" y1="86" x2="300" y2="180"/>
+            <line x1="320" y1="86" x2="320" y2="180"/>
+          </g>
+          <rect x="55" y="114" width="290" height="36" rx="5" fill="#fff1f2" stroke="#fda4af"/>
+          <text x="200" y="136" font-size="11.5" font-weight="700" fill="#be123c" text-anchor="middle">4 K 级冷盘：2,000–3,000 根同轴线 + 衰减器热漏过载</text>
+          <rect x="75" y="180" width="250" height="44" rx="6" fill="#0f172a"/>
+          <text x="200" y="206" font-size="12" font-weight="700" fill="#5eead4" text-anchor="middle">15 mK 混合室：超导 QPU 芯片（冷量仅 ~10–50 μW）</text>
+
+          <!-- Arrow -->
+          <path d="M 382 132 L 428 132" stroke="#0f766e" stroke-width="3" fill="none"/>
+          <polygon points="428,126 440,132 428,138" fill="#0f766e"/>
+
+          <!-- Right: Cryo-CMOS -->
+          <text x="625" y="26" font-size="13" font-weight="700" fill="#0f766e" text-anchor="middle">演进方向：Cryo-CMOS + 低温复用/硅自旋 &gt;1K 集成</text>
+          <rect x="460" y="44" width="330" height="42" rx="6" fill="#ffffff" stroke="#99f6e4"/>
+          <text x="625" y="69" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">300 K 室温主机：高速数字指令与 AI 实时纠错解码器</text>
+          <!-- Few blue/teal high-speed trunks -->
+          <g stroke="#0284c7" stroke-width="3">
+            <line x1="560" y1="86" x2="560" y2="114"/>
+            <line x1="625" y1="86" x2="625" y2="114"/>
+            <line x1="690" y1="86" x2="690" y2="114"/>
+          </g>
+          <text x="738" y="104" font-size="10.5" fill="#0284c7" font-weight="600">少量高速光纤/数字线</text>
+          <rect x="475" y="114" width="300" height="42" rx="6" fill="#f0fdfa" stroke="#0f766e" stroke-width="1.5"/>
+          <text x="625" y="139" font-size="11.8" font-weight="700" fill="#0f766e" text-anchor="middle">1–4 K 级冷盘：Cryo-CMOS 控制芯片（Intel / Diraq）</text>
+          <g stroke="#0f766e" stroke-width="1.5" stroke-dasharray="3,2">
+            <line x1="530" y1="156" x2="530" y2="180"/><line x1="580" y1="156" x2="580" y2="180"/>
+            <line x1="625" y1="156" x2="625" y2="180"/><line x1="670" y1="156" x2="670" y2="180"/>
+            <line x1="720" y1="156" x2="720" y2="180"/>
+          </g>
+          <rect x="495" y="180" width="260" height="44" rx="6" fill="#0f172a"/>
+          <text x="625" y="206" font-size="12" font-weight="700" fill="#7dd3fc" text-anchor="middle">15 mK–1 K：紧凑型片上互连 QPU 阵列（大幅降本降热）</text>
+        </svg>
+        <div class="chart-note">资料来源：Intel Horse Ridge 技术白皮书、Diraq 2025–2026 公开技术披露、Bluefors 大型制冷系统工程规范整理。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="chapter" id="sec5">
+      <div class="chapter-eyebrow">Section 05 · Commercialization &amp; Cloud QPU Economics</div>
+      <h2>商业化时间表与云端量子算力 / 混合算法 UE 测算</h2>
+      <p>根据 McKinsey 追踪，全球已有超过 <strong>300 家大型企业</strong>与量子厂商展开实质性联合研发，2025 年全球量子计算企业总营收历史性突破 <strong>10 亿美元</strong>，预计 2028 年将增长至 <strong>44 亿美元</strong>；长期来看，到 2035 年量子计算有望在化工材料、生命科学（新药分子模拟）、金融定价与物流优化四大行业释放 <strong>1.3 万亿–2.7 万亿美元</strong>的经济价值。但在 2026–2028 年的过渡期，商业变现主要通过两条路径展开：一是<strong>云端按量/独占机时收费（QaaS）</strong>，二是<strong>政府与大企业整机采购/联合研发合同</strong>。</p>
+
+      <h3>云端量子算力（QaaS）定价结构现状（以 Amazon Braket 为基准）</h3>
+      <p>当前公开云量子平台的计费模式已高度透明，但不同物理路线的单次测量（Shot）单价存在高达 <strong>180 倍</strong>的结构性价差。以 Amazon Braket 公开标准费率为例：每次任务提交收取固定任务费 <strong>$0.30/Task</strong>，单次采样费用则从超导入门系统（如 Rigetti 约 <strong>$0.000425/shot</strong>）、中档超导与中性原子（约 <strong>$0.0016–$0.023/shot</strong>）一路跃升至高保真离子阱（如 IonQ Forte 约 <strong>$0.08/shot</strong>，开启误差缓解时另有最低 Shot 门槛）。对于需要跳过公共队列的深度企业用户，Braket Direct 独占机时预订费率普遍在 <strong>$2,500–$7,000/小时</strong>；IBM Quantum 则将主力实用级处理器转向企业级算力块订阅与战略生态协议。</p>
+
+      <!-- CALCULATOR 1 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：容错量子资源开销与物理硬件规模估算器</div>
+          <div class="calc-tag">口径：工程敏感性模型（区分表面码 vs qLDPC 码开销假设）</div>
+        </div>
+        <div class="preset-bar" id="qec-presets">
+          <button class="preset-btn active" data-qec="early">早期容错验证（50 LQ · 表面码）</button>
+          <button class="preset-btn" data-qec="qldpc">QuEra/IBM 路径（200 LQ · qLDPC）</button>
+          <button class="preset-btn" data-qec="chem">工业级量子化学（1,000 LQ · qLDPC）</button>
+          <button class="preset-btn" data-qec="rsa">密码破译级（4,000 LQ · 表面码）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>目标逻辑比特 (LQ) <span id="vq-lq">50</span></label>
+            <input type="range" id="inq-lq" min="10" max="4000" step="10" value="50">
+          </div>
+          <div class="ctrl">
+            <label>物理双门错误率 <span id="vq-perr">0.20%</span></label>
+            <input type="range" id="inq-perr" min="0.05" max="0.50" step="0.05" value="0.20">
+          </div>
+          <div class="ctrl">
+            <label>纠错码开销系数 <span id="vq-code">表面码 (1.0x)</span></label>
+            <input type="range" id="inq-code" min="1" max="3" step="1" value="1">
+          </div>
+          <div class="ctrl">
+            <label>单模块物理比特上限 <span id="vq-mod">1,000</span></label>
+            <input type="range" id="inq-mod" min="200" max="5000" step="200" value="1000">
+          </div>
+        </div>
+        <div class="calc-outputs four">
+          <div class="calc-out">
+            <div class="calc-out-label">单逻辑比特物理开销</div>
+            <div class="calc-out-val blue" id="outq-ratio">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">所需物理比特总量</div>
+            <div class="calc-out-val highlight" id="outq-phys">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">需并联硬件模块/冷箱数</div>
+            <div class="calc-out-val" id="outq-mods">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">估算整机硬件 CapEx</div>
+            <div class="calc-out-val warn" id="outq-capex">--</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="outq-verdict">调整参数查看不同纠错码与物理保真度下的硬件规模门槛。</div>
+      </div>
+
+      <!-- CALCULATOR 2 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：云端 QPU（QaaS）实验成本与混合算力预算测算</div>
+          <div class="calc-tag">基准：Amazon Braket 公开费率区间（$0.30/Task + Per-Shot / 独占小时）</div>
+        </div>
+        <div class="preset-bar" id="qaas-presets">
+          <button class="preset-btn active" data-qaas="sc">入门超导（$0.000425/shot）</button>
+          <button class="preset-btn" data-qaas="na">中档超导/中性原子（$0.01/shot）</button>
+          <button class="preset-btn" data-qaas="ion">高保真离子阱（$0.08/shot）</button>
+          <button class="preset-btn" data-qaas="direct">Braket Direct 独占机时模式</button>
+        </div>
+        <div class="calc-controls three">
+          <div class="ctrl">
+            <label>每月电路任务数 (Tasks) <span id="vc-tasks">500</span></label>
+            <input type="range" id="inc-tasks" min="50" max="5000" step="50" value="500">
+          </div>
+          <div class="ctrl">
+            <label>单任务采样次数 (Shots) <span id="vc-shots">1,000</span></label>
+            <input type="range" id="inc-shots" min="100" max="10000" step="100" value="1000">
+          </div>
+          <div class="ctrl">
+            <label>单 Shot 费率 ($) <span id="vc-rate">$0.0004</span></label>
+            <input type="range" id="inc-rate" min="0.0004" max="0.08" step="0.0004" value="0.0004">
+          </div>
+        </div>
+        <div class="calc-outputs three">
+          <div class="calc-out">
+            <div class="calc-out-label">月度云端 QPU 账单（按量）</div>
+            <div class="calc-out-val highlight" id="outc-month">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">年度 QaaS 研发支出</div>
+            <div class="calc-out-val blue" id="outc-year">--</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">等效 Braket Direct 独占小时</div>
+            <div class="calc-out-val warn" id="outc-hours">--</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="outc-verdict">基于当前参数评估按量付费与独占预订的经济性切换点。</div>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">混合算力（Quantum-Centric Supercomputing）的现实 UE 结论</div>
+        <p>由测算器 2 可见，当前高保真离子阱若以 1,000 次采样执行 500 个变分迭代任务（如 VQE 分子基态求解），单月云端费用即达 4 万美元以上，年化近 50 万美元——这决定了 <strong>2026–2028 年间，纯按量调用 QPU 仅适合高频低 Shot 探索或借助 NVIDIA cuQuantum 等 GPU 模拟器完成 95% 参数预训练后，再将最终验证电路提交至真实 QPU</strong>。真正具备商业 ROI 的规模化调用，必须等待逻辑比特突破 200+、硬件摊销成本随规模下降一个数量级之后。</p>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="chapter" id="sec6">
+      <div class="chapter-eyebrow">Section 06 · Post-Quantum Cryptography &amp; Sovereign Race</div>
+      <h2>后量子密码（PQC）迁移与全球主权量子博弈</h2>
+      <p>量子计算在商业算力完全兑现之前，已经率先引爆了一场全球性的网络安全重构。由于攻击者可以采取<strong>“先窃取、后解密（Harvest Now, Decrypt Later，简称 HNDL）”</strong>策略——即在今天截获并长期存储受 RSA-2048 或椭圆曲线密码（ECC）保护的政务、金融与国防密文，待 2030 年代容错量子计算机问世后再行破译——全球各国监管机构已将抗量子迁移列为国家级强制合规任务。</p>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">NIST 后量子密码（PQC）正式标准矩阵</span>
+            <span class="badge b-green">强制合规主干</span>
+          </div>
+          <p>美国国家标准与技术研究院（NIST）已正式发布首批后量子密码联邦标准，构筑全球密码敏捷性（Crypto-Agility）升级基准：</p>
+          <p>• <strong>FIPS 203（ML-KEM）</strong>：基于格密码（原 CRYSTALS-Kyber），作为通用密钥封装与加密核心标准；</p>
+          <p>• <strong>FIPS 204（ML-DSA）</strong>：基于格密码（原 CRYSTALS-Dilithium），作为数字签名主力标准；</p>
+          <p>• <strong>FIPS 205（SLH-DSA）</strong>：基于无状态哈希签名（原 SPHINCS+），作为格密码的独立数学备份；</p>
+          <p>• <strong>编码密码备选（HQC）</strong>：作为非格类密钥封装补充路线，防止单一数学假设遭突破的系统性风险。</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">DARPA QBI 国家大考与主权政策工具</span>
+            <span class="badge b-blue">国家意志托底</span>
+          </div>
+          <p>与过去“撒胡椒面”式的科研拨款不同，欧美政府在 2025–2026 年转向<strong>硬核里程碑考核与战略基建直投</strong>：</p>
+          <p>• <strong>DARPA 量子基准计划（QBI）</strong>：设立严苛三阶段漏斗（Stage A 约 20 家 → 2025 年 11 月 Stage B 晋级 11 家含 Quantinuum → 2026 年底 Stage C 硬件实测含 Atom Computing、Diraq、IBM、IonQ、Microsoft、PsiQuantum），核心目标是在 <strong>2033 年前</strong>严格验证哪些路线能真正达到“计算价值超过成本”的效用级；</p>
+          <p>• <strong>产业政策精准注资</strong>：美国商务部向 PsiQuantum 授予 1 亿美元 CHIPS 补贴、国防部 OSC 提供 1.5 亿美元贷款；中国则依托国家实验室、中电信量子与国盾量子推动超导/光量子云端基础设施与量子保密通信干线协同建设。</p>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 4：全球量子融资结构反转（2024 vs 2025）与 PQC 迁移紧迫性窗口</div>
+        <div class="chart-sub">左图：McKinsey 统计全球量子初创融资规模与公共/私募资金结构巨变；右图：企业级加密基础设施向 NIST FIPS 203/204/205 迁移的关键阶段</div>
+        <svg viewBox="0 0 820 245" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全球量子融资结构与PQC迁移路径">
+          <rect x="0" y="0" width="820" height="245" fill="#f8fafc" rx="6"/>
+          <!-- Left panel -->
+          <text x="24" y="26" font-size="13" font-weight="700" fill="#0f172a">全球量子初创融资额与资金结构（McKinsey）</text>
+          <line x1="45" y1="205" x2="365" y2="205" stroke="#94a3b8" stroke-width="1.2"/>
+
+          <!-- 2024 bar (~$2B, 33% public, 67% private) -->
+          <rect x="95" y="172" width="70" height="22" fill="#0f766e"/>
+          <rect x="95" y="161" width="70" height="11" fill="#0284c7"/>
+          <text x="130" y="153" font-size="11.5" font-weight="700" fill="#334155" text-anchor="middle">~$2.1B</text>
+          <text x="130" y="222" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">2024 年</text>
+          <text x="130" y="236" font-size="10" fill="#64748b" text-anchor="middle">公共占比 ~33%</text>
+
+          <!-- 2025 bar ($12.6B-$13.3B, 3% public, 97% private) -->
+          <rect x="235" y="56" width="70" height="145" fill="#0f766e"/>
+          <rect x="235" y="50" width="70" height="6" fill="#0284c7"/>
+          <text x="270" y="42" font-size="12" font-weight="800" fill="#0f766e" text-anchor="middle">$12.6–13.3B (约6×)</text>
+          <text x="270" y="222" font-size="11.5" font-weight="600" fill="#334155" text-anchor="middle">2025 年</text>
+          <text x="270" y="236" font-size="10" fill="#0f766e" font-weight="600" text-anchor="middle">私募/巨额并购占 ~97%</text>
+
+          <!-- Legend -->
+          <rect x="52" y="46" width="10" height="10" fill="#0f766e" rx="2"/><text x="68" y="55" font-size="10.5" fill="#334155">私募与资本市场资金</text>
+          <rect x="52" y="64" width="10" height="10" fill="#0284c7" rx="2"/><text x="68" y="73" font-size="10.5" fill="#334155">公共/主权直接初创股权</text>
+
+          <!-- Divider -->
+          <line x1="398" y1="18" x2="398" y2="232" stroke="#cbd5e1" stroke-dasharray="4,4"/>
+
+          <!-- Right panel: PQC timeline -->
+          <text x="420" y="26" font-size="13" font-weight="700" fill="#0f172a">PQC 抗量子密码全球合规替换窗口</text>
+          <line x1="435" y1="128" x2="795" y2="128" stroke="#0f766e" stroke-width="3"/>
+
+          <circle cx="465" cy="128" r="7" fill="#0f766e"/>
+          <text x="465" y="106" font-size="11" font-weight="700" fill="#0f766e" text-anchor="middle">2024–2025</text>
+          <text x="465" y="152" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">标准定稿</text>
+          <text x="465" y="167" font-size="9.8" fill="#475569" text-anchor="middle">FIPS 203/204/205</text>
+          <text x="465" y="180" font-size="9.8" fill="#475569" text-anchor="middle">资产密码盘点</text>
+
+          <circle cx="595" cy="128" r="8" fill="#0284c7"/>
+          <text x="595" y="106" font-size="11" font-weight="700" fill="#0284c7" text-anchor="middle">2026–2028（当前）</text>
+          <text x="595" y="152" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">混合加密部署</text>
+          <text x="595" y="167" font-size="9.8" fill="#475569" text-anchor="middle">TLS/HSM/金融核心</text>
+          <text x="595" y="180" font-size="9.8" fill="#475569" text-anchor="middle">防 HNDL 窃密攻击</text>
+
+          <circle cx="735" cy="128" r="7" fill="#6d28d9"/>
+          <text x="735" y="106" font-size="11" font-weight="700" fill="#6d28d9" text-anchor="middle">2030–2035</text>
+          <text x="735" y="152" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">全面弃用旧算法</text>
+          <text x="735" y="167" font-size="9.8" fill="#475569" text-anchor="middle">联邦/关键基建淘汰</text>
+          <text x="735" y="180" font-size="9.8" fill="#475569" text-anchor="middle">RSA-2048 / ECC</text>
+        </svg>
+        <div class="chart-note">资料来源：McKinsey Quantum Technology Monitor（2025/2026）、NIST PQC Standards（FIPS 203/204/205）、美国 OMB 联邦迁移指引整理。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="chapter" id="sec7">
+      <div class="chapter-eyebrow">Section 07 · 2027–2028 Tracking Dashboard</div>
+      <h2>2027–2028 关键跟踪仪表盘：把宏大叙事拆解为季度硬指标</h2>
+      <p>量子计算是一场周期长达十年的高确定性物理工程长跑。为了避免陷入概念炒作或过早悲观，研究与投资决策应锚定以下 8 项在 2027–2028 年间可公开验证的硬核里程碑。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>跟踪维度</th>
+              <th>核心观测指标</th>
+              <th>2026 年底基线</th>
+              <th>2027–2028 乐观兑现线</th>
+              <th>低于预期预警线</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>容错纠错深度</strong></td>
+              <td>单逻辑比特操作错误率与通用逻辑门（含 T 门）演示</td>
+              <td>表面码低于阈值（Λ&gt;2），逻辑存储验证为主</td>
+              <td>实现 10⁻⁶ 级逻辑门错误率与多逻辑比特纠缠算法运行</td>
+              <td>逻辑门错误率长期卡在 10⁻⁴ 以上，魔法态蒸馏开销失控</td>
+            </tr>
+            <tr>
+              <td><strong>DARPA QBI 淘汰赛</strong></td>
+              <td>Stage C 硬件实测与效用级验证晋级名单</td>
+              <td>Atom、Diraq、IBM、IonQ、Microsoft、PsiQuantum 等处于后期验证</td>
+              <td>明确 2–3 条路线通过物理可扩展性审计并获追加联邦大单</td>
+              <td>多条主流路线因能耗/成本不达标被 QBI 裁定无法 2033 达标</td>
+            </tr>
+            <tr>
+              <td><strong>中性原子里程碑</strong></td>
+              <td>QuEra Libra 256 逻辑比特云端交付进度</td>
+              <td>路线图锁定 2028 年登陆 Amazon Braket</td>
+              <td>2027 年完成百级逻辑比特原型联调，2028 年按期上线</td>
+              <td>原子丢失率与光镊串扰导致 Libra 延期超 12 个月</td>
+            </tr>
+            <tr>
+              <td><strong>硅光量产验证</strong></td>
+              <td>PsiQuantum GlobalFoundries 晶圆良率与首台示范系统</td>
+              <td>获 $100M CHIPS 补贴 + $150M OSC 贷款，估值超 $10.5B</td>
+              <td>披露规模化硅光开关损耗指标与百级逻辑模块互联实测</td>
+              <td>光子损耗导致融合门成功率偏低，整机交付推迟至 2030 后</td>
+            </tr>
+            <tr>
+              <td><strong>商业营收成色</strong></td>
+              <td>IonQ 等上市公司营收增速与商业客户占比</td>
+              <td>IonQ 2026 营收指引超 $500M；全球行业营收破 $1B</td>
+              <td>非政府/科研类商业企业复购占比突破 40%，毛利率稳步上行</td>
+              <td>收入过度依赖并购并表或单一军工合同，内生增速骤降</td>
+            </tr>
+            <tr>
+              <td><strong>上游卖铲人景气度</strong></td>
+              <td>Bluefors 扩张进度与量子测控（QM/Qblox）订单增速</td>
+              <td>Bluefors 获 €11 亿延续基金支持大型冷箱扩张</td>
+              <td>1,000+ 比特级模块化稀释制冷机与 Cryo-CMOS 批量出货</td>
+              <td>超导扩产放缓导致极低温冷箱新增订单出现周期性回落</td>
+            </tr>
+            <tr>
+              <td><strong>中国自主双线进展</strong></td>
+              <td>祖冲之 3.2/4.0 纠错突破与量子云平台调用量</td>
+              <td>祖冲之 3.0（105 比特）与九章 4.0（3,050 光子）上线商业云</td>
+              <td>实现国产稀释制冷机与测控全链条支撑的百级以上纠错演示</td>
+              <td>高端微波器件与极低温核心部件供应链受阻影响迭代节奏</td>
+            </tr>
+            <tr>
+              <td><strong>PQC 商业落地</strong></td>
+              <td>金融、云厂商与政务系统 FIPS 203/204/205 升级率</td>
+              <td>标准已定稿，进入资产盘点与混合加密试点</td>
+              <td>主流硬件安全模块（HSM）与跨境清算网络完成 PQC 切换</td>
+              <td>性能开销与兼容性问题导致企业推迟预算，合规窗口延后</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="chapter" id="sec8">
+      <div class="chapter-eyebrow">Section 08 · Counter-Evidence &amp; Risk Checklist</div>
+      <h2>反证清单与核心风险提示：哪些情景会证伪当前投资逻辑？</h2>
+      <p>在硬科技早期商业化阶段，识别“证伪条件”比寻找“看多叙事”更具保护价值。以下四类结构性风险一旦在 2027–2028 年兑现，将直接改写行业估值锚与技术路线排序。</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">风险 01 · 经典算力与 AI 持续反杀</div>
+          <h4>张量网络与 AI 科学模型挤压早期容错商业空间</h4>
+          <p>过去三年，经典 GPU 集群结合张量网络、神经网络量子态（NQS）与 AlphaFold 级科学大模型，已多次复现甚至超越早期量子处理器的特定任务表现。如果经典 AI 代理模型在分子对接与组合优化上的性价比持续以摩尔定律速度提升，50–200 逻辑比特的早期容错系统可能陷入“科研价值极高、商业 ROI 不足”的尴尬夹层。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>2027–2028 年间，制药巨头（如罗氏、辉瑞）或化工企业是否真正将量子计算纳入新药/新材料研发常规生产管线，而非仅停留于联合论文发表。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 02 · 实时解码延迟与经典功耗墙</div>
+          <h4>高码率 qLDPC 码的经典实时解码难度超预期</h4>
+          <p>量子纠错不是纯物理问题，更是极低延迟的经典计算问题。超导比特的纠错周期在微秒量级，意味着经典解码器必须在几百纳秒内完成综合征测量并下发修正指令；若解码跟不上错误积累（Backlog Problem），逻辑比特将瞬间崩溃。qLDPC 码虽大幅减少了物理比特数，但其解码图远比表面码复杂。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>IBM 与 QuEra 在 2027 年能否公布百级逻辑比特规模下的端到端实时 FPGA/ASIC 解码延迟实测数据，以及配套经典算力的实际功耗开销。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 03 · 工程良率与 2028–2029 节点跳票</div>
+          <h4>跨芯片模块化互联与低温 I/O 成为最大拦路虎</h4>
+          <p>单芯片制造 100 物理比特已获验证，但将 10 颗芯片通过低温微波链路或光互连无缝拼接成 1,000–10,000 比特系统且保持跨芯片双门保真度 &gt;99.5%，仍是未经规模量产检验的工程深水区。历史上量子路线图普遍存在 18–36 个月的交付顺延惯性。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>IBM Starling（2029）的前置模块化节点、QuEra Libra（2028）及 PsiQuantum 产线良率是否出现公开的时间表修正。</div>
+        </div>
+
+        <div class="trend-card">
+          <div class="trend-num">风险 04 · 资本估值泡沫与地缘供应链割裂</div>
+          <h4>私募百亿估值透支远期现金流，出口管制加剧脱钩</h4>
+          <p>2025 年量子初创融资暴增至 126–133 亿美元、部分尚未实现大规模商业营收的独角兽估值突破百亿美元，已包含极高的远期折现预期。一旦宏观利率维持高位或某家头部标杆出现技术路线受挫，一二级市场估值将面临剧烈均值回归；同时，欧美对极低温器件、高速测控与光刻工艺的出口管制正迫使中美形成两套独立供应链，抬高全球重复研发成本。</p>
+          <div class="signal-line"><strong>反证观测点：</strong>2027 年量子领域一级市场后续轮次是否出现 Down-round（折价融资），以及上市量子公司自由现金流消耗速率。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="chapter" id="sec9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威参考来源</h2>
+      <ol class="ref-list">
+        <li><strong>Google Quantum AI</strong>: <em>Meet Willow, our state-of-the-art quantum chip</em>（105 比特超导处理器与表面码低于阈值纠错实证），Google Blog &amp; Nature 论文。 <a href="https://blog.google/technology/research/google-willow-quantum-chip/" target="_blank" rel="noopener">https://blog.google/technology/research/google-willow-quantum-chip/</a></li>
+        <li><strong>IBM Quantum</strong>: <em>IBM Quantum Roadmap — Starling (200 Logical Qubits, 2029) &amp; Blue Jay (2,000 Logical Qubits, 2033+)</em>，IBM 官方路线图文档。 <a href="https://www.ibm.com/quantum/roadmap" target="_blank" rel="noopener">https://www.ibm.com/quantum/roadmap</a></li>
+        <li><strong>Quantinuum</strong>: <em>Helios 98-Qubit Trapped-Ion System &amp; DARPA QBI Lumos Architecture Announcements</em>（QCCD 钡离子架构与逻辑比特进展）。 <a href="https://www.quantinuum.com/" target="_blank" rel="noopener">https://www.quantinuum.com/</a></li>
+        <li><strong>QuEra Computing</strong>: <em>Fault-Tolerant Neutral-Atom Roadmap (Libra 256 Logical Qubits @2028) &amp; PPVM Open-Source Digital Twin</em>。 <a href="https://www.quera.com/" target="_blank" rel="noopener">https://www.quera.com/</a></li>
+        <li><strong>IonQ (NYSE: IONQ)</strong>: <em>Investor Relations — 2026 Full-Year Revenue Guidance (&gt;$500M), Tempo Deliveries, 99.99% Fidelity &amp; AFRL Contracts</em>。 <a href="https://ionq.com/" target="_blank" rel="noopener">https://ionq.com/</a></li>
+        <li><strong>PsiQuantum</strong>: <em>Series E ($1B, &gt;$10.5B Valuation), U.S. CHIPS Act ($100M) &amp; DoD OSC ($150M) Silicon Photonics Announcements</em>。 <a href="https://www.psiquantum.com/" target="_blank" rel="noopener">https://www.psiquantum.com/</a></li>
+        <li><strong>中国科学院 / 中国科学技术大学</strong>：《祖冲之三号（105 比特/182 耦合器）超导量子计算原型机》与《九章四号（1,024 压缩态/8,176 模式/3,050 光子）登顶 Nature》官方发布。 <a href="https://www.cas.cn/" target="_blank" rel="noopener">https://www.cas.cn/</a></li>
+        <li><strong>McKinsey &amp; Company</strong>: <em>Quantum Technology Monitor 2025/2026</em>（全球量子初创融资 $12.6B–$13.3B、行业营收破 $1B 及 2035 年 $1.3T–$2.7T 经济价值测算）。 <a href="https://www.mckinsey.com/" target="_blank" rel="noopener">https://www.mckinsey.com/</a></li>
+        <li><strong>DARPA (Defense Advanced Research Projects Agency)</strong>: <em>Quantum Benchmarking Initiative (QBI) — Stage A / Stage B / Stage C Program Updates</em>。 <a href="https://www.darpa.mil/" target="_blank" rel="noopener">https://www.darpa.mil/</a></li>
+        <li><strong>NIST (National Institute of Standards and Technology)</strong>: <em>Post-Quantum Cryptography Standardization — FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), FIPS 205 (SLH-DSA) &amp; HQC</em>。 <a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener">https://csrc.nist.gov/projects/post-quantum-cryptography</a></li>
+        <li><strong>Amazon Web Services (AWS)</strong>: <em>Amazon Braket Pricing — On-Demand Per-Task ($0.30), Per-Shot Rates &amp; Braket Direct Hourly Reservations</em>。 <a href="https://aws.amazon.com/braket/pricing/" target="_blank" rel="noopener">https://aws.amazon.com/braket/pricing/</a></li>
+        <li><strong>Bluefors &amp; Oxford Instruments NanoScience</strong>: <em>Modular Millikelvin Dilution Refrigerator Platforms &amp; Bluefors €1.1B Continuation Vehicle (Late 2026)</em>。 <a href="https://bluefors.com/" target="_blank" rel="noopener">https://bluefors.com/</a></li>
+        <li><strong>Diraq &amp; Intel Quantum</strong>: <em>300mm CMOS Foundry Silicon Spin Qubit Arrays (imec), &gt;1K Operation &amp; Cryo-CMOS Control Milestones</em>。 <a href="https://diraq.com/" target="_blank" rel="noopener">https://diraq.com/</a></li>
+        <li><strong>Quantum Machines &amp; Qblox</strong>: <em>Quantum Control Electronics &amp; Real-Time QEC Orchestration Architectures</em>。 <a href="https://www.quantum-machines.co/" target="_blank" rel="noopener">https://www.quantum-machines.co/</a></li>
+      </ol>
+      <div class="footer-note">本报告基于截至 2026 年 12 月 13 日的公开一手披露、同行评审论文与行业工程基准编制，所有交互测算器结果均为敏感性分析模型，不构成具体证券投资建议。</div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy for TOC
+  const sections = document.querySelectorAll('section.chapter');
+  const navLinks = document.querySelectorAll('.toc a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -65% 0px' });
+  sections.forEach(s => observer.observe(s));
+
+  // 2. Calculator 1: Fault-Tolerant QEC Resource Estimator
+  const qecPresets = {
+    early: { lq: 50,   perr: 0.20, code: 1, mod: 1000 },
+    qldpc: { lq: 200,  perr: 0.15, code: 2, mod: 1000 },
+    chem:  { lq: 1000, perr: 0.10, code: 3, mod: 2000 },
+    rsa:   { lq: 4000, perr: 0.15, code: 1, mod: 2000 }
+  };
+
+  const qEls = {
+    lq: document.getElementById('inq-lq'),
+    perr: document.getElementById('inq-perr'),
+    code: document.getElementById('inq-code'),
+    mod: document.getElementById('inq-mod')
+  };
+
+  const codeLabels = {
+    1: '表面码 (1.0×)',
+    2: '混合 qLDPC (0.25×)',
+    3: '高码率 qLDPC (0.12×)'
+  };
+  const codeFactors = { 1: 1.0, 2: 0.25, 3: 0.12 };
+
+  function updateQEC() {
+    const lq = parseInt(qEls.lq.value, 10);
+    const perr = parseFloat(qEls.perr.value); // %
+    const codeKey = parseInt(qEls.code.value, 10);
+    const modCap = parseInt(qEls.mod.value, 10);
+
+    document.getElementById('vq-lq').textContent = lq.toLocaleString();
+    document.getElementById('vq-perr').textContent = perr.toFixed(2) + '%';
+    document.getElementById('vq-code').textContent = codeLabels[codeKey];
+    document.getElementById('vq-mod').textContent = modCap.toLocaleString();
+
+    // Base surface code physical-to-logical ratio scales with physical error rate
+    // At 0.10% -> ~450, at 0.20% -> ~950, at 0.50% -> ~2600 (including T-factory overhead ~1.3x)
+    const baseRatio = Math.round((250 + perr * 3500) * 1.25);
+    const effRatio = Math.max(24, Math.round(baseRatio * codeFactors[codeKey]));
+    const totalPhys = lq * effRatio;
+    const modsNeeded = Math.max(1, Math.ceil(totalPhys / modCap));
+    // Engineering CapEx rough model: ~$2.5M per 1000-qubit module + $350/phys qubit control/cryo amortized
+    const estCapexM = (modsNeeded * 2.5 + totalPhys * 0.00035);
+
+    document.getElementById('outq-ratio').textContent = effRatio.toLocaleString() + ' : 1';
+    document.getElementById('outq-phys').textContent = totalPhys >= 1000000
+      ? (totalPhys / 1000000).toFixed(2) + ' M'
+      : totalPhys.toLocaleString();
+    document.getElementById('outq-mods').textContent = modsNeeded.toLocaleString() + ' 套';
+    document.getElementById('outq-capex').textContent = estCapexM >= 1000
+      ? '$' + (estCapexM / 1000).toFixed(2) + ' B'
+      : '$' + estCapexM.toFixed(1) + ' M';
+
+    const verdict = document.getElementById('outq-verdict');
+    if (totalPhys <= 60000) {
+      verdict.innerHTML = '<strong>工程可行性（2028–2029 早期容错窗口）：</strong>总物理比特约 <strong>' + totalPhys.toLocaleString() + '</strong> 个，通过 ' + modsNeeded + ' 套模块化机箱/冷箱协同可在未来 3–4 年内触达，对应 IBM Starling / QuEra Libra 商业化区间。';
+    } else if (totalPhys <= 500000) {
+      verdict.innerHTML = '<strong>工程可行性（2030–2033 效用级攻坚期）：</strong>需约 <strong>' + (totalPhys / 1000).toFixed(0) + 'k</strong> 物理比特，必须依赖高码率 qLDPC 与 Cryo-CMOS/光互连大幅压降单比特成本，契合 DARPA QBI 2033 年效用级目标。';
+    } else {
+      verdict.innerHTML = '<strong>工程可行性（百万比特超大规模门槛）：</strong>总物理比特高达 <strong>' + (totalPhys / 1000000).toFixed(2) + 'M</strong>，传统稀释制冷机与室温同轴线架构已触及物理极限，必须切换至硅基自旋 300mm CMOS、硅光量子或高码率 qLDPC 架构方可落地。';
+    }
+  }
+
+  Object.values(qEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#qec-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateQEC();
+  }));
+
+  document.querySelectorAll('#qec-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#qec-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = qecPresets[btn.dataset.qec];
+      Object.keys(p).forEach(k => { qEls[k].value = p[k]; });
+      updateQEC();
+    });
+  });
+
+  // 3. Calculator 2: Cloud QaaS Economics
+  const qaasPresets = {
+    sc:     { tasks: 500,  shots: 1000, rate: 0.0004 },
+    na:     { tasks: 500,  shots: 1000, rate: 0.0100 },
+    ion:    { tasks: 500,  shots: 1000, rate: 0.0800 },
+    direct: { tasks: 2000, shots: 2000, rate: 0.0100 }
+  };
+
+  const cEls = {
+    tasks: document.getElementById('inc-tasks'),
+    shots: document.getElementById('inc-shots'),
+    rate: document.getElementById('inc-rate')
+  };
+
+  function updateQaaS() {
+    const tasks = parseInt(cEls.tasks.value, 10);
+    const shots = parseInt(cEls.shots.value, 10);
+    const rate = parseFloat(cEls.rate.value);
+
+    document.getElementById('vc-tasks').textContent = tasks.toLocaleString();
+    document.getElementById('vc-shots').textContent = shots.toLocaleString();
+    document.getElementById('vc-rate').textContent = '$' + rate.toFixed(4);
+
+    // Amazon Braket formula: $0.30/task + shots * rate
+    const monthlyCost = tasks * (0.30 + shots * rate);
+    const annualCost = monthlyCost * 12;
+    // Reference Braket Direct avg ~$4,500/hr
+    const eqDirectHrs = monthlyCost / 4500;
+
+    document.getElementById('outc-month').textContent = '$' + Math.round(monthlyCost).toLocaleString();
+    document.getElementById('outc-year').textContent = annualCost >= 1000000
+      ? '$' + (annualCost / 1000000).toFixed(2) + ' M'
+      : '$' + Math.round(annualCost).toLocaleString();
+    document.getElementById('outc-hours').textContent = eqDirectHrs.toFixed(1) + ' 小时/月';
+
+    const verdict = document.getElementById('outc-verdict');
+    if (monthlyCost < 3500) {
+      verdict.innerHTML = '<strong>预算建议（适合按量云端探索）：</strong>月度支出约 <strong>$' + Math.round(monthlyCost).toLocaleString() + '</strong>，显著低于独占机时起订门槛（$2,500–$7,000/小时），建议直接采用按量 QaaS 模式配合经典 GPU 模拟器开展算法原型验证。';
+    } else if (monthlyCost < 20000) {
+      verdict.innerHTML = '<strong>预算建议（混合算力优化区间）：</strong>月度支出达 <strong>$' + Math.round(monthlyCost).toLocaleString() + '</strong>，建议将变分迭代的 90%+ 迁移至 NVIDIA cuQuantum 等经典数字孪生环境，仅将收敛后的关键线路提交至高保真 QPU 执行。';
+    } else {
+      verdict.innerHTML = '<strong>预算建议（切换独占预订或企业协议）：</strong>按量月费已高达 <strong>$' + Math.round(monthlyCost).toLocaleString() + '</strong>（等效约 ' + eqDirectHrs.toFixed(1) + ' 小时 Braket Direct 独占机时），企业级高频用户应直接采购独占机时包或签署年度企业算力合约以压降边际成本。';
+    }
+  }
+
+  Object.values(cEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#qaas-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateQaaS();
+  }));
+
+  document.querySelectorAll('#qaas-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#qaas-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = qaasPresets[btn.dataset.qaas];
+      Object.keys(p).forEach(k => { cEls[k].value = p[k]; });
+      updateQaaS();
+    });
+  });
+
+  updateQEC();
+  updateQaaS();
+})();
+</script>
+</body>
+</html>

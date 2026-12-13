@@ -1,0 +1,1500 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>下一代风光发电：钙钛矿叠层与深远海超大型风电｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #0f766e;
+    --primary-dark: #115e59;
+    --primary-light: #f0fdfa;
+    --primary-border: #99f6e4;
+    --accent: #0284c7;
+    --accent-light: #f0f9ff;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --purple: #6d28d9;
+    --purple-light: #f5f3ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1922 0%, #10373c 50%, #0f766e 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #5eead4;
+    background: rgba(20, 184, 166, 0.16);
+    border: 1px solid rgba(94, 234, 212, 0.3);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 840px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #5eead4; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 236px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.blue { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #5eead4;
+    letter-spacing: 0.01em;
+    margin-bottom: 6px;
+    line-height: 1.45;
+  }
+  .formula-box.alt .f-expr { color: #7dd3fc; }
+  .formula-box .f-desc { font-size: 12.8px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-teal { background: #ccfbf1; color: #115e59; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-purple { background: #ede9fe; color: #5b21b6; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .stage-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); }
+
+  /* Trend / Signal cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line { font-size: 12.5px; color: var(--text-secondary); padding-top: 8px; border-top: 1px dashed var(--border); line-height: 1.55; }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.8px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary-dark); }
+  .calc-tag { font-size: 11.8px; color: var(--text-muted); }
+  .preset-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    color: var(--text-secondary);
+    font-size: 12.5px;
+    font-weight: 600;
+    padding: 5px 12px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover { border-color: var(--primary); color: var(--primary); }
+  .preset-btn.active {
+    background: var(--primary);
+    border-color: var(--primary);
+    color: #ffffff;
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .calc-controls.three { grid-template-columns: repeat(3, 1fr); }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.2px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+    gap: 6px;
+  }
+  .ctrl label span { color: var(--primary-dark); font-weight: 700; white-space: nowrap; }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+  }
+  .calc-outputs.four { grid-template-columns: repeat(4, 1fr); }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .calc-out-label { font-size: 11.2px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary); }
+  .calc-out-val.blue { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-verdict {
+    margin-top: 12px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    background: var(--surface);
+    border: 1px dashed var(--border-strong);
+    border-radius: 6px;
+    padding: 9px 12px;
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* References */
+  .ref-list {
+    list-style: none;
+    counter-reset: ref-counter;
+  }
+  .ref-list li {
+    counter-increment: ref-counter;
+    padding: 9px 0 9px 30px;
+    position: relative;
+    border-bottom: 1px solid var(--border);
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+  .ref-list li:last-child { border-bottom: none; }
+  .ref-list li::before {
+    content: "[" counter(ref-counter) "]";
+    position: absolute;
+    left: 0;
+    top: 9px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary);
+  }
+  .ref-list a {
+    color: var(--accent);
+    text-decoration: none;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding-top: 16px;
+    border-top: 1px solid var(--border);
+    margin-top: 24px;
+  }
+
+  /* Responsive */
+  @media (max-width: 980px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .calc-controls { grid-template-columns: repeat(2, 1fr); }
+    .calc-outputs, .calc-outputs.four { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 640px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .formula-grid, .stage-grid, .trend-grid, .two-col,
+    .calc-controls, .calc-controls.three, .calc-outputs, .calc-outputs.four {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">能源基础设施深度专题 · 2026.12.13 V2 新增基线</div>
+    <h1>下一代风光发电：钙钛矿叠层破壁与深远海 20 MW+ 时代</h1>
+    <p class="hero-sub">当中国晶硅周期通过强制能耗标准与头部限产步入深水出清、全球新能源进入“高效率+低土地占用+深远海输电”的新竞速，钙钛矿-晶硅叠层（28%–35.5%）、20 MW+ 超大型风机与 525 kV 柔直海缆正重塑全球发电资产的定价锚。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">35.5% <span>ESTI</span></div>
+        <div class="kpi-label">2026年7月隆基晶硅-钙钛矿叠层电池转换效率刷新世界纪录，同步推进GW级中试验证</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">20 MW+ <span>300m</span></div>
+        <div class="kpi-label">2026年1月三峡×金风全球首台20 MW海风吊装（风轮直径300米，单机年发电超80 GWh）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">€17B+ <span>HVDC</span></div>
+        <div class="kpi-label">普睿司曼高压输电在手订单突破170亿欧元，欧美525 kV柔直海缆及海工船排期锁定至2030年</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">33%–35% <span>限产</span></div>
+        <div class="kpi-label">2026年Q3中国多晶硅头部自律开工率降至技术底线，GB 29447-2026能效红线倒逼落后产能退出</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="目录">
+    <div class="toc-title">报告目录</div>
+    <ul>
+      <li><a href="#sec1" class="active">01 核心判断与2026周期拐点</a></li>
+      <li><a href="#sec2">02 晶硅出清与N型技术终局</a></li>
+      <li><a href="#sec3">03 钙钛矿叠层与IEC认证实测</a></li>
+      <li><a href="#sec4">04 深远海浮式与20MW+超大型风机</a></li>
+      <li><a href="#sec5">05 海缆、柔直输电与大型化边界</a></li>
+      <li><a href="#sec6">06 下一代风光LCOE与衰减测算</a></li>
+      <li><a href="#sec7">07 碳足迹壁垒与全球产能格局</a></li>
+      <li><a href="#sec8">08 2027–2028跟踪仪表盘与反证</a></li>
+      <li><a href="#sec9">09 一手资料与权威参考来源</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026年12月13日<br>
+      口径标注：区分公开披露 / 实验室认证 / 工程测算<br>
+      内置工具：3 张 SVG 图表 + 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- SECTION 1 -->
+    <section class="chapter" id="sec1">
+      <div class="chapter-eyebrow">Section 01 · Executive Summary</div>
+      <h2>核心判断与 2026 周期拐点：告别“纯规模内卷”，迈向物理极限与系统重构</h2>
+      <p>2024 至 2025 年，全球风光产业经历了史上最剧烈的一轮“量增价跌”剪刀差：光伏主产业链价格全线击穿现金成本，欧美海上风电则因高利率、海工船紧缺与通胀导致多个项目退标或计提减值。站在 2026 年 12 月的时间节点，全球风光发电正同时跨过三大结构性拐点——<strong>光伏从单结晶硅逼近理论极限转向钙钛矿叠层的量产可融资性验证，风电从近海 10–15 MW 跃迁至 20 MW+ 与深远海浮式协同，而真正的系统瓶颈与超额利润已从“主机制造”向“525 kV 柔直输电 + 碳足迹合规”大幅迁移。</strong></p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断一：晶硅出清进入制度化阶段，TOPCon 主流与 BC 溢价分化</span>
+            <span class="badge b-teal">产能重构</span>
+          </div>
+          <p><strong>一手证据：</strong>中国名义多晶硅产能超 320 万吨而全球基线需求仅 110–120 万吨。2026 年 8–9 月，通威、协鑫科技、大全、新特等头部厂商签署自律协议将开工率压降至约 35%；更关键的是强制性能耗新标 <strong>GB 29447-2026</strong>（2027 年全面生效）预计将直接淘汰超 150 万吨老旧高能耗产能。电池端，TOPCon 占据 2025–2026 年 <strong>67%–87%</strong> 的主流出货，但已逼近工程效率天花板，BC（背接触）凭借屋顶美学与正面零遮挡确立第二大技术路线与溢价带。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 2027 年硅料价格反弹触发二三线僵尸产能复产，或能耗红线执法宽松，行业盈利修复将再次延后 4–6 个季度。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断二：钙钛矿叠层跨越 IEC 认证门槛，商业化主战场转向户外衰减</span>
+            <span class="badge b-blue">技术破壁</span>
+          </div>
+          <p><strong>一手证据：</strong>2026 年 7 月，隆基绿能晶硅-钙钛矿叠层电池效率经 ESTI 认证达 <strong>35.5%</strong>，晶科能源 TOPCon 叠层达 <strong>34.82%</strong>；商业端，协鑫光电昆山 GW 级产线跑通全尺寸（2400 mm × 1150 mm）组件贯通，2 m² 叠层组件效率达 <strong>27.06%</strong> 并获 IEC 61215/61730 认证，Qcells 亦于 2026 年 7 月成为首批通过 TÜV 莱茵 IEC/UL 61215 认证的叠层组件商。当前唯一制约银行无追索权融资（Bankability）的短板已从“效率”彻底转为“3–5 年户外实证衰减率能否压至 0.6%–0.8%/年以内”。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若首批量产 GW 级叠层组件在高温高湿户外实证中首年衰减超 5% 或年均衰减高于 1.2%，则高效率带来的 BOS 节省将被 LCOE 反噬。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断三：中欧海风战略彻底分叉，20 MW+ 倒逼供应链与吊装边界重估</span>
+            <span class="badge b-amber">路线分叉</span>
+          </div>
+          <p><strong>一手证据：</strong>2026 年 1 月三峡集团与金风科技在福建海域完成全球首台 <strong>20 MW</strong> 海上风机吊装（风轮直径 300 m、单支叶片 147 m、年发电超 80 GWh），明阳智能 18–20 MW 抗台风平台及东方电气 26 MW 样机同步推进；而欧洲三巨头 Vestas（主推 V236-15 MW）、西门子歌美飒（虽在丹麦 HIPPOW 框架下测试 21.5 MW 样机但严控商转节奏）与 GE Vernova（14–18 MW 严选订单）坚决拒绝盲目大型化，优先修复毛利率与质保可靠性。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若 20 MW+ 机组在台风或高湍流海域出现叶片断裂、主轴轴承早期失效导致运维保险费率飙升，风电单机容量竞赛将在 18–22 MW 处形成长期平台期。</div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">判断四：525 kV 柔直海缆与欧美非价格竞标重塑产业链价值分配</span>
+            <span class="badge b-purple">价值转移</span>
+          </div>
+          <p><strong>一手证据：</strong>欧美深远海风电与跨国联网向 <strong>525 kV HVDC XLPE（单回 2 GW）</strong>全面切换，普睿司曼、Nexans、NKT 控制全球约三分之二高压直流海缆份额且产线与敷设船（CLV）排期满载至 2030 年，利润率远超风机与组件制造。叠加欧盟《净零工业法案》（NZIA）30% 非价格竞标权重（碳足迹+韧性）与美国 FEOC 供应链限制，全球风光产能正形成“中国高效率低成本底盘 + 欧美碳壁垒与本土化溢价池”的双轨定价体系。</p>
+          <div class="card-meta"><strong>反证信号：</strong>若东方电缆等中国海缆龙头在欧洲 525 kV 认证与本地敷设合作超预期突破，或欧美海风招标因高 LCOE（Lazard 2026 测算无补贴 $105–$167/MWh）持续流拍，海缆紧缺溢价将提前见顶。</div>
+        </div>
+      </div>
+
+      <div class="callout">
+        <div class="callout-title">核心方法论说明</div>
+        本报告所有核心技术指标均严格区分三类口径：<strong>① 公开披露 / 第三方认证数据</strong>（如 ESTI/NREL/TÜV 效率与 IEC 认证、三峡/金风吊装参数、普睿司曼/Lazard 2026 财报与报告）；<strong>② 行业自律与政策法规基准</strong>（如 GB 29447-2026、欧盟 NZIA）；<strong>③ 工程测算假设</strong>（用于第 6 章交互式 LCOE 与衰减敏感性模型，允许读者实时调节参数检验边界）。
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section class="chapter" id="sec2">
+      <div class="chapter-eyebrow">Section 02 · Silicon Cycle Clearing &amp; N-Type Endgame</div>
+      <h2>晶硅周期出清与 N 型技术终局：TOPCon 主流、BC 溢价与 HJT 突围</h2>
+      <p>光伏行业在 2023–2025 年间完成了从 p 型 PERC 向 n 型电池的闪电切换，但伴随着地方招商引资与跨界资本的过度涌入，硅料、硅片、电池、组件四大主环节名义产能均达到全球年度装机需求的 2 倍以上。2026 年的决定性变化在于，行业告别了“靠破产自然出清”的漫长失血期，转而进入<strong>“强制能耗国标 + 头部配额自律 + 债务预重整”</strong>的三重合力出清阶段。</p>
+
+      <h3>2.1 硅料端出清机制：GB 29447-2026 与 35% 自律红线</h3>
+      <p>据 CPIA 与行业跟踪数据，2025–2026 年全球多晶硅名义产能突破 320 万吨，而对应全球约 550–620 GW 光伏装机所需的基线硅料消费仅约 110–120 万吨。2026 年中，全行业多晶硅开工率一度跌至 33%–35% 的技术下限。为打破“卖一吨亏一吨”的囚徒困境，2026 年 8–9 月通威、协鑫科技、大全能源、新特能源等控制国内超 90% 有效产能的龙头达成行业自律共识，停止低于现金成本倾销并严控开工率以消化高企的社会库存。</p>
+      <p>更具结构性约束力的是强制性能耗标准的升级：中国新版多晶硅单位产品能源消耗限额标准 <strong>GB 29447-2026</strong>（面向 2027 年全面执行）大幅收紧了综合电耗与还原电耗准入门槛，直接瞄准老旧改良西门子法与高耗能直拉单晶炉。行业测算该标准将迫使超过 <strong>150 万吨</strong>不达标的落后与跨界产能永久退出，同时颗粒硅（FBR，如协鑫科技主导路线）凭借显著更低的综合电耗与碳足迹，在出清周期与欧洲碳关税体系中获得双重结构性优势。</p>
+
+      <h3>2.2 N 型三大路线终局对比：TOPCon、BC 与 HJT 的生态位分化</h3>
+      <p>当单结晶硅电池的 Shockley-Queisser 理论极限锁定在 <strong>29.4%</strong>，主流大尺寸量产电池效率已逼近 26.5%–27.5% 的工程边际平台，不同 N 型路线的竞争从“谁能取代 PERC”演化为“谁能成为钙钛矿叠层的最佳底电池，并在过渡期赚取正现金流”。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>技术路线</th>
+              <th>2025–2026 全球市占估算</th>
+              <th>量产组件效率（2026）</th>
+              <th>核心成本与工艺特征</th>
+              <th>代表企业与战略定位</th>
+              <th>向叠层过渡的底电池适配度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>TOPCon</strong><br><span class="badge b-teal">主力基盘</span></td>
+              <td><strong>67%–87%</strong><br>（不同口径测算主流区间）</td>
+              <td>23.2%–24.2%</td>
+              <td>设备投资最低、PERC 改造兼容度高；银浆单耗持续优化，但在双面率与开路电压上已接近工艺天花板。</td>
+              <td>晶科、晶澳、天合、通威；大基地集中式地面电站绝对主力。</td>
+              <td><span class="badge b-blue">中-高</span><br>需优化背面钝化与界面复合，晶科已实现 34.82% 叠层纪录。</td>
+            </tr>
+            <tr>
+              <td><strong>BC（HPBC / ABC / TBC）</strong><br><span class="badge b-blue">高端溢价</span></td>
+              <td><strong>10%–18%</strong><br>（跃居第二大细分路线）</td>
+              <td>24.2%–25.4%</td>
+              <td>正面无栅线零遮挡、外观纯黑、抗隐裂与低温度系数优异；工艺步骤较复杂、激光图形化与良率壁垒高，单瓦存在 3–8 分溢价。</td>
+              <td>隆基绿能（HPBC 2.0）、爱旭股份（ABC）；欧美及国内高端分布式屋顶与受限面积首选。</td>
+              <td><span class="badge b-amber">中（3T/4T友好）</span><br>全背接触结构对 2T 串联电流匹配要求高，但天然适配 3T/4T 及高端分布式存量替换。</td>
+            </tr>
+            <tr>
+              <td><strong>HJT（异质结）</strong><br><span class="badge b-purple">叠层天然底座</span></td>
+              <td><strong>3%–6%</strong><br>（稳步渗透特定场景）</td>
+              <td>23.5%–24.6%</td>
+              <td>低温工艺（&lt;200°C）、高开路电压（&gt;750 mV）、天然双面率 &gt;90%；前期 CAPEX 与银/铟单耗偏高，2026 年正通过银包铜、0BB 无主栅及低铟靶材压降非硅成本。</td>
+              <td>华晟新能源、迈为股份（设备）、欧美本土线（如德国部分高端产能）。</td>
+              <td><span class="badge b-green">极高</span><br>低温 TCO 导电膜与钙钛矿顶电池工艺完美无缝衔接，是 2T 叠层最成熟底电池。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout blue">
+        <div class="callout-title">周期出清后的资本开支逻辑</div>
+        经历 2024–2025 年惨烈的资产减值后，晶硅龙头对“纯扩产”的资本开支已降至冰点。2026 年头部企业有限的现金流仅投向两个方向：一是将既有产线升级为高效率 BC / LECO-TOPCon 以获取终端溢价；二是抢先布局钙钛矿-晶硅叠层中试与 GW 级产线，争夺 2028–2030 年代际切换的定价权。
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section class="chapter" id="sec3">
+      <div class="chapter-eyebrow">Section 03 · Perovskite-Silicon Tandem Breakthrough</div>
+      <h2>钙钛矿-晶硅叠层：35.5% 效率破壁、GW 级量产与 IEC 认证实测</h2>
+      <p>单结晶硅电池因带隙固定（1.12 eV），无法同时高效吸收短波蓝绿光与长波红外光，导致超过一半的太阳光谱能量以热弛豫或透射形式损耗。<strong>钙钛矿-晶硅叠层（Perovskite-Silicon Tandem）</strong>通过将宽带隙钙钛矿（约 1.68 eV）作为顶电池吸收高能短波光子、将晶硅作为底电池吸收低能长波光子，将理论转换效率上限推升至 <strong>43% 以上</strong>，成为唯一能在现有晶硅万亿产业链之上实现“跨代效率跃迁”的确定性路线。</p>
+
+      <h3>3.1 效率跃迁轨迹：从实验室 35.5% 到 2 m² 商业组件 27%+</h3>
+      <p>2025 至 2026 年是钙钛矿叠层从“小面积实验室纪录”迈向“大尺寸商业化产线”的历史分水岭。2026 年 7 月，隆基绿能宣布其自主研发的晶硅-钙钛矿叠层电池经欧洲太阳能测试机构（ESTI）认证，转换效率达到 <strong>35.5%</strong>（接连刷新其 2025 年 4 月 34.85% 与 2026 年初 35.2% 的纪录）；晶科能源基于 N 型 TOPCon 底电池的叠层效率亦获中科院微系统所（SIMIT）认证达 <strong>34.82%</strong>。</p>
+      <p>更具产业里程碑意义的是大面积商业组件与认证的落地：<strong>协鑫光电</strong>在江苏昆山建成全球首座 GW 级钙钛矿及叠层产线，并于 2026 年下半年跑通全尺寸（2400 mm × 1150 mm）全流程贯通，其 2 m² 级叠层组件效率突破 <strong>27.06%</strong> 并取得 IEC 61215 与 IEC 61730 认证；<strong>Qcells</strong> 于 2026 年 7 月宣布其钙钛矿-晶硅叠层组件获得 TÜV 莱茵颁发的 <strong>IEC 61215 与 UL 61215</strong> 认证，标志叠层组件首次完整通过湿热（DH1000）、热循环（TC200）与紫外预处理等严苛加速老化考核。</p>
+
+      <!-- SVG Chart 1: Efficiency Trajectory -->
+      <div class="chart-box">
+        <div class="chart-title">图 1：光伏电池技术效率演进与 2026 年商业组件效率对比（%）</div>
+        <div class="chart-sub">对比单结晶硅理论极限（29.4%）与钙钛矿-晶硅叠层的效率代差（口径：ESTI/NREL 认证与商业量产披露）</div>
+        <svg viewBox="0 0 760 270" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="光伏效率对比图">
+          <rect x="0" y="0" width="760" height="270" fill="#f8fafc" rx="6"/>
+          <!-- Grid lines -->
+          <line x1="80" y1="220" x2="720" y2="220" stroke="#cbd5e1" stroke-width="1"/>
+          <line x1="80" y1="175" x2="720" y2="175" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+          <line x1="80" y1="130" x2="720" y2="130" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+          <line x1="80" y1="85" x2="720" y2="85" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+          <line x1="80" y1="40" x2="720" y2="40" stroke="#e2e8f0" stroke-dasharray="4 4"/>
+          <!-- Y-axis labels (20% to 40%) -->
+          <text x="70" y="224" text-anchor="end" font-size="11" fill="#64748b">20%</text>
+          <text x="70" y="179" text-anchor="end" font-size="11" fill="#64748b">25%</text>
+          <text x="70" y="134" text-anchor="end" font-size="11" fill="#64748b">30%</text>
+          <text x="70" y="89" text-anchor="end" font-size="11" fill="#64748b">35%</text>
+          <text x="70" y="44" text-anchor="end" font-size="11" fill="#64748b">40%</text>
+          <!-- SQ Limit line for Single Silicon (29.4%) -> y = 220 - (9.4/20)*180 = 135.4 -->
+          <line x1="80" y1="135.4" x2="720" y2="135.4" stroke="#be123c" stroke-width="1.5" stroke-dasharray="6 4"/>
+          <text x="716" y="129" text-anchor="end" font-size="11" font-weight="700" fill="#be123c">单结晶硅 S-Q 理论极限 29.4%</text>
+
+          <!-- Bars: scale 1% = 9px, base y=220 at 20% -->
+          <!-- TOPCon Module 23.8% -> h=34.2, y=185.8 -->
+          <rect x="105" y="185.8" width="66" height="34.2" fill="#64748b" rx="4"/>
+          <text x="138" y="179" text-anchor="middle" font-size="11.5" font-weight="700" fill="#334155">23.8%</text>
+          <text x="138" y="238" text-anchor="middle" font-size="11" fill="#334155">TOPCon量产</text>
+          <text x="138" y="252" text-anchor="middle" font-size="10" fill="#64748b">（组件均值）</text>
+
+          <!-- BC Module 25.0% -> h=45, y=175 -->
+          <rect x="200" y="175" width="66" height="45" fill="#0284c7" rx="4"/>
+          <text x="233" y="168" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0284c7">25.0%</text>
+          <text x="233" y="238" text-anchor="middle" font-size="11" fill="#334155">BC 高端组件</text>
+          <text x="233" y="252" text-anchor="middle" font-size="10" fill="#64748b">（HPBC/ABC）</text>
+
+          <!-- Oxford PV Commercial Tandem 26.9% -> h=62.1, y=157.9 -->
+          <rect x="295" y="157.9" width="66" height="62.1" fill="#0f766e" rx="4"/>
+          <text x="328" y="151" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f766e">26.9%</text>
+          <text x="328" y="238" text-anchor="middle" font-size="11" fill="#334155">Oxford PV</text>
+          <text x="328" y="252" text-anchor="middle" font-size="10" fill="#64748b">商业叠层组件</text>
+
+          <!-- GCL 2m2 Tandem 27.06% -> h=63.5, y=156.5 -->
+          <rect x="390" y="156.5" width="66" height="63.5" fill="#0d9488" rx="4"/>
+          <text x="423" y="149" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0d9488">27.06%</text>
+          <text x="423" y="238" text-anchor="middle" font-size="11" fill="#334155">协鑫光电 2m²</text>
+          <text x="423" y="252" text-anchor="middle" font-size="10" fill="#64748b">GW线叠层组件</text>
+
+          <!-- Jinko Tandem Cell 34.82% -> h=133.4, y=86.6 -->
+          <rect x="495" y="86.6" width="66" height="133.4" fill="#6d28d9" rx="4"/>
+          <text x="528" y="80" text-anchor="middle" font-size="11.5" font-weight="700" fill="#6d28d9">34.82%</text>
+          <text x="528" y="238" text-anchor="middle" font-size="11" fill="#334155">晶科叠层电池</text>
+          <text x="528" y="252" text-anchor="middle" font-size="10" fill="#64748b">（SIMIT 认证）</text>
+
+          <!-- LONGi Tandem Cell 35.5% -> h=139.5, y=80.5 -->
+          <rect x="595" y="80.5" width="66" height="139.5" fill="#115e59" rx="4"/>
+          <text x="628" y="74" text-anchor="middle" font-size="11.5" font-weight="700" fill="#115e59">35.5%</text>
+          <text x="628" y="238" text-anchor="middle" font-size="11" fill="#334155">隆基叠层电池</text>
+          <text x="628" y="252" text-anchor="middle" font-size="10" fill="#64748b">（ESTI 2026.07）</text>
+        </svg>
+        <div class="chart-note">注：左侧四项为大面积商业/量产组件效率（含边框与串焊损失），右侧两项为研发级小面积电池片认证效率；量产组件较研发电池通常存在 4–7 个百分点的封装与大面积均匀性折损，2027–2028 年量产叠层组件主流目标区间为 28%–30%。</div>
+      </div>
+
+      <h3>3.2 全球头部企业路线图与 2T vs 4T 架构博弈</h3>
+      <p>在工程化路径上，叠层电池分化为<strong>两端单片集成（2T）</strong>与<strong>四端机械堆叠（4T）</strong>两条路线。2T 将钙钛矿直接沉积在晶硅底电池上，共享同一电路，BOS 成本最低、最适合大规模集中式应用，但对上下子电池的电流匹配和绒面均匀成膜要求极高；4T 将两层电池独立封装并各自配置逆变器回路，对光谱变化不敏感且天然规避晶硅绒面沉积难题，但增加了玻璃、封装与逆变器接口成本，更适合 BIPV 幕墙与高附加值分布式场景。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>代表企业</th>
+              <th>核心路线</th>
+              <th>截至 2026 年 12 月量产与认证进展</th>
+              <th>核心竞争壁垒与短板</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>隆基绿能</strong></td>
+              <td>2T 晶硅-钙钛矿叠层</td>
+              <td>2026 年 7 月 ESTI 认证效率 <strong>35.5%</strong> 居全球第一；同步布局商业化尺寸叠层中试线，衔接其 BC/HJT 技术底座。</td>
+              <td>研发与晶硅渠道统治力极强；量产推进强调“户外稳定性不达标不盲目上量”，商业出货节奏相对审慎。</td>
+            </tr>
+            <tr>
+              <td><strong>协鑫光电</strong></td>
+              <td>单结大面积 + 2T 叠层</td>
+              <td>昆山全球首座 GW 级产线 2026 年全流程贯通，2400×1150 mm 2 m² 叠层组件效率 <strong>27.06%</strong>，获 IEC 61215/61730 认证。</td>
+              <td>大面积狭缝涂布与激光划线工程化领先；需在 2027 年验证连续满产良率（目标 &gt;90%）与长周期户外质保数据。</td>
+            </tr>
+            <tr>
+              <td><strong>纤纳光电 (Microquanta)</strong></td>
+              <td>单结 BIPV + 4T 叠层</td>
+              <td>保持全球钙钛矿早期出货领先份额，2026 年重点推进 4T 叠层架构在定制化 BIPV、受限屋顶及工商业电站的示范交付。</td>
+              <td>4T 架构系统容错率高、色彩可调；但多出来的电路与封装成本使其在大基地地面电站性价比受限。</td>
+            </tr>
+            <tr>
+              <td><strong>极电光能 (UtmoLight)</strong></td>
+              <td>GW 级单结 + 叠层延伸</td>
+              <td>依托锡山 GW 级产业基地与 150 MW 中试线，获 TÜV/CQC/CCC 认证，在国内多城分布式与早期海外项目实现示范并网。</td>
+              <td>光热稳定性与 BIPV 应用场景积累丰富；需应对晶硅低价期单结钙钛矿的性价比挤压。</td>
+            </tr>
+            <tr>
+              <td><strong>Oxford PV（英/德）</strong></td>
+              <td>2T 叠层（德国勃兰登堡产线）</td>
+              <td>商业户用与公用叠层组件效率 <strong>24.5%–26.9%</strong>，已开启商业交付；与 First Solar、天合光能等达成美国市场专利授权合作。</td>
+              <td>欧洲本土制造与核心基础专利池（IP 授权变现模式）；但欧洲工厂扩产速度与成本远低于中国 GW 级产线。</td>
+            </tr>
+            <tr>
+              <td><strong>Qcells / RadianX 等</strong></td>
+              <td>2T 叠层与下一代封装</td>
+              <td>Qcells 于 2026 年 7 月拿下 TÜV 莱茵 <strong>IEC/UL 61215</strong> 认证；RadianX 等海外新锐聚焦高湿热阻隔封装与无铅/低铅化配方迭代。</td>
+              <td>欧美本地认证与政策溢价显著（契合美国 IRA 与欧盟 NZIA）；产能基数仍处于百兆瓦至早期 GW 爬坡期。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">银行可融资性（Bankability）的最后一道关卡：户外寿命与衰减实测</div>
+        通过 IEC 61215 仅代表组件能够通过“出厂型式检验”，距离商业银行认可的 <strong>25 年线性功率质保（首年衰减 ≤1.5%、次年起年均衰减 ≤0.4%–0.5%）</strong>仍有差距。钙钛矿材料固有的离子迁移、昼夜光暗循环衰减（Diurnal Recovery/Degradation）以及极端湿热下的封装透水风险，使得 2026 年的早期商业叠层电站多采用“业主资产负债表自投 + 战略采购”模式。2027–2028 年，谁能率先拿出 <strong>24–36 个月第三方独立户外实证（如青海、海南、亚利桑那多气候区）且年均衰减收敛至 0.8% 以内</strong>的实测曲线，谁就将拿到 GW 级大基地的准入通行证。
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section class="chapter" id="sec4">
+      <div class="chapter-eyebrow">Section 04 · Deep-Sea Floating Wind &amp; 20MW+ Turbines</div>
+      <h2>深远海浮式风电与 20 MW+ 超大型风机：中欧路线彻底分叉</h2>
+      <p>随着全球优质近海浅水区（水深 &lt;50 米、离岸 &lt;50 公里）风资源开发趋于饱和，海上风电正不可逆地走向“深远海”（水深 50–200 米+、离岸 60–150 公里）。在此背景下，减少单吉瓦机位数量、摊薄昂贵的海工基础与阵内海缆成本成为第一要义。然而，2025–2026 年全球风电整机巨头对“单机大型化”给出了截然相反的战略回答。</p>
+
+      <h3>4.1 中国激进突进 20 MW–26 MW vs 欧美严守 15 MW 盈利底线</h3>
+      <p>中国海风整机商延续了通过“单机容量极速跃迁”压低平准化度电成本（LCOE）的工程路线。2026 年 1 月，<strong>三峡集团与金风科技</strong>在福建海域成功吊装全球首台 <strong>20 MW</strong> 海上风电机组——风轮直径达 300 米，单支叶片长 147 米，轮毂中心高度 174 米，单机年发电量超 <strong>80 GWh</strong>（可满足约 4.4 万户家庭年用电）。同期，<strong>明阳智能</strong>深耕 18–20 MW 级抗台风半直驱平台（MySE 系列）并布局深远海双转子浮式方案，<strong>东方电气</strong>则进一步将样机容量推至惊人的 <strong>26 MW</strong>。</p>
+      <p>与之形成鲜明对比的是欧美三大整机商的全面战略收缩与利润优先。经历 2023–2024 年因机型迭代过快引发的巨额质保拨备（尤其是西门子歌美飒 4.X/5.X 平台质量危机）后，欧美主机厂在 2025–2026 年达成高度默契：<strong>暂停盲目军备竞赛，锁定 14–15 MW 平台进行标准化批量交付以修复利润表。</strong></p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>整机巨头</th>
+              <th>主力商业海风机型（2026）</th>
+              <th>20 MW+ 研发/吊装状态</th>
+              <th>核心技术路线与 2026 商业策略</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>金风科技 (Goldwind)</strong></td>
+              <td>16 MW / 20 MW</td>
+              <td><span class="badge b-green">全球首台 20 MW 吊装</span><br>（2026年1月，福建三峡项目）</td>
+              <td>永磁直驱/中速永磁；依托中国完整叶片碳纤维与铸锻件供应链，追求大兆瓦单机发电量最大化。</td>
+            </tr>
+            <tr>
+              <td><strong>明阳智能 (Mingyang)</strong></td>
+              <td>MySE 16–20 MW / 浮式双转子</td>
+              <td><span class="badge b-green">18–20 MW 批量/示范</span><br>（广东/海南抗台风海域）</td>
+              <td>半直驱（紧凑轻量化，天然适配浮式平台减重）；积极开拓欧洲（意大利/英国）与日韩深远海市场。</td>
+            </tr>
+            <tr>
+              <td><strong>东方电气 (DEC)</strong></td>
+              <td>18 MW / 26 MW 样机</td>
+              <td><span class="badge b-teal">26 MW 样机下线与测试</span></td>
+              <td>超大型双馈/半直驱技术储备，主打高风速海域极端降本潜力。</td>
+            </tr>
+            <tr>
+              <td><strong>Vestas（丹麦）</strong></td>
+              <td><strong>V236-15.0 MW</strong></td>
+              <td><span class="badge b-gray">暂缓 20 MW+ 商转</span></td>
+              <td>中速齿轮箱路线；V236-15 MW 斩获英国 Vanguard 等数吉瓦级大单，坚持“标准化规模交付+严守毛利”策略。</td>
+            </tr>
+            <tr>
+              <td><strong>Siemens Gamesa（德/西）</strong></td>
+              <td>SG 14-236 DD（15 MW）</td>
+              <td><span class="badge b-amber">21.5 MW 样机测试中</span><br>（丹麦 HIPPOW 欧盟资助项目）</td>
+              <td>永磁直驱；虽完成 21.5 MW 原型机研发，但母公司西门子能源严控资本开支，将扭亏为盈与交付履约置于首位。</td>
+            </tr>
+            <tr>
+              <td><strong>GE Vernova（美）</strong></td>
+              <td>Haliade-X 14–18 MW 衍生</td>
+              <td><span class="badge b-gray">严选高毛利订单</span><br>（挪威 Georgine 18 MW 获批测试）</td>
+              <td>收缩低毛利海风竞标，聚焦陆风高利润市场与电网设备/燃气轮机业务协同。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>4.2 深远海浮式风电：从示范迈向吉瓦级招标，15–20 MW 机组是降本钥匙</h3>
+      <p>全球超过 80% 的海上风能资源位于水深 60 米以上的深远海区域，传统单桩（Monopile）或导管架（Jacket）固桩基础在水深超过 60–70 米后钢材用量呈指数级飙升，必须切换为<strong>浮式基础（半潜式 Semi-submersible、张力腿 TLP 或单柱式 Spar）+ 动态海缆 + 系泊锚链</strong>架构。</p>
+      <p>2025–2026 年，浮式风电正处于“百兆瓦先导商业化”向“吉瓦级规模化”跨越的前夜：英国 ScotWind、法国地中海与布列塔尼浮式招标、韩国蔚山及日本、美国加州西海岸均已释放数十吉瓦级深远海租约。但受高利率与钢铁/海工通胀拖累，Lazard 2026 报告显示无补贴固定式海风 LCOE 仍高达 <strong>$105–$167/MWh</strong>，浮式风电早期项目更是普遍在 $150–$220/MWh 区间，导致多个欧美浮式项目推迟最终投资决策（FID）。</p>
+      <p>破局的核心工程抓手在于<strong>“大兆瓦机组 × 轻量化浮体”的耦合优化</strong>：由于单个浮式平台、系泊系统与动态海缆的造价相对固定，将单机容量从 10 MW 提升至 15–20 MW，可直接削减 33%–50% 的浮体与锚链数量，使每兆瓦浮体用钢量从 400+ 吨压降至 250–300 吨，为 2030 年前浮式风电 LCOE 下探至 $85–$100/MWh 奠定物理基础。</p>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section class="chapter" id="sec5">
+      <div class="chapter-eyebrow">Section 05 · Subsea HVDC Cables &amp; Physical Scaling Limits</div>
+      <h2>海缆、525 kV 柔直输电与机组大型化的物理边界</h2>
+      <p>在 2026 年的海上风电产业链中，利润率最高、议价权最强的环节既不是整机，也不是塔筒，而是<strong>525 kV 柔性直流（HVDC）海缆与海上换流站</strong>。当离岸距离突破 70–80 公里，传统交流海缆（HVAC）因电容充电电流效应导致无功损耗急剧攀升，必须切换至直流送出；而将电压等级从 ±320 kV 升级至 <strong>±525 kV XLPE 挤包绝缘海缆</strong>后，单回输送容量从 1 GW 翻倍至 <strong>2 GW</strong>，大幅减少了海床路由占用与海上换流平台数量。</p>
+
+      <h3>5.1 525 kV 柔直海缆：寡头产能排期至 2030，海工船成为硬约束</h3>
+      <p>欧洲电网运营商（如德荷 TenneT 的“2GW Program”、英国国家电网与意大利 Terna）掀起的深远海并网与跨国直流联网浪潮，导致 525 kV HVDC 海缆陷入结构性供不应求。欧洲三巨头<strong>普睿司曼（Prysmian）、Nexans 与 NKT</strong> 掌控了全球约三分之二的高压直流海缆市场，产能与专用大型敷设船（CLV）排期已深度锁定至 2029–2030 年：</p>
+
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">欧洲三巨头：订单爆满与海工船护城河</span>
+            <span class="badge b-teal">高毛利卖方市场</span>
+          </div>
+          <p><strong>普睿司曼：</strong>高压输电在手订单突破 <strong>€170 亿</strong>，手握意大利 Adriatic Link（525 kV，约 €21.7 亿）、英国 EGL1（525 kV XLPE，约 €8.5 亿）等超级工程，并拥有 <em>Leonardo da Vinci</em> 与 <em>Monna Lisa</em> 等顶级万吨级敷设船。</p>
+          <p><strong>Nexans：</strong>挪威 Halden 工厂已启动 TenneT <em>LanWin2</em> 的 525 kV 商业化量产，并完成 3,000 米超深水 525 kV 认证（适配 Great Sea Interconnector）。</p>
+          <p><strong>NKT：</strong>率先完成 <strong>90°C 导体运行温度</strong>的 525 kV HVDC 全套认证，并打造新旗舰敷设船 <em>NKT Eleonora</em> 扩充海工交付能力。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">中国海缆出海：东方电缆等加速高端破局</span>
+            <span class="badge b-blue">替代窗口打开</span>
+          </div>
+          <p><strong>东方电缆（Ningbo Orient Cable）、中天科技、亨通光电：</strong>依托中国青洲、帆石、阳江等深远海大基地项目，已全面掌握 500 kV 交流三芯海缆及 ±525 kV 直流海缆制造与软接头技术，并逐步切入欧洲（如英国、荷兰、波兰）与东南亚海上风电总包供应链。</p>
+          <p><strong>出海核心瓶颈：</strong>欧洲 TSO 对柔直海缆要求严苛的型式试验（PQ 测试周期长达 1 年以上）与“制造+敷设+全周期运维”交钥匙能力，缺乏欧美本土敷设船队及应对欧盟 NZIA 非价格审查仍是中国企业扩份额的关键考题。</p>
+        </div>
+      </div>
+
+      <h3>5.2 机组大型化的物理与经济学边界：20 MW 之后还能无限放大吗？</h3>
+      <p>风力发电功率与叶片扫风面积（即风轮半径的平方 R²）成正比，但叶片自身重量与重力疲劳载荷却近似按半径的 <strong>2.5–3 次方（R².⁵–R³）</strong>增长——这就是经典的“平方-立方定律（Square-Cube Law）”。当单机突破 20 MW、叶片迈向 145–155 米区间，四道硬物理与商业边界开始显现：</p>
+
+      <!-- SVG Chart 2: Scaling Boundary -->
+      <div class="chart-box">
+        <div class="chart-title">图 2：海上风机单机容量演进的“度电成本收益 vs 工程风险/边际成本”剪刀差示意图</div>
+        <div class="chart-sub">15–20 MW 为当前工程甜蜜点；突破 22–26 MW 后，叶片气弹失稳、2000t+ 吊装船稀缺与单机故障停机损失陡增</div>
+        <svg viewBox="0 0 760 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="风机大型化边界图">
+          <rect x="0" y="0" width="760" height="250" fill="#f8fafc" rx="6"/>
+          <!-- Axes -->
+          <line x1="75" y1="205" x2="710" y2="205" stroke="#94a3b8" stroke-width="1.2"/>
+          <line x1="75" y1="30" x2="75" y2="205" stroke="#94a3b8" stroke-width="1.2"/>
+          <!-- Sweet spot shaded zone (15MW to 20MW -> x=350 to 510) -->
+          <rect x="350" y="32" width="165" height="172" fill="#ccfbf1" opacity="0.45"/>
+          <text x="432" y="48" text-anchor="middle" font-size="11.5" font-weight="700" fill="#115e59">2026–2028 工程甜蜜点</text>
+          <text x="432" y="62" text-anchor="middle" font-size="10.5" fill="#0f766e">（15 MW 欧美主流 / 20 MW 中国前沿）</text>
+
+          <!-- X-axis ticks -->
+          <text x="120" y="223" text-anchor="middle" font-size="11" fill="#475569">8 MW</text>
+          <text x="235" y="223" text-anchor="middle" font-size="11" fill="#475569">12 MW</text>
+          <text x="360" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">15 MW</text>
+          <text x="495" y="223" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">20 MW</text>
+          <text x="645" y="223" text-anchor="middle" font-size="11" fill="#be123c">26 MW+</text>
+
+          <!-- Curve 1: BOS & Foundation LCOE reduction (decreasing, flattening after 20MW) -->
+          <path d="M 110 65 Q 240 130, 360 155 T 515 170 T 680 173" fill="none" stroke="#0284c7" stroke-width="2.8"/>
+          <text x="115" y="57" font-size="11" font-weight="700" fill="#0284c7">基础/机位分摊成本（降幅趋缓）</text>
+
+          <!-- Curve 2: Blade Aeroelastic / Crane / O&M Risk Cost (rising sharply after 20MW) -->
+          <path d="M 110 185 Q 260 180, 380 165 T 520 120 T 675 45" fill="none" stroke="#be123c" stroke-width="2.8"/>
+          <text x="680" y="42" text-anchor="end" font-size="11" font-weight="700" fill="#be123c">叶片气弹/2000t+吊装船/质保风险成本</text>
+
+          <!-- Curve 3: Total System LCOE (U-shape minimum around 16-20MW) -->
+          <path d="M 110 95 Q 260 142, 430 148 T 675 95" fill="none" stroke="#0f766e" stroke-width="3" stroke-dasharray="6 3"/>
+          <circle cx="430" cy="148" r="5" fill="#0f766e"/>
+          <text x="430" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#0f766e">综合度电成本极小值区</text>
+        </svg>
+        <div class="chart-note">注：当叶片超过 145 米，全碳纤维主梁拉挤板成为刚需，同时能满足 170 米+ 轮毂高度与 2,000 吨+ 吊装能力的自升式安装船（WTIV）全球极度稀缺，日租金飙升直接抵消机位减少带来的节省。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section class="chapter" id="sec6">
+      <div class="chapter-eyebrow">Section 06 · Interactive LCOE &amp; Degradation Modeling</div>
+      <h2>下一代风光 LCOE 与衰减敏感性交互测算器</h2>
+      <p>技术路线是否具备商业替代价值，最终必须回到全生命周期平准化度电成本（LCOE）的量化检验。对于钙钛矿叠层而言，核心权衡是<strong>“效率提升摊薄土地/支架/BOS 成本”与“首年及年均衰减率偏高侵蚀发电量”</strong>的赛跑；对于深远海风电而言，则是<strong>“更高满发小时数与大兆瓦摊薄”与“浮体/柔直海缆高造价及高 WACC 融资成本”</strong>的博弈。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">光伏全周期 LCOE（含逐年衰减折现模型）</div>
+          <div class="f-expr">LCOE = [CapEx × CRF(r, N) + OpEx] ÷ [H₀ × (1 − d₁) × AvgDeg(d, N)]</div>
+          <div class="f-desc">其中 CapEx = 组件造价 + BOS（面积相关 BOS 与组件效率成反比）；H₀ 为首年等效满发小时；d₁ 为首年衰减；d 为次年起年均衰减率；CRF 为资本回收系数。</div>
+        </div>
+        <div class="formula-box alt">
+          <div class="f-label">海上风电 LCOE（含海缆/换流站并网分摊）</div>
+          <div class="f-expr">LCOE = [(CapEx_wind + CapEx_grid) × CRF(r, N) + OpEx_mar] ÷ (8760 × CF × Avail)</div>
+          <div class="f-desc">其中 CapEx_grid 反映离岸距离与柔直海缆分摊；OpEx_mar 为海工运维与保险费率；CF 为容量系数（深远海常达 48%–56%）；Avail 为机组可利用率。</div>
+        </div>
+      </div>
+
+      <!-- Interactive Calculator 1: Perovskite Tandem vs TOPCon LCOE -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：钙钛矿-晶硅叠层 vs 传统 TOPCon 地面电站 LCOE 敏感性模型</div>
+          <div class="calc-tag">调节效率、组件溢价与年均衰减率，实时测算叠层相对 TOPCon 的度电成本胜负点</div>
+        </div>
+        <div class="preset-bar" id="pv-presets">
+          <button class="preset-btn active" data-preset="base">2027 商业基线（叠层 28.5% / 年衰 0.7%）</button>
+          <button class="preset-btn" data-preset="bull">2029 成熟放量（叠层 30.5% / 年衰 0.45%）</button>
+          <button class="preset-btn" data-preset="stress">衰减不及预期压力测试（年衰 1.3%）</button>
+          <button class="preset-btn" data-preset="eu">欧洲高 BOS 场景（土地/人工高溢价）</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>叠层组件效率 <span id="v1-eff">28.5%</span></label>
+            <input type="range" id="in1-eff" min="25.5" max="32.0" step="0.5" value="28.5">
+          </div>
+          <div class="ctrl">
+            <label>叠层组件单瓦溢价 <span id="v1-prem">+0.22 元/W</span></label>
+            <input type="range" id="in1-prem" min="0.00" max="0.60" step="0.02" value="0.22">
+          </div>
+          <div class="ctrl">
+            <label>叠层年均衰减率 <span id="v1-deg">0.70%</span></label>
+            <input type="range" id="in1-deg" min="0.35" max="1.80" step="0.05" value="0.70">
+          </div>
+          <div class="ctrl">
+            <label>基准面积相关 BOS <span id="v1-bos">1.80 元/W</span></label>
+            <input type="range" id="in1-bos" min="1.20" max="4.00" step="0.10" value="1.80">
+          </div>
+          <div class="ctrl">
+            <label>年满发利用小时 <span id="v1-hrs">1,450 h</span></label>
+            <input type="range" id="in1-hrs" min="950" max="2000" step="50" value="1450">
+          </div>
+          <div class="ctrl">
+            <label>运营年限 <span id="v1-life">25 年</span></label>
+            <input type="range" id="in1-life" min="15" max="30" step="1" value="25">
+          </div>
+          <div class="ctrl">
+            <label>折现率 WACC <span id="v1-wacc">6.5%</span></label>
+            <input type="range" id="in1-wacc" min="4.0" max="10.0" step="0.5" value="6.5">
+          </div>
+          <div class="ctrl">
+            <label>TOPCon 基准组件价 <span id="v1-top">0.75 元/W</span></label>
+            <input type="range" id="in1-top" min="0.60" max="1.20" step="0.05" value="0.75">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">TOPCon 基准 LCOE</div>
+            <div class="calc-out-val" id="out1-top">0.194 元</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">钙钛矿叠层 LCOE</div>
+            <div class="calc-out-val highlight" id="out1-tan">0.193 元</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">LCOE 相对变化</div>
+            <div class="calc-out-val blue" id="out1-diff">-0.5%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">效率提升节省 BOS</div>
+            <div class="calc-out-val" id="out1-bossave">0.30 元/W</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">全周期衰减损失差</div>
+            <div class="calc-out-val warn" id="out1-degloss">-3.8%</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="out1-verdict">基线口径：TOPCon 基准效率按 23.8%、年均衰减 0.40%、非面积 BOS（逆变器/升压站等）按 0.55 元/W、年运维按 0.045 元/W。</div>
+      </div>
+
+      <!-- Interactive Calculator 2: Offshore Fixed vs Floating Wind LCOE -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：深远海风电（20 MW 固桩 vs 深水浮式）LCOE 与 WACC 敏感性模型</div>
+          <div class="calc-tag">以美元/MWh 国际通用口径对比欧美/亚太深远海项目经济性，揭示利率与柔直造价的核心权重</div>
+        </div>
+        <div class="preset-bar" id="wind-presets">
+          <button class="preset-btn active" data-wpreset="cn20">中国深远海 20MW 固桩（低利率+本土链）</button>
+          <button class="preset-btn" data-wpreset="eu15">欧洲北海 15MW 固桩（525kV 柔直）</button>
+          <button class="preset-btn" data-wpreset="fl26">2026 早期浮式商业化（高 CapEx）</button>
+          <button class="preset-btn" data-wpreset="fl30">2030 规模化 20MW 浮式目标</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>单位千瓦总造价 <span id="v2-capex">$2,200 /kW</span></label>
+            <input type="range" id="in2-capex" min="1600" max="6500" step="100" value="2200">
+          </div>
+          <div class="ctrl">
+            <label>容量系数 CF <span id="v2-cf">48%</span></label>
+            <input type="range" id="in2-cf" min="36" max="60" step="1" value="48">
+          </div>
+          <div class="ctrl">
+            <label>融资成本 WACC <span id="v2-wacc">5.5%</span></label>
+            <input type="range" id="in2-wacc" min="4.0" max="10.5" step="0.5" value="5.5">
+          </div>
+          <div class="ctrl">
+            <label>年海工运维 OpEx <span id="v2-opex">$55 /kW·年</span></label>
+            <input type="range" id="in2-opex" min="35" max="150" step="5" value="55">
+          </div>
+        </div>
+        <div class="calc-outputs four">
+          <div class="calc-out">
+            <div class="calc-out-label">测算平准化 LCOE</div>
+            <div class="calc-out-val highlight" id="out2-lcoe">$52.4 /MWh</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">折合人民币度电成本</div>
+            <div class="calc-out-val blue" id="out2-rmb">0.38 元/kWh</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">资本开支折旧占比</div>
+            <div class="calc-out-val" id="out2-capshare">74.8%</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">WACC +1% 成本敏感度</div>
+            <div class="calc-out-val warn" id="out2-sens">+$3.5 /MWh</div>
+          </div>
+        </div>
+        <div class="calc-verdict" id="out2-verdict">假设口径：运营期按 25 年、机组综合可利用率按 95%、汇率按 1 USD = 7.20 RMB；注意欧美无补贴海风在 7.5%–8.5% WACC 下资本成本占比超过 78%，利率下行对海风 LCOE 的拉动往往大于单机大型化本身。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
+    <section class="chapter" id="sec7">
+      <div class="chapter-eyebrow">Section 07 · Carbon Footprint, Trade Barriers &amp; Global Supply Chain</div>
+      <h2>欧美碳足迹、贸易壁垒与全球产能重构</h2>
+      <p>2026 年全球风光产业的底层游戏规则已发生根本性改写：过去十年“谁的平准化制造成本最低、谁就通吃全球市场”的单一维度竞争，正演变为<strong>“制造成本 × 碳足迹合规 × 地缘韧性配额”</strong>的三维博弈。</p>
+
+      <div class="stage-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">欧盟 NZIA 与碳足迹门槛：非价格竞标全面落地</span>
+            <span class="badge b-blue">规则重构</span>
+          </div>
+          <p>根据欧盟《净零工业法案》（NZIA）实施框架，成员国在至少 30%（或 6 GW 以上）的新能源招标中必须引入<strong>非价格评标标准</strong>（涵盖全生命周期碳足迹、单一第三国供应链依赖度上限与网络安全）。由于多晶硅还原与拉晶属于高耗能环节，煤电占比高的传统产能面临严峻的欧洲准入折价，直接利好采用水电/绿电硅料、颗粒硅（FBR）以及欧洲本土 HJT/BC 特色产线的产品溢价。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">美国 IRA / FEOC 与东南亚双反后的产能再迁移</span>
+            <span class="badge b-amber">供应链隔离</span>
+          </div>
+          <p>美国对东南亚四国光伏双反关税落地以及《通胀削减法案》（IRA）对敏感实体（FEOC）限制的层层收紧，使美国本土组件与电池价格长期维持在国际均价的 2 倍以上。2026 年，中美风光产业链进一步分化：中国头部企业加速向中东（沙特、阿曼、阿联酋）、北非及拉美布局“硅片/电池/风机组装”海外基地，借道低电价绿电洼地与中立自贸区对冲单一市场壁垒。</p>
+        </div>
+      </div>
+
+      <!-- SVG Chart 3: Global Supply Chain Concentration -->
+      <div class="chart-box">
+        <div class="chart-title">图 3：2026 年全球下一代风光核心制造环节区域份额格局（估算 %）</div>
+        <div class="chart-sub">光伏主链与大兆瓦海风整机由中国主导，而 525 kV 柔直海缆与高壁垒海工装备仍由欧洲掌握定价权</div>
+        <svg viewBox="0 0 760 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="全球产能区域分布图">
+          <rect x="0" y="0" width="760" height="220" fill="#f8fafc" rx="6"/>
+          <!-- Legend -->
+          <rect x="195" y="14" width="12" height="12" fill="#0f766e" rx="2"/><text x="213" y="24" font-size="11.5" fill="#334155">中国制造份额</text>
+          <rect x="315" y="14" width="12" height="12" fill="#0284c7" rx="2"/><text x="333" y="24" font-size="11.5" fill="#334155">欧洲份额</text>
+          <rect x="415" y="14" width="12" height="12" fill="#b45309" rx="2"/><text x="433" y="24" font-size="11.5" fill="#334155">北美及其他地区</text>
+
+          <!-- Row 1: Polysilicon / Wafer / Cell (China 86%, EU 2%, Other 12%) -->
+          <text x="180" y="62" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">晶硅/N型电池主链</text>
+          <rect x="195" y="47" width="447" height="22" fill="#0f766e" rx="3"/>
+          <text x="418" y="62" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~86%</text>
+          <rect x="644" y="47" width="10" height="22" fill="#0284c7"/>
+          <rect x="656" y="47" width="62" height="22" fill="#b45309" rx="3"/>
+          <text x="687" y="62" text-anchor="middle" font-size="10.5" fill="#ffffff">12%</text>
+
+          <!-- Row 2: Perovskite GW lines (China 72%, EU 16%, Other 12%) -->
+          <text x="180" y="102" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">钙钛矿叠层产线规划</text>
+          <rect x="195" y="87" width="374" height="22" fill="#0f766e" rx="3"/>
+          <text x="382" y="102" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~72%</text>
+          <rect x="571" y="87" width="83" height="22" fill="#0284c7"/>
+          <text x="612" y="102" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffffff">16%</text>
+          <rect x="656" y="87" width="62" height="22" fill="#b45309" rx="3"/>
+          <text x="687" y="102" text-anchor="middle" font-size="10.5" fill="#ffffff">12%</text>
+
+          <!-- Row 3: 15MW+ Offshore Turbines (China 62%, EU 30%, Other 8%) -->
+          <text x="180" y="142" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">15–20MW+ 海风整机</text>
+          <rect x="195" y="127" width="322" height="22" fill="#0f766e" rx="3"/>
+          <text x="356" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~62%</text>
+          <rect x="519" y="127" width="156" height="22" fill="#0284c7"/>
+          <text x="597" y="142" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~30%</text>
+          <rect x="677" y="127" width="41" height="22" fill="#b45309" rx="3"/>
+          <text x="697" y="142" text-anchor="middle" font-size="10" fill="#ffffff">8%</text>
+
+          <!-- Row 4: 525kV HVDC Subsea Cables (China 22%, EU 67%, Other 11%) -->
+          <text x="180" y="182" text-anchor="end" font-size="12" font-weight="600" fill="#0f172a">525 kV 柔直海缆交付</text>
+          <rect x="195" y="167" width="114" height="22" fill="#0f766e" rx="3"/>
+          <text x="252" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~22%</text>
+          <rect x="311" y="167" width="348" height="22" fill="#0284c7"/>
+          <text x="485" y="182" text-anchor="middle" font-size="11" font-weight="700" fill="#ffffff">~67%（欧洲三巨头主导）</text>
+          <rect x="661" y="167" width="57" height="22" fill="#b45309" rx="3"/>
+          <text x="689" y="182" text-anchor="middle" font-size="10.5" fill="#ffffff">11%</text>
+        </svg>
+        <div class="chart-note">数据综合自 CPIA、GWEC、欧洲海缆龙头年报与公开产能规划估算（2026 年口径）。</div>
+      </div>
+    </section>
+
+    <!-- SECTION 8 -->
+    <section class="chapter" id="sec8">
+      <div class="chapter-eyebrow">Section 08 · 2027–2028 Tracking Dashboard &amp; Falsification Checklist</div>
+      <h2>2027–2028 关键跟踪仪表盘与反证清单</h2>
+      <p>下一代风光发电正处于“技术验证向大规模商业融资跨越”的敏感窗口期。为避免陷入宏大叙事陷阱，建议按季度高频跟踪以下 6 项核心可观测指标，并同步监控四大反证情景。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>跟踪维度</th>
+              <th>核心可观测指标</th>
+              <th>2026 年 12 月基线</th>
+              <th>2027–2028 乐观兑现阈值</th>
+              <th>警戒/证伪阈值</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>晶硅供给侧出清</strong></td>
+              <td>中国多晶硅开工率与 GB 29447-2026 淘汰进度</td>
+              <td>头部开工率 ~35%，名义产能 320 万吨</td>
+              <td>2027H2 永久退出 ≥120 万吨，头部毛利率转正 &gt;15%</td>
+              <td>硅价微涨即触发老旧产能大面积复产，库存重回 &gt;40 万吨</td>
+            </tr>
+            <tr>
+              <td><strong>钙钛矿叠层良率与寿命</strong></td>
+              <td>GW 级产线综合良率与第三方 2 年户外衰减实测</td>
+              <td>2 m² 叠层效率 27.06%，获 IEC 61215 认证</td>
+              <td>产线良率 &gt;90%，24 个月户外年均衰减 ≤0.7%，获商业银行无追索贷款</td>
+              <td>高温高湿实证年衰减 &gt;1.2%，商业交付仍局限于示范电站</td>
+            </tr>
+            <tr>
+              <td><strong>BC 溢价持续性</strong></td>
+              <td>BC 组件相对 TOPCon 的终端成交价差</td>
+              <td>溢价约 0.04–0.08 元/W，市占 10%–18%</td>
+              <td>溢价维持 ≥0.05 元/W 且分布式渗透率突破 30%</td>
+              <td>TOPCon 双面效率追近，BC 溢价收窄至 &lt;0.02 元/W 难以覆盖高折旧</td>
+            </tr>
+            <tr>
+              <td><strong>20 MW+ 海风可靠性</strong></td>
+              <td>福建 20 MW 首台机组首年可利用率与运维故障率</td>
+              <td>2026 年 1 月完成吊装，进入全周期实测</td>
+              <td>首年可利用率 ≥96%，无叶片/主轴重大非计划停机</td>
+              <td>台风季发生叶片断裂或齿轮箱/轴承批量质保赔付</td>
+            </tr>
+            <tr>
+              <td><strong>深远海浮式 FID 落地</strong></td>
+              <td>欧美及日韩 &gt;300 MW 级浮式项目 FID 数量与 CfD 成交价</td>
+              <td>多项目延期，无补贴 LCOE $150–$220/MWh</td>
+              <td>2027–2028 年出现 ≥3 个吉瓦级/准吉瓦级 FID，CfD 压至 $110–$130/MWh</td>
+              <td>高利率与通胀导致英法/加州浮式招标连续流拍</td>
+            </tr>
+            <tr>
+              <td><strong>525 kV 海缆供需格局</strong></td>
+              <td>普睿司曼/NKT/Nexans 输电板块毛利率与中国企业欧洲中标</td>
+              <td>欧洲三巨头订单排期至 2030，普睿司曼 &gt;€17B</td>
+              <td>中国龙头拿下欧洲 ≥2 个 525 kV 直流海缆主合同</td>
+              <td>欧盟以安全/韧性条款实质封杀非欧海缆，全球海缆维持高价紧缺</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <div class="trend-num">反证情景 01 · 叠层商业化证伪</div>
+          <h4>钙钛矿户外衰减长期无法收敛，晶硅单结周期拉长</h4>
+          <p>若 GW 级大面积钙钛矿叠层组件在 2027–2028 年真实户外极端气候（高温、高湿、高紫外）下仍无法解决离子迁移导致的快速衰减，商业银行将拒绝为其提供 20–25 年期项目融资。叠层将被长期锁定在“3–5 年更换周期”的消费电子、车载或低成本 BIPV 利基市场，单结 BC/TOPCon 统治期将延长至 2032 年以后。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>2027 年协鑫光电、Oxford PV、Qcells 首批商业电站的第三方独立年度发电衰减报告。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 02 · 大兆瓦风机反噬</div>
+          <h4>20 MW+ 机型陷入“西门子歌美飒式”质保泥潭</h4>
+          <p>过快的单机容量迭代往往压缩了部件疲劳验证周期。一旦 20–26 MW 超大型机组在批量投运 2–3 年后集中爆发叶片结构分层、主轴轴承早期剥落等系统性缺陷，由于全球 2,000 吨级海上吊装船稀缺，单次海上更换主部件的运维成本可达数千万元，将直接击穿整机商利润表并引发保险公司大幅上调海风保费。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>2027 年国内海风整机商季报质保金计提比例及福建/广东 18–20 MW 机型实测可利用率。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 03 · 电网消纳与负电价挤压</div>
+          <h4>风光装机增速持续跑赢电网与长时储能配套</h4>
+          <p>若中国西北大基地外送特高压与 8–100 小时储能配套滞后，导致风光利用率持续滑向 85%–90% 区间，且现货午间深度负电价常态化，光伏电站内部收益率（IRR）将不再由“组件 LCOE 降 1 分钱”决定，而是由“能否拿到高电价时段的发电曲线”决定——届时单纯追求实验室效率溢价的新技术将失去支付方。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>国家能源局全国风光利用率月度数据、山东/山西/欧洲现货市场负电价小时数。</div>
+        </div>
+        <div class="trend-card">
+          <div class="trend-num">反证情景 04 · 欧美核电与气电替代挤压海风</div>
+          <h4>AI 数据中心转向燃气轮机与 SMR 核电直供，挤占海风预算</h4>
+          <p>由于深远海海风开发周期长达 7–10 年且 LCOE 高企（$105–$167/MWh），若北美与欧洲科技巨头在 2027–2028 年全面转向重型燃气轮机（配合碳捕集）与小型模块化核电（SMR）满足 24/7 基荷算力供电，政府对高价海风 CfD 补贴的财政意愿将显著下降，深远海浮式风电规模化时间表将被迫推迟至 2032 年以后。</p>
+          <div class="signal-line"><strong>核心验证点：</strong>英国 AR7/AR8 海风竞拍成交量、美国西海岸浮式风电审批与 PPA 签约进展。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9 -->
+    <section class="chapter" id="sec9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威参考来源</h2>
+      <ol class="ref-list">
+        <li><strong>隆基绿能 (LONGi Green Energy)</strong>：晶硅-钙钛矿叠层太阳电池效率 35.5% 世界纪录（ESTI 认证，2026年7月）及 34.85%（NREL 认证，2025年4月）官方披露。 <a href="https://www.longi.com/" target="_blank" rel="noopener">https://www.longi.com/</a></li>
+        <li><strong>晶科能源 (JinkoSolar)</strong>：N 型 TOPCon 基钙钛矿叠层电池 34.82% 转换效率（中科院微系统所 SIMIT 认证）官方公告。 <a href="https://www.jinkosolar.com/" target="_blank" rel="noopener">https://www.jinkosolar.com/</a></li>
+        <li><strong>协鑫光电 / 协鑫科技 (GCL Perovskite / GCL Tech)</strong>：昆山全球首座 GW 级钙钛矿产线全流程贯通、2 m² 叠层组件 27.06% 效率与 IEC 61215/61730 认证公告（2026）。 <a href="https://www.gcltech.com/" target="_blank" rel="noopener">https://www.gcltech.com/</a></li>
+        <li><strong>Oxford PV &amp; Qcells</strong>：Oxford PV 德国勃兰登堡商业叠层组件（24.5%–26.9%）及美国专利授权进展；Qcells 钙钛矿-晶硅叠层组件获 TÜV 莱茵 IEC 61215/UL 61215 认证（2026年7月）。 <a href="https://www.oxfordpv.com/" target="_blank" rel="noopener">https://www.oxfordpv.com/</a></li>
+        <li><strong>中国光伏行业协会 (CPIA) / 国家市场监管总局</strong>：2025–2026 年光伏各技术路线市占统计、多晶硅头部企业行业自律倡议及《多晶硅和锗单位产品能源消耗限额》（GB 29447-2026）。 <a href="https://www.chinapv.org.cn/" target="_blank" rel="noopener">https://www.chinapv.org.cn/</a></li>
+        <li><strong>三峡集团 / 金风科技 / 明阳智能</strong>：福建海域全球首台 20 MW 海上风电机组吊装（风轮直径 300 m，2026年1月）及深远海抗台风/浮式风电示范进展。 <a href="https://www.goldwind.com/" target="_blank" rel="noopener">https://www.goldwind.com/</a></li>
+        <li><strong>Vestas / Siemens Energy (Siemens Gamesa) / GE Vernova</strong>：V236-15.0 MW 批量订单交付、丹麦 HIPPOW 21.5 MW 样机项目与 2025–2026 财报战略指引。 <a href="https://www.vestas.com/" target="_blank" rel="noopener">https://www.vestas.com/</a></li>
+        <li><strong>Prysmian / Nexans / NKT</strong>：525 kV HVDC XLPE 柔直海缆型式试验认证（含 NKT 90°C 认证、Nexans 3000m 深水认证）及 2026 年高压输电在手订单财报披露（普睿司曼 &gt;€17B）。 <a href="https://www.prysmian.com/" target="_blank" rel="noopener">https://www.prysmian.com/</a></li>
+        <li><strong>Lazard</strong>：<em>Levelized Cost of Energy+ (LCOE+)</em> 18th (2025) &amp; 19th (2026) Editions（含无补贴光伏、陆风与海上风电 $105–$167/MWh 成本基准）。 <a href="https://www.lazard.com/research-insights/levelized-cost-of-energyplus/" target="_blank" rel="noopener">https://www.lazard.com/research-insights/levelized-cost-of-energyplus/</a></li>
+        <li><strong>IRENA (International Renewable Energy Agency)</strong>：<em>Renewable Power Generation Costs</em> 2025/2026 全球风光发电度电成本与装机数据库。 <a href="https://www.irena.org/" target="_blank" rel="noopener">https://www.irena.org/</a></li>
+        <li><strong>European Commission</strong>：<em>Net-Zero Industry Act (NZIA)</em> 非价格竞标实施细则与欧洲清洁能源供应链韧性评估框架。 <a href="https://single-market-economy.ec.europa.eu/" target="_blank" rel="noopener">https://single-market-economy.ec.europa.eu/</a></li>
+      </ol>
+      <div class="footer-note">本报告基于截至 2026 年 12 月 13 日的公开一手披露与行业工程模型编制，所有交互测算器输出均为敏感性分析工具，不构成具体投资建议。</div>
+    </section>
+
+  </main>
+</div>
+
+<script>
+(function() {
+  // 1. Scroll-spy for TOC
+  const sections = document.querySelectorAll('section.chapter');
+  const navLinks = document.querySelectorAll('.toc a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const id = entry.target.getAttribute('id');
+        navLinks.forEach(a => {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+      }
+    });
+  }, { rootMargin: '-20% 0px -65% 0px' });
+  sections.forEach(s => observer.observe(s));
+
+  // 2. Calculator 1: Perovskite Tandem vs TOPCon LCOE
+  const pvPresets = {
+    base:   { eff: 28.5, prem: 0.22, deg: 0.70, bos: 1.80, hrs: 1450, life: 25, wacc: 6.5, top: 0.75 },
+    bull:   { eff: 30.5, prem: 0.14, deg: 0.45, bos: 1.80, hrs: 1450, life: 25, wacc: 6.5, top: 0.75 },
+    stress: { eff: 28.0, prem: 0.28, deg: 1.30, bos: 1.70, hrs: 1450, life: 25, wacc: 6.5, top: 0.75 },
+    eu:     { eff: 28.5, prem: 0.28, deg: 0.65, bos: 3.20, hrs: 1150, life: 25, wacc: 6.0, top: 0.90 }
+  };
+
+  const pvEls = {
+    eff: document.getElementById('in1-eff'),
+    prem: document.getElementById('in1-prem'),
+    deg: document.getElementById('in1-deg'),
+    bos: document.getElementById('in1-bos'),
+    hrs: document.getElementById('in1-hrs'),
+    life: document.getElementById('in1-life'),
+    wacc: document.getElementById('in1-wacc'),
+    top: document.getElementById('in1-top')
+  };
+
+  function calcPVLCOE(capexPerW, hrs, wacc, life, d1, dAnn, opexPerW) {
+    let pvCost = capexPerW;
+    let pvEnergy = 0;
+    for (let t = 1; t <= life; t++) {
+      const df = Math.pow(1 + wacc, t);
+      pvCost += opexPerW / df;
+      const degFactor = Math.max(0.2, (1 - d1) * Math.pow(1 - dAnn, t - 1));
+      pvEnergy += (hrs * degFactor / 1000) / df; // kWh per W
+    }
+    return { lcoe: pvCost / pvEnergy, pvEnergy: pvEnergy };
+  }
+
+  function updatePVCalc() {
+    const eff = parseFloat(pvEls.eff.value);
+    const prem = parseFloat(pvEls.prem.value);
+    const deg = parseFloat(pvEls.deg.value) / 100;
+    const areaBos = parseFloat(pvEls.bos.value);
+    const hrs = parseFloat(pvEls.hrs.value);
+    const life = parseInt(pvEls.life.value, 10);
+    const wacc = parseFloat(pvEls.wacc.value) / 100;
+    const topPrice = parseFloat(pvEls.top.value);
+
+    document.getElementById('v1-eff').textContent = eff.toFixed(1) + '%';
+    document.getElementById('v1-prem').textContent = '+' + prem.toFixed(2) + ' 元/W';
+    document.getElementById('v1-deg').textContent = (deg * 100).toFixed(2) + '%';
+    document.getElementById('v1-bos').textContent = areaBos.toFixed(2) + ' 元/W';
+    document.getElementById('v1-hrs').textContent = Math.round(hrs).toLocaleString() + ' h';
+    document.getElementById('v1-life').textContent = life + ' 年';
+    document.getElementById('v1-wacc').textContent = (wacc * 100).toFixed(1) + '%';
+    document.getElementById('v1-top').textContent = topPrice.toFixed(2) + ' 元/W';
+
+    const topEff = 23.8;
+    const fixedBos = 0.55;
+    const opex = 0.045;
+
+    const topCapex = topPrice + areaBos + fixedBos;
+    const tanAreaBos = areaBos * (topEff / eff);
+    const bosSave = areaBos - tanAreaBos;
+    const tanCapex = (topPrice + prem) + tanAreaBos + fixedBos;
+
+    const resTop = calcPVLCOE(topCapex, hrs, wacc, life, 0.01, 0.004, opex);
+    const resTan = calcPVLCOE(tanCapex, hrs, wacc, life, 0.02, deg, opex);
+
+    const diffPct = ((resTan.lcoe - resTop.lcoe) / resTop.lcoe) * 100;
+    const energyDiffPct = ((resTan.pvEnergy - resTop.pvEnergy) / resTop.pvEnergy) * 100;
+
+    document.getElementById('out1-top').textContent = resTop.lcoe.toFixed(3) + ' 元';
+    const tanEl = document.getElementById('out1-tan');
+    tanEl.textContent = resTan.lcoe.toFixed(3) + ' 元';
+    tanEl.className = 'calc-out-val ' + (diffPct <= 0 ? 'highlight' : (diffPct <= 3 ? 'warn' : 'danger'));
+
+    const diffEl = document.getElementById('out1-diff');
+    diffEl.textContent = (diffPct >= 0 ? '+' : '') + diffPct.toFixed(1) + '%';
+    diffEl.className = 'calc-out-val ' + (diffPct <= 0 ? 'highlight' : (diffPct <= 3 ? 'warn' : 'danger'));
+
+    document.getElementById('out1-bossave').textContent = bosSave.toFixed(2) + ' 元/W';
+    document.getElementById('out1-degloss').textContent = energyDiffPct.toFixed(1) + '%';
+
+    const verdict = document.getElementById('out1-verdict');
+    if (diffPct <= -1.0) {
+      verdict.innerHTML = '<strong>经济性结论（叠层具备全面替代优势）：</strong>高效率节省面积相关 BOS <strong>' + bosSave.toFixed(2) + ' 元/W</strong>，完全覆盖 +' + prem.toFixed(2) + ' 元/W 组件溢价与衰减折损，叠层 LCOE 较 TOPCon 降低 <strong>' + Math.abs(diffPct).toFixed(1) + '%</strong>。';
+    } else if (diffPct <= 2.5) {
+      verdict.innerHTML = '<strong>经济性结论（平价临界区间）：</strong>叠层与 TOPCon 度电成本接近（差异 ' + (diffPct >= 0 ? '+' : '') + diffPct.toFixed(1) + '%），高土地成本/高人工 BOS 市场（如欧洲、日本及受限工商业屋顶）将率先大规模切换。';
+    } else {
+      verdict.innerHTML = '<strong>经济性结论（衰减或溢价反噬）：</strong>当前参数下叠层全周期折现发电量较 TOPCon 偏低 <strong>' + Math.abs(energyDiffPct).toFixed(1) + '%</strong>，导致 LCOE 高出 <strong>+' + diffPct.toFixed(1) + '%</strong>；需将年均衰减压至 0.7% 以内或降低组件溢价才能具备大基地替代性。';
+    }
+  }
+
+  Object.values(pvEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#pv-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updatePVCalc();
+  }));
+  document.querySelectorAll('#pv-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#pv-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = pvPresets[btn.dataset.preset];
+      Object.keys(p).forEach(k => { pvEls[k].value = p[k]; });
+      updatePVCalc();
+    });
+  });
+
+  // 3. Calculator 2: Offshore Wind LCOE
+  const windPresets = {
+    cn20: { capex: 2200, cf: 48, wacc: 5.5, opex: 55 },
+    eu15: { capex: 4200, cf: 50, wacc: 7.5, opex: 95 },
+    fl26: { capex: 5800, cf: 53, wacc: 8.5, opex: 130 },
+    fl30: { capex: 3800, cf: 55, wacc: 6.5, opex: 85 }
+  };
+
+  const wEls = {
+    capex: document.getElementById('in2-capex'),
+    cf: document.getElementById('in2-cf'),
+    wacc: document.getElementById('in2-wacc'),
+    opex: document.getElementById('in2-opex')
+  };
+
+  function calcWindLCOE(capex, cf, wacc, opex) {
+    const life = 25;
+    const avail = 0.95;
+    const crf = (wacc * Math.pow(1 + wacc, life)) / (Math.pow(1 + wacc, life) - 1);
+    const annMWh = (8760 * cf * avail) / 1000;
+    const annCap = capex * crf;
+    const lcoe = (annCap + opex) / annMWh;
+    return { lcoe: lcoe, capShare: (annCap / (annCap + opex)) * 100 };
+  }
+
+  function updateWindCalc() {
+    const capex = parseFloat(wEls.capex.value);
+    const cf = parseFloat(wEls.cf.value) / 100;
+    const wacc = parseFloat(wEls.wacc.value) / 100;
+    const opex = parseFloat(wEls.opex.value);
+
+    document.getElementById('v2-capex').textContent = '$' + capex.toLocaleString() + ' /kW';
+    document.getElementById('v2-cf').textContent = Math.round(cf * 100) + '%';
+    document.getElementById('v2-wacc').textContent = (wacc * 100).toFixed(1) + '%';
+    document.getElementById('v2-opex').textContent = '$' + opex + ' /kW·年';
+
+    const res = calcWindLCOE(capex, cf, wacc, opex);
+    const resUp = calcWindLCOE(capex, cf, wacc + 0.01, opex);
+    const sens = resUp.lcoe - res.lcoe;
+    const rmb = (res.lcoe * 7.20) / 1000;
+
+    const lcoeEl = document.getElementById('out2-lcoe');
+    lcoeEl.textContent = '$' + res.lcoe.toFixed(1) + ' /MWh';
+    lcoeEl.className = 'calc-out-val ' + (res.lcoe <= 75 ? 'highlight' : (res.lcoe <= 120 ? 'warn' : 'danger'));
+
+    document.getElementById('out2-rmb').textContent = rmb.toFixed(2) + ' 元/kWh';
+    document.getElementById('out2-capshare').textContent = res.capShare.toFixed(1) + '%';
+    document.getElementById('out2-sens').textContent = '+$' + sens.toFixed(1) + ' /MWh';
+
+    const verdict = document.getElementById('out2-verdict');
+    if (res.lcoe <= 70) {
+      verdict.innerHTML = '<strong>经济性评估（具备无补贴平价竞争力）：</strong>LCOE 约 <strong>$' + res.lcoe.toFixed(1) + '/MWh（' + rmb.toFixed(2) + ' 元/kWh）</strong>，接近沿海燃煤标杆电价区间；资本折旧占比 ' + res.capShare.toFixed(1) + '%。';
+    } else if (res.lcoe <= 125) {
+      verdict.innerHTML = '<strong>经济性评估（依赖 CfD 差价合约或绿电溢价）：</strong>LCOE 处于欧美主流海风竞拍带（$' + res.lcoe.toFixed(1) + '/MWh），WACC 每变动 1% 即撬动 $' + sens.toFixed(1) + '/MWh 成本，融资利率与 525 kV 柔直分摊是核心敏感变量。';
+    } else {
+      verdict.innerHTML = '<strong>经济性评估（早期浮式示范区，需政策托底）：</strong>当前 LCOE 高达 <strong>$' + res.lcoe.toFixed(1) + '/MWh</strong>，需通过 15–20 MW+ 机组轻量化摊薄浮体钢耗并推动造价下探至 $4,000/kW 以内，方可迈向吉瓦级商转。';
+    }
+  }
+
+  Object.values(wEls).forEach(el => el.addEventListener('input', () => {
+    document.querySelectorAll('#wind-presets .preset-btn').forEach(b => b.classList.remove('active'));
+    updateWindCalc();
+  }));
+  document.querySelectorAll('#wind-presets .preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#wind-presets .preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = windPresets[btn.dataset.wpreset];
+      Object.keys(p).forEach(k => { wEls[k].value = p[k]; });
+      updateWindCalc();
+    });
+  });
+
+  updatePVCalc();
+  updateWindCalc();
+})();
+</script>
+</body>
+</html>

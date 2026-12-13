@@ -1,0 +1,1482 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI安全与网络安全｜全球行业研究报告（2026年12月）</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --surface: #ffffff;
+    --surface-soft: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-secondary: #334155;
+    --text-muted: #64748b;
+    --primary: #3730a3;
+    --primary-bright: #4f46e5;
+    --primary-light: #eef2ff;
+    --primary-border: #c7d2fe;
+    --accent: #0f766e;
+    --accent-light: #f0fdfa;
+    --warn: #b45309;
+    --warn-light: #fffbeb;
+    --danger: #be123c;
+    --danger-light: #fff1f2;
+    --blue: #1d4ed8;
+    --blue-light: #eff6ff;
+    --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+    --shadow-md: 0 4px 16px rgba(15, 23, 42, 0.06);
+    --radius: 12px;
+    --radius-sm: 8px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; font-size: 16px; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* Hero */
+  .hero {
+    background: linear-gradient(135deg, #0b1120 0%, #172554 50%, #312e81 100%);
+    color: #f8fafc;
+    padding: 56px 24px 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+  }
+  .hero-inner {
+    max-width: 1180px;
+    margin: 0 auto;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #a5b4fc;
+    background: rgba(99, 102, 241, 0.18);
+    border: 1px solid rgba(165, 180, 252, 0.32);
+    padding: 5px 12px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+  }
+  .hero h1 {
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.22;
+    margin-bottom: 14px;
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    max-width: 860px;
+    margin-bottom: 28px;
+  }
+  .hero-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+  }
+  .kpi-card {
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    backdrop-filter: blur(8px);
+  }
+  .kpi-val {
+    font-size: 24px;
+    font-weight: 800;
+    color: #ffffff;
+    line-height: 1.2;
+    margin-bottom: 4px;
+  }
+  .kpi-val span { font-size: 13px; font-weight: 500; color: #a5b4fc; margin-left: 4px; }
+  .kpi-label { font-size: 12.5px; color: #cbd5e1; line-height: 1.45; }
+
+  /* Layout */
+  .layout {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 32px 24px 72px;
+    display: grid;
+    grid-template-columns: 228px minmax(0, 1fr);
+    gap: 32px;
+    align-items: start;
+  }
+
+  /* Sidebar TOC */
+  .toc {
+    position: sticky;
+    top: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 18px 14px;
+    box-shadow: var(--shadow-sm);
+  }
+  .toc-title {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    padding: 0 10px 10px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 10px;
+  }
+  .toc ul { list-style: none; }
+  .toc li { margin-bottom: 3px; }
+  .toc a {
+    display: block;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 6px 10px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+    line-height: 1.4;
+  }
+  .toc a:hover { background: var(--surface-soft); color: var(--primary); }
+  .toc a.active {
+    background: var(--primary-light);
+    color: var(--primary);
+    font-weight: 600;
+  }
+  .toc-meta {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px solid var(--border);
+    font-size: 11.5px;
+    color: var(--text-muted);
+    padding-left: 10px;
+    line-height: 1.6;
+  }
+
+  /* Main content */
+  .content { min-width: 0; }
+  section.chapter {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 34px;
+    margin-bottom: 24px;
+    box-shadow: var(--shadow-sm);
+    scroll-margin-top: 20px;
+  }
+  .chapter-eyebrow {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-bright);
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+  }
+  section.chapter h2 {
+    font-size: 23px;
+    font-weight: 800;
+    color: var(--text);
+    line-height: 1.3;
+    padding-bottom: 14px;
+    border-bottom: 2px solid var(--surface-soft);
+    margin-bottom: 20px;
+  }
+  section.chapter h3 {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--text);
+    margin: 26px 0 12px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  section.chapter h3::before {
+    content: "";
+    display: inline-block;
+    width: 4px;
+    height: 16px;
+    border-radius: 2px;
+    background: var(--primary-bright);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--text-secondary); font-size: 15px; }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); font-weight: 700; }
+
+  /* Callouts */
+  .callout {
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    margin: 18px 0;
+    font-size: 14.5px;
+    border-left: 4px solid var(--primary-bright);
+    background: var(--primary-light);
+    color: var(--text-secondary);
+  }
+  .callout.teal { border-left-color: var(--accent); background: var(--accent-light); }
+  .callout.warn { border-left-color: var(--warn); background: var(--warn-light); }
+  .callout.danger { border-left-color: var(--danger); background: var(--danger-light); }
+  .callout-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 6px;
+    font-size: 14.5px;
+  }
+
+  /* Formula box */
+  .formula-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .formula-box {
+    background: #0f172a;
+    color: #f8fafc;
+    border-radius: var(--radius-sm);
+    padding: 16px 20px;
+  }
+  .formula-box .f-label { font-size: 12px; color: #94a3b8; margin-bottom: 6px; }
+  .formula-box .f-expr {
+    font-family: "Cambria Math", "Times New Roman", Georgia, serif;
+    font-size: 17px;
+    font-weight: 600;
+    color: #a5b4fc;
+    letter-spacing: 0.01em;
+    margin-bottom: 8px;
+    line-height: 1.45;
+  }
+  .formula-box.teal .f-expr { color: #5eead4; }
+  .formula-box .f-desc { font-size: 13px; color: #cbd5e1; line-height: 1.55; }
+
+  /* Tables */
+  .table-wrap {
+    overflow-x: auto;
+    margin: 16px 0 20px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.6px;
+    text-align: left;
+  }
+  thead th {
+    background: var(--surface-soft);
+    color: var(--text);
+    font-weight: 700;
+    padding: 11px 13px;
+    border-bottom: 1px solid var(--border-strong);
+    white-space: nowrap;
+  }
+  tbody td {
+    padding: 10px 13px;
+    border-bottom: 1px solid var(--border);
+    color: var(--text-secondary);
+    vertical-align: top;
+    line-height: 1.55;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: #f8fafc; }
+
+  /* Badges */
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-blue { background: #dbeafe; color: #1e40af; }
+  .b-indigo { background: #e0e7ff; color: #3730a3; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-gray { background: #f1f5f9; color: #475569; }
+  .b-red { background: #ffe4e6; color: #9f1239; }
+
+  /* Cards */
+  .card-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0 20px;
+  }
+  .card {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+  }
+  .card-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .card-title { font-weight: 700; font-size: 15px; color: var(--text); }
+  .card p { font-size: 13.8px; margin-bottom: 8px; }
+  .card-meta { font-size: 12.5px; color: var(--text-muted); line-height: 1.5; }
+
+  /* Trend / Thesis cards */
+  .trend-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 16px 0;
+  }
+  .trend-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 16px 18px;
+    background: var(--surface);
+  }
+  .trend-num {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--primary);
+    background: var(--primary-light);
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-bottom: 8px;
+  }
+  .trend-card h4 { font-size: 15px; font-weight: 700; margin-bottom: 6px; color: var(--text); }
+  .trend-card p { font-size: 13.5px; margin-bottom: 8px; }
+  .signal-line {
+    font-size: 12.5px;
+    color: var(--text-secondary);
+    padding-top: 8px;
+    border-top: 1px dashed var(--border);
+    line-height: 1.55;
+  }
+
+  /* SVG Chart container */
+  .chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px 14px;
+    margin: 18px 0 22px;
+  }
+  .chart-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 4px;
+  }
+  .chart-sub {
+    font-size: 12.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+  }
+  .chart-box svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .chart-note {
+    font-size: 11.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  /* Interactive Calculator */
+  .calc-box {
+    background: linear-gradient(180deg, #f8fafc 0%, #eef2ff 100%);
+    border: 1px solid var(--primary-border);
+    border-radius: var(--radius-sm);
+    padding: 20px 22px;
+    margin: 18px 0 22px;
+  }
+  .calc-box.teal-theme {
+    background: linear-gradient(180deg, #f8fafc 0%, #f0fdfa 100%);
+    border-color: #99f6e4;
+  }
+  .calc-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .calc-title { font-size: 15px; font-weight: 700; color: var(--primary); }
+  .calc-box.teal-theme .calc-title { color: var(--accent); }
+  .calc-tag { font-size: 12px; color: var(--text-muted); }
+  .preset-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .preset-btn {
+    background: var(--surface);
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .preset-btn:hover, .preset-btn.active {
+    background: var(--primary);
+    color: #ffffff;
+    border-color: var(--primary);
+  }
+  .calc-controls {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .ctrl label {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--text-secondary);
+    margin-bottom: 6px;
+  }
+  .ctrl label span { color: var(--primary); font-weight: 700; }
+  .calc-box.teal-theme .ctrl label span { color: var(--accent); }
+  .ctrl input[type="range"] { width: 100%; accent-color: var(--primary-bright); cursor: pointer; }
+  .calc-box.teal-theme .ctrl input[type="range"] { accent-color: var(--accent); }
+  .calc-outputs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+  .calc-out {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+  }
+  .calc-out-label { font-size: 11.5px; color: var(--text-muted); margin-bottom: 3px; }
+  .calc-out-val { font-size: 18px; font-weight: 800; color: var(--text); }
+  .calc-out-val.highlight { color: var(--primary-bright); }
+  .calc-out-val.teal { color: var(--accent); }
+  .calc-out-val.warn { color: var(--warn); }
+  .calc-out-val.danger { color: var(--danger); }
+  .calc-insight {
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: rgba(255, 255, 255, 0.78);
+    border: 1px dashed var(--primary-border);
+    border-radius: 6px;
+    font-size: 12.8px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* Two-column compare */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 16px 0;
+  }
+
+  /* Refs */
+  .ref-list {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+  .ref-list li {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 13px;
+    font-size: 12.8px;
+    line-height: 1.5;
+    color: var(--text-secondary);
+  }
+  .ref-list a {
+    color: var(--primary-bright);
+    text-decoration: none;
+    font-weight: 600;
+    word-break: break-all;
+  }
+  .ref-list a:hover { text-decoration: underline; }
+  .ref-tag {
+    display: inline-block;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--text-muted);
+    background: var(--surface-soft);
+    padding: 1px 6px;
+    border-radius: 4px;
+    margin-right: 6px;
+  }
+
+  .footer-note {
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    padding: 16px 24px 40px;
+  }
+
+  @media (max-width: 960px) {
+    .hero-kpis { grid-template-columns: repeat(2, 1fr); }
+    .layout { grid-template-columns: 1fr; }
+    .toc { position: static; margin-bottom: 8px; }
+    .formula-grid, .card-grid, .trend-grid, .two-col, .ref-list { grid-template-columns: 1fr; }
+    .calc-controls { grid-template-columns: 1fr; }
+    .calc-outputs { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 560px) {
+    section.chapter { padding: 22px 18px; }
+    .hero-kpis, .calc-outputs { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">AI 安全与网络防御 · 深度行业研究 · 2026.12.13 V2 新增基线</div>
+    <h1>AI 安全与网络安全：Agentic 攻击面重构、非人身份治理与平台化终局</h1>
+    <p class="hero-sub">2025–2026 年，企业安全防线正经历过去二十年最剧烈的底层重构：自主智能体（Agentic AI）将非人身份（NHI）与人类员工之比推升至 45:1 至 144:1，攻击速度由“小时级人工横向移动”坍缩至“秒级机器链式调用”。与此同时，全球信息安全支出跨过 2,400 亿美元关口，头部厂商以数百亿美元级并购完成“端点 + 身份 + 遥测 + 零信任网络”的超级平台整合，后量子密码（PQC）也正式迈入 2027 CNSA 2.0 强制采购倒计时。</p>
+    <div class="hero-kpis">
+      <div class="kpi-card">
+        <div class="kpi-val">2,400–2,440 亿<span>美元</span></div>
+        <div class="kpi-label">2026 年全球终端用户信息安全支出预测（Gartner，同比增速约 11.6%–12.5%）</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">45:1 – 144:1<span>NHI 比例</span></div>
+        <div class="kpi-label">企业云原生与 Agentic 环境中非人身份与人类员工数量比，92% AI 模型泄露源于访问控制缺失</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">600 万美元<span>AI 泄露均损</span></div>
+        <div class="kpi-label">IBM 数据泄露成本报告：AI 驱动型泄露均损较全球均值（499 万美元）高出约 100 万美元</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-val">2027.01.01<span>CNSA 2.0 红线</span></div>
+        <div class="kpi-label">美国国家安全系统新采购强制支持 PQC；NIST IR 8547 明确 2030 弃用、2035 禁用传统公钥</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+  <aside class="toc" aria-label="报告目录">
+    <div class="toc-title">研究目录</div>
+    <ul>
+      <li><a href="#sec-1" class="active">01 范式重构：Agentic 攻击面膨胀</a></li>
+      <li><a href="#sec-2">02 非人身份（NHI）与动态权限治理</a></li>
+      <li><a href="#sec-3">03 模型安全、红队与预训练对齐治理</a></li>
+      <li><a href="#sec-4">04 零信任、自主 SOC 与平台化整合</a></li>
+      <li><a href="#sec-5">05 头部厂商格局与财报深度拆解</a></li>
+      <li><a href="#sec-6">06 后量子密码（PQC）迁移时间表</a></li>
+      <li><a href="#sec-7">07 单位经济性与安全预算测算器</a></li>
+      <li><a href="#sec-8">08 核心判断、反证与跟踪仪表盘</a></li>
+      <li><a href="#sec-9">09 一手资料与权威来源索引</a></li>
+    </ul>
+    <div class="toc-meta">
+      数据截止：2026 年 12 月 13 日<br>
+      口径区分：财报披露 / 机构调研 / 测算模型<br>
+      内含 3 张 SVG 图表与 2 个交互测算器
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- Section 1 -->
+    <section class="chapter" id="sec-1">
+      <div class="chapter-eyebrow">Section 01 · Paradigm Shift</div>
+      <h2>范式重构：Agentic AI 时代的攻击面膨胀与攻防失衡</h2>
+      <p>在 2023–2024 年的对话式大模型阶段，AI 安全的核心矛盾集中在内容合规、越狱（Jailbreak）与数据防泄漏（DLP）；进入 2025–2026 年，随着企业大规模部署具备长期记忆、自主规划、代码执行与外部 API 工具调用能力的 <strong>Agentic AI（智能体系统）</strong>，安全边界发生了本质跃迁——模型不再只是“生成文本的问答助手”，而是直接持有生产环境凭据、能跨系统读写数据库与触发资金/代码变更的<strong>自主执行实体</strong>。</p>
+      <p>IBM 发布的最新《数据泄露成本报告》（<em>Cost of a Data Breach Report</em>）揭示了这一结构性拐点：全球单次数据泄露平均成本攀升至 <strong>499 万美元</strong>（美国市场高达约 <strong>1,150 万美元</strong>），其中<strong>四分之一的恶意入侵已由 AI 驱动</strong>（涵盖深度伪造社工、AI 自动化漏洞利用与提示词劫持），且 AI 驱动型泄露的平均损失达到 <strong>600 万美元</strong>，较传统泄露高出约 100 万美元。更具警示意义的是，针对 AI 模型与智能体工作流的泄露事件中，高达 <strong>92%</strong> 源于不当的访问控制与身份治理缺口，而非高深莫测的零日内核漏洞。</p>
+
+      <div class="formula-grid">
+        <div class="formula-box">
+          <div class="f-label">Agentic 时代有效攻击面膨胀模型（结构框架）</div>
+          <div class="f-expr">S<sub>agent</sub> = N<sub>agent</sub> × K<sub>tools</sub> × D<sub>chain</sub> × (1 − G<sub>runtime</sub>)</div>
+          <div class="f-desc"><em>N<sub>agent</sub></em> 为生产环境智能体实例数，<em>K<sub>tools</sub></em> 为单智能体绑定的 MCP/API 工具数，<em>D<sub>chain</sub></em> 为跨智能体委派深度，<em>G<sub>runtime</sub></em> 为运行时最小权限与策略拦截率。传统静态防火墙仅覆盖外围边界，对内部链式调用几乎失明。</div>
+        </div>
+        <div class="formula-box teal">
+          <div class="f-label">机器速度攻防净损模型（基于 IBM 实证基准）</div>
+          <div class="f-expr">Loss<sub>net</sub> = Loss<sub>base</sub> × (1 + α<sub>AI</sub>) × (MTTD + MTTR) / T<sub>0</sub> − S<sub>auto</sub></div>
+          <div class="f-desc"><em>α<sub>AI</sub></em> 为 AI 攻击溢价（约 +20%）；IBM 实证表明，广泛部署安全 AI 与自动化（<em>S<sub>auto</sub></em>）的企业平均可削减近 <strong>200 万美元</strong>单次泄露成本，是唯一能对冲机器速度攻击的防御杠杆。</div>
+        </div>
+      </div>
+
+      <h3>OWASP Agentic Top 10：从静态文本风险转向运行时失控</h3>
+      <p>为回应智能体落地的全新威胁模型，开放全球应用安全项目（OWASP）在传统 LLM Top 10 之外，正式确立了 <strong>OWASP Top 10 for Agentic Applications（智能体应用十大安全风险）</strong>，将防御重心从“单轮输入输出过滤”彻底推向“多步执行意图校验、工具权限隔离与级联故障熔断”。其中最具破坏力的四类风险正在改写企业 CISO 的采购清单：</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>风险编号与名称</th>
+              <th>核心攻击机理</th>
+              <th>典型企业失陷场景</th>
+              <th>对应防御技术栈</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>ASI01：Agent 目标劫持</strong><br><span class="badge b-red">极高危</span></td>
+              <td>通过间接提示词注入（Indirect Prompt Injection），在外部文档、邮件、网页或工单中埋入恶意指令，篡改智能体原定任务目标。</td>
+              <td>客服/法务智能体读取含隐藏指令的 PDF 附件后，将内部客户数据库外发至外部 Webhook。</td>
+              <td>输入/指令通道隔离、运行时语义防火墙（AI Guardrails）、人类确认断点（HITL）</td>
+            </tr>
+            <tr>
+              <td><strong>ASI02：工具误用与越权利用</strong><br><span class="badge b-red">极高危</span></td>
+              <td>智能体在合法权限范围内，因幻觉或诱导以非预期参数调用 SQL、Shell、CI/CD 或支付 API。</td>
+              <td>运维 Agent 在排查日志时被诱导执行批量删除脚本，或采购 Agent 绕过审批上限拆单付款。</td>
+              <td>确定性策略引擎（OPA/Cedar）、MCP 工具沙箱化、参数级白名单校验</td>
+            </tr>
+            <tr>
+              <td><strong>ASI03：身份与特权滥用</strong><br><span class="badge b-amber">高危</span></td>
+              <td>智能体继承高权限静态服务账号（Service Account），在多智能体协作中发生“混淆代理人（Confused Deputy）”权限扩散。</td>
+              <td>低权限员工通过对话触发高权限数据编排 Agent，越权查询薪酬表或源码核心仓库。</td>
+              <td>短期动态令牌（JIT）、意图绑定委派（OBO）、非人身份治理（NHI/PAM）</td>
+            </tr>
+            <tr>
+              <td><strong>ASI08：级联故障与无界消耗</strong><br><span class="badge b-amber">高危</span></td>
+              <td>多智能体循环互调、死循环推理或错误上下文污染沿调用链放大，引发业务瘫痪与天价 Token/云账单。</td>
+              <td>自动化交易或代码修复集群在异常状态下触发递归重试，数小时内耗尽 API 配额并污染主干分支。</td>
+              <td>执行步数/预算硬熔断、遥测链路追踪（Observability）、自动化回滚快照</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout warn">
+        <div class="callout-title">影子 AI（Shadow AI）与访问控制缺口的双重放大效应</div>
+        员工未经 IT 审批自行接入第三方大模型、开源智能体框架与外部 MCP 插件，已成为企业数据外泄的首要源头。由于影子 AI 绕过了企业统一身份认证（IdP）与安全网关，安全团队既无法盘点其调用的敏感数据范围，也无法在漏洞爆发时第一时间吊销其长期 API Key。2026 年企业安全建设的刚性前提，已从“禁止使用 AI”转向“通过 AI 安全网关实现全面可见、可控与可审计”。
+      </div>
+    </section>
+
+    <!-- Section 2 -->
+    <section class="chapter" id="sec-2">
+      <div class="chapter-eyebrow">Section 02 · Non-Human Identity (NHI)</div>
+      <h2>非人身份（NHI）危机：当机器实体超出人类员工百倍</h2>
+      <p>如果说 2015–2024 年的身份安全（IAM）是围绕“人类员工单点登录（SSO）与多因素认证（MFA）”展开的，那么 2025–2026 年的战场已彻底转移至<strong>非人身份（Non-Human Identities，简称 NHI）</strong>。NHI 涵盖 API 密钥、OAuth 令牌、服务账号、工作负载证书、CI/CD 机密以及动态派生的 AI 智能体凭据。根据云安全联盟（CSA）与头部身份安全厂商（BeyondTrust、CyberArk 等）的联合调研，企业环境中 NHI 与人类员工的数量比普遍落在 <strong>45:1 至 100:1 以上</strong>，而在高度容器化、微服务与 Agentic AI 密集的云原生环境中，这一比例更飙升至 <strong>82:1 乃至 144:1</strong>。</p>
+
+      <div class="chart-box">
+        <div class="chart-title">图 1：企业身份结构演进——从人类主导到 Agentic NHI 指数级膨胀</div>
+        <div class="chart-sub">对比传统 IT、云原生微服务与 Agentic AI 生产环境下的“非人身份 / 人类员工”数量比例与治理盲区（综合 CSA 及行业调研区间）</div>
+        <svg viewBox="0 0 760 280" role="img" aria-label="非人身份比例演进柱状图">
+          <rect x="44" y="20" width="688" height="210" fill="#ffffff" stroke="#e2e8f0" rx="6"/>
+          <line x1="44" y1="62" x2="732" y2="62" stroke="#f1f5f9"/>
+          <line x1="44" y1="104" x2="732" y2="104" stroke="#f1f5f9"/>
+          <line x1="44" y1="146" x2="732" y2="146" stroke="#f1f5f9"/>
+          <line x1="44" y1="188" x2="732" y2="188" stroke="#f1f5f9"/>
+
+          <text x="38" y="26" text-anchor="end" font-size="11" fill="#64748b">150:1</text>
+          <text x="38" y="67" text-anchor="end" font-size="11" fill="#64748b">120:1</text>
+          <text x="38" y="109" text-anchor="end" font-size="11" fill="#64748b">90:1</text>
+          <text x="38" y="151" text-anchor="end" font-size="11" fill="#64748b">60:1</text>
+          <text x="38" y="193" text-anchor="end" font-size="11" fill="#64748b">30:1</text>
+          <text x="38" y="232" text-anchor="end" font-size="11" fill="#64748b">0</text>
+
+          <!-- Bar 1: Legacy IT -->
+          <rect x="92" y="216" width="88" height="14" fill="#94a3b8" rx="4"/>
+          <text x="136" y="209" text-anchor="middle" font-size="12" font-weight="700" fill="#475569">~10:1</text>
+          <text x="136" y="248" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">传统本地 IT</text>
+          <text x="136" y="263" text-anchor="middle" font-size="10.5" fill="#64748b">静态服务账号为主</text>
+
+          <!-- Bar 2: Enterprise SaaS / Hybrid -->
+          <rect x="252" y="167" width="88" height="63" fill="#6366f1" rx="4"/>
+          <text x="296" y="159" text-anchor="middle" font-size="12" font-weight="700" fill="#3730a3">45:1</text>
+          <text x="296" y="248" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">混合云企业均值</text>
+          <text x="296" y="263" text-anchor="middle" font-size="10.5" fill="#64748b">API Key 与 SaaS 令牌</text>
+
+          <!-- Bar 3: Cloud Native -->
+          <rect x="412" y="115" width="88" height="115" fill="#4f46e5" rx="4"/>
+          <text x="456" y="107" text-anchor="middle" font-size="12" font-weight="700" fill="#3730a3">82:1</text>
+          <text x="456" y="248" text-anchor="middle" font-size="12" font-weight="600" fill="#334155">云原生 / 容器化</text>
+          <text x="456" y="263" text-anchor="middle" font-size="10.5" fill="#64748b">微服务与 CI/CD 流水线</text>
+
+          <!-- Bar 4: Agentic AI Peak -->
+          <rect x="572" y="28" width="88" height="202" fill="#be123c" rx="4"/>
+          <text x="616" y="21" text-anchor="middle" font-size="12" font-weight="800" fill="#be123c">144:1（峰值）</text>
+          <text x="616" y="248" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Agentic AI 密集区</text>
+          <text x="616" y="263" text-anchor="middle" font-size="10.5" fill="#be123c">动态子智能体 + MCP 凭据</text>
+
+          <!-- Callout tag inside SVG -->
+          <rect x="505" y="48" width="212" height="44" fill="#fff1f2" stroke="#fda4af" rx="6"/>
+          <text x="515" y="66" font-size="11" font-weight="700" fill="#9f1239">核心痛点：静态常驻权限失控</text>
+          <text x="515" y="82" font-size="10.5" fill="#881337">92% AI 模型泄露源于访问控制缺失</text>
+        </svg>
+        <div class="chart-note">数据来源：Cloud Security Alliance (CSA)、BeyondTrust 2025–2026 NHI 行业基准调研及 IBM Cost of a Data Breach 报告公开数据整理。</div>
+      </div>
+
+      <h3>为什么传统 IAM/PAM 无法管住 AI 智能体？</h3>
+      <p>传统特权访问管理（PAM）假设服务账号是<strong>确定性的、静态编排的</strong>：例如某个定时脚本每天凌晨 2 点读取账单库，其权限边界在部署时即可写死。但 AI 智能体打破了这一前提——它根据自然语言任务在运行时动态规划路径，可能自主派生多个子智能体，并依据上下文决定调用哪几个 MCP（Model Context Protocol）服务器或企业 ERP 接口。这就带来三大工程死穴：</p>
+      <div class="card-grid">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">1. 长期常驻密钥（Standing Secrets）泛滥</span>
+            <span class="badge b-red">最高频漏洞</span>
+          </div>
+          <p>开发者为图方便，常将具备管理员读写权限的静态 API Key 硬编码进 Agent 环境变量或工作流编排器中，且缺乏自动轮换周期，一旦通过提示词注入或日志泄露，攻击者即刻获得持久后门。</p>
+          <div class="card-meta">演进方向：向 SPIFFE/SPIRE 工作负载身份与秒级/分钟级短期动态令牌（Ephemeral Credentials）迁移。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">2. 委派链与“混淆代理人”失真</span>
+            <span class="badge b-amber">架构难题</span>
+          </div>
+          <p>当员工 A（仅能看华东区销售数据）向财务智能体提问，智能体若使用自身的高权限全局数据库账号执行查询，就会将全公司机密返回给员工 A，导致传统 RBAC 权限模型彻底失效。</p>
+          <div class="card-meta">演进方向：OAuth 2.0 Token Exchange（RFC 8693）与细粒度“代表用户（On-Behalf-Of）”双主体鉴权。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">3. 僵尸身份与所有权黑洞</span>
+            <span class="badge b-indigo">治理盲区</span>
+          </div>
+          <p>业务部门在低代码平台或云端沙盒中创建的实验性 Agent 在项目结束后无人回收，其绑定的 OAuth 授权与云角色长期存活，成为横向移动的隐形跳板。</p>
+          <div class="card-meta">演进方向：强制 NHI 生命周期绑定人类责任人（Owner Attribution）与 30 天无活跃自动吊销策略。</div>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">4. 资本定价锚：CyberArk 250 亿美元并购印证</span>
+            <span class="badge b-green">产业拐点</span>
+          </div>
+          <p>Palo Alto Networks 启动约 <strong>250 亿美元</strong>收购特权身份龙头 CyberArk，标志着身份安全（尤其是机器与智能体特权控制）已从独立细分品类跃升为安全平台的“第一中枢”。</p>
+          <div class="card-meta">商业逻辑：谁掌握身份与权限控制面，谁就掌握了 Agentic AI 时代企业 IT 预算的守门人地位。</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section class="chapter" id="sec-3">
+      <div class="chapter-eyebrow">Section 03 · Frontier Model Safety &amp; Governance</div>
+      <h2>AI 模型安全、自动化红队与预训练对齐治理</h2>
+      <p>在应用层与身份层之外，基础模型本身的能力跃迁正在重塑“模型安全与合规治理”的产业形态。2025–2026 年，前沿模型在自动化漏洞挖掘、逆向工程与多步网络渗透测试中的能力已逼近资深人类安全研究员水平，这促使全球头部实验室与各国监管机构形成了<strong>“实验室内部触发器 + 国家级安全研究所独立评估 + 标准化风险框架”</strong>的三层混合治理体系。</p>
+
+      <h3>全球前沿 AI 安全治理三层架构对比</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>治理主体 / 框架</th>
+              <th>核心机制与分级标准</th>
+              <th>2025–2026 关键落地进展</th>
+              <th>对企业与研发的约束力</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Anthropic RSP</strong><br><span class="badge b-indigo">实验室自约束</span></td>
+              <td>定义 <strong>ASL-1 至 ASL-4</strong>（AI 安全等级），将 CBRN（生化核放）与自主网络攻击能力作为硬触发阈值，未达标前禁止训练升级或公开发布。</td>
+              <td>持续推进预训练数据过滤与对齐科学研究，强调在预训练阶段前移识别“自发失调（Misalignment）”风险，并加强模型权重物理与网络级防窃取保护。</td>
+              <td>确立前沿实验室“能力—防线”挂钩范式，倒逼算力集群采用国家级机密保护标准。</td>
+            </tr>
+            <tr>
+              <td><strong>OpenAI Preparedness Framework</strong><br><span class="badge b-indigo">实验室自约束</span></td>
+              <td>围绕<strong>网络安全、CBRN、说服力与模型自主性</strong>四大风险域评定低/中/高/危急四级；高风险以上必须经缓解降至中风险方可上线。</td>
+              <td>结合自动化红队与分级部署策略，将高风险代码/渗透能力纳入受限访问（Trusted Access）与持续滥用监控通道。</td>
+              <td>推动企业级 API 引入分层准入与安全审计日志，催生第三方红队评估市场。</td>
+            </tr>
+            <tr>
+              <td><strong>UK AISI &amp; US CAISI</strong><br><span class="badge b-blue">国家独立评测</span></td>
+              <td>英国人工智能安全研究所（UK AISI）与美国 NIST 旗下 AI 标准与创新中心（US CAISI，原 US AISI）负责前沿模型发布前独立评估。</td>
+              <td>US CAISI 与 OpenAI、Anthropic 等头部实验室签署正式合作备忘录（MoU），实现前沿模型发布前/后的政府侧深度能力测试；UK AISI 推进前沿 AI 最佳实践标准草案。</td>
+              <td>打破实验室“既当运动员又当裁判员”的信任赤字，形成跨境互认的技术评测基准。</td>
+            </tr>
+            <tr>
+              <td><strong>US NIST AI RMF / SI RMF</strong><br><span class="badge b-green">行业通用标准</span></td>
+              <td>围绕“治理（Govern）、映射（Map）、测量（Measure）、管理（Manage）”四象限提供全生命周期风险操作手册。</td>
+              <td>在既有 AI RMF 1.0 与生成式 AI 配置文件基础上，NIST 进一步推进面向超前沿与高自主系统的 <strong>SI RMF（Superintelligence Risk Management Framework）</strong> 草案，与金融、医疗及关键基础设施合规要求对接。</td>
+              <td>成为北美及跨国大型企业采购 AI 安全工具、通过董事会审计与网络保险核保的事实标准。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>AI 安全工程化产品栈：从静态红队到持续运行时防护</h3>
+      <p>在企业落地侧，单纯依赖发布前的一次性人工红队（Red Teaming）已无法覆盖高频迭代的提示词、RAG 知识库与外部插件。2026 年企业级 AI 安全预算正快速向三类工程化能力收敛：</p>
+      <p><strong>第一，自动化对抗红队（Automated AI Red Teaming）：</strong>利用专门微调的攻击模型，在 CI/CD 流水线中对企业内部微调模型与 Agent 工作流执行数万次自动化越狱、间接注入、数据投毒与越权工具调用探测，生成符合 OWASP 与 NIST 映射的量化风险评分。</p>
+      <p><strong>第二，AI 安全态势管理（AI-SPM）：</strong>盘点全云环境下的模型资产、训练数据集、向量数据库、微调权重与影子 API 调用，自动识别公开暴露的 RAG 知识库或过度授权的推理端点。</p>
+      <p><strong>第三，低延迟运行时护栏（Runtime AI Guardrails）：</strong>部署于大模型网关层，以低于 20–40 毫秒的额外延迟，对输入提示词、工具调用参数与模型输出执行实时 PII 脱敏、注入阻断与确定性业务规则校验，成为生产级 Agent 上线的强制“安全气囊”。</p>
+    </section>
+
+    <!-- Section 4 -->
+    <section class="chapter" id="sec-4">
+      <div class="chapter-eyebrow">Section 04 · Zero Trust &amp; Autonomous SOC</div>
+      <h2>零信任、自主 SOC 运营与安全平台化整合浪潮</h2>
+      <p>根据 Gartner 最新预测，全球终端用户信息安全支出在 2025 年达到 <strong>2,130 亿美元</strong>（较 2024 年的 1,930 亿美元增长约 10.4%），并在 2026 年进一步扩张至 <strong>2,400–2,440 亿美元</strong>（固定汇率下增速约 11.6%–12.5%）。然而，预算增长的红利并未均匀惠及所有安全厂商——相反，企业 CISO 正在经历从“堆砌 50–80 个碎片化单点工具”向“3–5 个核心超级平台”的剧烈整合，核心驱动力来自<strong>告警疲劳失效、遥测数据成本失控与自主 SOC（Autonomous SOC）落地</strong>。</p>
+
+      <h3>传统 SIEM 范式瓦解与自主 SOC 的工程跃迁</h3>
+      <p>过去十年，安全运营中心（SOC）围绕传统 SIEM（安全信息与事件管理）构建：将所有日志按 GB 计费倒入数据湖，依靠人工编写静态关联规则（Correlation Rules），再由 L1/L2 分析师逐条人工研判告警。这一模式在 AI 攻击时代彻底崩塌：一方面，云原生与 Agentic 交互令企业日志量呈指数级暴涨，传统按量计费 SIEM 账单吞噬了超过 30% 的安全运营预算；另一方面，面对机器速度发起的自动化攻击，人类分析师平均数小时的响应延迟（MTTR）形同虚设。</p>
+      <p>2025–2026 年，头部安全厂商全面转向 <strong>AI 原生自主 SOC</strong> 架构：以 Palo Alto Networks 的 <strong>Cortex XSIAM</strong>、CrowdStrike 的 <strong>Falcon Next-Gen SIEM + Charlotte AI</strong> 以及 SentinelOne 的 <strong>Singularity + Purple AI</strong> 为代表，将终端遥测（EDR）、云安全（CNAPP）、身份日志与网络流数据在摄取前进行智能过滤与标准化归并，利用专用安全大模型完成跨源证据链自动关联、自然语言威胁狩猎与一键/自动隔离处置。</p>
+
+      <div class="callout teal">
+        <div class="callout-title">遥测数据管线控制权：为什么 Chronosphere 价值 33.5 亿美元？</div>
+        2026 年初，Palo Alto Networks 以 <strong>33.5 亿美元</strong>完成对云原生可观测性平台 Chronosphere 的收购，其深层战略逻辑并非单纯跨界运维监控，而是抢占 <strong>AI 时代的高密度遥测控制层（Telemetry Control Plane）</strong>。通过在前置管线中智能过滤低价值冗余日志（可削减 30% 及以上的无效数据摄入量），XSIAM 得以在大幅降低客户存储与算力成本的同时，为自主 SOC 的 AI 推理引擎提供高信噪比数据燃料——这直接击中了传统 SIEM 的商业模式死穴。
+      </div>
+
+      <h3>超级并购潮：安全行业进入“四位一体”寡头整合期</h3>
+      <p>2025–2026 年的资本动作彻底改写了网络安全竞争版图。单点工具即便拥有局部技术领先，也难以独立对抗超级平台的捆绑折扣与统一数据底座：</p>
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">Palo Alto Networks：全栈平台化扩张</span>
+            <span class="badge b-indigo">三柱合一</span>
+          </div>
+          <p>在 Strata（网络安全）、Prisma（云与 SASE）与 Cortex（自主 SecOps）三大支柱之上，通过收购 <strong>CyberArk（计划交易额约 250 亿美元）</strong>补齐机器与人类特权身份核心拼图，并以 <strong>33.5 亿美元收购 Chronosphere</strong> 打通云原生遥测管线，率先构筑“网络 + 云 + SOC + 身份 + 遥测”五维闭环。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">CrowdStrike：端点王者向零信任网络纵深</span>
+            <span class="badge b-blue">生态合纵</span>
+          </div>
+          <p>凭借 Falcon 单一轻量代理（Single-Agent）在终端与云工作负载的统治级装机量，CrowdStrike 在下一代 SIEM、身份保护与 Charlotte AI 模块实现高速交叉销售，并宣布计划以约 <strong>439 亿美元</strong>收购零信任云网络龙头 <strong>Zscaler</strong>，意图直接打通“终端代理 + 云端零信任交换（Zero Trust Exchange）”的双向闭环。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5 -->
+    <section class="chapter" id="sec-5">
+      <div class="chapter-eyebrow">Section 05 · Competitive Landscape &amp; Financials</div>
+      <h2>头部厂商格局与 FY2025–FY2026 财报深度拆解</h2>
+      <p>从 2025 至 2026 财年公开财报来看，全球网络安全头部阵营呈现出清晰的<strong>“高增速 + 高现金流 + 平台化集中度提升”</strong>特征。Palo Alto Networks 凭借高强度并购与平台化战略率先跨过百亿美元营收与 90 亿美元级下一代安全（NGS）ARR 关口；CrowdStrike 走出早期运维风波后实现强劲反弹，净新增 ARR 历史性突破 10 亿美元大关；Cloudflare 凭借全球边缘网络与 Workers AI 开发者生态加速迈过 30 亿美元年化营收跑道；SentinelOne 亦首次站上 10 亿美元年营收台阶并持续释放 Non-GAAP 经营杠杆。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>厂商名称（财年截止）</th>
+              <th>FY2025 营收</th>
+              <th>FY2026 营收 / 最新跑道</th>
+              <th>核心 ARR 指标</th>
+              <th>盈利与现金流特征</th>
+              <th>AI 时代核心战略抓手</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Palo Alto Networks</strong><br><span class="badge b-indigo">FY 止于 7 月 31 日</span></td>
+              <td>92.2 亿美元</td>
+              <td><strong>114.8 亿美元</strong><br>（同比 +24.5%）</td>
+              <td>FY26 NGS ARR 达 <strong>91.0 亿美元</strong>（同比 +63%，FY25 为 56 亿）</td>
+              <td>FY26 自由现金流达 <strong>41 亿美元</strong>；GAAP 净利 3.07 亿美元（受大型并购整合摊销影响）</td>
+              <td>Cortex XSIAM 替代传统 SIEM + CyberArk 特权/NHI 身份 + Chronosphere 遥测降本</td>
+            </tr>
+            <tr>
+              <td><strong>CrowdStrike</strong><br><span class="badge b-blue">FY 止于 1 月 31 日</span></td>
+              <td>约 39.5 亿美元</td>
+              <td><strong>48.1 亿美元</strong><br>（同比 +21.7%）</td>
+              <td>FY26 末 ARR <strong>52.5 亿美元</strong>（+24%）；FY27 Q3 进一步增至 <strong>62.6 亿美元</strong></td>
+              <td>史上首次实现单财年净新增 ARR 破 10 亿美元，高现金流与强盈利扩张</td>
+              <td>Falcon 单一代理多模块渗透 + Charlotte AI 自主分析师 + 拟收购 Zscaler 强化零信任</td>
+            </tr>
+            <tr>
+              <td><strong>Cloudflare</strong><br><span class="badge b-green">FY 止于 12 月 31 日</span></td>
+              <td><strong>21.7 亿美元</strong><br>（同比 +30%）</td>
+              <td>2026 Q3 年化营收跑道突破 <strong>30 亿美元</strong></td>
+              <td>以 GAAP 营收与 RPO 为核心口径，大客户增长强劲</td>
+              <td>FY25 Non-GAAP 营业利润 8,960 万美元（GAAP 营业亏损收窄至 4,920 万美元）</td>
+              <td>全球边缘零信任（Cloudflare One）+ Workers 边缘推理 + AI 网关与爬虫/Bot 防护</td>
+            </tr>
+            <tr>
+              <td><strong>SentinelOne</strong><br><span class="badge b-amber">FY 止于 1 月 31 日</span></td>
+              <td>8.21 亿美元</td>
+              <td><strong>10.0 亿美元</strong><br>（同比约 +22%，首破十亿）</td>
+              <td>FY26 末 ARR 约 <strong>12.8–13.0 亿美元</strong>（同比约 +21%）</td>
+              <td>GAAP 亏损持续收窄，Non-GAAP 营业利润率创历史新高（迈向两位数区间）</td>
+              <td>Singularity 统一数据湖 + Purple AI 自主研判 + 云工作负载与 AI SIEM 性价比替代</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 2：全球四大网络安全龙头 FY2025–FY2026 营收与核心 ARR 规模对比（亿美元）</div>
+        <div class="chart-sub">基于各公司官方财报披露口径（Cloudflare 2026 柱体为 2026 Q3 披露之 30 亿美元年化营收跑道）</div>
+        <svg viewBox="0 0 760 295" role="img" aria-label="四大安全厂商财务规模对比图">
+          <rect x="52" y="20" width="680" height="216" fill="#ffffff" stroke="#e2e8f0" rx="6"/>
+          <line x1="52" y1="74" x2="732" y2="74" stroke="#f1f5f9"/>
+          <line x1="52" y1="128" x2="732" y2="128" stroke="#f1f5f9"/>
+          <line x1="52" y1="182" x2="732" y2="182" stroke="#f1f5f9"/>
+
+          <text x="44" y="25" text-anchor="end" font-size="11" fill="#64748b">120</text>
+          <text x="44" y="79" text-anchor="end" font-size="11" fill="#64748b">90</text>
+          <text x="44" y="133" text-anchor="end" font-size="11" fill="#64748b">60</text>
+          <text x="44" y="187" text-anchor="end" font-size="11" fill="#64748b">30</text>
+          <text x="44" y="238" text-anchor="end" font-size="11" fill="#64748b">0</text>
+
+          <!-- Legend -->
+          <rect x="470" y="30" width="12" height="12" fill="#94a3b8" rx="2"/>
+          <text x="488" y="40" font-size="11.5" fill="#475569">FY2025 营收</text>
+          <rect x="572" y="30" width="12" height="12" fill="#4f46e5" rx="2"/>
+          <text x="590" y="40" font-size="11.5" fill="#3730a3">FY2026 营收/跑道</text>
+          <rect x="470" y="48" width="12" height="12" fill="#0f766e" rx="2"/>
+          <text x="488" y="58" font-size="11.5" fill="#0f766e">FY2026 核心 ARR（NGS/Ending）</text>
+
+          <!-- Scale: 120 -> 216px => 1.8px per $1B, y = 236 - val*1.8 -->
+          <!-- PANW: 92.2, 114.8, 91.0 -->
+          <rect x="86" y="70" width="34" height="166" fill="#94a3b8" rx="3"/>
+          <text x="103" y="64" text-anchor="middle" font-size="10.5" fill="#475569">92.2</text>
+          <rect x="124" y="29" width="34" height="207" fill="#4f46e5" rx="3"/>
+          <text x="141" y="23" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">114.8</text>
+          <rect x="162" y="72" width="34" height="164" fill="#0f766e" rx="3"/>
+          <text x="179" y="66" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">91.0</text>
+          <text x="141" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Palo Alto Networks</text>
+          <text x="141" y="270" text-anchor="middle" font-size="10.5" fill="#64748b">NGS ARR +63% YoY</text>
+
+          <!-- CRWD: 39.5, 48.1, 52.5 (Q3 FY27: 62.6) -->
+          <rect x="256" y="165" width="34" height="71" fill="#94a3b8" rx="3"/>
+          <text x="273" y="159" text-anchor="middle" font-size="10.5" fill="#475569">39.5</text>
+          <rect x="294" y="149" width="34" height="87" fill="#4f46e5" rx="3"/>
+          <text x="311" y="143" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">48.1</text>
+          <rect x="332" y="141" width="34" height="95" fill="#0f766e" rx="3"/>
+          <text x="349" y="135" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">52.5</text>
+          <text x="311" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">CrowdStrike</text>
+          <text x="311" y="270" text-anchor="middle" font-size="10.5" fill="#64748b">Q3 FY27 ARR 达 62.6 亿</text>
+
+          <!-- NET: 21.7, 30.0 (run-rate) -->
+          <rect x="436" y="197" width="34" height="39" fill="#94a3b8" rx="3"/>
+          <text x="453" y="191" text-anchor="middle" font-size="10.5" fill="#475569">21.7</text>
+          <rect x="474" y="182" width="34" height="54" fill="#4f46e5" rx="3"/>
+          <text x="491" y="176" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">30.0+</text>
+          <text x="472" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">Cloudflare</text>
+          <text x="472" y="270" text-anchor="middle" font-size="10.5" fill="#64748b">2026 Q3 突破 30 亿跑道</text>
+
+          <!-- S: 8.21, 10.0, 12.9 -->
+          <rect x="590" y="221" width="34" height="15" fill="#94a3b8" rx="3"/>
+          <text x="607" y="215" text-anchor="middle" font-size="10.5" fill="#475569">8.2</text>
+          <rect x="628" y="218" width="34" height="18" fill="#4f46e5" rx="3"/>
+          <text x="645" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#3730a3">10.0</text>
+          <rect x="666" y="213" width="34" height="23" fill="#0f766e" rx="3"/>
+          <text x="683" y="207" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f766e">12.9</text>
+          <text x="645" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#0f172a">SentinelOne</text>
+          <text x="645" y="270" text-anchor="middle" font-size="10.5" fill="#64748b">首次跨过 10 亿美元大关</text>
+        </svg>
+        <div class="chart-note">数据来源：各公司 FY2025/FY2026 年报及 2026 Q3 公开业绩披露。单位：亿美元。</div>
+      </div>
+
+      <h3>中国网络安全与 AI 安全市场的结构分化</h3>
+      <p>与北美市场以 SaaS 订阅（ARR）和云端自主 SOC 为绝对主导不同，中国网络安全市场呈现鲜明的“政企合规底座 + 信创国产化 + 大模型垂类安全”双轨特征。一方面，传统硬件防火墙与合规等保预算受政企资本开支周期影响增速承压；另一方面，金融、能源、运营商与政务大模型私有化部署催生了围绕<strong>大模型内容围栏、语料脱敏审计、智能体权限网关与国产算力集群安全</strong>的新增结构性需求。具备安全垂类大模型能力并能与国产芯片/操作系统深度适配的头部厂商，正在加速与中小传统安全集成商拉开毛利与现金流差距。</p>
+    </section>
+
+    <!-- Section 6 -->
+    <section class="chapter" id="sec-6">
+      <div class="chapter-eyebrow">Section 06 · Post-Quantum Cryptography (PQC)</div>
+      <h2>后量子密码（PQC）迁移路线、算法标准与合规时间表</h2>
+      <p>在 AI 带来的即时攻防压力之外，另一场确定性极高的底层密码学大迁徙已进入工程倒计时：<strong>后量子密码（Post-Quantum Cryptography，PQC）</strong>。尽管具备实用规模的容错量子计算机尚未正式破解 RSA-2048，但国家级与高级持续性威胁（APT）早已大规模实施<strong>“先窃取、后解密（Harvest Now, Decrypt Later，HNDL）”</strong>策略——在今天截获金融、国防、医疗与知识产权加密流量并长期存储，待未来量子算力成熟后一次性解密。因此，凡数据保密周期超过 5–10 年的机构，必须在 2026–2030 年窗口内完成加密体系切换。</p>
+
+      <h3>NIST 核心 PQC 算法标准矩阵</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>标准编号与算法名</th>
+              <th>数学困难问题基础</th>
+              <th>核心应用场景</th>
+              <th>替代的传统算法</th>
+              <th>当前标准化与部署状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>FIPS 203（ML-KEM）</strong><br><span class="badge b-green">已正式发布</span></td>
+              <td>模块格（Module-Lattice，源自 CRYSTALS-Kyber）</td>
+              <td>通用密钥封装与安全密钥建立（TLS 1.3、VPN、云端传输加密）</td>
+              <td>RSA 密钥传输、ECDH</td>
+              <td>2024 年 8 月定稿；Chrome、Cloudflare、AWS 与主流 TLS 库已大规模启用 X25519+ML-KEM 混合模式。</td>
+            </tr>
+            <tr>
+              <td><strong>FIPS 204（ML-DSA）</strong><br><span class="badge b-green">已正式发布</span></td>
+              <td>模块格（源自 CRYSTALS-Dilithium）</td>
+              <td>主力数字签名、身份证书认证、软件代码签名与固件验证</td>
+              <td>RSA 签名、ECDSA、EdDSA</td>
+              <td>2024 年 8 月定稿；2026–2028 年进入 PKI 证书链、HSM 硬件安全模块与根证书改造核心期。</td>
+            </tr>
+            <tr>
+              <td><strong>FIPS 205（SLH-DSA）</strong><br><span class="badge b-green">已正式发布</span></td>
+              <td>无状态哈希（源自 SPHINCS+）</td>
+              <td>独立于格密码数学假设的保守备份数字签名，适用于固件与根信任锚</td>
+              <td>RSA/ECDSA（高可靠备份场景）</td>
+              <td>2024 年 8 月定稿；签名体积较大但抗数学突破鲁棒性极高，适合低频高价值签名。</td>
+            </tr>
+            <tr>
+              <td><strong>FIPS 206（FN-DSA）与 HQC</strong><br><span class="badge b-blue">推进定稿中</span></td>
+              <td>NTRU 格（Falcon）/ 编码理论（HQC）</td>
+              <td>紧凑签名体积场景（物联网/带宽受限协议）与非格类密钥封装备份</td>
+              <td>紧凑型 ECDSA / 格密码容灾备份</td>
+              <td>NIST 持续推进标准化与生态测试，确保一旦格密码出现理论弱点仍具备平滑切换能力（Crypto-Agility）。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="chart-box">
+        <div class="chart-title">图 3：NIST IR 8547、美国联邦民用系统与 NSA CNSA 2.0 强制迁移时间轴（2024–2035）</div>
+        <div class="chart-sub">对比国家级安全系统（NSS）与民用高价值资产的硬性合规节点，2027 年 1 月 1 日是首个刚性采购门槛</div>
+        <svg viewBox="0 0 760 225" role="img" aria-label="PQC迁移时间轴">
+          <rect x="20" y="16" width="720" height="192" fill="#ffffff" stroke="#e2e8f0" rx="8"/>
+          <!-- Main timeline bar -->
+          <line x1="60" y1="112" x2="700" y2="112" stroke="#cbd5e1" stroke-width="4" stroke-linecap="round"/>
+          <line x1="60" y1="112" x2="220" y2="112" stroke="#4f46e5" stroke-width="4" stroke-linecap="round"/>
+
+          <!-- Node 1: 2024.08 -->
+          <circle cx="80" cy="112" r="8" fill="#4f46e5"/>
+          <text x="80" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#3730a3">2024.08</text>
+          <text x="80" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">标准定稿</text>
+          <text x="80" y="154" text-anchor="middle" font-size="10" fill="#64748b">FIPS 203/204/205</text>
+          <text x="80" y="168" text-anchor="middle" font-size="10" fill="#64748b">正式发布</text>
+
+          <!-- Node 2: 2027.01 -->
+          <circle cx="235" cy="112" r="9" fill="#be123c"/>
+          <rect x="172" y="34" width="126" height="44" fill="#fff1f2" stroke="#fda4af" rx="5"/>
+          <text x="235" y="52" text-anchor="middle" font-size="11.5" font-weight="800" fill="#be123c">2027.01.01（近期红线）</text>
+          <text x="235" y="68" text-anchor="middle" font-size="10" fill="#881337">CNSA 2.0 新采购强制</text>
+          <text x="235" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">NSS 新购准入</text>
+          <text x="235" y="154" text-anchor="middle" font-size="10" fill="#64748b">国家安全系统新设备</text>
+          <text x="235" y="168" text-anchor="middle" font-size="10" fill="#64748b">强制支持 PQC</text>
+
+          <!-- Node 3: 2030.12 -->
+          <circle cx="400" cy="112" r="8" fill="#0f766e"/>
+          <text x="400" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#0f766e">2030 年底</text>
+          <text x="400" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">传统公钥弃用</text>
+          <text x="400" y="154" text-anchor="middle" font-size="10" fill="#64748b">联邦高价值资产完成</text>
+          <text x="400" y="168" text-anchor="middle" font-size="10" fill="#64748b">ML-KEM（FIPS 203）</text>
+
+          <!-- Node 4: 2031.12 -->
+          <circle cx="545" cy="112" r="8" fill="#b45309"/>
+          <text x="545" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#b45309">2031 年底</text>
+          <text x="545" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">签名全面迁移</text>
+          <text x="545" y="154" text-anchor="middle" font-size="10" fill="#64748b">联邦高价值资产完成</text>
+          <text x="545" y="168" text-anchor="middle" font-size="10" fill="#64748b">FIPS 204/205 签名</text>
+
+          <!-- Node 5: 2035 -->
+          <circle cx="675" cy="112" r="9" fill="#0f172a"/>
+          <text x="675" y="92" text-anchor="middle" font-size="12" font-weight="800" fill="#0f172a">2035 后</text>
+          <text x="675" y="138" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">传统公钥禁用</text>
+          <text x="675" y="154" text-anchor="middle" font-size="10" fill="#64748b">NIST IR 8547 禁止</text>
+          <text x="675" y="168" text-anchor="middle" font-size="10" fill="#64748b">RSA / ECC / DH</text>
+        </svg>
+        <div class="chart-note">数据来源：NIST IR 8547（Transition to Post-Quantum Cryptography Standards）、NSA CNSA 2.0 及美国联邦行政令公开时间表。</div>
+      </div>
+
+      <p>对大型金融机构、云服务商与硬件设备商而言，PQC 迁移并非“替换一行加密库代码”的软件升级，而是一项长达 5–8 年的基础设施换代工程：首要步骤是建立完整的<strong>密码学物料清单（CBOM）</strong>，盘点嵌入在旧版主机、HSM 加密机、物联网固件与第三方 API 中的 RSA/ECC 依赖；其次优先在传输层启用“经典 + PQC 混合密钥协商（Hybrid Mode）”以阻断 HNDL 窃密；最后在 2027–2030 年间逐步完成 PKI 证书体系与硬件加速卡的更替。这一周期将为加密敏捷性（Crypto-Agility）发现工具、下一代 HSM 与云端边缘网关带来持续数年的刚性替换需求。</p>
+    </section>
+
+    <!-- Section 7 -->
+    <section class="chapter" id="sec-7">
+      <div class="chapter-eyebrow">Section 07 · Unit Economics &amp; Interactive Calculators</div>
+      <h2>单位经济性（UE）与企业安全预算占比交互测算器</h2>
+      <p>网络安全投资长期面临“难以量化 ROI”的 CFO 拷问。在 2026 年平台化与 AI 自主防御普及后，企业安全支出的经济账正变得高度可测算：一方面，可通过<strong>“年度安全预算占 IT 支出比 × 预期年化泄露风险敞口（ALE）”</strong>评估防线投入的边际性价比；另一方面，在 SOC 运营侧，可通过<strong>“单条有效事件处置成本（Cost per Resolved Incident）”</strong>精确衡量自主 SOC 替代传统人工 L1/L2 团队的单位经济性拐点。</p>
+
+      <!-- Calculator 1 -->
+      <div class="calc-box">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 1：企业安全预算占比与 AI 防御 ROI 测算器</div>
+          <div class="calc-tag">基于 Gartner 支出基准与 IBM 数据泄露成本模型（单位：万美元）</div>
+        </div>
+        <div class="preset-row">
+          <button class="preset-btn active" data-preset="finance">金融/头部科技（高合规）</button>
+          <button class="preset-btn" data-preset="enterprise">中大型跨国制造/零售</button>
+          <button class="preset-btn" data-preset="growth">高成长 AI 原生独角兽</button>
+          <button class="preset-btn" data-preset="legacy">传统重资产/低防护基线</button>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>年度 IT 总预算 <span id="v-it">5,000 万美元</span></label>
+            <input type="range" id="in-it" min="500" max="50000" step="500" value="5000">
+          </div>
+          <div class="ctrl">
+            <label>安全预算占 IT 比例 <span id="v-secpct">12.0%</span></label>
+            <input type="range" id="in-secpct" min="3" max="22" step="0.5" value="12">
+          </div>
+          <div class="ctrl">
+            <label>单次重大泄露基准损失 <span id="v-breach">600 万美元</span></label>
+            <input type="range" id="in-breach" min="200" max="1500" step="50" value="600">
+          </div>
+          <div class="ctrl">
+            <label>未防护年均重大入侵概率 <span id="v-prob">24%</span></label>
+            <input type="range" id="in-prob" min="5" max="50" step="1" value="24">
+          </div>
+          <div class="ctrl">
+            <label>平台整合工具削减率 <span id="v-consol">25%</span></label>
+            <input type="range" id="in-consol" min="0" max="50" step="5" value="25">
+          </div>
+          <div class="ctrl">
+            <label>安全 AI 自动化覆盖率 <span id="v-aiauto">70%</span></label>
+            <input type="range" id="in-aiauto" min="0" max="100" step="5" value="70">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">年度安全预算总额</div>
+            <div class="calc-out-val highlight" id="out-secbud">$600 万</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">AI 防御后预期年化风险</div>
+            <div class="calc-out-val teal" id="out-ale">$68 万</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">平台化+AI 年化净节支</div>
+            <div class="calc-out-val" id="out-save">$226 万</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">安全投资风险回报比</div>
+            <div class="calc-out-val highlight" id="out-roi">1.38×</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="out-sec-insight">测算说明加载中...</div>
+      </div>
+
+      <!-- Calculator 2 -->
+      <div class="calc-box teal-theme">
+        <div class="calc-header">
+          <div class="calc-title">交互测算器 2：自主 SOC 告警降噪与单事件处置 UE 模型</div>
+          <div class="calc-tag">测算 AI 自主分诊（XSIAM / Charlotte AI / Purple AI）对传统 SOC 团队的单位成本重构</div>
+        </div>
+        <div class="calc-controls">
+          <div class="ctrl">
+            <label>日均原始安全告警量 <span id="v-alerts">4,000 条</span></label>
+            <input type="range" id="in-alerts" min="500" max="20000" step="500" value="4000">
+          </div>
+          <div class="ctrl">
+            <label>AI 自主归并/闭环率 <span id="v-autoclose">78%</span></label>
+            <input type="range" id="in-autoclose" min="10" max="95" step="2" value="78">
+          </div>
+          <div class="ctrl">
+            <label>遥测前置过滤降本率 <span id="v-telem">32%</span></label>
+            <input type="range" id="in-telem" min="0" max="60" step="2" value="32">
+          </div>
+          <div class="ctrl">
+            <label>单名分析师年综合人力成本 <span id="v-salary">14 万美元</span></label>
+            <input type="range" id="in-salary" min="6" max="25" step="1" value="14">
+          </div>
+          <div class="ctrl">
+            <label>传统 SIEM 年日志账单 <span id="v-siem">120 万美元</span></label>
+            <input type="range" id="in-siem" min="20" max="500" step="10" value="120">
+          </div>
+          <div class="ctrl">
+            <label>自主 SOC 平台年订阅费 <span id="v-plat">85 万美元</span></label>
+            <input type="range" id="in-plat" min="20" max="400" step="5" value="85">
+          </div>
+        </div>
+        <div class="calc-outputs">
+          <div class="calc-out">
+            <div class="calc-out-label">传统 SOC 年总成本</div>
+            <div class="calc-out-val" id="soc-old">$288 万</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">自主 SOC 年总成本</div>
+            <div class="calc-out-val teal" id="soc-new">$203 万</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">单条告警有效处置成本</div>
+            <div class="calc-out-val highlight" id="soc-unit">$1.39</div>
+          </div>
+          <div class="calc-out">
+            <div class="calc-out-label">年度综合 TCO 降幅</div>
+            <div class="calc-out-val teal" id="soc-drop">-29.5%</div>
+          </div>
+        </div>
+        <div class="calc-insight" id="soc-insight">测算说明加载中...</div>
+      </div>
+
+      <p>上述测算揭示了一个核心财务规律：自主 SOC 的经济拐点并非单纯靠“裁减 L1 分析师”，而是<strong>“前置遥测过滤削减 30%+ 日志账单”</strong>与<strong>“AI 自主闭环释放 75%+ 人工研判工时”</strong>的双轮共振。对于日均告警超过 3,000 条的中大型企业，传统按 GB 计费 SIEM 叠加纯人工倒班团队的单位处置成本已全面劣于平台化自主 SOC。</p>
+    </section>
+
+    <!-- Section 8 -->
+    <section class="chapter" id="sec-8">
+      <div class="chapter-eyebrow">Section 08 · Investment Thesis &amp; Tracking Signals</div>
+      <h2>核心判断、反证清单与 2027–2028 关键跟踪仪表盘</h2>
+      <p>以下 6 条核心判断基于 2025–2026 年公开财报、行业调研与监管文件推演，每条判断均配对可量化的<strong>反证/证伪条件</strong>，用于在 2027–2028 年动态校验行业拐点。</p>
+
+      <div class="trend-grid">
+        <div class="trend-card">
+          <span class="trend-num">判断 01</span>
+          <h4>非人身份（NHI）治理将在 2027 年成为增速最快的独立安全子类</h4>
+          <p><strong>一手证据：</strong>云原生与 Agentic 环境中 NHI 与人类比例已达 82:1–144:1，92% 的 AI 模型泄露与访问控制缺失直接相关，Palo Alto 拟 250 亿美元收购 CyberArk 已提前锁定身份控制面估值溢价。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若超大规模云厂商（AWS/Azure/GCP）将原生智能体短期令牌与跨云 NHI 治理免费打包进基础云 IAM，挤压独立身份安全厂商的溢价空间。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 02</span>
+          <h4>安全行业正式进入“3–4 家超级平台 + 极少数垂直创新”的寡头终局</h4>
+          <p><strong>一手证据：</strong>Palo Alto（114.8 亿美元）与 CrowdStrike（拟并购 Zscaler）通过百亿级并购打通端点、网络、身份与遥测，中腰部单点工具续约率与获客成本双双承压。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若欧美反垄断机构否决大型安全并购案，或某超级平台因过度集中再次爆发全球级单点宕机事件，迫使 CIO 强制推行多厂商冗余采购。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 03</span>
+          <h4>传统按 GB 计费 SIEM 加速被自主 SOC 替代，遥测管线成为新护城河</h4>
+          <p><strong>一手证据：</strong>AI 与云原生日志膨胀令传统 SIEM 账单难以为继；Palo Alto 收购 Chronosphere 并集成至 XSIAM 削减 30%+ 冗余日志，证明“前置过滤 + AI 研判”是唯一可扩展架构。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若自主 SOC 在复杂 APT 攻击中因大模型幻觉导致高误报/漏报率，引发大型金融客户回退至人工主导的传统 SIEM 审计流程。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 04</span>
+          <h4>边缘网络层将截获相当比例的 Agentic AI 运行时安全预算</h4>
+          <p><strong>一手证据：</strong>Cloudflare 年化营收跑道突破 30 亿美元，凭借全球边缘节点天然适合承担 AI 网关、提示词注入拦截、Bot/爬虫治理与低延迟 PQC 混合加密卸载。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若大型企业出于数据主权要求将核心 Agent 推理全面回迁至本地私有云，削弱公有边缘安全网关的流量覆盖率。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 05</span>
+          <h4>2027 年将是 PQC（后量子密码）从“试点测试”转向“预算放量”的元年</h4>
+          <p><strong>一手证据：</strong>NSA CNSA 2.0 规定 2027 年 1 月 1 日起国家安全系统新采购必须支持 PQC，NIST IR 8547 锁定 2030 弃用节点，将沿着国防—金融—电信—关键基础设施供应链逐级传导。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若主要监管机构因企业旧系统改造成本过高而推迟 2027/2030 强制期限，导致 PQC 预算释放节奏延后 2–3 年。</div>
+        </div>
+        <div class="trend-card">
+          <span class="trend-num">判断 06</span>
+          <h4>前沿模型安全治理从“自愿承诺”迈向“可审计的准入壁垒”</h4>
+          <p><strong>一手证据：</strong>US CAISI 与头部实验室签署评测 MoU、NIST 推进 SI RMF、Anthropic/OpenAI 绑定能力阈值与防线等级，合规评测能力正成为模型厂商进入政企与关键行业的前置门票。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若高能力开源权重模型完全绕开合规评测且在企业私有化场景实现零门槛替代，削弱闭源合规认证的商业议价力。</div>
+        </div>
+      </div>
+
+      <h3>2027–2028 关键跟踪仪表盘</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>核心跟踪维度</th>
+              <th>2026.12 基准状态</th>
+              <th>强化 / 看多触发阈值</th>
+              <th>证伪 / 预警阈值</th>
+              <th>跟踪频率</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>超级平台 NGS/AI ARR 增速</strong></td>
+              <td>PANW NGS ARR 91 亿美元（+63%）；CRWD ARR 破 62 亿美元</td>
+              <td>头部平台合并后有机 ARR 增速维持 ≥22%，且单客户模块采用数持续上行</td>
+              <td>并购整合摩擦导致客户流失，平台大单增速跌破 15%</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>企业安全预算占 IT 支出比</strong></td>
+              <td>全球支出 2,400–2,440 亿美元（同比 +11.6%–12.5%）</td>
+              <td>AI 安全与 PQC 驱动全行业安全预算占 IT 比例中枢上移 1.5–2.0 个百分点</td>
+              <td>宏观 IT 缩表叠加平台化降价，全球安全支出增速回落至 &lt;8%</td>
+              <td>半年度</td>
+            </tr>
+            <tr>
+              <td><strong>AI 泄露成本与自动化节支差</strong></td>
+              <td>AI 泄露均损 600 万美元；安全 AI 自动化平均减损近 200 万美元</td>
+              <td>广泛部署自主 SOC 的企业 MTTR 缩短至分钟级，泄露均损降幅扩大至 &gt;40%</td>
+              <td>针对自主 SOC 本身的对抗攻击成功导致防御系统误封核心业务</td>
+              <td>年度</td>
+            </tr>
+            <tr>
+              <td><strong>大型并购反垄断审批进展</strong></td>
+              <td>PANW-Chronosphere 已完成；PANW-CyberArk 与 CRWD-Zscaler 推进中</td>
+              <td>核心并购按期获批并兑现交叉销售协同，平台净留存率（NDR）回升至 115%+</td>
+              <td>欧美监管否决核心交易或附加严苛分拆条件，引发行业估值重构</td>
+              <td>月度</td>
+            </tr>
+            <tr>
+              <td><strong>CNSA 2.0 与 PQC 招标放量</strong></td>
+              <td>2027.01.01 采购红线临近，头部云/TLS 已部署混合 ML-KEM</td>
+              <td>2027 H1 金融与电信核心网开启规模化 CBOM 与 HSM/PKI 替换招标</td>
+              <td>硬件加密卡性能损耗过高或标准互操作故障引发大规模延期</td>
+              <td>季度</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 9 -->
+    <section class="chapter" id="sec-9">
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>一手资料与权威来源索引</h2>
+      <p>本报告所有市场规模、企业财报指标、威胁基准与密码学迁移时间表均源自以下可验证的一手官方发布、财报披露与权威标准机构文档：</p>
+      <ul class="ref-list">
+        <li><span class="ref-tag">基准</span>IBM Security (2025–2026). <em>Cost of a Data Breach Report</em>（全球泄露成本、AI 泄露溢价与自动化减损实证）.<br><a href="https://www.ibm.com/reports/data-breach" target="_blank" rel="noopener">https://www.ibm.com/reports/data-breach</a></li>
+        <li><span class="ref-tag">标准</span>OWASP GenAI Security Project. <em>OWASP Top 10 for LLM &amp; Agentic Applications</em>.<br><a href="https://genai.owasp.org/" target="_blank" rel="noopener">https://genai.owasp.org/</a></li>
+        <li><span class="ref-tag">调研</span>Cloud Security Alliance (CSA) &amp; Industry NHI Benchmarks. <em>Non-Human Identity Governance &amp; Agentic AI Access Control</em>.<br><a href="https://cloudsecurityalliance.org/" target="_blank" rel="noopener">https://cloudsecurityalliance.org/</a></li>
+        <li><span class="ref-tag">市场</span>Gartner (2025–2026). <em>Worldwide Information Security End-User Spending Forecast</em>.<br><a href="https://www.gartner.com/en/newsroom" target="_blank" rel="noopener">https://www.gartner.com/en/newsroom</a></li>
+        <li><span class="ref-tag">财报</span>Palo Alto Networks Investor Relations. <em>FY2026 Financial Results, NGS ARR &amp; Chronosphere / CyberArk Strategic Updates</em>.<br><a href="https://investors.paloaltonetworks.com/" target="_blank" rel="noopener">https://investors.paloaltonetworks.com/</a></li>
+        <li><span class="ref-tag">财报</span>CrowdStrike Investor Relations. <em>FY2026 &amp; Q3 FY2027 Financial Results, Falcon ARR &amp; Charlotte AI</em>.<br><a href="https://ir.crowdstrike.com/" target="_blank" rel="noopener">https://ir.crowdstrike.com/</a></li>
+        <li><span class="ref-tag">财报</span>Cloudflare Investor Relations. <em>FY2025 Annual Results &amp; 2026 Quarterly Revenue Run-Rate Disclosures</em>.<br><a href="https://cloudflare.net/" target="_blank" rel="noopener">https://cloudflare.net/</a></li>
+        <li><span class="ref-tag">财报</span>SentinelOne Investor Relations. <em>FY2026 Annual Results &amp; Singularity / Purple AI Disclosures</em>.<br><a href="https://investors.sentinelone.com/" target="_blank" rel="noopener">https://investors.sentinelone.com/</a></li>
+        <li><span class="ref-tag">标准</span>US NIST. <em>Post-Quantum Cryptography Standards (FIPS 203, FIPS 204, FIPS 205) &amp; NIST IR 8547 Transition Roadmap</em>.<br><a href="https://csrc.nist.gov/projects/post-quantum-cryptography" target="_blank" rel="noopener">https://csrc.nist.gov/projects/post-quantum-cryptography</a></li>
+        <li><span class="ref-tag">政策</span>US NIST &amp; CAISI. <em>AI Risk Management Framework (AI RMF), SI RMF Draft &amp; Frontier Model Evaluation Agreements</em>.<br><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">https://www.nist.gov/itl/ai-risk-management-framework</a></li>
+        <li><span class="ref-tag">治理</span>Anthropic &amp; OpenAI. <em>Responsible Scaling Policy (RSP) &amp; Preparedness Framework Official Documentation</em>.<br><a href="https://www.anthropic.com/responsible-scaling-policy" target="_blank" rel="noopener">https://www.anthropic.com/responsible-scaling-policy</a> · <a href="https://openai.com/safety/" target="_blank" rel="noopener">https://openai.com/safety/</a></li>
+        <li><span class="ref-tag">机构</span>UK AI Safety Institute (UK AISI). <em>Frontier AI Safety Evaluations &amp; Best Practices Framework</em>.<br><a href="https://www.aisi.gov.uk/" target="_blank" rel="noopener">https://www.aisi.gov.uk/</a></li>
+      </ul>
+    </section>
+
+  </main>
+</div>
+
+<div class="footer-note">
+  《AI安全与网络安全｜全球行业研究报告（2026年12月13日 V2 新增基线）》 · 纯静态离线单文件 HTML · 仅供产业研究与决策参考
+</div>
+
+<script>
+(function() {
+  // 1. Sidebar TOC Scroll Spy
+  const tocLinks = document.querySelectorAll('.toc a');
+  const sections = document.querySelectorAll('section.chapter');
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.getAttribute('id');
+          tocLinks.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-18% 0px -68% 0px', threshold: 0 });
+    sections.forEach(sec => observer.observe(sec));
+  }
+
+  // 2. Calculator 1: Enterprise Security Budget & AI Defense ROI
+  const presets = {
+    finance:    { it: 15000, secpct: 14.0, breach: 850, prob: 28, consol: 30, aiauto: 80 },
+    enterprise: { it: 5000,  secpct: 11.0, breach: 600, prob: 22, consol: 25, aiauto: 65 },
+    growth:     { it: 2000,  secpct: 13.5, breach: 500, prob: 26, consol: 35, aiauto: 85 },
+    legacy:     { it: 8000,  secpct: 6.0,  breach: 700, prob: 30, consol: 10, aiauto: 25 }
+  };
+
+  const elIt     = document.getElementById('in-it');
+  const elSecpct = document.getElementById('in-secpct');
+  const elBreach = document.getElementById('in-breach');
+  const elProb   = document.getElementById('in-prob');
+  const elConsol = document.getElementById('in-consol');
+  const elAiauto = document.getElementById('in-aiauto');
+
+  function updateSecCalc() {
+    const it     = parseFloat(elIt.value);        // 万美元
+    const secpct = parseFloat(elSecpct.value);    // %
+    const breach = parseFloat(elBreach.value);    // 万美元
+    const prob   = parseFloat(elProb.value) / 100;
+    const consol = parseFloat(elConsol.value) / 100;
+    const aiauto = parseFloat(elAiauto.value) / 100;
+
+    document.getElementById('v-it').textContent     = it.toLocaleString() + ' 万美元';
+    document.getElementById('v-secpct').textContent = secpct.toFixed(1) + '%';
+    document.getElementById('v-breach').textContent = breach.toLocaleString() + ' 万美元';
+    document.getElementById('v-prob').textContent   = Math.round(prob * 100) + '%';
+    document.getElementById('v-consol').textContent = Math.round(consol * 100) + '%';
+    document.getElementById('v-aiauto').textContent = Math.round(aiauto * 100) + '%';
+
+    const secBud = it * (secpct / 100);
+    // Baseline Annualized Loss Expectancy (ALE) without AI automation
+    const baseAle = breach * prob;
+    // AI automation reduces breach severity up to ~35% (consistent with IBM ~$2M/$6M mitigation) and cuts likelihood up to 45%
+    const residualLoss = breach * (1 - 0.35 * aiauto);
+    const residualProb = prob * (1 - 0.45 * aiauto) * (1 - Math.min(0.25, (secpct - 3) * 0.015));
+    const postAle = residualLoss * Math.max(0.02, residualProb);
+
+    const riskAvoided = Math.max(0, baseAle - postAle);
+    // Platform consolidation saves ~20% of overlapping tool spend proportional to consol ratio
+    const toolSave = secBud * consol * 0.28;
+    const totalBenefit = riskAvoided + toolSave;
+    const roi = secBud > 0 ? (totalBenefit / (secBud * 0.35)) : 0; // ROI on incremental modernization spend (~35% of budget)
+
+    document.getElementById('out-secbud').textContent = Math.round(secBud).toLocaleString() + ' 万美元';
+    document.getElementById('out-ale').textContent    = Math.round(postAle).toLocaleString() + ' 万美元';
+    document.getElementById('out-save').textContent   = Math.round(totalBenefit).toLocaleString() + ' 万美元';
+
+    const roiEl = document.getElementById('out-roi');
+    roiEl.textContent = roi.toFixed(2) + '×';
+    roiEl.className = 'calc-out-val ' + (roi >= 1.5 ? 'teal' : (roi >= 1.0 ? 'highlight' : 'warn'));
+
+    const ins = document.getElementById('out-sec-insight');
+    if (secpct < 8 && aiauto < 0.4) {
+      ins.textContent = '防御欠配预警：安全预算占比低于 8% 且安全 AI 覆盖不足 40%，预期年化泄露敞口高达 ' + Math.round(postAle).toLocaleString() + ' 万美元。建议优先整合冗余工具并将预算向身份治理（NHI）与自主 SOC 倾斜。';
+    } else if (roi >= 1.5) {
+      ins.textContent = '高效平台化回报区：通过 ' + Math.round(consol * 100) + '% 平台工具整合与 ' + Math.round(aiauto * 100) + '% 安全 AI 自动化，每年可规避风险损失并节省冗余软件开支合计 ' + Math.round(totalBenefit).toLocaleString() + ' 万美元，现代化投入回报比达 ' + roi.toFixed(2) + '×。';
+    } else {
+      ins.textContent = '均衡防御区：当前安全预算占比 ' + secpct.toFixed(1) + '% 符合中大型企业行业基准（10%–14%），进一步提升遥测整合与 AI 自动化覆盖率可显著压缩残余泄露敞口。';
+    }
+  }
+
+  document.querySelectorAll('.preset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.preset-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const p = presets[btn.dataset.preset];
+      elIt.value     = p.it;
+      elSecpct.value = p.secpct;
+      elBreach.value = p.breach;
+      elProb.value   = p.prob;
+      elConsol.value = p.consol;
+      elAiauto.value = p.aiauto;
+      updateSecCalc();
+    });
+  });
+
+  [elIt, elSecpct, elBreach, elProb, elConsol, elAiauto].forEach(el => el.addEventListener('input', updateSecCalc));
+  updateSecCalc();
+
+  // 3. Calculator 2: Autonomous SOC Unit Economics
+  const sAlerts    = document.getElementById('in-alerts');
+  const sAutoclose = document.getElementById('in-autoclose');
+  const sTelem     = document.getElementById('in-telem');
+  const sSalary    = document.getElementById('in-salary');
+  const sSiem      = document.getElementById('in-siem');
+  const sPlat      = document.getElementById('in-plat');
+
+  function updateSOC() {
+    const alerts    = parseFloat(sAlerts.value);
+    const autoclose = parseFloat(sAutoclose.value) / 100;
+    const telem     = parseFloat(sTelem.value) / 100;
+    const salary    = parseFloat(sSalary.value); // 万美元/人年
+    const siem      = parseFloat(sSiem.value);   // 万美元/年
+    const plat      = parseFloat(sPlat.value);   // 万美元/年
+
+    document.getElementById('v-alerts').textContent    = alerts.toLocaleString() + ' 条';
+    document.getElementById('v-autoclose').textContent = Math.round(autoclose * 100) + '%';
+    document.getElementById('v-telem').textContent     = Math.round(telem * 100) + '%';
+    document.getElementById('v-salary').textContent    = salary + ' 万美元';
+    document.getElementById('v-siem').textContent      = siem + ' 万美元';
+    document.getElementById('v-plat').textContent      = plat + ' 万美元';
+
+    // Assume 1 human analyst handles ~350 raw alerts/day (with basic rules) across 24/7 shift overhead
+    const oldHeadcount = Math.max(4, Math.ceil(alerts / 350));
+    const oldTotal = oldHeadcount * salary + siem;
+
+    // Autonomous SOC: remaining manual alerts = alerts * (1 - autoclose), min 2 senior L3 hunters
+    const newHeadcount = Math.max(2, Math.ceil((alerts * (1 - autoclose)) / 280));
+    const newSiemStorage = siem * (1 - telem) * 0.45; // residual archive/cold storage
+    const newTotal = newHeadcount * salary + newSiemStorage + plat;
+
+    const annualAlerts = alerts * 365;
+    const unitCost = (newTotal * 10000) / annualAlerts; // USD per alert
+    const dropPct = ((newTotal - oldTotal) / oldTotal) * 100;
+
+    document.getElementById('soc-old').textContent  = Math.round(oldTotal).toLocaleString() + ' 万美元';
+    document.getElementById('soc-new').textContent  = Math.round(newTotal).toLocaleString() + ' 万美元';
+    document.getElementById('soc-unit').textContent = unitCost.toFixed(2) + ' 美元';
+
+    const dropEl = document.getElementById('soc-drop');
+    dropEl.textContent = (dropPct <= 0 ? '' : '+') + dropPct.toFixed(1) + '%';
+    dropEl.className = 'calc-out-val ' + (dropPct <= -15 ? 'teal' : (dropPct <= 0 ? 'highlight' : 'danger'));
+
+    const ins = document.getElementById('soc-insight');
+    if (dropPct <= -15) {
+      ins.textContent = '显著降本增效：自主 SOC 将所需专职分析师由 ' + oldHeadcount + ' 人优化至 ' + newHeadcount + ' 名资深研判专家，叠加 ' + Math.round(telem * 100) + '% 遥测前置过滤，年化 TCO 净降 ' + Math.round(oldTotal - newTotal).toLocaleString() + ' 万美元（降幅 ' + Math.abs(dropPct).toFixed(1) + '%）。';
+    } else if (dropPct <= 0) {
+      ins.textContent = '平滑替代区间：年化总成本小幅下降 ' + Math.abs(dropPct).toFixed(1) + '%，核心价值体现在响应时间从小时级压降至分钟级，并释放团队精力投入主动威胁狩猎。';
+    } else {
+      ins.textContent = '规模临界提示：当前告警量偏低或平台订阅费相对较高，自主 SOC 总成本高出 ' + dropPct.toFixed(1) + '%。建议采用托管检测与响应（MDR）服务替代自建完整自主平台。';
+    }
+  }
+
+  [sAlerts, sAutoclose, sTelem, sSalary, sSiem, sPlat].forEach(el => el.addEventListener('input', updateSOC));
+  updateSOC();
+})();
+</script>
+</body>
+</html>
