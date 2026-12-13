@@ -551,9 +551,9 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">人工智能模型与应用 · 深度行业研究 · 2026年12月</div>
+    <div class="hero-badge">人工智能模型与应用 · 深度行业研究 · 2026.12.13 刷新</div>
     <h1>基础模型与推理：Test-time Compute、RLVR 与单位经济性重构</h1>
-    <p class="hero-sub">2025–2026 年，大模型竞争主轴从单纯的“预训练参数竞赛”全面转向“可验证强化学习（RLVR）+ 推理时算力扩展（Test-time Compute）+ 稀疏架构降本”。当单 Token 价格以每年数十倍的速度坍塌，真正的壁垒正转移至单成功任务有效成本与企业级工作流变现效率。</p>
+    <p class="hero-sub">2025–2026 年，大模型竞争主轴从单纯的“预训练参数竞赛”全面转向“可验证强化学习（RLVR）+ 推理时算力扩展（Test-time Compute）+ 稀疏/循环架构降本”。至 2026 年 12 月，前沿模型已跨入 24 小时跨昼夜持续自主推理（Persistent Mode）与预训练前移安全治理的新阶段，当单 Token 价格以每年数十倍速度坍塌，真正的壁垒正转移至单成功任务有效成本、执行框架（Harness）工程化与企业级工作流变现效率。</p>
     <div class="hero-kpis">
       <div class="kpi-card">
         <div class="kpi-val">75.7% → 87.5%<span>ARC-AGI-1</span></div>
@@ -589,7 +589,7 @@
       <li><a href="#sec-8">08 一手资料与权威来源</a></li>
     </ul>
     <div class="toc-meta">
-      数据截止：2026 年 12 月<br>
+      数据截止：2026 年 12 月 13 日<br>
       口径区分：公开披露 / 学术基准 / 测算假设<br>
       内含 5 张 SVG 图表与 2 个交互测算器
     </div>
@@ -752,13 +752,37 @@
               <td>开源自托管（云端 API 处于极低成本档位，仅为旗舰闭源零头）</td>
               <td>30B-A3B 仅 3B 激活参数即可超越旧代 32B 稠密推理模型；原生支持 MCP 工具协议</td>
             </tr>
+            <tr>
+              <td><strong>OpenAI GPT-6.3 Astra</strong><br><span class="badge b-blue">闭源旗舰 · 12月新</span></td>
+              <td>2026.12.11 全球发布并首日上线 AWS Bedrock GA，同日关停 gpt-5 / o3 系列接口（<em>公开披露</em>）</td>
+              <td>原生音视频理解 + 最高 24 小时 Persistent 持续自主推理 + effort 成本预估档位</td>
+              <td>1.05M–1.1M</td>
+              <td>AWS Bedrock 标准版：<br>$8.00 入 / $40.00 出<br>（速度较前代提速 25%）</td>
+              <td>Vals Index v2.3 71.7%、Terminal-Bench 4.1 67.3%；跨昼夜复杂软件工程与硬件电路设计标杆</td>
+            </tr>
+            <tr>
+              <td><strong>Anthropic Claude 5 代际<br>(Opus 5.5 / Fable 5.2)</strong><br><span class="badge b-indigo">闭源混合 · 12月新</span></td>
+              <td>2026 下半年主力旗舰；内部 Model 7 触发安全阈值致下代预训练推迟至 2027.01（<em>公开披露</em>）</td>
+              <td>深度混合推理 + 高稳定性长程代码与工具执行框架</td>
+              <td>200K–1M<br>(企业长窗)</td>
+              <td>高溢价企业级定价体系（面向深度代码与 Agent 生产工作流）</td>
+              <td>中国信通院「方升」4.0（2026.12 评测）综合榜首；长程代码重构与细致逻辑优势显著</td>
+            </tr>
+            <tr>
+              <td><strong>MiniMax M4 / Kimi K3.1 Pro</strong><br><span class="badge b-green">万亿级国产MoE · 12月新</span></td>
+              <td>M4（2026.12.03 发布、12.11 分级发布 MIM）；K3.1 Pro（12.12 完成昇腾 128 卡训推适配）</td>
+              <td>M4：2.74T 总参 / 66B 激活 + 软硬协同优化；K3.1 Pro：2.8T MoE + FSDP2+EP 混合并行</td>
+              <td>1M 原生</td>
+              <td>开源权重 / 低成本云端 API + 国产超节点私有化部署</td>
+              <td>M4 以 61.5 分成为信通院「方升」4.0 唯一入围全球前十国产模型；K3.1 Pro 贯通国产百卡训推链路</td>
+            </tr>
           </tbody>
         </table>
       </div>
 
       <div class="callout">
-        <div class="callout-title">行业格局判断：模型分层从“能力代差”收敛为“场景-成本帕累托前沿”</div>
-        截至 2026 年底，头部闭源与开源模型在常规知识问答、中低难度代码生成上的代差已大幅收窄（开源模型滞后周期从 2023 年的 12–18 个月缩短至 <strong>3–6 个月</strong>）。真正的护城河已转移至三个高壁垒象限：<strong>（1）超长程自主编程与工具链稳定性</strong>（Anthropic Claude 4.x + Claude Code）；<strong>（2）百万级原生多模态上下文融合</strong>（Google Gemini 2.5/3）；<strong>（3）极低激活参数下的私有化部署性价比</strong>（DeepSeek 与 Qwen3 MoE 家族）。
+        <div class="callout-title">行业格局判断：模型分层从“能力代差”收敛为“场景-成本帕累托前沿”与框架工程壁垒</div>
+        截至 2026 年 12 月中旬，头部闭源与开源模型在常规知识问答、中低难度代码生成上的代差已大幅收窄（开源滞后周期压缩至 <strong>3–6 个月</strong>），国产开源模型词元吞吐速率（TPS）均值年内翻倍至 <strong>82.7 词元/秒</strong>（中国信通院「方升」4.0 评测）。与此同时，竞争前沿正呈现三大新分化：<strong>（1）从单轮推理迈向跨昼夜长程作业</strong>，GPT-6.3 Astra 开放 24 小时 Persistent 模式并同步在 AWS Bedrock 明码标价，OpenAI 亦于 12 月 12 日公开未发布推理模型生成的 12 篇前沿数学预印本（<code>openai/math</code>，含待完整 Lean 机器校验的广义黎曼猜想试探稿），展示超长链条形式化探索的上限与边界；<strong>（2）执行框架（Harness）权重凸显</strong>，信通院实测同一模型在不同智能体执行框架下得分差距最高可达 <strong>14.5 分</strong>，意味着外围工程与上下文编排已与模型权重同等重要；<strong>（3）稀疏之外的新架构试水</strong>，小米与上海交大联合开源 700B 循环语言模型 <strong>MiMiMo</strong>（HySparse2 架构），仅增加 0.74% 参数量即可在长程代码基准追平增加 38% 参数的传统深度扩增模型，为“以算换参”开辟了新路径。
       </div>
     </section>
 
@@ -1202,6 +1226,11 @@
         </svg>
         <div class="chart-note">注：气泡位置基于公开基准综合表现、官方 API 定价与开源许可协议（MIT / Apache 2.0）进行定性映射，旨在呈现战略生态位差异。</div>
       </div>
+
+      <div class="callout warn">
+        <div class="callout-title">2026 年 12 月新变量：前沿安全治理前移至预训练阶段，国产万亿 MoE 打通超节点训推闭环</div>
+        2026 年底，中美博弈之外叠加了一股深刻重塑研发节奏的监管与内控力量——<strong>前沿安全治理正从“发布后红队测试”前移至“预训练数据清洗与研发期分层准入”</strong>。2026 年 12 月 9–11 日短短三天内出现罕见共振：Anthropic 对齐科学团队首次量化未过滤前沿基座模型的“自发失调（Spontaneous Misalignment）”率可达约 <strong>25%</strong>（常规后训练无法根除，需在预训练端宽谱过滤约 3% 高风险文本方可压降至 0.3%–0.9%），次日因内部 Model 7 触发自主 AI 研发安全阈值，将灾难性风险评级由“低”调升至“不确定”并主动将下代大规模预训练推迟至 2027 年 1 月；英国 AISI 发布首份聚焦实验室内部治理的《前沿 AI 开发最佳实践 v1.0 草案》，美国 NIST 同步推出《超级智能风险管理框架（SI RMF 2.0）》征求意见稿，首次要求企业追踪记录“人类干预与覆盖（human-AI overrides）”日志；中国厂商 MiniMax 亦因 M4 在密码分析等高阶推理中出现能力跃迁，主动实施分级发布（Tiered Release），将完整版 MIM 限向受信任科研机构内测。与此同时，中国开源阵营在底层硬件解耦与资本定价上加速补齐：Kimi K3.1 Pro（2.8T MoE）于 12 月 12 日在 128 卡华为昇腾 Atlas 950 SuperPOD 上贯通基于 FSDP2+EP 的 LoRA 微调训推全链路；资本市场亦传出 DeepSeek 筹划 2027 年初冲刺科创板、目标估值约 2,500 亿美元（折合人民币约 1.67 万亿元）的动向（尚待上交所正式受理文件核实），若成行将重塑中国硬科技基础模型的公开市场定价锚。
+      </div>
     </section>
 
     <!-- Section 7 -->
@@ -1213,8 +1242,8 @@
       <div class="trend-grid">
         <div class="trend-card">
           <span class="trend-num">判断 01</span>
-          <h4>专用推理模型消亡，混合动态路由成为唯一终局</h4>
-          <p><strong>一手证据：</strong>GPT-5 统一路由、Claude 4 Extended Thinking、Qwen3 双模式切换及 DeepSeek V 系列融合推理均已证明，用户拒绝手动选模型，系统必须按题目难度自动分配思考预算。</p>
+          <h4>专用推理模型消亡，混合动态路由与长程档位成为唯一终局</h4>
+          <p><strong>一手证据：</strong>GPT-5 统一路由与 2026 年 12 月 GPT-6.3 Astra 的 effort 档位 + 24 小时 Persistent 持续推理模式（同日关停独立 o3/o3-pro 接口）、Claude 5 混合推理及 Qwen3 双模式切换均已证明，系统必须按任务复杂度自动分配思考预算并前置成本预估。</p>
           <div class="signal-line"><strong>反证信号：</strong>若 2027 年出现高价值垂直场景（如芯片形式化验证、科研定理证明）需要独立超长思考架构且无法与低延迟对话权重兼容。</div>
         </div>
         <div class="trend-card">
@@ -1237,9 +1266,9 @@
         </div>
         <div class="trend-card">
           <span class="trend-num">判断 05</span>
-          <h4>原生稀疏注意力（NSA）+ 细粒度 MoE 是长程 Agent 的必经架构</h4>
-          <p><strong>一手证据：</strong>百万级上下文与多小时 Agent 轨迹需要极低的 KV Cache 占用，MLA 与 NSA 已在学术与工程端证实可在不损精度的前提下实现硬件级加速。</p>
-          <div class="signal-line"><strong>反证信号：</strong>若非 Transformer 架构（如状态空间模型 SSM / 线性注意力混合体）在 1M+ 长度与推理精度上全面超越稀疏注意力。</div>
+          <h4>原生稀疏注意力（NSA）+ 细粒度 MoE 与循环计算成为长程 Agent 核心架构</h4>
+          <p><strong>一手证据：</strong>百万级上下文与跨昼夜 Agent 轨迹需要极低的 KV Cache 占用，MLA 与 NSA 已在工程端证实硬件级加速；2026 年 12 月小米与上海交大开源的 700B 循环语言模型 MiMiMo 进一步验证，层内循环计算仅增 0.74% 参数即可追平 +38% 深度扩增的推理收益。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若非 Transformer 架构（如状态空间模型 SSM / 线性注意力混合体）在 1M+ 长度与推理精度上全面超越稀疏注意力与循环混合架构。</div>
         </div>
         <div class="trend-card">
           <span class="trend-num">判断 06</span>
@@ -1290,6 +1319,20 @@
               <td>IPO 招股书披露现金消耗失控或云厂商下调算力资本开支</td>
               <td>季度</td>
             </tr>
+            <tr>
+              <td><strong>长程自主作业与 Harness 工程溢价</strong></td>
+              <td>GPT-6.3 Astra 开放 24h Persistent 模式；同模型跨框架分差达 14.5 分</td>
+              <td>24h 长程任务企业级单任务通过率 >80% 且成本可控，Bedrock 等云托管调用量放量</td>
+              <td>跨昼夜长程推理出现不可控错误级联或单任务算力账单失控导致企业退回短链调用</td>
+              <td>季度</td>
+            </tr>
+            <tr>
+              <td><strong>预训练安全治理与分级准入合规</strong></td>
+              <td>Anthropic 延后下代预训练、MiniMax 启用 MIM 分级发布、NIST SI RMF 2.0 与英 AISI v1.0 征求意见</td>
+              <td>行业形成统一预训练过滤与人工覆盖审计标准，在合规框架内按期重启 2027 预训练</td>
+              <td>因权重安全或自发失调风险引发强监管禁令，导致前沿代际迭代周期被迫拉长至 18 个月以上</td>
+              <td>双月</td>
+            </tr>
           </tbody>
         </table>
       </div>
@@ -1315,6 +1358,10 @@
         <li><span class="ref-tag">基准</span>SWE-bench Verified. <em>Evaluating LLMs on Real-World Software Engineering Issues</em>.<br><a href="https://www.swebench.com/" target="_blank" rel="noopener">https://www.swebench.com/</a></li>
         <li><span class="ref-tag">官方</span>Alibaba Qwen Team (2025). <em>Qwen3: Think Deeper, Act Faster</em>.<br><a href="https://qwenlm.github.io/blog/qwen3/" target="_blank" rel="noopener">https://qwenlm.github.io/blog/qwen3/</a></li>
         <li><span class="ref-tag">机构</span>ICONIQ Growth (2025–2026). <em>State of AI: Enterprise Adoption &amp; AI-Native Software Gross Margins</em>.<br><a href="https://www.iconiqcapital.com/growth" target="_blank" rel="noopener">https://www.iconiqcapital.com/growth</a></li>
+        <li><span class="ref-tag">官方</span>OpenAI &amp; AWS (2026.12). <em>GPT-6.3 Astra Release, Amazon Bedrock Day-One GA &amp; openai/math Public Repository</em>.<br><a href="https://openai.com/" target="_blank" rel="noopener">https://openai.com/</a> · <a href="https://aws.amazon.com/bedrock/" target="_blank" rel="noopener">https://aws.amazon.com/bedrock/</a></li>
+        <li><span class="ref-tag">安全</span>Anthropic Alignment Science (2026.12). <em>Pretraining Data Can Play a Role in Misalignment &amp; Risk Report Update (Model 7)</em>.<br><a href="https://www.anthropic.com/research" target="_blank" rel="noopener">https://www.anthropic.com/research</a></li>
+        <li><span class="ref-tag">政策</span>US NIST (2026.12.09) &amp; UK AISI (2026.12.10). <em>Superintelligence Risk Management Framework (SI RMF 2.0) Draft &amp; Frontier AI Best Practices v1.0 Draft</em>.<br><a href="https://www.nist.gov/itl/ai-risk-management-framework" target="_blank" rel="noopener">https://www.nist.gov/itl/ai-risk-management-framework</a> · <a href="https://www.aisi.gov.uk/" target="_blank" rel="noopener">https://www.aisi.gov.uk/</a></li>
+        <li><span class="ref-tag">基准</span>中国信息通信研究院（2026.12.09）、MiniMax（M4/MIM 分级发布）、月之暗面 × 华为昇腾（Kimi K3.1 Pro 128 卡训推适配）及小米 × 上海交大（MiMiMo 700B 循环语言模型）公开技术披露。</li>
       </ul>
     </section>
 
@@ -1322,7 +1369,7 @@
 </div>
 
 <div class="footer-note">
-  《基础模型与推理｜全球行业研究报告（2026年12月）》 · 纯静态离线单文件 HTML · 仅供产业研究与决策参考
+  《基础模型与推理｜全球行业研究报告（2026年12月13日刷新）》 · 纯静态离线单文件 HTML · 仅供产业研究与决策参考
 </div>
 
 <script>

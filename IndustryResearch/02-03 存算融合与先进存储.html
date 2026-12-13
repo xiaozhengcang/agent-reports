@@ -488,7 +488,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026年12月</div>
+    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026年12月（2026.12.13 刷新）</div>
     <h1>存算融合与先进存储</h1>
     <p class="hero-sub">当 AI 推理与长上下文 Agentic 工作流全面撞上“内存墙”，存储芯片正从算力的附属品跃升为决定单卡 BOM 成本（占比超 65%）、集群吞吐上限与云厂商利润分配的核心枢纽。</p>
     <div class="hero-kpis">
@@ -527,7 +527,7 @@
       <li><a href="#sec-refs">9. 一手资料与信源</a></li>
     </ul>
     <div class="toc-meta">
-      数据口径截止：2026 年 12 月<br>
+      数据口径截止：2026 年 12 月 13 日<br>
       标注规范：明确区分「公开披露」「学术实验」与「测算假设」
     </div>
   </nav>
@@ -555,7 +555,7 @@
 
       <div class="callout">
         <div class="callout-title">本报告四大核心研究判断（截至 2026 年 12 月）</div>
-        <p><strong>判断一：HBM4 开启“存储逻辑化”新周期，寡头定价权延续至 2027 年。</strong>JEDEC JESD270-4 将位宽翻倍至 2048-bit 并引入先进逻辑代工基础晶粒（Base Die），单堆叠带宽跨过 2 TB/s，但晶圆消耗量为同容量 DDR5 的 3–4 倍。SK 海力士凭借 &gt;70% 良率守住 Vera Rubin 约 60%–70% 份额，三星借助自研 Base Die 与良率修复重回 33%–35% 区间，美光加速扩产至约 10 万片/月。</p>
+        <p><strong>判断一：HBM4 开启“存储逻辑化”新周期，寡头定价权延续至 2027 年，但 DRAM 与 NAND 结构性分化已全面显现。</strong>JEDEC JESD270-4 将位宽翻倍至 2048-bit 并引入先进逻辑代工基础晶粒（Base Die），单堆叠带宽跨过 2 TB/s，但晶圆消耗量为同容量 DDR5 的 3–4 倍。SK 海力士凭借 &gt;70% 良率守住 Vera Rubin 约 60%–70% 份额，三星借助自研 Base Die 与良率修复重回 33%–35% 区间，美光加速扩产至约 10 万片/月。2026 年 12 月高频实绩进一步印证这一格局：韩国 12 月前 10 天半导体出口额达 181.2 亿美元（同比暴增 243.8%，占总出口 48.1%），三星 Q4 主流 DRAM 合约价环比再涨约 20%、年内累涨高达 274.4%；与之形成鲜明反差的是，集邦咨询（TrendForce）于 12 月 MTS 2027 研讨会研判，2027 年 DRAM 合约价将延续温和上涨或高位持平，而 NAND Flash 受消费电子走弱与渠道去库拖累，全年均价预计回调 15%–20%，迫使三大原厂主动收缩 2027 年 NAND 晶圆扩产以保利润。</p>
         <p><strong>判断二：AI 加速卡已演变为“以显存为核心的封装系统”。</strong>B200 级单卡 BOM 中 HBM 与 CoWoS 封装合计占比达 65%–70%（行业测算）；Rubin 世代 HBM4 单价推升至 $3.0–$5.5/Gb，云厂商若不通过 FP4 量化与 KV Cache 分层卸载稀释显存占用，推理毛利将被直接挤压。</p>
         <p><strong>判断三：CXL 3.0 内存池化与近存计算（PNM）率先跨过商业化临界点，模拟存内计算（ReRAM-CIM）仍困于工具链。</strong>Astera Labs 2026 年 Q3 单季营收达 5.85 亿美元（同比 +154%，毛利率 &gt;72%）验证了高速互联与 CXL 生态的商业兑现；HBM4 定制 Base Die 承担轻量化近存计算成为务实路线，而模拟 CIM 受限于 ADC 功耗与 PyTorch 编译器适配，短期局限于端侧特定场景。</p>
         <p><strong>判断四：企业级 QLC SSD 正在系统性取代 HDD 成为 AI 数据湖底座。</strong>随着 Solidigm 122.88TB 与 Kioxia LC9 245.76TB 量产落地，全闪存数据湖凭借高读带宽与低机柜功耗成为 RAG 与 KV Cache 溢出的标配，推动 SK 海力士等原厂企业级 SSD 占 NAND 营收比重升至 60%–70%。</p>
@@ -872,7 +872,7 @@
 
       <div class="callout warn">
         <div class="callout-title">CXL 商业化现实校验：芯片已就绪，软件编排仍是最大摩擦</div>
-        <p>硬件层面，互联龙头 <strong>Astera Labs</strong> 的财报已给出最硬核的景气度验证（「公开披露」2025 财年营收 8.53 亿美元，同比 +115%；2026Q3 单季营收飙升至 5.849 亿美元，同比 +154%，TTM 营收达 15.5 亿美元，非 GAAP 毛利率超 72%）。但必须客观指出：Astera Labs 当前最大收入引擎是 Scorpio 智能织物交换芯片与 Aries Retimer，<strong>CXL 3.0 跨主机池化在非超大规模企业中的渗透依然缓慢</strong>——瓶颈在于 Linux 内核 NUMA 调度、跨节点故障隔离以及固件一致性生态尚未形成开箱即用标准，因此 2026–2027 年的量产落地仍高度集中于具备自研调度层的 Tier-1 云厂商（Azure、AWS、Google Cloud）。</p>
+        <p>硬件层面，互联龙头 <strong>Astera Labs</strong> 的财报已给出最硬核的景气度验证（「公开披露」2025 财年营收 8.53 亿美元，同比 +115%；2026Q3 单季营收飙升至 5.849 亿美元，同比 +154%，TTM 营收达 15.5 亿美元，非 GAAP 毛利率超 72%）。本土生态同样迎来关键商业兑现：2026 年 12 月 8 日，<strong>澜起科技（688008.SH）</strong>披露其 DDR5 第五子代 RCD、MRCD/MDB、PCIe 6.x/CXL 3.x Retimer 及 <strong>CXL 3.2 MXC</strong> 内存扩展控制器已在 AMD 第六代 EPYC（Venice）平台完成互操作验证，Q4 互连芯片在手订单攀升至 25 亿–27.9 亿元。但必须客观指出：Astera Labs 当前最大收入引擎是 Scorpio 智能织物交换芯片与 Aries Retimer，<strong>CXL 3.0/3.2 跨主机池化在非超大规模企业中的渗透依然缓慢</strong>——瓶颈在于 Linux 内核 NUMA 调度、跨节点故障隔离以及固件一致性生态尚未形成开箱即用标准，因此 2026–2027 年的量产落地仍高度集中于具备自研调度层的 Tier-1 云厂商（Azure、AWS、Google Cloud）。</p>
       </div>
     </section>
 
@@ -933,15 +933,15 @@
             <span class="card-title">HBM4 定制 Base Die（云端 PNM）</span>
             <span class="badge b-green">2026–2027 导入</span>
           </div>
-          <p>将部分轻量级 MAC 运算、KV Cache 压缩/索引与稀疏路由逻辑直接下沉至 HBM4 底部逻辑晶粒，无需改动上层 DRAM 阵列即可削减约 30%–50% 的无效跨芯片数据搬运。</p>
+          <p>将部分轻量级 MAC 运算、KV Cache 压缩/索引与稀疏路由逻辑直接下沉至 HBM4 底部逻辑晶粒，无需改动上层 DRAM 阵列即可削减约 30%–50% 的无效跨芯片数据搬运。2026 年 12 月韩国产业链进一步披露，SK 海力士正推进在下一代 HBM Base Die 中直接集成 AI 推理高频 MAC 运算单元的长期路线图（目标指向 2030 年前后商业化），同步撬动编译器与系统软件分工重构。</p>
           <div class="card-meta">代表阵营：NVIDIA + 台积电 + SK 海力士 / 三星定制逻辑层</div>
         </div>
         <div class="card">
           <div class="card-head">
-            <span class="card-title">LPDDR5X-PIM 与 GDDR6-AiM</span>
+            <span class="card-title">LPDDR5X-PIM、车规 LPDDR6 与 GDDR6-AiM</span>
             <span class="badge b-blue">端侧 / 推理卡试点</span>
           </div>
-          <p>在 DRAM Bank 旁嵌入向量计算单元。三星演示的 LPDDR5X-PIM 在保持标准外部引脚下可释放超 <strong>600 GB/s</strong> 内部 Bank 带宽，精准加速端侧大模型自回归 GEMV 解码。</p>
+          <p>在 DRAM Bank 旁嵌入向量计算单元。三星演示的 LPDDR5X-PIM 在保持标准外部引脚下可释放超 <strong>600 GB/s</strong> 内部 Bank 带宽，精准加速端侧大模型自回归 GEMV 解码；同时在端侧高带宽演进上，美光已于 2026 年 12 月 10 日业界率先向生态伙伴出样基于 1γ（1-gamma）EUV 节点的认证级车规 <strong>LPDDR6</strong>（带宽较 LPDDR5X 提升超 80%），为自动驾驶与物理 AI 构建低功耗高带宽存储底座。</p>
           <div class="card-meta">瓶颈：需定制运行时绕过传统 PyTorch 内存抽象层</div>
         </div>
         <div class="card">
@@ -968,11 +968,11 @@
       <div class="chapter-eyebrow">06 · Enterprise QLC SSD &amp; AI Data Lake</div>
       <h2>企业级 QLC SSD 爆发：全闪存 AI 数据湖如何重塑存储底座</h2>
       <p>当单机柜 GPU 算力密度迈向 Vera Rubin NVL72 级别，传统机械硬盘（HDD）已彻底无法满足多模态预训练数据喂送与实时 RAG 检索的吞吐要求——如果因为存储 IOPS 不足导致昂贵的 GPU 集群空转 15%，其算力折旧损失将远超硬盘采购差价。2025–2026 年，随着 321 层及以上 3D NAND 与 CBA（CMOS 直接键合至阵列）技术成熟，<strong>超大容量企业级 QLC SSD 迎来爆发式渗透</strong>。</p>
-      <p>标杆产品层面，<strong>Solidigm D5-P5336</strong> 将主流企业级 QLC 推升至 <strong>122.88TB</strong>，并通过固件优化解决长期被诟病的随机写寿命问题；<strong>铠侠（Kioxia）LC9 系列</strong>更是基于第 8 代 BiCS FLASH QLC 与 CBA 封装率先推出业界首款 <strong>245.76TB</strong> NVMe SSD。根据行业公开披露，2026 年企业级 SSD 占 SK 海力士（含 Solidigm）NAND 营收比重已攀升至 <strong>60%–70%</strong> 的历史高位，成为 NAND 板块核心利润奶牛。</p>
+      <p>标杆产品层面，<strong>Solidigm D5-P5336</strong> 将主流企业级 QLC 推升至 <strong>122.88TB</strong>，并通过固件优化解决长期被诟病的随机写寿命问题；<strong>铠侠（Kioxia）LC9 系列</strong>更是基于第 8 代 BiCS FLASH QLC 与 CBA 封装率先推出业界首款 <strong>245.76TB</strong> NVMe SSD。根据行业公开披露，2026 年企业级 SSD 占 SK 海力士（含 Solidigm）NAND 营收比重已攀升至 <strong>60%–70%</strong> 的历史高位，成为 NAND 板块核心利润奶牛。值得注意的是，随着 2026 年 12 月初消费级 512Gb TLC 现货价急跌逾 20%，三星、SK 海力士与美光已开始下调 2027 年 NAND 晶圆扩产节奏（其中 SK 海力士拟将 2027 年底 NAND 产能严控在约 45 万片/季），将资本开支集中于现有厂区向 V9（约 286 层）及 240+ 层企业级 AI SSD 的工艺升级；而 Omdia 测算逆势扩产的长江存储月产能有望在 2027 年底反超 SK 海力士，加速全球闪存供给格局洗牌。</p>
 
       <div class="callout teal">
-        <div class="callout-title">新杀手级场景：KV Cache 溢出卸载（KV-Cache Offloading）</div>
-        <p>过去 QLC SSD 的痛点在于写入寿命（DWPD 通常为 0.3–0.6），而大模型长上下文推理的 <strong>KV Cache 溢出卸载与 RAG 向量库检索恰好是高度“读密集型（Read-Centric）”</strong>负载（读写比常超过 90:10）。将历史多轮对话与企业知识库的 KV Cache 持久化至 PCIe Gen5 QLC SSD，单盘 14 GB/s 的读带宽与微秒级时延既避免了重复 Prefill 计算，又将每 GB 缓存成本从 HBM 的 $30 骤降至 $0.10 量级。</p>
+        <div class="callout-title">新杀手级场景：KV Cache 溢出卸载（KV-Cache Offloading）与“以存代算”开源验证</div>
+        <p>过去 QLC SSD 的痛点在于写入寿命（DWPD 通常为 0.3–0.6），而大模型长上下文推理的 <strong>KV Cache 溢出卸载与 RAG 向量库检索恰好是高度“读密集型（Read-Centric）”</strong>负载（读写比常超过 90:10）。将历史多轮对话与企业知识库的 KV Cache 持久化至 PCIe Gen5 QLC SSD，单盘 14 GB/s 的读带宽与微秒级时延既避免了重复 Prefill 计算，又将每 GB 缓存成本从 HBM 的 $30 骤降至 $0.10 量级。2026 年 12 月 12 日，<strong>MiniMax</strong> 在昇腾开源软件大会上进一步给出工程实证：其开源分级缓存框架 <strong>MFlashKV</strong> 完成昇腾 950DT 深度适配，支持 AI Vector Core（AIV）经 UDMA 直接向本地 NVMe SSD 发起批量读写，使冷 KV Cache 存储成本大幅削减约 99%；叠加 MSA2 稀疏注意力后，实现单 Token KV 容量降 4 倍、Prefill 吞吐升 4.48 倍、Decode 吞吐升 8 倍，标志着“以存代算”正从架构构想走向软硬件协同落地。</p>
       </div>
 
       <!-- Interactive Calculator 2 -->
@@ -1133,22 +1133,22 @@
           <div class="signal-line"><strong>跟踪指标：</strong>TrendForce 季度 HBM4 合约价环比增速转负；SK 海力士存货周转天数连续两季回升。</div>
         </div>
         <div class="trend-card">
-          <span class="trend-num">SIGNAL 02 · 算法通缩冲击</span>
-          <h4>极稀疏 MoE、MLA 与 2-bit 量化削弱显存弹性</h4>
-          <p>若 DeepSeek 式多头潜在注意力（MLA）、线性注意力或亚 4-bit 量化在 2027 年成为推理默认范式，单并发 KV Cache 占用再压缩 70%–80%，可能拉平 HBM 容量升级斜率并延缓 CXL 内存池采购。</p>
-          <div class="signal-line"><strong>跟踪指标：</strong>主流推理框架（vLLM/TensorRT-LLM）默认 KV 压缩率及云厂商单卡平均 HBM 配置增速。</div>
+          <span class="trend-num">SIGNAL 02 · 算法通缩与卸载冲击</span>
+          <h4>极稀疏 MoE、MLA 与 SSD 分级卸载削弱 HBM 需求斜率</h4>
+          <p>若 DeepSeek 式多头潜在注意力（MLA）、亚 4-bit 量化与类似 MiniMax MFlashKV 的 NVMe SSD 冷 KV 直连卸载在 2027 年大规模进入商业云生产集群，单并发显存占用被压缩 70%–80% 以上，可能显著拉平 HBM 容量升级斜率，同时把增量预算向高吞吐企业级 QLC SSD 转移。</p>
+          <div class="signal-line"><strong>跟踪指标：</strong>主流推理框架（vLLM/TensorRT-LLM/MFlashKV）长上下文生产尾延迟表现及企业级 QLC SSD 采购放量。</div>
         </div>
         <div class="trend-card">
           <span class="trend-num">SIGNAL 03 · 生态落地滞后</span>
-          <h4>CXL 3.0 跨机柜池化软件栈未能跨过企业级门槛</h4>
-          <p>若 Linux 内核 NUMA 编排与多主机故障域隔离在 2027 年仍无法标准化，CXL 将长期停留在“单机容量扩展（2.0）”而非“跨机池化（3.0）”，限制 Astera Labs 与 CMM 模组的天花板。</p>
-          <div class="signal-line"><strong>跟踪指标：</strong>AWS/Azure/GCP 公开推出基于 CXL 3.0 池化的通用推理实例；OCP 固件标准冻结进度。</div>
+          <h4>CXL 3.0/3.2 跨机柜池化软件栈未能跨过企业级门槛</h4>
+          <p>尽管澜起科技 CXL 3.2 MXC 等芯片已在下一代服务器平台完成验证并斩获近 28 亿元 Q4 互连订单，但若 Linux 内核 NUMA 编排与多主机故障域隔离在 2027 年仍无法标准化，CXL 将长期停留在“单机容量扩展（2.0）”而非“跨机池化（3.0/3.2）”，限制互联芯片商的远期天花板。</p>
+          <div class="signal-line"><strong>跟踪指标：</strong>AWS/Azure/GCP 公开推出基于 CXL 3.0/3.2 池化的通用推理实例；澜起科技年报 MXC 收入确认占比。</div>
         </div>
         <div class="trend-card">
-          <span class="trend-num">SIGNAL 04 · 地缘与封装瓶颈</span>
-          <h4>CoWoS-L 产能与出口管制重构区域供应链</h4>
-          <p>HBM4 与先进逻辑 Base Die 高度依赖台积电先进制程及 CoWoS-L 封装；若地缘管制进一步收紧 HBM 设备/封装出口，海外供应链与本土自主（长鑫 + 本土封测）将加速形成双轨标准。</p>
-          <div class="signal-line"><strong>跟踪指标：</strong>TSMC CoWoS 月产能爬坡公告；长鑫科技科创板上市后先进封装与 HBM 研发资本开支占比。</div>
+          <span class="trend-num">SIGNAL 04 · 地缘分化与双轨封测</span>
+          <h4>CoWoS-L 产能、供应链地域重构与国产龙头资本纪律</h4>
+          <p>高端存储正加速呈现“先进封装锚定核心区、常规封测外移东南亚”的双轨布局：2026 年 12 月 SK 海力士董事会批准在马来西亚新建约 33 万平方米常规 DRAM/NAND 封测厂（预计 2028 年投运），而将 HBM 先进封装保留在韩国本土与美国印第安纳。国内方面，长鑫科技（688825.SH）于 12 月 9 日高票通过最高 50 亿元回购并拟将至多 40 亿元直接注销减资，凸显充沛现金流，但国产存储长期盈利仍受 DDR5 合约价周期与先进制程折旧约束。</p>
+          <div class="signal-line"><strong>跟踪指标：</strong>TSMC CoWoS 月产能爬坡与 SK 海力士海外基建进展；长鑫科技 HBM 客户验证披露及 2027Q1 DRAM/NAND 合约价剪刀差。</div>
         </div>
       </div>
     </section>
@@ -1204,12 +1204,24 @@
           <span class="ref-src">Counterpoint 季度追踪（SK 海力士、三星、美光 HBM 营收份额变动）</span>
         </li>
         <li>
-          <a href="https://www.cxmt.com/" target="_blank" rel="noopener">长鑫科技（CXMT）官方网站与产品平台发布</a>
-          <span class="ref-src">长鑫科技官方披露（G5 平台、DDR5/LPDDR6 商用及本土服务器内存供应）</span>
+          <a href="https://www.cxmt.com/" target="_blank" rel="noopener">长鑫科技（CXMT / 688825.SH）官方披露与 2026 年 12 月回购减资决议</a>
+          <span class="ref-src">长鑫科技公开披露（G5 平台、DDR5/LPDDR6 商用及最高 50 亿元回购注销减资方案）</span>
+        </li>
+        <li>
+          <a href="https://www.trendforce.com/" target="_blank" rel="noopener">TrendForce MTS 2027 存储产业趋势研讨会与 2026Q4 合约价追踪</a>
+          <span class="ref-src">集邦咨询（2026 年 12 月研判：三星 Q4 DRAM 累涨 274.4%、2027 年 DRAM 续稳 vs NAND 回调 15%–20%）</span>
+        </li>
+        <li>
+          <a href="https://www.montage-tech.com/" target="_blank" rel="noopener">澜起科技（688008.SH）2026 年 12 月投资者关系活动记录表</a>
+          <span class="ref-src">澜起科技官方披露（DDR5 第五子代 RCD、CXL 3.2 MXC 通过 AMD Venice 平台验证，Q4 互连订单 25–27.9 亿元）</span>
+        </li>
+        <li>
+          <a href="https://www.customs.go.kr/" target="_blank" rel="noopener">Korea Customs Service — 2026 年 12 月上旬半导体出口高频监测数据</a>
+          <span class="ref-src">韩国关税厅（2026 年 12 月 1–10 日半导体出口 181.2 亿美元，同比 +243.8%，占总出口 48.1%）</span>
         </li>
       </ul>
       <div class="footer-note">
-        研究报告生成时间：2026 年 12 月 ｜ 本文件为纯静态单文件离线 HTML，无外部 CDN 依赖，仅供产业研究与架构分析参考。
+        研究报告生成时间：2026 年 12 月（2026 年 12 月 13 日刷新） ｜ 本文件为纯静态单文件离线 HTML，无外部 CDN 依赖，仅供产业研究与架构分析参考。
       </div>
     </section>
 

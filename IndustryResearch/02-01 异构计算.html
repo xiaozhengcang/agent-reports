@@ -536,9 +536,9 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026年12月</div>
+    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026.12.13 刷新</div>
     <h1>异构计算：机柜级算力工厂、云厂 ASIC 博弈与每瓦特 Token 经济学</h1>
-    <p class="hero-sub">截至 2026 年底，全球 AI 算力基础设施已从“单卡 FLOPS 竞赛”全面迈入“机柜级液冷互联 + 内存带宽 + 电力效率”的系统工程阶段。本报告基于 2025–2026 年最新一手财报、架构白皮书与供应链数据，系统拆解通用 GPU、云厂自研 ASIC、SRAM 专用推理芯片、端侧 NPU 及软件栈的商业边界与单位经济性。</p>
+    <p class="hero-sub">截至 2026 年 12 月，全球 AI 算力基础设施已从“单卡 FLOPS 竞赛”全面迈入“机柜级 800V 直流/无水液冷 + HBM4 带宽 + 全球供应链合规”的系统工程阶段。随着 SEMI 将 2026 年全球半导体设备销额预期上调至 1,820 亿美元、美国 BIS 将出口管制延伸至背面供电（BSPD）EDA 工具链以及国产昇腾芯片年出货突破百万片并全量解耦开源软件栈，本报告系统拆解通用 GPU、云厂自研 ASIC、SRAM 推理芯片、端侧 NPU 及软硬件生态的商业边界与单位经济性。</p>
     <div class="hero-kpis">
       <div class="kpi-card">
         <div class="kpi-val">~$20B<span>首季放量</span></div>
@@ -574,7 +574,7 @@
       <li><a href="#ch8">08 · 2027–2030 研判与一手资料</a></li>
     </ul>
     <div class="toc-meta">
-      数据截至：2026 年 12 月<br>
+      数据截至：2026 年 12 月 13 日<br>
       方法论：公开披露 / 学术实验 / 测算假设严格区分<br>
       交互组件：2 个 TCO 实时测算器 + 5 张矢量图
     </div>
@@ -614,7 +614,7 @@
       <div class="chapter-eyebrow">Section 02 · General-Purpose GPU & Supernode</div>
       <h2>通用 GPU 双雄：NVIDIA Vera Rubin 领跑与 AMD Helios 破局</h2>
       <p>2025–2026 年，NVIDIA 严格兑现了“一年一代”的架构迭代节奏，将竞争对手拖入极高强度的工程与供应链消耗战。2025 年下半年至 2026 年中，<strong>Blackwell Ultra（GB300 NVL72）</strong>凭借单卡 288GB HBM3E（较 B200 扩容 50%，8 TB/s 带宽）与约 15 PFLOPS 稠密 FP4 算力，迅速取代早期 GB200 成为 Blackwell 营收主力（公开披露）。</p>
-      <p>2026 年 8–9 月，<strong>Vera Rubin（VR200 / Rubin NVL72）</strong>正式开启大规模量产交付，集成 TSMC 3nm 工艺 Rubin GPU、Vera CPU、NVLink 6 交换芯片、ConnectX-9 SuperNIC 与 BlueField-4 DPU。单颗 Rubin GPU 搭载 8 堆栈 288GB HBM4（带宽跃升至 19.2–22 TB/s），NVFP4 推理算力达 ~50 PFLOPS（较早期 Blackwell 提升约 5 倍）。据公开财报与行业机构追踪，Vera Rubin 在首个放量季度即贡献约 <strong>200 亿美元</strong>营收，推动 NVIDIA 数据中心业务占比维持在 ~93% 高位，公司单季总营收突破 1,000 亿美元大关；行业测算受 HBM4 与先进封装涨价影响，VR200 整机柜基准 ASP 逼近 780 万美元（测算假设/行业估算）。</p>
+      <p>2026 年 8–9 月，<strong>Vera Rubin（VR200 / Rubin NVL72）</strong>正式开启大规模量产交付，集成 TSMC 3nm 工艺 Rubin GPU、Vera CPU、NVLink 6 交换芯片、ConnectX-9 SuperNIC 与 BlueField-4 DPU。单颗 Rubin GPU 搭载 8 堆栈 288GB HBM4（带宽跃升至 19.2–22 TB/s），NVFP4 推理算力达 ~50 PFLOPS（较早期 Blackwell 提升约 5 倍）。据公开财报与行业机构追踪，Vera Rubin 在首个放量季度即贡献约 <strong>200 亿美元</strong>营收，推动 NVIDIA 数据中心业务占比维持在 ~93% 高位，公司单季总营收突破 1,000 亿美元大关；行业测算受 HBM4 与先进封装涨价影响，VR200 整机柜基准 ASP 逼近 780 万美元（测算假设/行业估算）。值得关注的是，2026 年 12 月围绕芯片出口管制与防走私审查，NVIDIA 正筹划针对特定敏感区域云客户推出 Vera Rubin<strong>“端到端合规租赁”</strong>模式——保留整机柜硬件全生命周期所有权，并绑定现场核查与 Fleet Intelligence 遥测追踪；同期服务器商 Supermicro 亦宣布整合 DCBBS 托管与 AI 故障预测运维，面向万卡集群首次给出 <strong>99.9% 硬件可用性 SLA</strong> 承诺，标志着算力交付正从“卖硬件”加速转向“合规管控 + 全生命周期可用性服务”。</p>
       <p>面对 NVIDIA 的封闭全栈帝国，<strong>AMD</strong> 在 2025–2026 年完成了从“单卡性价比替代”向“开放标准机柜级对抗”的跃迁：过渡主力 <strong>Instinct MI355X（CDNA 4，TSMC 3nm+6nm）</strong>提供与 GB300 对齐的 288GB HBM3E 与 8 TB/s 带宽（FP4 约 20.1 PFLOPS），已在 Oracle Cloud 等一线云厂大规模部署并承接 DeepSeek-R1 等重推理负载；而面向 2026 下半年至 2027 年的旗舰 <strong>Helios 机柜 + MI400 系列（CDNA 5，TSMC 2nm）</strong>，通过双倍宽度液冷机柜集成 <strong>72 颗 MI455X GPU</strong>（单卡高达 432GB HBM4、19.6 TB/s 带宽），整柜聚合 <strong>31 TB 统一 HBM4 内存</strong>与 <strong>2.9 ExaFLOPS FP4 算力</strong>，并依托开放标准 <strong>UALink</strong>（Scale-up）与 <strong>UltraEthernet</strong>（Scale-out）赢得 OpenAI、Anthropic 与 Meta 的吉瓦级锚定订单（公开披露）。</p>
       <p>与此同时，在出口管制与国产算力自主化约束下，<strong>华为昇腾 Ascend 910C + CloudMatrix 384</strong> 展现了极致的“系统工程换单卡制程”路径：通过全对等、无阻塞的 <strong>Unified Bus（UB）统一总线</strong>，将 384 颗昇腾 910C NPU 与 192 颗鲲鹏 CPU 互联为单一超节点（学术论文/公开披露），在 MoE 大模型通信密集型推理场景下，以更高的单柜功耗换取了对标海外顶级 NVL72 机柜的集群级吞吐能力。</p>
 
@@ -943,6 +943,11 @@
         </svg>
         <div class="chart-note">整理来源：PyTorch、OpenAI Triton、AMD ROCm 7.0+ 与 NVIDIA 开发者生态文档（2025–2026）。</div>
       </div>
+
+      <div class="callout">
+        <div class="callout-title">2026 年 12 月国产异构软件生态拐点：昇腾出货破百万片并实现软件栈全量解耦开源</div>
+        软件抽象层的松动同样正在中国算力生态加速兑现。2026 年 12 月 12 日，华为披露 2026 年<strong>昇腾 AI 芯片年发货量突破 100 万片</strong>（超出年初预期，同期华为全年营收有望首破 1 万亿元人民币，并提出未来 5 年 10 倍增长、维持近乎一年一代算力翻倍的目标）；同日召开的“2026 昇腾开源软件大会”正式宣布<strong>昇腾软件栈完成全量解耦开源</strong>，全面对齐 Triton、PyTorch、vLLM 与 SGLang 等国际主流开源社区，支撑 384 超节点集群并向 10T 级参数预训练演进。现场 MiniMax、DeepSeek、Kimi 与中电信星辰大模型集中展示了基于昇腾原生算子与超节点的联合调优实绩，标志着国产算力正跨过“硬件可用”进入“降低跨栈迁移摩擦”的生态攻坚期（后续仍需第三方万卡集群有效算力利用率 MFU 实测检验）。
+      </div>
     </section>
 
     <!-- Chapter 5 -->
@@ -1115,6 +1120,14 @@
         </svg>
         <div class="chart-note">数据来源：供应链追踪机构（SiliconAnalysts、TrendForce、ClusterBid 2025–2026 公开统计与估算）。</div>
       </div>
+
+      <div class="callout">
+        <div class="callout-title">2026 年 12 月供应链四重硬变量：装备大周期、背面供电管制、外围元件涨价与 800V/无水冷基建</div>
+        <p><strong>① 上游装备创纪录与 2nm 新势力追赶：</strong>SEMI 于 12 月 9 日在 SEMICON Japan 2026 大幅上调 2026 年全球半导体制造设备销售额预期至 <strong>1,820 亿美元</strong>（同比跳增 35.1%，预计 2028 年达 2,790 亿美元）；日本 2nm 代工厂 Rapidus 同期发布基于 NVIDIA Omniverse 的全物理制造数字孪生平台 <strong>RAPIDUS DREAM</strong>，加速北海道 IIM-1 工厂 2027 年试产客户验证。</p>
+        <p><strong>② 美国 BIS 管制首次精准切入背面供电（BSPD）工具链：</strong>12 月 11 日，美国商务部 BIS 公示临时最终规则（12 月 15 日生效），首次对专门用于 2nm/A16/18A 时代<strong>背面供电（BSPD）</strong>的 EDA 设计软件及相关工艺配方实施全球许可管制（豁免已制成物理芯片成品），直接抬升非美先进制程的供应链合规门槛。</p>
+        <p><strong>③ AI 景气度向外围芯片全面传导涨价：</strong>10 月以来，Power Integrations、Semtech、Altera、国科微、NXP、ST、南亚科、AMD 及 Microchip 等十余家厂商密集发布涨价函（部分产线年内第 3–4 轮调价），算力红利正由核心 GPU 向电源管理（PMIC）、FPGA、接口模拟与利基存储扩散。</p>
+        <p><strong>④ 电力与零水耗散热独立资本化：</strong>Soluna 与 Applied Digital 完成得州 Project Dorothy 3 合资交割并签下 <strong>10.53 亿美元</strong> 10 年期 52.8 MW 风电直连算力租约；采用超临界 CO₂ 火箭热管理技术的无水冷独角兽 <strong>Karman Industries</strong> 获谷歌与微软参投 3.2 亿美元 B 轮（估值 16 亿美元）并投产加州 <strong>2 GW</strong> 零水耗 HPU 工厂；伟创力（Flex）获批分拆云与电力基建业务 <strong>Axiom（AXM）</strong> 于 2027 年 1 月登陆纳斯达克；国内方面，华为全面推进 <strong>800V 高压直流</strong>高密 AIDC 架构，同飞股份亦拟投 6.5 亿元建设河北三河智算液冷基地。</p>
+      </div>
     </section>
 
     <!-- Chapter 7 -->
@@ -1249,15 +1262,15 @@
         </div>
         <div class="trend-card">
           <span class="trend-num">研判 02 · 架构演进</span>
-          <h4>光互连（CPO/OCS）与液冷成为机柜级算力的刚性标配</h4>
-          <p>随着单卡功耗突破 1,500–2,000W、机柜功率迈向 150–300 kW+，传统风冷与长距离铜缆已触及物理极限。无论是 NVIDIA Rubin NVL72、AMD Helios 还是 Google TPU OCS 集群，高密度液冷、224G/448G 高速互连与光电共封装（CPO）将在 2027–2028 年成为决定集群扩展效率的胜负手。</p>
-          <div class="signal-line"><strong>反证信号：</strong>若 3D 堆叠与低比特稀疏计算大幅压低单机柜功率密度，延缓 CPO 在 Scale-up 域的商业化进度。</div>
+          <h4>光互连（CPO/OCS）、800V 直流与零水耗液冷成为机柜级刚性标配</h4>
+          <p>随着单卡功耗突破 1,500–2,000W、机柜功率迈向 150–300 kW+，传统风冷、低压配电与长距离铜缆已触及物理极限。2026 年 12 月华为全面推进 800V 高压直流 AIDC、Flex 分拆电力业务 Axiom 上市、谷歌/微软重注 Karman 2 GW 无水冷工厂，均印证供配电、零水耗热管理与 224G/448G CPO 光互连将成为 2027–2028 年集群扩展的胜负手。</p>
+          <div class="signal-line"><strong>反证信号：</strong>若 3D 堆叠与低比特稀疏计算大幅压低单机柜功率密度，延缓 CPO 与 800V/无水冷的大规模替代节奏。</div>
         </div>
         <div class="trend-card">
           <span class="trend-num">研判 03 · 价值链议价</span>
-          <h4>上游硬瓶颈（CoWoS-L + HBM4 + ASIC 服务）享有最高确定性</h4>
-          <p>下游大模型 API 价格持续通缩（2026 年主流 120B 级模型输出已跌破 $0.60–$0.75/1M Tokens），但上游物理供给高度集中。TSMC 先进封装、SK 海力士/美光 HBM4 堆栈以及博通/Marvell 的定制 ASIC 收费站，具备跨越单一芯片胜负周期的穿越能力。</p>
-          <div class="signal-line"><strong>反证信号：</strong>2027–2028 年 HBM4 良率超预期跃升叠加三星/美光激进扩产导致 HBM 价格战，或 CoWoS 产能过剩。</div>
+          <h4>上游硬瓶颈（设备/CoWoS-L/HBM4/ASIC 服务）与合规壁垒享有高确定性</h4>
+          <p>下游大模型 API 价格持续通缩，但上游物理供给高度集中——SEMI 测算 2026 全球半导体设备销额同比飙升 35.1% 至 1,820 亿美元，外围电源/模拟芯片亦进入密集涨价周期。TSMC 先进封装、HBM4 堆栈、博通/Marvell 定制 ASIC 及上游装备具备穿越单一芯片胜负周期的能力，但 BIS 背面供电 EDA 全球管制与芯片合规租赁模式正重塑地缘交付边界。</p>
+          <div class="signal-line"><strong>反证信号：</strong>2027–2028 年 HBM4 良率超预期跃升引发价格战，或 BIS 许可审批收紧导致先进制程工具链与代工产能错配。</div>
         </div>
         <div class="trend-card">
           <span class="trend-num">研判 04 · 软件去溢价</span>
@@ -1283,6 +1296,10 @@
         <li>Huawei / arXiv — CloudMatrix 384 Supernode Architecture for Large-Scale MoE Serving (arXiv Preprint, 2025): <a href="https://arxiv.org/abs/2506.12708" target="_blank" rel="noopener">https://arxiv.org/abs/2506.12708</a></li>
         <li>Qualcomm Official — Snapdragon X2 Elite / Extreme Platform &amp; 80 TOPS Hexagon NPU Specifications: <a href="https://www.qualcomm.com/products/mobile/snapdragon/laptops-and-tablets" target="_blank" rel="noopener">https://www.qualcomm.com/products/mobile/snapdragon/laptops-and-tablets</a></li>
         <li>TrendForce — Global AI Server, HBM4 &amp; TSMC CoWoS Capacity Supply Chain Research Press Releases (2025–2026): <a href="https://www.trendforce.com/presscenter" target="_blank" rel="noopener">https://www.trendforce.com/presscenter</a></li>
+        <li>SEMI — Year-End Total Semiconductor Equipment Forecast ($182B in 2026, SEMICON Japan, Dec 9, 2026): <a href="https://www.semi.org/" target="_blank" rel="noopener">https://www.semi.org/</a></li>
+        <li>U.S. Bureau of Industry and Security (BIS) — Interim Final Rule on Backside Power Delivery (BSPD) EDA &amp; Quantum Controls (Dec 11, 2026): <a href="https://www.bis.gov/" target="_blank" rel="noopener">https://www.bis.gov/</a></li>
+        <li>Flex Ltd. (Axiom Solutions Spin-Off Approval) &amp; Supermicro (DCBBS 99.9% Uptime SLA Managed AI Clusters, Dec 11, 2026): <a href="https://www.flex.com/" target="_blank" rel="noopener">https://www.flex.com/</a> · <a href="https://www.supermicro.com/" target="_blank" rel="noopener">https://www.supermicro.com/</a></li>
+        <li>华为 2026 昇腾开源软件大会及全球核心供应伙伴大会（昇腾出货破百万片、全量解耦开源与 800V 直流 AIDC）、Karman Industries（$320M B 轮与 2 GW 无水冷厂）、Soluna × Applied Digital（$1.053B 算力租约）、Rapidus DREAM 及同飞股份 6.5 亿元液冷公告（2026.12）。</li>
       </ol>
     </section>
 
@@ -1291,7 +1308,7 @@
 
 <footer>
   <div>《计算与通信 · 异构计算》全球行业研究报告｜独立离线 HTML 版本</div>
-  <div>数据截止：2026 年 12 月｜仅作产业研究参考，不构成任何证券投资建议</div>
+  <div>数据截止：2026 年 12 月 13 日刷新｜仅作产业研究参考，不构成任何证券投资建议</div>
 </footer>
 
 <script>
