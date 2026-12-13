@@ -513,7 +513,7 @@
 <!-- HERO -->
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">人工智能模型与应用专题 · 01-04 · 2026.12.13 刷新</div>
+    <div class="hero-badge">人工智能模型与应用专题 · 01-04 · 2026.12.13 结构评估刷新</div>
     <h1>科学与行业应用（AI for Science）：<br>从“算得快”到“临床与产线真正过审”</h1>
     <p class="hero-sub">
       2025–2026 年，AI for Science 正式告别“论文级加速”叙事，进入临床读出、业务化运行与机器人湿实验闭环的硬核验证期。截至 2026 年 12 月，前沿范式正加速从静态结构预测延伸至动态细胞信号（AlphaFold Kinome）、科研仪器原始信号自主解构、国家电网毫秒级物理约束调度与上市后临床实时审计。本报告深度拆解核心赛道的真实转化瓶颈与单位经济性。
@@ -550,9 +550,10 @@
       <li><a href="#sec3">03 AI 材料：合成验证鸿沟</a></li>
       <li><a href="#sec4">04 AI 气象：业务化先行标杆</a></li>
       <li><a href="#sec5">05 工业 CAE 与物理 AI</a></li>
-      <li><a href="#sec6">06 湿实验自动化闭环</a></li>
-      <li><a href="#sec7">07 单位经济性与测算器</a></li>
-      <li><a href="#sec8">08 监管、风险与跟踪信号</a></li>
+      <li><a href="#sec-inst">06 仪器原语与临床真实世界闭环</a></li>
+      <li><a href="#sec6">07 湿实验自动化闭环</a></li>
+      <li><a href="#sec7">08 单位经济性与测算器</a></li>
+      <li><a href="#sec8">09 监管、风险与跟踪信号</a></li>
     </ul>
     <div class="toc-meta">
       数据截止：2026年12月13日<br>
@@ -777,8 +778,8 @@
       </div>
 
       <div class="callout">
-        <div class="callout-title">2026 年 12 月生命科学与医疗前沿延伸：动态激酶图谱、仪器原生解构与院端商业买单</div>
-        2026 年 12 月上旬，生命科学 AI 呈现出向“上游原始实验信号”与“下游真实医院采购”双向纵深推进的格局：<strong>（1）从静态结构迈向动态调控与质谱/电镜原语</strong>——Google DeepMind 联合 EMBL-EBI 于 12 月 10 日发布基于 AlphaFold 3 的 <strong>AlphaFold Kinome</strong>，向非商业科研开源跨 6 个物种超 <strong>1.5 亿条</strong>激酶信号互作预测；同日 OpenAI 与 Ligo Biosciences 发布百例冷冻电镜基准 <strong>CryoAnalysisBench</strong>，实测 GPT-6.2 Astra 可不依赖 RELION/Coot 等传统软件、自主编写 GPU 原生代码在数小时内达到专家级三维重建分辨率；MIT 亦在 <em>Nature Methods</em> 发表质谱解析模型 <strong>ICEBERG 2.0</strong>，将未知小分子 Top-10 候选预测准确率提升至 <strong>92%</strong>。<strong>（2）超深多组学、病理与通用脑科学基模齐发</strong>——精准肿瘤企业 Caris Life Sciences 启动招募 100 万美国成人的十年期前瞻队列 <strong>AFFECTai</strong>（单次采血生成约 1 万亿多组学数据点）；<em>Nature Computational Science</em> 发表支持自然语言提示的全视野病理分割基模 <strong>PathSegmentor</strong>；Meta FAIR 则开源兼容 EEG/MEG/iEEG/fMRI/fNIRS 五类设备的 <strong>Universal Brain Model</strong>（11.3 万小时脑活动数据预训练，NeuralBench 全设备第一），并同步展示连续 fMRI 视听语言联合解码器（目前仍受限于 3T 扫描仪与场景大意恢复）。<strong>（3）国内院端垂直大模型验证真实招标付费</strong>——港股云知声于 12 月 10 日公告，依托 U2-Med「三医大模型」在 11–12 月连续中标北京康复医院、河北省人民医院等多家头部三甲医院项目，近期累计签约额突破 <strong>3,000 万元</strong>，为医疗垂类模型的院内商业化提供了真金白银的样本。
+        <div class="callout-title">技术前沿延伸：从静态三维结构迈向动态细胞信号调控（AlphaFold Kinome）</div>
+        在 AlphaFold 3 完成蛋白与小分子静态复合物建模之后，Google DeepMind 联合欧洲生物信息研究所（EMBL-EBI）进一步推出 <strong>AlphaFold Kinome</strong>，专注预测细胞信号激酶通过磷酸基团调控蛋白质开关的动态互作网络，并将覆盖人类及 5 种模式生物的超 <strong>1.5 亿条</strong>激酶信号预测结构免费开放至 AlphaFold 数据库，为肿瘤与自免靶向激酶抑制剂的早期靶点验证与苗头化合物筛选补齐动态调控拼图。
       </div>
     </section>
 
@@ -1062,12 +1063,66 @@
         </svg>
       </div>
 
-      <p><strong>2026 年 12 月外溢新场景：物理约束神经代理迈向国家电网调度、国产科研底座与量产座舱。</strong>在传统汽车/航发 CAE 之外，物理约束机器学习正加速切入高并发基础设施领域：2026 年 12 月 11 日，Google DeepMind 能源电网团队发布 <strong>CANOS-PST 与 CANOS-Switch</strong>，将图神经网络与嵌入式交流潮流求解器结合，可在毫秒级响应内预测满足热稳定与物理约束的移相变压器控制及变电站开关拓扑重构策略，直接应对新能源波动与智算中心负荷冲击下的输电拥堵难题。同日，中国科学院文献情报中心联合计算所在北京怀柔发布<strong>「敖仓·智创空间」</strong>科研平台，实现敖仓国家级科技语料库、「磐石·科学基础大模型 2.0」与华为昇腾异构集群的“数、模、算一体化”全栈国产集成。而在端侧行业应用层，高通与 Cerence AI 于 12 月 8 日宣布基于骁龙数字底盘与 Hexagon NPU 部署量产级车载端侧生成式 AI，推动高时延敏感的离线车机交互跨过前装量产门槛。</p>
+      <h3>神经代理外溢：国家电网毫秒级调度、全栈国产科研底座与量产座舱</h3>
+      <p>在传统汽车与航发 CAE 之外，物理约束机器学习正加速切入高并发能源基础设施与端侧行业场景：在能源电网端，Google DeepMind 能源团队发布 <strong>CANOS-PST 与 CANOS-Switch</strong>，将图神经网络与嵌入式交流潮流求解器结合，可在毫秒级响应内预测满足热稳定与交流潮流物理约束的移相变压器控制及变电站开关拓扑重构策略，直接应对新能源波动与智算中心负荷冲击下的输电拥堵难题；在科研底座端，中国科学院文献情报中心联合计算所在北京怀柔发布<strong>「敖仓·智创空间」</strong>，实现国家级科技语料库、「磐石·科学基础大模型 2.0」与华为昇腾异构集群的“数、模、算一体化”全栈国产集成；在智能汽车端，高通与 Cerence AI 基于骁龙数字底盘与 Hexagon NPU 部署量产级车载端侧生成式 AI，推动高时延敏感的离线车机多模态交互跨过前装量产门槛。</p>
     </section>
 
-    <!-- SECTION 6 -->
+    <!-- SECTION 6 (NEW): Scientific Instrumentation & Clinical Real-World Loop -->
+    <section id="sec-inst" class="chapter">
+      <div class="chapter-eyebrow">Section 06 · Scientific Instrumentation &amp; Clinical Real-World Loop</div>
+      <h2>科学仪器原语与临床真实世界闭环：从原始信号解码到院端漂移审计</h2>
+      <p>
+        过去 AI4S 往往停留在“读论文、做分子生成”的表层环节，而真正的产业纵深正在向产业链两端双向打穿：<strong>上游直连大型科研仪器底层原始信号</strong>（冷冻电镜、串联质谱、跨设备脑电/磁共振与万亿级多组学），绕过传统人工软件管线直接产出结构化科学发现；<strong>下游切入真实医院招投标采购与上市后实时漂移监控</strong>，把医疗 AI 从学术验证推向合规临床运营。
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>细分赛道</th>
+              <th>代表突破与标杆</th>
+              <th>核心技术与商业指标</th>
+              <th>距离规模化商用的关键瓶颈</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>冷冻电镜原始信号解构</strong></td>
+              <td><strong>OpenAI × Ligo Biosciences</strong>（CryoAnalysisBench）</td>
+              <td>在百例冷冻电镜解析任务中，GPT-6.2 Astra 不调用 RELION/Coot 等传统软件、自主编写 GPU 原生管线，数小时内即达人类专家级三维重建分辨率</td>
+              <td>仍处百例基准与预印本阶段，需在药企结构生物学实验室验证复杂膜蛋白解构耗时降幅</td>
+            </tr>
+            <tr>
+              <td><strong>质谱分子结构反推</strong></td>
+              <td><strong>MIT</strong>（<em>Nature Methods</em> · <strong>ICEBERG 2.0</strong>）</td>
+              <td>通过模拟串联质谱物理裂解路径反推未知小分子与代谢物结构，Top-10 候选预测准确率跃升至 <strong>92%</strong></td>
+              <td>对极罕见人工合成新骨架化合物覆盖仍受库容限制，待质谱仪器商软件集成</td>
+            </tr>
+            <tr>
+              <td><strong>跨设备脑科学与多组学队列</strong></td>
+              <td><strong>Meta FAIR</strong>（Universal Brain Model）；<strong>Caris</strong>（AFFECTai）</td>
+              <td>Meta 开源兼容 EEG/MEG/iEEG/fMRI/fNIRS 五类设备的通用脑基模（11.3 万小时脑数据，NeuralBench 全设备第一）及连续 fMRI 视听解码器；Caris 启动 100 万成人十年期队列，单次采血生成约 1 万亿多组学数据点</td>
+              <td>脑模型目前仅限非商业研究许可且强依赖 3T 扫描仪；百万队列随访与算力存储成本极高</td>
+            </tr>
+            <tr>
+              <td><strong>自然语言病理与院端商业买单</strong></td>
+              <td><strong>PathSegmentor</strong>（<em>Nature Comp. Sci.</em>）；<strong>云知声</strong>（U2-Med）</td>
+              <td>PathSegmentor 实现自然语言提示全视野数字病理多尺度分割；港股云知声依托「三医大模型」连续中标北京康复医院、河北省人民医院等头部三甲医院，近期累计签约额突破 <strong>3,000 万元</strong></td>
+              <td>病理基模尚待 FDA/NMPA 三类证；医院项目定制化交付周期长且受院内信息合规约束</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="callout blue">
+        <div class="callout-title">临床落地的新底线：哈佛医学院《Nature》开源 MedLog 破局“上市后隐蔽漂移”</div>
+        医疗大模型与智能体通过注册审批并不意味着一劳永逸。哈佛医学院团队在 <em>Nature</em> 正式发表并开源临床 AI 全周期实时监控协议 <strong>MedLog</strong>：在 4 家真实医疗系统的实地部署中，该协议成功捕获了多项上市前测试完全遗漏的临床失效模式（包括越南热带病医院的破伤风冗余预警、以及伯尔尼大学医院随采血间隔延长导致败血症预警反常下降）。MedLog 补齐了医院信息科采购验收与 FDA/NMPA 上市后持续监管的开源审计底座，标志着临床 AI 正式进入<strong>“上线即持续审计”</strong>时代。
+      </div>
+    </section>
+
+    <!-- SECTION 7 -->
     <section id="sec6" class="chapter">
-      <div class="chapter-eyebrow">Section 06 · Self-Driving Labs &amp; Commercial Models</div>
+      <div class="chapter-eyebrow">Section 07 · Self-Driving Labs &amp; Commercial Models</div>
       <h2>湿实验自动化闭环：打通“算得快”到“做得出来”的物理最后一公里</h2>
       <p>
         当开源模型（AlphaFold 3、MatterGen、PhysicsNeMo）让算法门槛快速趋平后，2025–2026 年全球顶级资本与产业界形成了一个高度一致的判断：<strong>AI4S 的终极稀缺品不是 GPU 算力，而是标准化、高通量、包含大量“失败负样本”的专有物理实验数据。</strong> 论文里只发表成功的实验，而训练可靠的科学模型恰恰需要知道哪 90% 的配方会失败。由此催生了<strong>自驱动实验室（Self-Driving Labs，简称 SDL）</strong>的爆发式资本投入。
@@ -1136,9 +1191,9 @@
       </div>
     </section>
 
-    <!-- SECTION 7 -->
+    <!-- SECTION 8 -->
     <section id="sec7" class="chapter">
-      <div class="chapter-eyebrow">Section 07 · Unit Economics &amp; Interactive Calculators</div>
+      <div class="chapter-eyebrow">Section 08 · Unit Economics &amp; Interactive Calculators</div>
       <h2>单位经济性（UE）拆解与交互式敏感性测算器</h2>
       <p>
         评估 AI4S 项目的真实商业价值，必须拒绝笼统的“市场规模将达千亿美元”式宏大叙事，回归到最冷酷的财务算账：<strong>在制药端，AI 到底能把“每成功上市 1 个新药的风险调整资本化成本”压低多少？在工业与材料端，AI 代理模型或自动化湿实验到底多久能收回 CapEx 与软件/算力年化投入？</strong>
@@ -1257,9 +1312,9 @@
       </div>
     </section>
 
-    <!-- SECTION 8 -->
+    <!-- SECTION 9 -->
     <section id="sec8" class="chapter">
-      <div class="chapter-eyebrow">Section 08 · Regulation, Risks &amp; 2027–2028 Watchlist</div>
+      <div class="chapter-eyebrow">Section 09 · Regulation, Risks &amp; 2027–2028 Watchlist</div>
       <h2>监管演进、结构性风险与 2027–2028 核心跟踪信号</h2>
 
       <h3>全球监管框架成型：从“鼓励探索”走向“风险分级可信度评估”</h3>
@@ -1270,7 +1325,7 @@
         <div class="callout-title">FDA &amp; EMA 两大里程碑文件（公开披露）</div>
         <strong>1. FDA 2025年1月指南草案</strong>（<em>Considerations for the Use of AI to Support Regulatory Decision-Making for Drug and Biological Products</em>）：确立基于风险的<strong>七步可信度评估框架（Credibility Assessment Framework）</strong>，要求申办方根据 AI 模型对患者安全与疗效决策的影响权重，分级提交训练数据溯源、泛化测试与不确定性量化证据。<br>
         <strong>2. FDA × EMA 2026年1月联合原则</strong>（<em>10 Guiding Principles of Good Machine Learning Practice for Drug Development</em>）：美欧监管首次对齐药物研发良好机器学习实践（GMLP）国际底线，强制要求数据全链路可追溯、算法可解释性/透明度以及模型上线后的周期性再评估。<br>
-        <strong>3. 上市后临床实时审计新基线（2026年12月）</strong>：哈佛医学院团队于 2026 年 12 月 8 日在 <em>Nature</em> 发表并开源临床 AI 全周期监控协议 <strong>MedLog</strong>；其在 4 家真实医疗系统的实地部署中成功捕获了多项上市前测试遗漏的隐蔽漂移（如破伤风冗余预警、随采血间隔延长导致败血症预警反常下降），为医院信息科采购与 FDA 上市后持续监管补齐了可复现的审计基础设施。
+        <strong>3. 上市后临床实时审计衔接</strong>：配合第六章拆解的哈佛医学院 <em>Nature</em> 开源临床监控协议 <strong>MedLog</strong>，医院信息科采购与 FDA/EMA 上市后持续监管正在形成全周期交互日志审计闭环，补齐模型部署后真实世界漂移监控的合规基建。
       </div>
 
       <h3>三大结构性风险</h3>
@@ -1359,7 +1414,7 @@
 
 <footer class="footer">
   <div>人工智能模型与应用系列研究 · 01-04 科学与行业应用（AI for Science）</div>
-  <div>报告日期：2026年12月13日刷新 · 仅供产业研究与决策参考，不构成投资建议</div>
+  <div>报告日期：2026年12月13日结构评估刷新 · 仅供产业研究与决策参考，不构成投资建议</div>
 </footer>
 
 <script>

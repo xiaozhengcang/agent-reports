@@ -496,10 +496,10 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">制造专题深度研究 · 2026.12.13 刷新</div>
+    <div class="hero-badge">制造专题深度研究 · 2026.12.13 结构评估刷新</div>
     <h1>柔性自动化：从硬件替人到软件定义产线的经济性重塑</h1>
     <p class="hero-sub">
-      聚焦协作机器人（Cobot）、移动复合机器人（AMR+机械臂）、3D 视觉无序抓取、工业具身智能（VLA）与虚拟 PLC（vPLC），系统拆解中小批量多品种换线成本、系统集成商毛利陷阱与标准化复用的真实边界。
+      聚焦协作机器人（Cobot）、移动复合机器人（AMR+机械臂）、3D 视觉无序抓取、物理 AI 与工业多任务/人形机器人及虚拟 PLC（vPLC），系统拆解中小批量多品种换线成本、系统集成商毛利陷阱、出海专利博弈与标准化复用的真实边界。
     </p>
     <div class="hero-kpis">
       <div class="kpi-card">
@@ -529,11 +529,12 @@
       <li><a href="#sec-1" class="active">1. 行业全景与核心判断</a></li>
       <li><a href="#sec-2">2. 换线成本与柔性边界</a></li>
       <li><a href="#sec-3">3. 四大核心技术栈拆解</a></li>
-      <li><a href="#sec-4">4. 集成商毛利陷阱与复用边界</a></li>
-      <li><a href="#sec-5">5. 全球头部玩家财务对标</a></li>
-      <li><a href="#sec-6">6. 单位经济性与交互测算器</a></li>
-      <li><a href="#sec-7">7. 2027–2029 趋势与反证信号</a></li>
-      <li><a href="#sec-8">8. 一手资料与数据来源</a></li>
+      <li><a href="#sec-3b">4. 物理 AI 与工业人形/多任务落地</a></li>
+      <li><a href="#sec-4">5. 集成商毛利陷阱与复用边界</a></li>
+      <li><a href="#sec-5">6. 全球头部玩家财务与专利博弈</a></li>
+      <li><a href="#sec-6">7. 单位经济性与交互测算器</a></li>
+      <li><a href="#sec-7">8. 2027–2029 趋势与反证信号</a></li>
+      <li><a href="#sec-8">9. 一手资料与数据来源</a></li>
     </ul>
     <div class="toc-meta">
       <strong>数据口径</strong>：公开披露 / 学术实验 / 测算假设严格区分<br>
@@ -909,10 +910,90 @@
       </div>
     </section>
 
-    <!-- Section 4 -->
+    <!-- Section 3b (New) -->
+    <section class="chapter" id="sec-3b">
+      <div class="chapter-eyebrow">Section 04 · Physical AI &amp; Polyfunctional Robot Deployment</div>
+      <h2>4. 物理 AI 与工业人形/多任务机器人落地：场景破圈与供应链爬坡</h2>
+      <p>
+        当传统协作机械臂增速首次慢于工业机器人大盘，2026 年底真正改写柔性自动化增长斜率的是<strong>物理 AI（Physical AI）驱动的多任务柔性机器人</strong>（涵盖工业人形、重载自主装卸与免示教自主焊接/装配单元）。Gartner 预测全球企业智能机器人软硬件及服务总营收将在 2027 年跃升至 <strong>540 亿美元（+28.6%）</strong>，且多任务柔性形态将于 2029 年占据市场过半份额（公开披露）。从 2026 年底的真实工业交付看，物理 AI 已越过“实验室炫技”阶段，在四大非标工业场景率先跑通商业验证，并同步拉动核心执行器供应链进入周产千台级爬坡。
+      </p>
+
+      <h3>1. 四大真实工业场景破圈：仓储、造船重工、重载月台与精密装配</h3>
+      <div class="two-col">
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">仓储拆零与免改造单件分拣</span>
+            <span class="badge b-teal">7×24 真机投用</span>
+          </div>
+          <p>港股仓储机器人龙头<strong>极智嘉（02590.HK）</strong>旗下通用人形机器人 <strong>Gino 1</strong> 自 2026 年 7 月发布后不到 5 个月即正式开启批量出货，直接进驻多家头部客户真实仓储执行拆零拣选、异形货品理货等 7×24 小时混行任务，与既有 AMR 集群协同并通过真机交互反哺 Gravity 具身模型（公开披露）。在欧洲存量自动化改造端，丹麦 <strong>ARLOG</strong> 推出基于 AI 视觉与自动换爪的协作分拣方案，在不改动 AutoStore 原有格栅端口且免设安全围栏的前提下实现全天候异形件单件分拣。</p>
+        </div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">重工造船与重载月台：打破轻工业边界</span>
+            <span class="badge b-blue">重工大厂验证</span>
+          </div>
+          <p>物理 AI 正在打破人形与柔性机器人局限于汽车总装与轻型电子厂的刻板印象：韩国 <strong>Bigwave Robotics</strong> 于 2026 年 12 月向大型造船巨头<strong>三星重工</strong>正式供应船厂定制人形机器人及全栈数据仿真平台 Hyper Foundry；美国物理 AI 自主焊接企业 <strong>Path Robotics</strong> 获国防科技独角兽 <strong>Anduril</strong> 选定，将免示教自主焊缝识别与实时轨迹规划系统导入巴尔的摩 Arsenal-2 软件定义造船厂；美国重载月台装卸机器人厂商 <strong>Slip Robotics</strong> 获 <strong>6,000 万美元 C 轮融资</strong>（累计超 1.05 亿美元），可一次性自主搬运 9 吨（2 万磅）平板货载，将 45 分钟人工叉车装卸压至 5 分钟内，获日产、约翰迪尔及 GE Appliances 复购（公开披露）。</p>
+        </div>
+      </div>
+      <p>
+        在精密装配与通用具身大模型底座端，国内具身智能头部厂商<strong>银河通用（Galbot）</strong>披露已累计落地 500 个工业场景、全自主作业时长突破 <strong>100 万小时</strong>，其跨本体真机强化学习算法 AstraBrain URA 称可将复杂动作调试周期压缩至 10 分钟以内（企业自报口径，分行业节拍与复购率仍待第三方审计）；美国 <strong>Reflection Robotics</strong> 获 1,200 万美元种子轮融资并推出面向精密电子装配的通用基础模型 <strong>RM-1</strong>，可直接适配存量工业机械臂；车企端<strong>小鹏汽车</strong>亦启用香港科学园最大海外研发中心，主攻物理 AI、多模态世界模型与 IRON 人形机器人全身运动控制（公开披露）。海外主机厂方面，Figure（宝马 Spartanburg）、Tesla Optimus 与 Apptronik Apollo（奔驰柏林）亦持续在汽车总装与物料搬运工位推进实机验证。
+      </p>
+
+      <h3>2. 核心零部件供应链实证：执行器迈入周产千台级爬坡</h3>
+      <p>
+        终端场景破圈正直接传导至上游精密传动与执行器产能。2026 年 12 月行业年会及摩根士丹利跟踪报告披露，A 股汽车与机器人核心零部件龙头<strong>拓普集团</strong>的机器人执行器周产能已达到 <strong>1,000–1,500 台</strong>，单台机器人潜在配套价值量最高达 2 万元，管理层目标将机器人零部件营收由 2026 年约 1 亿元跃升至 2027 年超 <strong>10 亿元</strong>（公开披露）。同期，纳斯达克精密零件商 <strong>ZJK Industrial</strong> 启动核心产线自动化重大升级，专项服务于其 6 大机器人核心硬件系列（精密齿轮传动、直线运动件、一体化弹性法兰等）的大批量公差一致性交付。
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>落地场景</th>
+              <th>代表厂商与方案（2026）</th>
+              <th>核心技术突破点</th>
+              <th>商业化进度与待验证指标</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>电商/B2B 仓储拆零</strong></td>
+              <td>极智嘉 Gino 1；ARLOG（AutoStore 升级）</td>
+              <td>依托存量 AMR 客户网络实现 7×24 混行与异形件抓取</td>
+              <td>已开启批量出货；待核对人形收入占比与实测 UPH</td>
+            </tr>
+            <tr>
+              <td><strong>重工造船与非标焊接</strong></td>
+              <td>Bigwave × 三星重工；Path Robotics × Anduril</td>
+              <td>免人工示教视觉焊缝识别与 Hyper Foundry 仿真闭环</td>
+              <td>进入大厂商用供货/导入；待验证单班节拍对比人工焊工增益</td>
+            </tr>
+            <tr>
+              <td><strong>重载工业月台装卸</strong></td>
+              <td>Slip Robotics（C 轮 $6,000 万）</td>
+              <td>9 吨平板货载全自主装卸，耗时由 45 分钟压缩至 &lt;5 分钟</td>
+              <td>已获日产/约翰迪尔/GEA 复购；待核对非标月台坡度适配与扩产周期</td>
+            </tr>
+            <tr>
+              <td><strong>精密装配与通用底座</strong></td>
+              <td>银河通用（AstraBrain URA）；Reflection RM-1</td>
+              <td>跨本体真机强化学习（10 分钟级调试）与存量机械臂适配</td>
+              <td>处于产线试点与规模推广交界；待核对 3C 产线真实良率与节拍（CT）</td>
+            </tr>
+            <tr>
+              <td><strong>上游执行器与精密件</strong></td>
+              <td>拓普集团；ZJK Industrial</td>
+              <td>执行器周产能达 1,000–1,500 台，微米级柔性自动化加工</td>
+              <td>供应链前置卡位兑现；2027 年营收目标强依赖整机厂排产节奏</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 5 (formerly 4) -->
     <section class="chapter" id="sec-4">
-      <div class="chapter-eyebrow">Section 04 · Value Chain &amp; Integrator Trap</div>
-      <h2>4. 产业链价值分布与“系统集成商毛利陷阱”</h2>
+      <div class="chapter-eyebrow">Section 05 · Value Chain &amp; Integrator Trap</div>
+      <h2>5. 产业链价值分布与“系统集成商毛利陷阱”</h2>
       <p>
         柔性自动化产业链呈现出极为显著的<strong>“微笑曲线失衡”</strong>：上游核心零部件与高自研率标准化本体、工业软件（3D 视觉软件、vPLC、调度 RCS）享有 <strong>40%–65%</strong> 的健康毛利率；而中游承担“最后一公里”落地的<strong>非标系统集成商</strong>，在 2025–2026 年普遍陷入了<strong>“毛利率下滑 + 应收账款高企 + 现金流恶化”</strong>的三重陷阱。
       </p>
@@ -1031,10 +1112,10 @@
       </div>
     </section>
 
-    <!-- Section 5 -->
+    <!-- Section 6 (formerly 5) -->
     <section class="chapter" id="sec-5">
-      <div class="chapter-eyebrow">Section 05 · Competitive Landscape</div>
-      <h2>5. 全球与中国头部玩家财务对标与竞争格局</h2>
+      <div class="chapter-eyebrow">Section 06 · Competitive Landscape &amp; Global IP Warfare</div>
+      <h2>6. 全球与中国头部玩家财务对标与出海专利博弈</h2>
       <p>
         2025–2026 年，全球柔性自动化玩家的财务表现呈现出高度分化：<strong>欧美日巨头</strong>依靠软件订阅、物理 AI 生态与北美/欧洲高毛利市场实现盈利修复（如泰瑞达机器人板块在 2026Q2 重回单季 1 亿美元并实现盈利）；<strong>中国本体龙头</strong>凭借 &gt;90% 核心部件自研与全球化出海拿下销量冠军，但受高研发投入影响仍处于盈利爬坡期；<strong>非标集成商</strong>则全面转向半导体与模块化产线以逃离新能源低毛利泥潭。
       </p>
@@ -1103,12 +1184,17 @@
           </tbody>
         </table>
       </div>
+
+      <h3>出海专利博弈与地缘审查：全球协作机器人步入司法壁垒期</h3>
+      <p>
+        2026 年底的两起标志性事件，彻底改写了全球柔性自动化跨国竞争的游戏规则：一是<strong>跨国司法禁令博弈正式打响</strong>——2026 年 12 月 10 日，协作机器人鼻祖优傲（UR）母公司 <strong>Teradyne Robotics</strong> 在丹麦哥本哈根<strong>欧洲统一专利法院（UPC）</strong>正式起诉全球销量第一的国产协作机器人龙头<strong>越疆科技（02432.HK）</strong>及其欧洲子公司与经销商，主张两项涉及示教器触摸屏图形交互架构与机器人关节核心机械结构的基础欧洲专利遭到侵权，并寻求跨成员国禁令与赔偿（公开披露）。由于 UPC 裁决可覆盖多个欧洲核心工业国，这标志着中国协作机器人出海已从“靠 >90% 自研与价格优势抢份额”正式升级为“专利组合与跨国司法攻防战”。二是<strong>跨国产业并购遭遇刚性地缘审查</strong>——2026 年 11 月软银拟以 53.75 亿美元收购 ABB 机器人业务的中国区交易被安全审查否决，凸显核心工业机器人资产已被各国视为战略级制造底座，未来全球市场将更深度地向“区域本土化供应链 + 独立知识产权生态”分化。
+      </p>
     </section>
 
-    <!-- Section 6 -->
+    <!-- Section 7 (formerly 6) -->
     <section class="chapter" id="sec-6">
-      <div class="chapter-eyebrow">Section 06 · Unit Economics &amp; Interactive Models</div>
-      <h2>6. 单位经济性（UE）深度拆解与交互式测算器</h2>
+      <div class="chapter-eyebrow">Section 07 · Unit Economics &amp; Interactive Models</div>
+      <h2>7. 单位经济性（UE）深度拆解与交互式测算器</h2>
       <p>
         脱离单位经济性谈“柔性制造千亿市场”毫无意义。无论终端工厂采购柔性工作站，还是系统集成商承接非标/半标项目，决定生死的只有两本账：<strong>工厂端的“换线敏感性回收期”</strong>与<strong>集成商端的“真实现金流净毛利”</strong>。
       </p>
@@ -1233,10 +1319,10 @@
       </div>
     </section>
 
-    <!-- Section 7 -->
+    <!-- Section 8 (formerly 7) -->
     <section class="chapter" id="sec-7">
-      <div class="chapter-eyebrow">Section 07 · 2027–2029 Outlook &amp; Falsification Signals</div>
-      <h2>7. 2027–2029 趋势演进与反证/跟踪信号清单</h2>
+      <div class="chapter-eyebrow">Section 08 · 2027–2029 Outlook &amp; Falsification Signals</div>
+      <h2>8. 2027–2029 趋势演进与反证/跟踪信号清单</h2>
       <p>
         面向未来三年，柔性自动化的超额收益将不再来自“卖更多机械臂”，而来自<strong>跨工序移动复合、工业 VLA 在半结构化场景的确定性突破、以及虚拟 PLC 推动的产线软件化</strong>。为了避免线性外推盲区，下表为每一项核心趋势配套了<strong>会改变判断的反证与跟踪信号</strong>。
       </p>
@@ -1334,10 +1420,10 @@
       </div>
     </section>
 
-    <!-- Section 8 -->
+    <!-- Section 9 (formerly 8) -->
     <section class="chapter" id="sec-8">
-      <div class="chapter-eyebrow">Section 08 · Primary Sources</div>
-      <h2>8. 一手资料与权威数据来源</h2>
+      <div class="chapter-eyebrow">Section 09 · Primary Sources</div>
+      <h2>9. 一手资料与权威数据来源</h2>
       <p>以下为本报告核心数据、财报指标、监管进展与技术里程碑的一手权威来源（均截至 2026 年 12 月公开可核验资料）：</p>
       <ul class="ref-list">
         <li><strong>[1] International Federation of Robotics (IFR)</strong> — <em>World Robotics 2026: Global Industrial Robot Installations Surpass 603,000 Units</em>.<br><a href="https://ifr.org/ifr-press-releases/" target="_blank" rel="noopener">https://ifr.org/ifr-press-releases/</a></li>

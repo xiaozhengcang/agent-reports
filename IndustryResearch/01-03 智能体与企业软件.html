@@ -526,7 +526,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">人工智能模型与应用 · 深度产业研究 · 2026.12.13 刷新</div>
+    <div class="hero-badge">人工智能模型与应用 · 深度产业研究 · 2026.12.13 结构评估刷新</div>
     <h1>智能体与企业软件：从“副驾驶”到数字劳动力的商业重构</h1>
     <p class="hero-sub">
       2025–2026 年，企业软件正经历自云化（SaaS）以来最剧烈的底层范式切换。截至 2026 年 12 月，Anthropic 获纳斯达克 100 指数快速纳入、MCP/A2A 之外再添组织共享记忆协议（CSP）与独立 Agent 身份体系，Salesforce 与 ServiceNow 加速推进用量与结果计费，企业级 AI 的核心命题已从“能不能对话”彻底转向<strong>“权限可控、记忆共享、结果可验、ROI 可算”</strong>。
@@ -559,11 +559,12 @@
       <li><a href="#sec-1" class="active">1. 执行摘要与核心判断</a></li>
       <li><a href="#sec-2">2. 范式跃迁：副驾驶到数字员工</a></li>
       <li><a href="#sec-3">3. 核心赛道：Coding、客服与销售</a></li>
-      <li><a href="#sec-4">4. 协议大一统：MCP 与 A2A 生态</a></li>
-      <li><a href="#sec-5">5. 计费重构：席位向用量与结果迁移</a></li>
-      <li><a href="#sec-6">6. 部署深水区：权限、审计与 ROI</a></li>
-      <li><a href="#sec-7">7. 单位经济性拆解与交互测算器</a></li>
-      <li><a href="#sec-8">8. 竞争格局、跟踪信号与参考来源</a></li>
+      <li><a href="#sec-4">4. 协议三层栈：MCP、A2A 与 CSP</a></li>
+      <li><a href="#sec-base">5. 生产底座与遗留 ERP 改造</a></li>
+      <li><a href="#sec-5">6. 计费重构：席位向用量与结果迁移</a></li>
+      <li><a href="#sec-6">7. 部署深水区：权限、审计与 ROI</a></li>
+      <li><a href="#sec-7">8. 单位经济性拆解与交互测算器</a></li>
+      <li><a href="#sec-8">9. 竞争格局、跟踪信号与参考来源</a></li>
     </ul>
     <div class="toc-meta">
       数据截止：2026年12月13日<br>
@@ -821,7 +822,7 @@
     <!-- SECTION 4 -->
     <section class="chapter" id="sec-4">
       <div class="chapter-eyebrow">Chapter 04 · Protocol Infrastructure</div>
-      <h2>四、基础设施大一统：MCP 与 A2A 协议生态及企业架构</h2>
+      <h2>四、协议栈三层大一统：MCP（工具）、A2A（协作）与 CSP（组织记忆）</h2>
       <p>
         2024 年以前，企业开发 Agent 最大的工程噩梦是 <strong>M × N 集成爆炸</strong>：M 个大模型/框架需要为 N 个企业内部系统（ERP、CRM、数据库、工单）逐一编写定制化 Function Calling 胶水代码，维护成本极高且无法复用。2025–2026 年，这一历史难题通过<strong>双协议分层 + 中立基金会托管</strong>彻底破局。
       </p>
@@ -939,15 +940,67 @@
       </div>
 
       <div class="callout">
-        <div class="callout-title">2026 年 12 月基础设施新拼图：组织共享记忆（CSP）、独立身份鉴权与 Agent 原生检索层</div>
-        在 MCP 与 A2A 解决“连工具”和“传任务”之后，2026 年 12 月基础设施投资与标准竞争迅速向三个更深层次延伸：<strong>（1）组织级共享记忆协议</strong>——ServiceNow 于 12 月 9 日联合 Google Cloud、IBM、Accenture、Deloitte、Replit 等 29 家伙伴开源 <strong>Craft Sharing Protocol（CSP）</strong>，将人机协同解题路径封装为可跨部门复用的标准化“craft”单元；<strong>（2）独立非人身份与零拷贝数据湖记忆</strong>——Salesforce 于 12 月上旬生产推送 <strong>Agent Identity</strong>（赋予每个数字员工独立于人类的最小作用域加密凭证）与 <strong>Agent Memory</strong>（通过 Zero-Copy 架构实时打通 Snowflake、Databricks、AWS 与微软数据湖）；<strong>（3）面向机器的实时网页索引底座</strong>——专为 AI 智能体设计语义检索 API 的 <strong>Exa Labs</strong> 于 12 月 9 日完成 5 亿美元 D 轮融资（Menlo Ventures 领投），投后估值飙升至 <strong>70 亿美元</strong>（7 个月内翻超 3 倍），印证高频联网 Agent 正催生独立于人类搜索引擎的新型数据基础设施赛道。
+        <div class="callout-title">协议栈第三层补齐：Craft Sharing Protocol（CSP）打通组织级共享记忆</div>
+        在 MCP 解决“垂直连工具”、A2A 解决“水平传任务”之后，企业落地很快暴露出第三道断层——员工各自与 AI 磨合出的高频解题路径无法跨部门沉淀复用。ServiceNow 联合 Google Cloud、IBM、Accenture、Box、Deloitte、EY 与 Replit 等 29 家创始伙伴开源 <strong>Craft Sharing Protocol（CSP）</strong>，将人机协同经验封装为可跨团队调用的标准化“craft”单元，使开放协议栈正式演化为<strong>“MCP（工具连接）+ A2A（智能体通信）+ CSP（组织记忆）”</strong>三层体系。
       </div>
     </section>
 
-    <!-- SECTION 5 -->
+    <!-- SECTION 5 (NEW): Production Base & Legacy ERP Modernization -->
+    <section class="chapter" id="sec-base">
+      <div class="chapter-eyebrow">Chapter 05 · Production Substrate &amp; Legacy Modernization</div>
+      <h2>五、生产级运行底座与遗留系统改造：非人身份、内网专模与核心 ERP 迁徙</h2>
+      <p>
+        当开放协议扫清了接口互联障碍，企业级智能体大规模上线的真正分水岭转向了<strong>生产级运行底座</strong>与<strong>核心遗留系统（ERP/大型主机）改造</strong>。头部云厂、SaaS 巨头与垂直独角兽正在围绕“非人身份鉴权、机器原生检索、内网专用小模型及遗留架构拓扑解析”展开重兵投入，推动企业预算从外围试点切入核心业务系统。
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>底座与改造赛道</th>
+              <th>代表标的与关键动作</th>
+              <th>破解的生产级痛点</th>
+              <th>商业验证与观察指标</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>1. 非人身份与零拷贝记忆</strong></td>
+              <td><strong>Salesforce</strong> 生产推送 <strong>Agent Identity</strong> 与 <strong>Agent Memory</strong></td>
+              <td>赋予每个数字员工独立于人类的专属登录凭证与最小作用域权限（Scoped Access），并通过 Zero-Copy 架构连接 Snowflake、Databricks、AWS 与微软数据湖共享实时记忆</td>
+              <td>跨云零拷贝吞吐性能与 Agentforce 付费席位净留存（NDR）</td>
+            </tr>
+            <tr>
+              <td><strong>2. Agent 原生语义检索层</strong></td>
+              <td><strong>Exa Labs</strong> 完成 5 亿美元 D 轮，投后估值飙至 <strong>70 亿美元</strong></td>
+              <td>传统人类搜索引擎接口难以适配高频自主联网 Agent；面向机器的语义网页索引与实时检索 API 成为独立数据基础设施赛道（7 个月估值翻超 3 倍）</td>
+              <td>Exa 年度经常性收入（ARR）及对抗云厂商原生搜索 API 的留存</td>
+            </tr>
+            <tr>
+              <td><strong>3. 遗留 ERP 与大型主机改造</strong></td>
+              <td><strong>IBM × AWS</strong> 成立 <strong>IATG</strong>；<strong>Conduct</strong> 获 1 亿美元 B 轮（估值 13.5 亿美元）</td>
+              <td>避开高风险“推倒重来”，依托无头（Headless）网关与认证智能体资产库（IBM 逾 6,000 个资产）改造大型主机与 SAP ERP，同步叠加后量子密码（PQC）迁移；Conduct 专注在改代码前精准解析跨国企业复杂遗留系统拓扑</td>
+              <td>世界 500 强 ERP 迁移项目实际交付周期降幅与咨询订单积压</td>
+            </tr>
+            <tr>
+              <td><strong>4. 强合规内网专模与垂直并购</strong></td>
+              <td><strong>Grafana O11y-1 Flash（27B）</strong>；<strong>ZoomInfo</strong> 购 Lavender；<strong>Factorial</strong> 购 Kenjo 与 Agyn</td>
+              <td>Grafana 基于 Qwen3.8-27B 开源本地运维大模型适配 LGTM 栈，破解金融/政务遥测日志不出网痛点；垂直 SaaS 通过并购 20 亿封私域销售邮件语料与安全运行沙箱补齐闭环；明略科技-W 配售 1.8 亿港元加码 Octo 智能体，GoodVision AI（GVAI）借 SPAC 登陆纳斯达克</td>
+              <td>内网专模在告警风暴下的召回精度、垂直 SaaS 客户续费率与客单价</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        政策与资本信号也在同步强化这一主线：国内方面，中国工业和信息化部印发《工业互联网平台培育培优工作方案（2026 版）》，首次明确提出引导工业平台实现<strong>“聚数据、用模型、出智能体”</strong>并建立三类四级梯度培育体系；海外资本市场方面，纳斯达克交易所确认前沿模型与终端代码智能体龙头 <strong>Anthropic（NASDAQ: ANT）</strong>通过“快速通道”规则正式纳入<strong>纳斯达克 100 指数</strong>（12 月 21 日生效），标志着企业级智能体软件现金流正式进入全球核心大盘科技指数的机制性配置池。
+      </p>
+    </section>
+
+    <!-- SECTION 6 -->
     <section class="chapter" id="sec-5">
-      <div class="chapter-eyebrow">Chapter 05 · Monetization &amp; Pricing</div>
-      <h2>五、商业模式重构：SaaS 从按席位（Seat）向按用量与结果（Outcome）转型</h2>
+      <div class="chapter-eyebrow">Chapter 06 · Monetization &amp; Pricing</div>
+      <h2>六、商业模式重构：SaaS 从按席位（Seat）向按用量与结果（Outcome）转型</h2>
       <p>
         传统 SaaS 估值体系建立在一条极其稳固的公式之上：<code>ARR = 付费员工席位数 × 单席位年费</code>。然而当一个自主智能体能够承担 3 名客服或初级运营人员的工作量时，这条公式出现了致命的<strong>“席位萎缩悖论（Seat Compression Paradox）”</strong>——客户买 AI 是为了降本增效、减少人头，若软件厂商依然只按人头收费，AI 越有效，厂商的存量席位收入反而越少。
       </p>
@@ -1059,10 +1112,10 @@
       </p>
     </section>
 
-    <!-- SECTION 6 -->
+    <!-- SECTION 7 -->
     <section class="chapter" id="sec-6">
-      <div class="chapter-eyebrow">Chapter 06 · Enterprise Deployment &amp; Governance</div>
-      <h2>六、企业部署的“深水区”：权限、审计、幻觉控制与 ROI 验收</h2>
+      <div class="chapter-eyebrow">Chapter 07 · Enterprise Deployment &amp; Governance</div>
+      <h2>七、企业部署的“深水区”：权限、审计、幻觉控制与 ROI 验收</h2>
       <p>
         如果商业账这么好算，为什么截至 2026 年底，企业级 Agent 的规模化普及率依然远低于市场预期？Gartner 的多项 2025–2026 追踪数据给出了冷静的答案：<strong>仅有约 1/5（13%–22%）的企业 AI 举措实现了规模化或转型级业务价值，约 35% 困在“试点炼狱（Pilot Purgatory）”，且预计超过 40% 的 Agentic AI 项目可能因成本失控、业务场景模糊或风控不足被取消或搁置。</strong>
       </p>
@@ -1163,17 +1216,12 @@
           </tbody>
         </table>
       </div>
-
-      <div class="callout">
-        <div class="callout-title">深水区破局样本（2026.12）：遗留系统拓扑解析、内网专用小模型与垂直生态并购</div>
-        面对超 40% 的试点搁置率，2026 年底率先跑通大客户预算的并非通用聊天外壳，而是紧贴遗留系统与强合规痛点的深水区方案：<strong>其一，大型遗留 ERP 与主机智能体化</strong>——IBM 与 AWS 于 12 月 9 日联合成立 <strong>IATG（IBM AWS Transformation Group）</strong>，将大型主机与 SAP ERP 迁移升级打包为认证智能体交付及后量子密码（PQC）改造；由前 Palantir 高管创立的 <strong>Conduct</strong> 于 12 月 10 日获 ICONIQ Capital 领投 1 亿美元 B 轮（估值半年飙升 4.5 倍至 13.5 亿美元），核心壁垒正是修改代码前对跨国企业复杂遗留 ERP 拓扑的深度解析与改造规划。<strong>其二，强合规场景走向本地开源专用小模型与政策牵引</strong>——Grafana Labs 于 12 月 10 日开源基于 Qwen3.8-27B 微调的运维专用模型 <strong>Grafana O11y-1 Flash</strong>，让金融、政务客户在内网本地自主生成监控面板与根因排障；中国工信部亦于同日印发《工业互联网平台培育培优工作方案（2026版）》，首次明确提出“聚数据、用模型、出智能体”的国家级工业平台梯度培育导向。<strong>其三，垂直 SaaS 通过并购私域语料与安全沙箱补齐闭环</strong>——ZoomInfo 收购基于逾 20 亿封销售邮件训练的 AI 邮件智能平台 <strong>Lavender</strong>；估值 25 亿美元的欧洲 HR 独角兽 <strong>Factorial</strong> 同步并购德国 Kenjo 与英国安全沙箱商 <strong>Agyn</strong> 并组建 AI Lab；港股明略科技-W 亦拟配售募资 1.8 亿港元，专项加码 Octo 多智能体协作平台，而推理云商 GoodVision AI 则通过 SPAC 合并挂牌纳斯达克（GVAI）。
-      </div>
     </section>
 
-    <!-- SECTION 7 -->
+    <!-- SECTION 8 -->
     <section class="chapter" id="sec-7">
-      <div class="chapter-eyebrow">Chapter 07 · Unit Economics &amp; Interactive Models</div>
-      <h2>七、单位经济性（UE）深度拆解与交互式测算器</h2>
+      <div class="chapter-eyebrow">Chapter 08 · Unit Economics &amp; Interactive Models</div>
+      <h2>八、单位经济性（UE）深度拆解与交互式测算器</h2>
       <p>
         评估企业智能体项目绝不能只看“Token 很便宜”或“厂商报价 $0.99/单”。真实的 CFO 账本必须计入四项成本：<strong>① 软件/结果/席位费</strong>、<strong>② 未解决任务回流给人工的兜底成本</strong>、<strong>③ 高风险任务的抽检与人工复核成本（HITL Review）</strong>、<strong>④ 幻觉或误操作带来的赔付/返工损失</strong>。以下两个交互式测算器分别从<strong>企业买方（CFO 视角）</strong>与<strong>SaaS 卖方（ARR/毛利视角）</strong>还原真实算账逻辑。
       </p>
@@ -1304,10 +1352,10 @@
       </div>
     </section>
 
-    <!-- SECTION 8 -->
+    <!-- SECTION 9 -->
     <section class="chapter" id="sec-8">
-      <div class="chapter-eyebrow">Chapter 08 · Landscape, Signals &amp; References</div>
-      <h2>八、竞争格局、核心跟踪信号与一手参考来源</h2>
+      <div class="chapter-eyebrow">Chapter 09 · Landscape, Signals &amp; References</div>
+      <h2>九、竞争格局、核心跟踪信号与一手参考来源</h2>
 
       <h3>8.1 四大阵营生态位与护城河对比</h3>
       <div class="table-wrap">
@@ -1403,7 +1451,7 @@
 </div>
 
 <footer>
-  人工智能模型与应用 · 深度行业研究系列｜01-03 智能体与企业软件（2026.12.13 刷新）｜纯静态离线 HTML，所有数据均区分公开披露与测算假设，不构成投资建议。
+  人工智能模型与应用 · 深度行业研究系列｜01-03 智能体与企业软件（2026.12.13 结构评估刷新）｜纯静态离线 HTML，所有数据均区分公开披露与测算假设，不构成投资建议。
 </footer>
 
 <script>

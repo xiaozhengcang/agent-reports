@@ -488,7 +488,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026年12月（2026.12.13 刷新）</div>
+    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026年12月（2026.12.13 结构评估刷新）</div>
     <h1>存算融合与先进存储</h1>
     <p class="hero-sub">当 AI 推理与长上下文 Agentic 工作流全面撞上“内存墙”，存储芯片正从算力的附属品跃升为决定单卡 BOM 成本（占比超 65%）、集群吞吐上限与云厂商利润分配的核心枢纽。</p>
     <div class="hero-kpis">
@@ -522,9 +522,10 @@
       <li><a href="#sec-4">4. CXL 内存池化与分层</a></li>
       <li><a href="#sec-5">5. 近存计算与存内计算</a></li>
       <li><a href="#sec-6">6. 企业级 QLC 与 AI 数据湖</a></li>
-      <li><a href="#sec-7">7. 单位经济性与价值分配</a></li>
-      <li><a href="#sec-8">8. 反证信号与跟踪清单</a></li>
-      <li><a href="#sec-refs">9. 一手资料与信源</a></li>
+      <li><a href="#sec-divergence">7. 2027 周期分化与供应链重构</a></li>
+      <li><a href="#sec-7">8. 单位经济性与价值分配</a></li>
+      <li><a href="#sec-8">9. 反证信号与跟踪清单</a></li>
+      <li><a href="#sec-refs">10. 一手资料与信源</a></li>
     </ul>
     <div class="toc-meta">
       数据口径截止：2026 年 12 月 13 日<br>
@@ -1017,9 +1018,70 @@
       </div>
     </section>
 
-    <!-- Section 7 -->
+    <!-- Section 7 (New): 2027 Cycle Divergence & Global Supply Chain Restructuring -->
+    <section class="chapter" id="sec-divergence">
+      <div class="chapter-eyebrow">07 · 2027 Cycle Divergence &amp; Supply Chain Restructuring</div>
+      <h2>2027 周期大分化与全球供应链重构：DRAM/HBM 紧缺、NAND 控产博弈与端侧车规演进</h2>
+      <p>如果说 2025 至 2026 年上半年存储板块的核心特征是“AI 需求驱动全品类普涨”，那么截至 2026 年 12 月，全球存储产业已正式进入<strong>结构性大分化周期</strong>：一边是 HBM4 与高阶服务器 DRAM 延续卖方主导与历史级盈利，另一边是消费级 NAND 现货回调倒逼三大原厂主动削减 2027 年晶圆扩产。与此同时，头部原厂的封测产能地理分层、国产存储龙头的资本纪律兑现以及端侧物理 AI 车规内存的代际升级，正在重塑 2027–2028 年的竞争版图。</p>
+
+      <h3>一、价格剪刀差拉大：DRAM/HBM 超级景气 vs NAND 控产保利润</h3>
+      <p>宏观高频数据与原厂合约报价共同印证了 DRAM 与 HBM 的极度紧缺。韩国关税厅公布的 2026 年 12 月 1 日至 10 日海关数据显示，受全球 AI 数据中心 HBM 与高容量服务器内存拉动，韩国半导体出口额飙升至 <strong>181.2 亿美元（同比暴增 243.8%）</strong>，占总出口比重跃升至 48.1%。在定价端，三星电子与主要客户敲定的 2026Q4 主流 DRAM 合约价环比再涨约 <strong>15%–20%（均幅约 20%）</strong>，叠加前三季度涨幅后较 2025Q4 基准年内累计涨幅高达 <strong>274.4%</strong>。在 HBM4 导入方面，由于高阶 12-Hi 堆叠推升系统 BOM 成本且晶圆产能高度吃紧，TrendForce 调研指出部分 GPU/ASIC 厂商在 2027 年部署中开始提升 <strong>8-Hi HBM4</strong> 配置比例以控制单卡总成本，但因基础逻辑晶粒（Base Die）成本分摊基数变小，8-Hi 单位 Gb 报价仍存在约 10%–20% 的结构溢价。</p>
+      <p>与 DRAM 截然相反，NAND Flash 市场正面临显著的下游分化与库存修正。在 2026 年 12 月 11 日集邦咨询 MTS 2027 研讨会上，机构研判 2027Q1–Q2 DRAM 合约价将维持温和上涨或高位持平，而 <strong>NAND Flash 全年均价预计下跌 15%–20%</strong>。面对 12 月初消费级 512Gb TLC 现货价急跌逾 20% 的冲击，三星、SK 海力士与美光已同步下调 2027 年 NAND 晶圆扩产与资本开支节奏（例如 SK 海力士将 2027 年底 NAND 产能严控在约 45 万片/季），转而将资本集中于西安、大连等既有厂区向 V9（约 286 层）及 240+ 层企业级 AI SSD 的工艺迭代以守住盈利底线；而逆势扩产的长江存储，据 Omdia 测算其月产能有望在 2027 年底反超 SK 海力士，全球闪存产能版图加速重构。</p>
+
+      <h3>二、供应链地理双轨化、国产龙头兑现与端侧车规 LPDDR6 升级</h3>
+      <p>在地缘约束与成本优化的双重驱动下，头部存储原厂正在加速确立<strong>“高壁垒先进封装锚定韩美、常规存储封测外移东南亚”</strong>的双轨产能架构。2026 年 12 月，SK 海力士董事会正式批准在马来西亚新建占地约 <strong>33 万平方米</strong>的常规 DRAM 与 NAND 后道封测及模组基地（预计 2028 年投运），用于承接韩国龙仁与清州 M15X 晶圆厂的常规产出，而将 HBM 先进封装牢牢保留在韩国本土与美国印第安纳基地。</p>
+      <p>国产存储与高速互联产业链则在现金流与下一代平台验证上交出实质进展：科创板国产 DRAM 龙头<strong>长鑫科技（688825.SH）</strong>于 2026 年 12 月 9 日获股东会超 99.99% 高票通过，将股份回购总额上限大幅提升至 <strong>50 亿元</strong>（其中至多 40 亿元用于直接注销减资），展现国产主流存储大厂的充沛现金流与资本回报纪律；高速互联芯片龙头<strong>澜起科技（688008.SH）</strong>披露其 DDR5 第五子代 RCD、MRCD/MDB、PCIe 6.x/CXL 3.x Retimer 及 <strong>CXL 3.2 MXC</strong> 已在 AMD 第六代 EPYC（Venice）平台完成互操作验证，2026Q4 互连芯片在手订单攀升至 <strong>25 亿–27.9 亿元</strong>。</p>
+      <p>除数据中心外，<strong>端侧物理 AI（自动驾驶、软件定义汽车与具身智能）</strong>正成为高带宽低功耗存储的第二增长曲线。2026 年 12 月 10 日，美光科技宣布业界率先向生态伙伴出样基于 <strong>1γ（1-gamma）EUV DRAM</strong> 节点的认证级车规 <strong>LPDDR6</strong> 内存，传输带宽较上一代 LPDDR5X 提升超过 <strong>80%</strong> 并强化车规功能安全冗余，标志着高带宽低功耗存储战火正从云端数据中心加速延伸至车端与具身智能终端。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>细分维度</th>
+              <th>2026 底–2027 核心态势</th>
+              <th>一手核验基准（截至 2026.12）</th>
+              <th>产业链盈利与格局含义</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>HBM4 与服务器 DRAM</strong></td>
+              <td>卖方主导、产能高度挤占</td>
+              <td>三星 Q4 DRAM 合约价环比约 +20%（年内累涨 274.4%）；韩国 12 月上旬半导体出口同比 +243.8%</td>
+              <td>原厂高阶存储利润率维持峰值，但需防范高价长单抑制 2027H2 下游需求弹性。</td>
+            </tr>
+            <tr>
+              <td><strong>消费级 vs 企业级 NAND</strong></td>
+              <td>消费级回调、原厂控产保盈利</td>
+              <td>512Gb TLC 现货急跌逾 20%；集邦预测 2027 NAND 均价跌 15%–20%；SK 海力士控产 ~45 万片/季</td>
+              <td>三大厂让出部分常规晶圆份额以换取企业级 240+ 层 AI SSD 高毛利；长江存储份额望继续抬升。</td>
+            </tr>
+            <tr>
+              <td><strong>封测地理双轨化</strong></td>
+              <td>先进封测锁韩美、常规封测赴东盟</td>
+              <td>SK 海力士批准马来西亚 33 万㎡常规封测厂（2028 投运）；HBM 留守韩美核心基地</td>
+              <td>降低常规模组人工与地缘关税摩擦，同时强化 HBM 先进封装供应链排他性。</td>
+            </tr>
+            <tr>
+              <td><strong>国产存储与互联芯片</strong></td>
+              <td>现金流兑现 + 新平台放量</td>
+              <td>长鑫科技通过 25–50 亿元回购注销方案；澜起科技 Q4 互连芯片在手订单 25–27.9 亿元</td>
+              <td>国产存储从产能爬坡步入资本回报阶段，CXL 3.2 与 DDR5 高子代接口率先兑现业绩。</td>
+            </tr>
+            <tr>
+              <td><strong>端侧车规存储</strong></td>
+              <td>1γ EUV 制程切入物理 AI</td>
+              <td>美光率先出样 1γ 车规 LPDDR6，传输带宽较 LPDDR5X 提升超 80%</td>
+              <td>高阶智驾与具身智能端侧多模态推理打开低功耗高带宽 DRAM 新增需求池。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Section 8 -->
     <section class="chapter" id="sec-7">
-      <div class="chapter-eyebrow">07 · Value Chain &amp; Unit Economics</div>
+      <div class="chapter-eyebrow">08 · Value Chain &amp; Unit Economics</div>
       <h2>产业链价值分配与存储介质单位经济性（UE）总表</h2>
       <p>存算融合超级周期并未均匀惠及全产业链，而是呈现出极度陡峭的<strong>“高壁垒环节超额利润”</strong>特征。上游晶圆原厂中，率先量产高良率 HBM4 的巨头（如 SK 海力士 3Q26 营业利润率逼近 80%）与掌握先进逻辑 Base Die + CoWoS-L 封装产能的台积电拿走了最大利润池；中游高速互联芯片（Astera Labs 非 GAAP 毛利率 &gt;72%）凭借信号完整性壁垒享受软件级估值；而缺乏自研主控、停留在消费级模组组装的下游厂商则面临上游晶圆涨价带来的毛利挤压。</p>
 
@@ -1119,9 +1181,9 @@
       </div>
     </section>
 
-    <!-- Section 8 -->
+    <!-- Section 9 -->
     <section class="chapter" id="sec-8">
-      <div class="chapter-eyebrow">08 · Falsification &amp; Monitoring</div>
+      <div class="chapter-eyebrow">09 · Falsification &amp; Monitoring</div>
       <h2>关键风险、反证信号与 2027–2028 跟踪清单</h2>
       <p>存储行业具有天然的强周期基因。当前市场对 HBM4 与 AI 闪存的一致预期高度乐观，因此建立<strong>可量化的反证信号（Falsification Signals）</strong>比复述增长故事更为关键。以下五个核心信号一旦触发，将要求重新评估行业估值与盈利中枢：</p>
 
@@ -1153,9 +1215,9 @@
       </div>
     </section>
 
-    <!-- Section 9: References -->
+    <!-- Section 10: References -->
     <section class="chapter" id="sec-refs">
-      <div class="chapter-eyebrow">09 · Primary Sources</div>
+      <div class="chapter-eyebrow">10 · Primary Sources</div>
       <h2>参考资料与一手信源（可验证公开链接）</h2>
       <p>本报告所有公开数据均源自下列官方标准组织、头部企业财报/产品文档及权威研究机构披露，未引用任何未经核实的自媒体猜测。</p>
       <ul class="ref-list">

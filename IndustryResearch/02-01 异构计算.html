@@ -536,7 +536,7 @@
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026.12.13 刷新</div>
+    <div class="hero-badge">计算与通信 · 深度产业研究 · 2026.12.13 结构评估刷新</div>
     <h1>异构计算：机柜级算力工厂、云厂 ASIC 博弈与每瓦特 Token 经济学</h1>
     <p class="hero-sub">截至 2026 年 12 月，全球 AI 算力基础设施已从“单卡 FLOPS 竞赛”全面迈入“机柜级 800V 直流/无水液冷 + HBM4 带宽 + 全球供应链合规”的系统工程阶段。随着 SEMI 将 2026 年全球半导体设备销额预期上调至 1,820 亿美元、美国 BIS 将出口管制延伸至背面供电（BSPD）EDA 工具链以及国产昇腾芯片年出货突破百万片并全量解耦开源软件栈，本报告系统拆解通用 GPU、云厂自研 ASIC、SRAM 推理芯片、端侧 NPU 及软硬件生态的商业边界与单位经济性。</p>
     <div class="hero-kpis">
@@ -570,8 +570,9 @@
       <li><a href="#ch4">04 · 软件栈重估：CUDA 护城河松动点</a></li>
       <li><a href="#ch5">05 · 专用推理芯片与端侧 NPU 崛起</a></li>
       <li><a href="#ch6">06 · 供应链硬约束：CoWoS-L 与 HBM4</a></li>
-      <li><a href="#ch7">07 · 单位经济性与 TCO 交互测算</a></li>
-      <li><a href="#ch8">08 · 2027–2030 研判与一手资料</a></li>
+      <li><a href="#ch-infra">07 · AIDC 能源散热与地缘合规</a></li>
+      <li><a href="#ch7">08 · 单位经济性与 TCO 交互测算</a></li>
+      <li><a href="#ch8">09 · 2027–2030 研判与一手资料</a></li>
     </ul>
     <div class="toc-meta">
       数据截至：2026 年 12 月 13 日<br>
@@ -945,7 +946,7 @@
       </div>
 
       <div class="callout">
-        <div class="callout-title">2026 年 12 月国产异构软件生态拐点：昇腾出货破百万片并实现软件栈全量解耦开源</div>
+        <div class="callout-title">国产异构软件生态拐点：昇腾出货破百万片并实现软件栈全量解耦开源</div>
         软件抽象层的松动同样正在中国算力生态加速兑现。2026 年 12 月 12 日，华为披露 2026 年<strong>昇腾 AI 芯片年发货量突破 100 万片</strong>（超出年初预期，同期华为全年营收有望首破 1 万亿元人民币，并提出未来 5 年 10 倍增长、维持近乎一年一代算力翻倍的目标）；同日召开的“2026 昇腾开源软件大会”正式宣布<strong>昇腾软件栈完成全量解耦开源</strong>，全面对齐 Triton、PyTorch、vLLM 与 SGLang 等国际主流开源社区，支撑 384 超节点集群并向 10T 级参数预训练演进。现场 MiniMax、DeepSeek、Kimi 与中电信星辰大模型集中展示了基于昇腾原生算子与超节点的联合调优实绩，标志着国产算力正跨过“硬件可用”进入“降低跨栈迁移摩擦”的生态攻坚期（后续仍需第三方万卡集群有效算力利用率 MFU 实测检验）。
       </div>
     </section>
@@ -1122,17 +1123,60 @@
       </div>
 
       <div class="callout">
-        <div class="callout-title">2026 年 12 月供应链四重硬变量：装备大周期、背面供电管制、外围元件涨价与 800V/无水冷基建</div>
-        <p><strong>① 上游装备创纪录与 2nm 新势力追赶：</strong>SEMI 于 12 月 9 日在 SEMICON Japan 2026 大幅上调 2026 年全球半导体制造设备销售额预期至 <strong>1,820 亿美元</strong>（同比跳增 35.1%，预计 2028 年达 2,790 亿美元）；日本 2nm 代工厂 Rapidus 同期发布基于 NVIDIA Omniverse 的全物理制造数字孪生平台 <strong>RAPIDUS DREAM</strong>，加速北海道 IIM-1 工厂 2027 年试产客户验证。</p>
-        <p><strong>② 美国 BIS 管制首次精准切入背面供电（BSPD）工具链：</strong>12 月 11 日，美国商务部 BIS 公示临时最终规则（12 月 15 日生效），首次对专门用于 2nm/A16/18A 时代<strong>背面供电（BSPD）</strong>的 EDA 设计软件及相关工艺配方实施全球许可管制（豁免已制成物理芯片成品），直接抬升非美先进制程的供应链合规门槛。</p>
-        <p><strong>③ AI 景气度向外围芯片全面传导涨价：</strong>10 月以来，Power Integrations、Semtech、Altera、国科微、NXP、ST、南亚科、AMD 及 Microchip 等十余家厂商密集发布涨价函（部分产线年内第 3–4 轮调价），算力红利正由核心 GPU 向电源管理（PMIC）、FPGA、接口模拟与利基存储扩散。</p>
-        <p><strong>④ 电力与零水耗散热独立资本化：</strong>Soluna 与 Applied Digital 完成得州 Project Dorothy 3 合资交割并签下 <strong>10.53 亿美元</strong> 10 年期 52.8 MW 风电直连算力租约；采用超临界 CO₂ 火箭热管理技术的无水冷独角兽 <strong>Karman Industries</strong> 获谷歌与微软参投 3.2 亿美元 B 轮（估值 16 亿美元）并投产加州 <strong>2 GW</strong> 零水耗 HPU 工厂；伟创力（Flex）获批分拆云与电力基建业务 <strong>Axiom（AXM）</strong> 于 2027 年 1 月登陆纳斯达克；国内方面，华为全面推进 <strong>800V 高压直流</strong>高密 AIDC 架构，同飞股份亦拟投 6.5 亿元建设河北三河智算液冷基地。</p>
+        <div class="callout-title">上游装备大周期与景气外溢：SEMI 1,820 亿美元预期、2nm 数字孪生与外围元件涨价</div>
+        算力扩产周期已全面传导至上游制造装备与外围模拟/存储链条：国际半导体产业协会（SEMI）在 SEMICON Japan 2026 将 2026 年全球 OEM 半导体制造设备总销售额预期大幅上调至 <strong>1,820 亿美元</strong>（同比跳增 35.1%，预计 2028 年攀升至 2,790 亿美元）；日本 2nm 新势力 <strong>Rapidus</strong> 同期发布基于 NVIDIA Omniverse 的全自动制造数字孪生平台 <strong>RAPIDUS DREAM</strong>，以虚拟单片晶圆工艺仿真加速北海道 IIM-1 工厂 2027 年试产客户验证。与此同时，AI 资本开支外溢叠加成本推升已引发外围芯片全面调价——Power Integrations、Semtech、Altera、国科微、NXP、ST、南亚科、AMD 及 Microchip 等十余家厂商密集发布涨价函（部分产线进入年内第 3–4 轮调价），景气度正从核心 GPU 向电源管理（PMIC）、FPGA、接口模拟与利基存储扩散。
       </div>
     </section>
 
-    <!-- Chapter 7 -->
+    <!-- Chapter 7 (NEW): AIDC Power/Cooling & Geopolitical Compliance -->
+    <section class="chapter" id="ch-infra">
+      <div class="chapter-eyebrow">Section 07 · AIDC Power, Cooling &amp; Geopolitical Compliance</div>
+      <h2>AIDC 能源散热重构与地缘合规边界：800V 直流、零水耗液冷与 BSPD/遥测管制</h2>
+      <p>当单机柜功耗从 40 kW 跨越至 150–300 kW+，决定 AI 算力实际交付速度的已不再仅是晶圆与封装产能，而是两条全新的物理与制度硬约束：其一，<strong>800V 高压直流供电、绿色直连电力与零水耗液冷散热</strong>正从数据中心配角升级为独立资本化的核心基础设施赛道；其二，<strong>地缘出口管制正从芯片成品穿透至 2nm 底层背面供电（BSPD）EDA 工具链与云端遥测租赁商业模式</strong>。</p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>基础设施与合规维度</th>
+              <th>代表事件与核心标的</th>
+              <th>关键技术与商业规模</th>
+              <th>产业格局影响</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>800V 高压直流与电力分拆上市</strong></td>
+              <td><strong>华为</strong>（800V AIDC）；<strong>伟创力 Flex</strong> 分拆 <strong>Axiom（AXM）</strong></td>
+              <td>华为推进 800V 高压直流 + 液冷高密 AIDC 整体架构；Flex 获董事会及新加坡高院批准分拆云与电力基建业务 Axiom，计划 2027 年 1 月独立登陆纳斯达克</td>
+              <td>高压直流显著降低机柜配电损耗与铜缆占用，AI 供电资产估值脱离传统代工独立重估</td>
+            </tr>
+            <tr>
+              <td><strong>零水耗散热与液冷扩产</strong></td>
+              <td><strong>Karman Industries</strong>（$3.2 亿 B 轮）；<strong>同飞股份</strong>（6.5 亿扩产）</td>
+              <td>谷歌与微软参投 Karman（估值 16 亿美元），加州 <strong>2 GW</strong> 零水耗超临界 CO₂ 热处理单元（HPU）工厂投产；同飞股份拟投 6.5 亿元在河北三河建智算液冷温控基地</td>
+              <td>绕开北美干旱地区水资源审批红线，无水冷与冷板/浸没式液冷成为高密智算中心刚需</td>
+            </tr>
+            <tr>
+              <td><strong>绿电直连租约与 99.9% SLA 运维</strong></td>
+              <td><strong>Soluna × Applied Digital</strong>；<strong>Supermicro DCBBS</strong></td>
+              <td>得州 Project Dorothy 3 签下 <strong>10.53 亿美元</strong> 10 年期 52.8 MW 风电直连算力租约；Supermicro 整合 AI 预测维护，面向万卡集群推出 <strong>99.9% Uptime SLA</strong> 托管服务</td>
+              <td>算力基础设施向“长期约束性绿电租约 + 主动故障预防 SLA”的重运营模式演进</td>
+            </tr>
+            <tr>
+              <td><strong>BSPD 背面供电全球管制与遥测租赁</strong></td>
+              <td><strong>美国商务部 BIS</strong>（临时最终规则）；<strong>NVIDIA Vera Rubin</strong> 租赁模式</td>
+              <td>BIS 首次对专门用于 2nm/A16/18A 时代<strong>背面供电（BSPD）</strong>的 EDA 软件与工艺配方实施全球许可管制（豁免物理成品芯片）；英伟达筹划对敏感区域 Vera Rubin 采取“保留所有权 + 现场核查 + Fleet Intelligence 遥测位置追踪”的端到端合规租赁</td>
+              <td>先进制程工具链合规门槛再度上移；硬件交付从“一次性买断”向“带遥测审计的合规租赁”试水</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Chapter 8 -->
     <section class="chapter" id="ch7">
-      <div class="chapter-eyebrow">Section 07 · Unit Economics & Interactive TCO Calculators</div>
+      <div class="chapter-eyebrow">Section 08 · Unit Economics & Interactive TCO Calculators</div>
       <h2>单位经济性（UE）与交互测算：GPU 与自研 ASIC 的 TCO 及盈亏平衡点</h2>
       <p>脱离单位经济性谈异构计算毫无意义。在 2026 年的真实数据中心账本中，比较 <strong>旗舰 GPU（如 GB300 / Vera Rubin）</strong>、<strong>云厂自研 ASIC（如 TPU v7 / Trainium3）</strong> 与 <strong>专用 SRAM 推理芯片</strong>，必须同时纳入六大变量：① 单芯片含机柜/网络摊销的 CAPEX；② 折旧年限与二级市场残值（GPU 具备显著的 3–4 年二手残值，而专用 ASIC 残值近乎为零）；③ 机房 PUE 与工业电价；④ 有效吞吐量 Goodput（受软件栈与 Batching 效率影响）；⑤ 自研 ASIC 的巨额前置 NRE 与编译器团队年化支出；⑥ 集群有效利用率。</p>
 
@@ -1248,9 +1292,9 @@
       <p>上述测算揭示了一个被市场普遍低估的商业现实：<strong>单卡价格便宜并不等于 Token 成本便宜。</strong>当自研 ASIC 的软件栈导致有效吞吐（Goodput）较旗舰 GPU 低 45% 以上，或部署规模不足 15 万颗时，前置 NRE 与低利用率会迅速吞噬掉硬件低价红利；反之，一旦超大规模云厂跨越 25–30 万颗的部署拐点并将工作负载锁定在稳态推理，自研 ASIC 即可在电力受限机房内兑现 25%–40% 的持续单 Token 成本优势。</p>
     </section>
 
-    <!-- Chapter 8 -->
+    <!-- Chapter 9 -->
     <section class="chapter" id="ch8">
-      <div class="chapter-eyebrow">Section 08 · Outlook & Primary Sources</div>
+      <div class="chapter-eyebrow">Section 09 · Outlook & Primary Sources</div>
       <h2>2027–2030 产业终局研判、核心跟踪信号与一手参考资料</h2>
 
       <div class="trend-grid">
@@ -1308,7 +1352,7 @@
 
 <footer>
   <div>《计算与通信 · 异构计算》全球行业研究报告｜独立离线 HTML 版本</div>
-  <div>数据截止：2026 年 12 月 13 日刷新｜仅作产业研究参考，不构成任何证券投资建议</div>
+  <div>数据截止：2026 年 12 月 13 日结构评估刷新｜仅作产业研究参考，不构成任何证券投资建议</div>
 </footer>
 
 <script>
