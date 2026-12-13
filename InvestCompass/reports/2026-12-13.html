@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InvestCompass 每日观点简报 · 2026-12-13</title>
+<style>
+  :root { --bg:#f7f5f0; --card:#ffffff; --ink:#142422; --mute:#5c6b68; --line:#dfe5e2; --accent:#0f766e; --chip:#eef4f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+  main { max-width:980px; margin:0 auto; padding:32px 20px 64px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:16px; margin-bottom:28px; }
+  .eyebrow { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { margin:6px 0 8px; font-size:28px; }
+  .stats { color:var(--mute); font-size:14px; }
+  h2 { margin:32px 0 14px; font-size:20px; border-left:4px solid var(--accent); padding-left:10px; }
+  .themes-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+  .theme-card, .insight-card, .debate-card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .theme-card h3 { margin:0 0 8px; font-size:16px; color:var(--accent); }
+  .theme-card p { margin:0 0 10px; font-size:14px; }
+  .chip { display:inline-block; background:var(--chip); color:var(--accent); font-size:12px; padding:2px 8px; border-radius:999px; margin:2px 4px 2px 0; }
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .toolbar input { flex:1; min-width:220px; padding:8px 12px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+  .toolbar button { padding:8px 14px; border:1px solid var(--line); background:var(--card); border-radius:8px; cursor:pointer; font-size:13px; }
+  .toolbar button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .insights-list { display:flex; flex-direction:column; gap:12px; }
+  .insight-card .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:13px; margin-bottom:6px; }
+  .badge { font-size:11px; font-weight:700; padding:2px 7px; border-radius:4px; background:#e0f2fe; color:#0369a1; }
+  .badge.vc { background:#fef3c7; color:#92400e; }
+  .score { margin-left:auto; font-weight:700; color:var(--accent); }
+  .insight-card h4 { margin:4px 0 6px; font-size:16px; }
+  .insight-card p { margin:0 0 10px; font-size:14px; color:#243533; }
+  .foot { display:flex; align-items:center; gap:10px; font-size:12px; }
+  .foot a { margin-left:auto; color:var(--accent); text-decoration:none; font-weight:600; }
+  .mute { color:var(--mute); }
+  .debate-card { margin-bottom:12px; }
+  .debate-card h4 { margin:0 0 8px; }
+  .signals-box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 22px; }
+  .signals-box li { margin:8px 0; font-size:14px; }
+  .signals-box a { color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">InvestCompass · 200 位顶级 VC 与科技创始人每日观点雷达</div>
+    <h1>每日技术与投资观点简报 · 2026-12-13</h1>
+    <div class="stats">原始候选：38 条 ｜ 去重后：25 条 ｜ 终审入选：21 条</div>
+  </header>
+
+  <section>
+    <h2>1. 今日核心议题聚类</h2>
+    <div class="themes-grid"><div class="theme-card">
+          <h3>比特币后量子攻防：21 秒在途破解威胁与冻结机制之争</h3>
+          <p>NSA 预警叠加 Google Quantum AI 提出的“交易广播 21 秒私钥反推”新威胁模型引发市场波动。多位一线创始人与投资人正围绕 P-521 与 SHRINCS 混合升级路径、机构冷钱包迁移时间表，以及是否设立“熔断冻结（Tripwire）”展开激辩。</p>
+          <div class="speakers"><span class="chip">@adam3us</span><span class="chip">@nic_carter</span><span class="chip">@brian_armstrong</span><span class="chip">@jackmallers</span></div>
+        </div>
+<div class="theme-card">
+          <h3>开源 AI 监管拉锯战：TRACE 法案 KYC 与“监管俘获”争议</h3>
+          <p>针对美国 TRACE 法案（H.R. 11301）拟对 GitHub 和 Hugging Face 模型下载实施实名 KYC 核验，硅谷开源派猛烈抨击闭源实验室借安全恐慌推进华盛顿“监管俘获”；Dario Amodei 则反击传统科技领袖将前沿 AI 风险简化为普通代码 Bug。</p>
+          <div class="speakers"><span class="chip">@DavidSacks</span><span class="chip">@chamath</span><span class="chip">@Jason</span><span class="chip">@tobi</span><span class="chip">@DarioAmodei</span></div>
+        </div>
+<div class="theme-card">
+          <h3>Agent 经济真实账本：千倍算力膨胀、判断力瓶颈与人力看护税</h3>
+          <p>市场对 Agent 的评估正从演示效果转向长程可靠性与真实 ROI。OpenRouter 数据显示 Agent 周消耗 Token 已达人类的 8.3 倍且仍在指数扩张，但 Meta PSIVal 基准与 SaaStr 实战同时揭示：长程判断力极低且生产级 Agent 仍伴随高昂工程与人力监督成本。</p>
+          <div class="speakers"><span class="chip">@ttunguz</span><span class="chip">@alexandr_wang</span><span class="chip">@jasonlk</span><span class="chip">@elonmusk</span><span class="chip">@gdb</span></div>
+        </div>
+<div class="theme-card">
+          <h3>软件护城河重塑与全天候市场基建：品味、隐私与 24/7 美股</h3>
+          <p>AI 编码拉低软件边际成本，推动竞争壁垒转向品味与产品判断；在教育与数据安全侧，认知卸载陷阱与加密后门法案引发警觉；金融与云基建方面，Robinhood 完成首笔周末内部美股交易，HashiCorp 长时间失联则为企业级事故沟通敲响警钟。</p>
+          <div class="speakers"><span class="chip">@gdb</span><span class="chip">@andrewyng</span><span class="chip">@vladtenev</span><span class="chip">@VitalikButerin</span><span class="chip">@mitchellh</span></div>
+        </div></div>
+  </section>
+
+  <section>
+    <h2>2. 高价值独立观点精选</h2>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索人物、机构、赛道或关键词...">
+      <button class="active" data-f="ALL">全部</button>
+      <button data-f="VC">仅 VC</button>
+      <button data-f="Founder">仅 Founder</button>
+    </div>
+    <div class="insights-list" id="list"><article class="insight-card" data-cat="VC" data-q="tomasz tunguz ttunguz theory ventures ai 推理经济 / 模型尺度效应 模型参数规模碾压思考时长：~7b 激活参数是推理增益硬门槛 对 17 款模型的实测显示，本地 35b moe 模型（仅约 3b 激活参数）因低于 ~7b 阈值，拉长推理思考时间（effort）几乎零收益；提升思考强度使 qwen 成本增 1.4 倍，而 claude sonnet 5.5 暴涨 20 倍，且 google 与 anthropic 的单位推理智能增益显著高于 openai。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Tomasz Tunguz</strong>
+            <span class="mute">@ttunguz · Theory Ventures</span>
+            <span class="score">★ 4.8</span>
+          </div>
+          <h4>模型参数规模碾压思考时长：~7B 激活参数是推理增益硬门槛</h4>
+          <p>对 17 款模型的实测显示，本地 35B MoE 模型（仅约 3B 激活参数）因低于 ~7B 阈值，拉长推理思考时间（Effort）几乎零收益；提升思考强度使 Qwen 成本增 1.4 倍，而 Claude Sonnet 5.5 暴涨 20 倍，且 Google 与 Anthropic 的单位推理智能增益显著高于 OpenAI。</p>
+          <div class="foot">
+            <span class="chip">AI 推理经济 / 模型尺度效应</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://tomtunguz.com/state-of-the-art-on-your-laptop/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="alexandr wang alexandr_wang meta, scale ai agent 评测 / 长程记忆与判断力 meta psival 基准揭露：长程个人 agent 5 次全通率仅 5.4% meta 超级智能实验室推出严格隔离防刷榜的 psival 基准，涵盖 37 个跨月场景（256k 窗口需多达 38 次上下文压缩）。最强配置 muse wonder full 平均通过率仅 27.6%、5 次全通率仅 5.4%，证明当前模型失效主因在于多周记忆下的判断力与分寸感缺失，而非算术或检索。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Alexandr Wang</strong>
+            <span class="mute">@alexandr_wang · Meta, Scale AI</span>
+            <span class="score">★ 4.8</span>
+          </div>
+          <h4>Meta PSIVal 基准揭露：长程个人 Agent 5 次全通率仅 5.4%</h4>
+          <p>Meta 超级智能实验室推出严格隔离防刷榜的 PSIVal 基准，涵盖 37 个跨月场景（256K 窗口需多达 38 次上下文压缩）。最强配置 Muse Wonder Full 平均通过率仅 27.6%、5 次全通率仅 5.4%，证明当前模型失效主因在于多周记忆下的判断力与分寸感缺失，而非算术或检索。</p>
+          <div class="foot">
+            <span class="chip">Agent 评测 / 长程记忆与判断力</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://research.meta.ai/blog/psival" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="jason lemkin jasonlk saastr fund ai agent 工程化 / saas 运营 自建 ai 营收副总裁耗时 1600 小时，每个 agent 仍需 0.5–0.8 人看护 打脸“轻松 vibe coding”叙事：saastr 自研 ai 营收 vp 原估 720 小时，实测耗时超 1,600 小时（近 10 个月全职工时），但核心代码仅 14,230 行，绝大多数精力耗在 salesforce/bill.com/brex 接口与护栏。当前以 3 名人类配 21 个 agent 支撑 $20m 营收，且每条产线仍需 0.5–0.8 fte 持续监督。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Jason Lemkin</strong>
+            <span class="mute">@jasonlk · SaaStr Fund</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>自建 AI 营收副总裁耗时 1600 小时，每个 Agent 仍需 0.5–0.8 人看护</h4>
+          <p>打脸“轻松 Vibe Coding”叙事：SaaStr 自研 AI 营收 VP 原估 720 小时，实测耗时超 1,600 小时（近 10 个月全职工时），但核心代码仅 14,230 行，绝大多数精力耗在 Salesforce/Bill.com/Brex 接口与护栏。当前以 3 名人类配 21 个 Agent 支撑 $20M 营收，且每条产线仍需 0.5–0.8 FTE 持续监督。</p>
+          <div class="foot">
+            <span class="chip">AI Agent 工程化 / SaaS 运营</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://www.saastr.com/it-took-us-1600-hours-to-build-our-ai-vp-of-revenue-who-on-your-team-has-1600-hours/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="david sacks davidsacks craft ventures ai 监管 / 开源生态竞争 炮轰 anthropic 完成对华盛顿“监管俘获”，kyc 与算力阈值绞杀开源 在 all-in 第 300 期指出，anthropic 及其金主生态通过国会游说、智库与前政策官员旋转门，借 10²⁵ flops 算力红线与下载 kyc 提案筑起合规高墙，实质是锁定头部闭源实验室垄断地位，令开源模型与中小初创变成“濒危物种”。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>David Sacks</strong>
+            <span class="mute">@DavidSacks · Craft Ventures</span>
+            <span class="score">★ 4.6</span>
+          </div>
+          <h4>炮轰 Anthropic 完成对华盛顿“监管俘获”，KYC 与算力阈值绞杀开源</h4>
+          <p>在 All-In 第 300 期指出，Anthropic 及其金主生态通过国会游说、智库与前政策官员旋转门，借 10²⁵ FLOPs 算力红线与下载 KYC 提案筑起合规高墙，实质是锁定头部闭源实验室垄断地位，令开源模型与中小初创变成“濒危物种”。</p>
+          <div class="foot">
+            <span class="chip">AI 监管 / 开源生态竞争</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="adam back adam3us blockstream crypto / 比特币抗量子密码学 主张 p-521 曲线协同 shrincs 自愿升级，反对仓促设计自研曲线 针对 2028 年 taproot v2 抗量子路线，指出纯哈希签名方案 shrincs 会导致签名膨胀并丧失单主密钥派生、musig 与 p2ch 支持；强行设计“512k1”新曲线风险极高。应将 shrincs 与经 secg 认证的 p-521 结合，依托现有软硬件支持与 nums 透明参数稳妥过渡。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Adam Back</strong>
+            <span class="mute">@adam3us · Blockstream</span>
+            <span class="score">★ 4.6</span>
+          </div>
+          <h4>主张 P-521 曲线协同 SHRINCS 自愿升级，反对仓促设计自研曲线</h4>
+          <p>针对 2028 年 Taproot v2 抗量子路线，指出纯哈希签名方案 SHRINCS 会导致签名膨胀并丧失单主密钥派生、MuSig 与 P2CH 支持；强行设计“512k1”新曲线风险极高。应将 SHRINCS 与经 SECG 认证的 P-521 结合，依托现有软硬件支持与 NUMS 透明参数稳妥过渡。</p>
+          <div class="foot">
+            <span class="chip">Crypto / 比特币抗量子密码学</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://www.binance.com/en/square/post/398072465941241" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="nic carter nic_carter castle island ventures crypto / 量子计算安全建模 21 秒在途攻击模型把量子威胁拉进当下，引爆“冻结熔断”治理分歧 拆解 google quantum ai 最新论文：联网量子计算机可在交易未确认广播期间约 21 秒内反推 secp256k1 私钥，将风险从沉睡地址提前至实时转账。由此催生 10 位开发者与贝莱德/coinbase 安全联盟支持的 p-521 + shrincs 双路径及“冻结熔断（tripwire）”争议提案。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Nic Carter</strong>
+            <span class="mute">@nic_carter · Castle Island Ventures</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>21 秒在途攻击模型把量子威胁拉进当下，引爆“冻结熔断”治理分歧</h4>
+          <p>拆解 Google Quantum AI 最新论文：联网量子计算机可在交易未确认广播期间约 21 秒内反推 secp256k1 私钥，将风险从沉睡地址提前至实时转账。由此催生 10 位开发者与贝莱德/Coinbase 安全联盟支持的 P-521 + SHRINCS 双路径及“冻结熔断（Tripwire）”争议提案。</p>
+          <div class="foot">
+            <span class="chip">Crypto / 量子计算安全建模</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://podcasts.apple.com/us/podcast/weekly-roundup-12-11-26-bitcoins-ecc256-backup-plan/id1480586463?i=1000806949202" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="brian armstrong brian_armstrong coinbase crypto / 机构托管安全 披露内部抗量子“红色警报”：2027 年 1 月前完成全量冷钱包迁移 回应 nsa 预警引发的内部“code red”，指出 coinbase 托管的绝大多数比特币因公钥隐藏在哈希后且未花出而天然具备抗量子性。公司已制定单次地址使用迁移硬时间表：2027 年 1 月 19 日前实现 100% 冷存储 btc 迁移，2 月 28 日前完成 85% 总托管资产升级。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Brian Armstrong</strong>
+            <span class="mute">@brian_armstrong · Coinbase</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>披露内部抗量子“红色警报”：2027 年 1 月前完成全量冷钱包迁移</h4>
+          <p>回应 NSA 预警引发的内部“Code Red”，指出 Coinbase 托管的绝大多数比特币因公钥隐藏在哈希后且未花出而天然具备抗量子性。公司已制定单次地址使用迁移硬时间表：2027 年 1 月 19 日前实现 100% 冷存储 BTC 迁移，2 月 28 日前完成 85% 总托管资产升级。</p>
+          <div class="foot">
+            <span class="chip">Crypto / 机构托管安全</span>
+            <span class="mute">2026-12-13</span>
+            <a href="https://www.techflowpost.com/en-US/newsletter/149545/brian-armstrong-coinbase-bitcoin-quantum-resistant" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="andrew ng andrewyng coursera ai 教育 / 认知科学与产品设计 pnas 实验警告“认知卸载”：ai 助教让作业高 48% 但闭卷考低 17% 在《the batch》亲笔信中援引沃顿商学院/宾大对约千名高中生的 pnas 实地研究：使用直接给答案的聊天机器人后，学生作业正确率提升 48%，但撤掉 ai 后闭卷期末考反降 17% 且自以为学会了。呼吁将数千亿美金算力转向苏格拉底式启发教学，避免“认知退化”。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Andrew Ng</strong>
+            <span class="mute">@andrewyng · Coursera</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>PNAS 实验警告“认知卸载”：AI 助教让作业高 48% 但闭卷考低 17%</h4>
+          <p>在《The Batch》亲笔信中援引沃顿商学院/宾大对约千名高中生的 PNAS 实地研究：使用直接给答案的聊天机器人后，学生作业正确率提升 48%，但撤掉 AI 后闭卷期末考反降 17% 且自以为学会了。呼吁将数千亿美金算力转向苏格拉底式启发教学，避免“认知退化”。</p>
+          <div class="foot">
+            <span class="chip">AI 教育 / 认知科学与产品设计</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://www.deeplearning.ai/the-batch/tag/letters" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="chamath palihapitiya chamath social capital ai 政策 / 开源分发机制 反对一刀切否定 kyc，但警告不懂软件的外行立法根本管不住开源权重 在 all-in 辩论中表示，银行级 kyc 身份核验理念本身并非原罪，真正危险的是不理解软件分发机制的立法者写出荒谬条款——一旦开源权重已被下载至私人本地硬件，任何监管机构在物理与技术层面都根本无法追踪或执法。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Chamath Palihapitiya</strong>
+            <span class="mute">@chamath · Social Capital</span>
+            <span class="score">★ 4.2</span>
+          </div>
+          <h4>反对一刀切否定 KYC，但警告不懂软件的外行立法根本管不住开源权重</h4>
+          <p>在 All-In 辩论中表示，银行级 KYC 身份核验理念本身并非原罪，真正危险的是不理解软件分发机制的立法者写出荒谬条款——一旦开源权重已被下载至私人本地硬件，任何监管机构在物理与技术层面都根本无法追踪或执法。</p>
+          <div class="foot">
+            <span class="chip">AI 政策 / 开源分发机制</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://allinchamathjason.libsyn.com/anthropic-captures-washington-regulatory-panic-open-source-targeted-fed-hikes-recession-risk" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="elon musk elonmusk tesla, spacex ai 算力需求 / agent 经济学 预言自主 agent 两三年内消耗 token 量将达到人类的 1000 倍 援引 openrouter 2026 报告数据指出：ai agent 自今年 2 月起算力消耗已超越人类，至 11 月底周消耗达 203 万亿 token（为人类的 24.4 万亿的 8.3 倍）。受多步规划、工具调用与调试闭环驱动，agent 机机循环将在 2–3 年内把 token 需求推升至人类的 1,000 倍。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Elon Musk</strong>
+            <span class="mute">@elonmusk · Tesla, SpaceX</span>
+            <span class="score">★ 4.2</span>
+          </div>
+          <h4>预言自主 Agent 两三年内消耗 Token 量将达到人类的 1000 倍</h4>
+          <p>援引 OpenRouter 2026 报告数据指出：AI Agent 自今年 2 月起算力消耗已超越人类，至 11 月底周消耗达 203 万亿 Token（为人类的 24.4 万亿的 8.3 倍）。受多步规划、工具调用与调试闭环驱动，Agent 机机循环将在 2–3 年内把 Token 需求推升至人类的 1,000 倍。</p>
+          <div class="foot">
+            <span class="chip">AI 算力需求 / Agent 经济学</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://www.livemint.com/ai/agents-will-use-1000x-more-tokens-than-humans-elon-musk-shares-stark-ai-prediction-11797098933475.html" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="vitalik buterin vitalikbuterin ethereum 隐私安全 / 加密立法与架构 痛批强制加密后门法案，在泄露频发时代呼吁激进最小化数据收集 针对被纳入 2027 财年国防授权法案的《stop csam act》，警告在数据库常态化遭攻破的“网络安全末日”中开设加密后门极其危险。主张最安全的数据库是存数据最少的数据库，开发方必须大幅缩减留存数据、减少接触解密密钥的实体并将敏感密钥转入冷存储。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Vitalik Buterin</strong>
+            <span class="mute">@VitalikButerin · Ethereum</span>
+            <span class="score">★ 4.2</span>
+          </div>
+          <h4>痛批强制加密后门法案，在泄露频发时代呼吁激进最小化数据收集</h4>
+          <p>针对被纳入 2027 财年国防授权法案的《STOP CSAM Act》，警告在数据库常态化遭攻破的“网络安全末日”中开设加密后门极其危险。主张最安全的数据库是存数据最少的数据库，开发方必须大幅缩减留存数据、减少接触解密密钥的实体并将敏感密钥转入冷存储。</p>
+          <div class="foot">
+            <span class="chip">隐私安全 / 加密立法与架构</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://crypto.news/vitalik-buterin-us-stop-csam-act-encryption/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="dario amodei darioamodei anthropic 前沿 ai 安全 / 人类能动性 反击扎克伯格与黄仁勋：ai 安全不是修单一 bug，且绝不能夺走人类决策权 在 cbs《60 分钟》专访预告中点名回应称，传统科技与芯片巨头误把前沿模型风险当成常规软件找 bug，但 ai 的复杂性与不可预测性决定了“不存在单一特定漏洞”。同时强调自己虽用 claude 辅助利弊权衡，但坚信系统绝不能代替人类做决定或剥夺能动性。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Dario Amodei</strong>
+            <span class="mute">@DarioAmodei · Anthropic</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>反击扎克伯格与黄仁勋：AI 安全不是修单一 Bug，且绝不能夺走人类决策权</h4>
+          <p>在 CBS《60 分钟》专访预告中点名回应称，传统科技与芯片巨头误把前沿模型风险当成常规软件找 Bug，但 AI 的复杂性与不可预测性决定了“不存在单一特定漏洞”。同时强调自己虽用 Claude 辅助利弊权衡，但坚信系统绝不能代替人类做决定或剥夺能动性。</p>
+          <div class="foot">
+            <span class="chip">前沿 AI 安全 / 人类能动性</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="jack mallers jackmallers strike crypto / 比特币产权与协议演化 给比特币抗量子响应打满分，但划定红线：绝不允许冻结或销毁旧币 面对 btc 跌向 $40k–$42k 的量子恐慌，挑战各实验室证明加密已被攻破而非制造恐惧。他给开发者数天内起草 shrincs 抗量子方案（类似 bip-360）打出 10/10 满分，同时强调任何协议升级必须守住产权底线，绝对禁止冻结或销毁未迁移的旧地址代币。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Jack Mallers</strong>
+            <span class="mute">@jackmallers · Strike</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>给比特币抗量子响应打满分，但划定红线：绝不允许冻结或销毁旧币</h4>
+          <p>面对 BTC 跌向 $40k–$42k 的量子恐慌，挑战各实验室证明加密已被攻破而非制造恐惧。他给开发者数天内起草 SHRINCS 抗量子方案（类似 BIP-360）打出 10/10 满分，同时强调任何协议升级必须守住产权底线，绝对禁止冻结或销毁未迁移的旧地址代币。</p>
+          <div class="foot">
+            <span class="chip">Crypto / 比特币产权与协议演化</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://podcasts.apple.com/us/podcast/jack-mallers-ai-could-make-bitcoin-the-worlds-safest-money/id1482455669?i=1000806985811" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="jason calacanis jason launch ai 监管 / 开源生态与地缘竞争 警告 trace 与 safe ai 法案等同变相封杀开源，将战略优势拱手让出 在 twist 紧急播客与 all-in 节目中批评两党法案要求 github、hugging face 对模型上传下载者实施 kyc 核验并设算力阈值，称这是闭源前沿巨头对开源开发者的精准打击，最终只会窒息美国本土开源生态并将主导权拱手让给海外竞争者。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Jason Calacanis</strong>
+            <span class="mute">@Jason · LAUNCH</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>警告 TRACE 与 SAFE AI 法案等同变相封杀开源，将战略优势拱手让出</h4>
+          <p>在 TWIST 紧急播客与 All-In 节目中批评两党法案要求 GitHub、Hugging Face 对模型上传下载者实施 KYC 核验并设算力阈值，称这是闭源前沿巨头对开源开发者的精准打击，最终只会窒息美国本土开源生态并将主导权拱手让给海外竞争者。</p>
+          <div class="foot">
+            <span class="chip">AI 监管 / 开源生态与地缘竞争</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://orply.com/articles/this-week-in-startups/emergency-pod-they-re-banning-open-source-ai-e2374-8a20d81d" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="greg brockman gdb openai ai 编码经济学 / 竞争壁垒 软件正沦为一次性消耗品，“品味”正在取代代码成为核心护城河 openai 联合创始人在 x 抛出核心判断：随着 ai 编程 agent 把生成、部署与重写软件的边际成本压至近乎为零，代码本身失去稀缺性并变得可随时抛弃，企业的长期壁垒正全面转移到产品判断力、审美策展与设计愿景等“品味（taste）”要素上。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Greg Brockman</strong>
+            <span class="mute">@gdb · OpenAI</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>软件正沦为一次性消耗品，“品味”正在取代代码成为核心护城河</h4>
+          <p>OpenAI 联合创始人在 X 抛出核心判断：随着 AI 编程 Agent 把生成、部署与重写软件的边际成本压至近乎为零，代码本身失去稀缺性并变得可随时抛弃，企业的长期壁垒正全面转移到产品判断力、审美策展与设计愿景等“品味（Taste）”要素上。</p>
+          <div class="foot">
+            <span class="chip">AI 编码经济学 / 竞争壁垒</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://cellcog.ai/blog/greg-brockman-taste-is-the-moat/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="vlad tenev vladtenev robinhood fintech / 7×24 小时美股交易 完成首笔周末内部美股实盘交易，目标 2027 年 1 月开放零售端全天候交易 在 x 演示通过 bruce markets 周末另类交易系统（ats）成功执行 robinhood 首笔内部周末股票限价单（1 股 hood）。随着传统股市向 24/7 连续结构演进，其周末交易时段覆盖美东周五晚 8 点至周一早 4 点，待监管审核后拟于 2027 年 1 月全面上线。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Vlad Tenev</strong>
+            <span class="mute">@vladtenev · Robinhood</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>完成首笔周末内部美股实盘交易，目标 2027 年 1 月开放零售端全天候交易</h4>
+          <p>在 X 演示通过 Bruce Markets 周末另类交易系统（ATS）成功执行 Robinhood 首笔内部周末股票限价单（1 股 HOOD）。随着传统股市向 24/7 连续结构演进，其周末交易时段覆盖美东周五晚 8 点至周一早 4 点，待监管审核后拟于 2027 年 1 月全面上线。</p>
+          <div class="foot">
+            <span class="chip">Fintech / 7×24 小时美股交易</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://wisevoter.com/world/us/2026/12/12/robinhood-first-internal-weekend-stock-trade" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="mitchell hashimoto mitchellh hashicorp 企业软件 / 安全事件治理 痛批老东家 52 小时失联：缺乏透明沟通让技术故障恶化 100 倍 在 hcp terraform 遭遇安全事件（hcsec-2026-64）且状态页失联超 52 小时后，极少评论老东家的创始人打破沉默，直言技术问题本身固然棘手，但信息不透明与沟通缺位才让危机“恶化了 100 倍”，凸显基础设施厂商信任维护的核心准则。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Mitchell Hashimoto</strong>
+            <span class="mute">@mitchellh · HashiCorp</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>痛批老东家 52 小时失联：缺乏透明沟通让技术故障恶化 100 倍</h4>
+          <p>在 HCP Terraform 遭遇安全事件（HCSEC-2026-64）且状态页失联超 52 小时后，极少评论老东家的创始人打破沉默，直言技术问题本身固然棘手，但信息不透明与沟通缺位才让危机“恶化了 100 倍”，凸显基础设施厂商信任维护的核心准则。</p>
+          <div class="foot">
+            <span class="chip">企业软件 / 安全事件治理</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://maccus.fr/en/hcp-terraform-outage/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="charles hoskinson iohk_charles cardano crypto / dao 国库治理透明度 公链创始实体必须全面披露生态持股，彻底剥离国库拨款利益冲突 宣布 input output global（iog）将公开 cfund 历史投资及在 sundaeswap、anastasia labs 等项目中的持股明细，强调个人家族办公室（blockfrost、nami）与 iog 隔离；同时公开敦促 emurgo 与 cardano 基金会同步披露关联利益，重塑 dao 治理公信力。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Charles Hoskinson</strong>
+            <span class="mute">@IOHK_Charles · Cardano</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>公链创始实体必须全面披露生态持股，彻底剥离国库拨款利益冲突</h4>
+          <p>宣布 Input Output Global（IOG）将公开 cFund 历史投资及在 SundaeSwap、Anastasia Labs 等项目中的持股明细，强调个人家族办公室（Blockfrost、Nami）与 IOG 隔离；同时公开敦促 EMURGO 与 Cardano 基金会同步披露关联利益，重塑 DAO 治理公信力。</p>
+          <div class="foot">
+            <span class="chip">Crypto / DAO 国库治理透明度</span>
+            <span class="mute">2026-12-12</span>
+            <a href="https://crypto.news/cardano-hoskinson-iog-ownership-disclosure/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="tobi lütke tobi shopify ai 政策 / 开源模型自由 抵制 trace 法案强制身份核验：别让有效利他主义者毁掉开源 ai 针对美国两党提出的 h.r. 11301（trace 法案）拟要求 github 与 hugging face 对上传/下载受监管 ai 模型进行身份核验，shopify ceo 公开呼吁科技界抵制这类高合规壁垒，防止打着安全旗号扼杀开源创新并固化少数闭源巨头地位。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Tobi Lütke</strong>
+            <span class="mute">@tobi · Shopify</span>
+            <span class="score">★ 3.7</span>
+          </div>
+          <h4>抵制 TRACE 法案强制身份核验：别让有效利他主义者毁掉开源 AI</h4>
+          <p>针对美国两党提出的 H.R. 11301（TRACE 法案）拟要求 GitHub 与 Hugging Face 对上传/下载受监管 AI 模型进行身份核验，Shopify CEO 公开呼吁科技界抵制这类高合规壁垒，防止打着安全旗号扼杀开源创新并固化少数闭源巨头地位。</p>
+          <div class="foot">
+            <span class="chip">AI 政策 / 开源模型自由</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://dealroom.co/news/181090-trace-act-would-require-id-checks-to-download-chinese-ai-models/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="brad gerstner altcap altimeter 一级与二级市场 / 普惠股权机制 “trump accounts”突破 7,200 万户，普惠股权账户正重塑下一代资本分配 在 cnbc 披露由其力推的儿童税收优惠投资账户已达约 7,200 万个（超 6,000 万自动注册、近 10 天新增超 400 万家庭主动申领），并强调 anthropic 联合创始人 tom brown 捐赠 $2.3b 个人股权覆盖近 2,000 万儿童，标志全民股东化正在形成规模飞轮。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Brad Gerstner</strong>
+            <span class="mute">@altcap · Altimeter</span>
+            <span class="score">★ 3.5</span>
+          </div>
+          <h4>“Trump Accounts”突破 7,200 万户，普惠股权账户正重塑下一代资本分配</h4>
+          <p>在 CNBC 披露由其力推的儿童税收优惠投资账户已达约 7,200 万个（超 6,000 万自动注册、近 10 天新增超 400 万家庭主动申领），并强调 Anthropic 联合创始人 Tom Brown 捐赠 $2.3B 个人股权覆盖近 2,000 万儿童，标志全民股东化正在形成规模飞轮。</p>
+          <div class="foot">
+            <span class="chip">一级与二级市场 / 普惠股权机制</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://www.ndtvprofit.com/markets/anthropic-co-founder-pledges-2-3-billion-in-shares-to-nearly-20-million-kids-via-trump-accounts-12452175" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="martin casado martin_casado a16z 前沿大模型 / agent 状态评测 以自建 90 年代 jrpg 持久化基准实测 gpt-6.3 astra，称其居当前第一 在 gpt-6.3 astra 发布当天用自建拟真持久世界（1990 年代日式 rpg 环境逻辑与长程状态一致性测试集，拟开源）进行压力测试，认定 astra 在多步交互推理与环境状态维持上已超越竞品成为当前最强模型，反映一线 vc 正转向私有复杂环境测评。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Martin Casado</strong>
+            <span class="mute">@martin_casado · a16z</span>
+            <span class="score">★ 3.5</span>
+          </div>
+          <h4>以自建 90 年代 JRPG 持久化基准实测 GPT-6.3 Astra，称其居当前第一</h4>
+          <p>在 GPT-6.3 Astra 发布当天用自建拟真持久世界（1990 年代日式 RPG 环境逻辑与长程状态一致性测试集，拟开源）进行压力测试，认定 Astra 在多步交互推理与环境状态维持上已超越竞品成为当前最强模型，反映一线 VC 正转向私有复杂环境测评。</p>
+          <div class="foot">
+            <span class="chip">前沿大模型 / Agent 状态评测</span>
+            <span class="mute">2026-12-11</span>
+            <a href="https://finance.biggo.com/influencer/martin-casado/dossier" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article></div>
+  </section>
+
+  <section><h2>3. 反共识与观点分歧</h2><div class="debate-card">
+          <h4>比特币抗量子升级是否应引入“冻结熔断机制（Tripwire）”？</h4>
+          <p><strong>观点 A：</strong>激进防御派 (@nic_carter 转述 10 位开发者与机构联盟提案)：Google Quantum AI 建模显示量子计算机可在交易广播的 21 秒窗口内破解未确认交易公钥，主张推动 P-521 + SHRINCS 升级并设置“熔断冻结（Tripwire）”机制以防大规模被盗。</p>
+          <p><strong>观点 B：</strong>绝对产权与渐进派 (@jackmallers、@adam3us)：Jack Mallers 坚决反对以任何理由冻结或销毁旧币，称那将动摇比特币产权根基；Adam Back 主张采用自愿迁移（Opt-in）的 P-521 + SHRINCS 路径，避免仓促引入协议级漏洞。</p>
+        </div>
+<div class="debate-card">
+          <h4>AI 监管与开源权重 KYC：安全底线还是巨头“监管俘获”？</h4>
+          <p><strong>观点 A：</strong>安全治理派 (@DarioAmodei)：批评传统科技与芯片领袖将前沿 AI 安全误判为普通软件修 Bug，强调系统高度复杂且“不存在单一特定漏洞”，必须建立严格外部与政府治理护栏。</p>
+          <p><strong>观点 B：</strong>反监管俘获派 (@DavidSacks、@Jason、@tobi)：指责闭源实验室借安全恐慌推动 10²⁵ FLOPs 算力红线与 TRACE 法案下载 KYC 审查，实质是封杀开源生态并拱手让出竞争优势；@chamath 补充指出已下载至本地的开源权重在物理上根本无法监管。</p>
+        </div>
+<div class="debate-card">
+          <h4>Agent 算力爆发神话 vs. 企业落地现实代价</h4>
+          <p><strong>观点 A：</strong>指数爆发派 (@elonmusk、@gdb)：Elon Musk 预测自主 Agent 将在 2–3 年内把 Token 消耗推升至人类的 1,000 倍（目前已达 8.3 倍）；Greg Brockman 认为代码本身正贬值为一次性消耗品。</p>
+          <p><strong>观点 B：</strong>工程冷水派 (@alexandr_wang、@jasonlk、@ttunguz)：Meta PSIVal 测试显示长程个人 Agent 5 次全通率仅 5.4%，瓶颈卡在判断力；SaaStr 实测单个生产级营收 Agent 耗费 1,600 小时研发且仍需 0.5–0.8 FTE 人类看护；Tunguz 发现小模型拉长思考不仅几乎无增益，高配模型成本最高可暴涨 20 倍。</p>
+        </div></section>
+  <section><h2>4. 值得关注的新信号</h2><ul class='signals-box'><li><strong>PSIVal 长程个人 AI Agent 评估基准发布</strong> <span class="mute">(Alexandr Wang (@alexandr_wang) / Meta Superintelligence Labs)</span> — 涵盖 37 个跨月动态场景（需高达 38 次上下文压缩），评测与训练团队严格隔离以防刷榜，揭示多周记忆下的判断力短板。 <a href="https://research.meta.ai/blog/psival" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>Robinhood 首次完成周末美股内部交易（Bruce Markets ATS）</strong> <span class="mute">(Vlad Tenev (@vladtenev))</span> — 验证美东周五晚 8 点至周一早 4 点美股交易闭环，目标 2027 年 1 月向零售客户开放 24/7 全天候美股交易。 <a href="https://wisevoter.com/world/us/2026/12/12/robinhood-first-internal-weekend-stock-trade" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>TRACE 法案（H.R. 11301）开源 AI 模型下载实名 KYC 提案</strong> <span class="mute">(David Sacks (@DavidSacks) &amp; Tobi Lütke (@tobi))</span> — 拟强制 GitHub 与 Hugging Face 对下载受覆盖 AI 模型的开发者实施身份验证，引发硅谷开源阵营强烈反弹。 <a href="https://dealroom.co/news/181090-trace-act-would-require-id-checks-to-download-chinese-ai-models/" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>AI 视频购物应用 Perfect 获 $70M 种子轮并引发消费 AI 伦理争议</strong> <span class="mute">(Scott Belsky (@scottbelsky) &amp; Nikita Bier (@nikitabier))</span> — 无限滚动 AI 生成带货流遭批“成瘾操控”，多位早期天使投资人公开辩护消费级 AI 应保留早期实验空间。 <a href="https://www.businessinsider.com/ai-shopping-app-perfect-sparks-online-hate-tech-investors-defend-2026-12" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>America.gov 首次在线美国护照申请试点上线</strong> <span class="mute">(Joe Gebbia (@jgebbia))</span> — 美国首席设计官联合 GSA 与国务院推出无纸化在线办理首期试点，目标 2027 年夏季全面覆盖合格公民。 <a href="https://www.gsa.gov/orphaned/gsa-home-page/about-gsa/newsroom/news-releases/gsa-us-department-of-state-nds-launch-historic-online-passport-application-12112026" target="_blank" rel="noopener">链接 ↗</a></li></ul></section>
+</main>
+<script>
+const q=document.getElementById('q'),btns=document.querySelectorAll('.toolbar button'),cards=document.querySelectorAll('.insight-card');
+let cat='ALL';
+function apply(){const term=q.value.trim().toLowerCase();cards.forEach(c=>{const okCat=cat==='ALL'||c.dataset.cat===cat;const okQ=!term||c.dataset.q.includes(term);c.style.display=(okCat&&okQ)?'':'none';});}
+q.addEventListener('input',apply);
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.f;apply();}));
+</script>
+</body>
+</html>
