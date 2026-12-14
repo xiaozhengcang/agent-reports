@@ -1,10 +1,18 @@
 [
   {
+    "filename": "2026-12-14.html",
+    "type": "brief",
+    "title": "InvestCompass 每日观点简报 · 2026-12-14",
+    "dateKey": "2026-12-14",
+    "generatedAt": "2026-12-14T01:48:01.741625Z",
+    "sizeBytes": 72389
+  },
+  {
     "filename": "2026-12-13.html",
     "type": "brief",
     "title": "InvestCompass 每日观点简报 · 2026-12-13",
     "dateKey": "2026-12-13",
-    "generatedAt": "2026-12-13T13:49:29.275621Z",
+    "generatedAt": "2026-12-14T01:48:01.740949Z",
     "sizeBytes": 100320
   },
   {
@@ -12,7 +20,7 @@
     "type": "brief",
     "title": "InvestCompass 每日观点简报 · 2026-12-12",
     "dateKey": "2026-12-12",
-    "generatedAt": "2026-12-13T13:49:29.275344Z",
+    "generatedAt": "2026-12-14T01:48:01.740389Z",
     "sizeBytes": 67614
   },
   {
@@ -20,7 +28,7 @@
     "type": "brief",
     "title": "InvestCompass 每日观点简报 · 2026-12-11",
     "dateKey": "2026-12-11",
-    "generatedAt": "2026-12-13T13:49:29.274852Z",
+    "generatedAt": "2026-12-14T01:48:01.739655Z",
     "sizeBytes": 38429
   }
 ]
