@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentPulse 每日 Agent 技术与产品突破雷达 · 2026-12-16</title>
+<style>
+  :root {
+    --bg: #f8f7f2;
+    --card: #ffffff;
+    --ink: #162e2c;
+    --muted: #4b635e;
+    --accent: #0f766e;
+    --accent-2: #4f46e5;
+    --accent-soft: #e9f2f0;
+    --border: #ccd7d1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: clamp(16px, 3.5vw, 40px);
+  }
+  header {
+    border-top: 7px solid var(--accent-2);
+    padding-top: 16px;
+    margin-bottom: 22px;
+  }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    font-weight: 700;
+    margin: 0;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(24px, 3.8vw, 34px);
+    line-height: 1.22;
+  }
+  .subtitle {
+    color: var(--muted);
+    margin: 0 0 14px;
+    font-size: 14px;
+  }
+  .stats-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .stat-pill strong { color: var(--accent-2); }
+  .section { margin-bottom: 24px; }
+  .section-title {
+    font-size: 18px;
+    margin: 0 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent-2);
+  }
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+  }
+  .theme-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .theme-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .theme-card h3 {
+    margin: 0;
+    font-size: 15px;
+    color: var(--accent-2);
+  }
+  .theme-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+  }
+  .picks-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 16px;
+  }
+  .pick-row {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf1ef;
+  }
+  .pick-row:last-child { border-bottom: none; }
+  .pick-num {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent-2);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .pick-body { flex: 1; min-width: 0; }
+  .pick-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 3px;
+  }
+  .pick-title {
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pick-title:hover { color: var(--accent-2); text-decoration: underline; }
+  .pick-entity { font-size: 12.5px; color: var(--muted); margin-bottom: 3px; }
+  .pick-why { font-size: 13.5px; color: var(--ink); }
+  .toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .tab:hover { border-color: var(--accent-2); color: var(--ink); }
+  .tab.active {
+    background: var(--accent-2);
+    border-color: var(--accent-2);
+    color: #fff;
+    font-weight: 600;
+  }
+  .sub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .sub-filters select, .sub-filters input {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 13px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .sub-filters input { min-width: 220px; flex: 1; max-width: 340px; }
+  .track-section { margin-bottom: 26px; }
+  .track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+  .track-header h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .track-id {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    font-size: 12px;
+    padding: 1px 7px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+  .track-zh { color: var(--muted); font-weight: 500; font-size: 15px; }
+  .track-count { font-size: 13px; color: var(--muted); }
+  .events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .event-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .event-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .event-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .track-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #eef2ff;
+    color: #3730a3;
+  }
+  .sig-pill, .ch-pill, .evo-pill, .score-pill {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+  }
+  .sig-paradigm { background: #fef2f2; color: #b91c1c; }
+  .sig-eng { background: #ecfdf5; color: #047857; }
+  .sig-product { background: #eff6ff; color: #1d4ed8; }
+  .sig-bench { background: #fefce8; color: #a16207; }
+  .ch-x { background: #111827; color: #fff; }
+  .ch-paper { background: #f3e8ff; color: #6b21a8; }
+  .ch-github { background: #f3f4f6; color: #1f2937; }
+  .ch-blog { background: #e0f2fe; color: #0369a1; }
+  .ch-product { background: #ffedd5; color: #9a3412; }
+  .evo-pill { background: #fef3c7; color: #92400e; }
+  .score-pill { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+  .event-title {
+    margin: 4px 0 4px;
+    font-size: 16.5px;
+    line-height: 1.35;
+  }
+  .event-title a { color: var(--ink); text-decoration: none; }
+  .event-title a:hover { color: var(--accent-2); text-decoration: underline; }
+  .event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .tri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .tri-box {
+    background: #fafaf7;
+    border: 1px solid #e6ece8;
+    border-radius: 6px;
+    padding: 9px 11px;
+  }
+  .tri-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  .tri-box p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .event-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+  }
+  .primary-link {
+    color: var(--accent-2);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .rel-link {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .primary-link:hover, .rel-link:hover { text-decoration: underline; }
+  .empty-tracks-note, .noise-note {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  footer {
+    margin-top: 28px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <p class="kicker">AgentPulse · Harness · Memory · RSI · Agents · X + arXiv + GitHub</p>
+    <h1>每日 Agent 技术与产品突破雷达 · 2026-12-16</h1>
+    <p class="subtitle">覆盖 A1–A7 七大核心技术赛道 + A8 其它重要动态，融合 X 平台、arXiv、GitHub 与官方工程博客一手信源。</p>
+    <div class="stats-bar">
+      <span class="stat-pill">原始候选 <strong>37</strong></span>
+      <span class="stat-pill">去重后 <strong>19</strong></span>
+      <span class="stat-pill">终审入选 <strong>20</strong></span>
+      <span class="stat-pill">𝕏 平台信源 <strong>6</strong></span>
+      <span class="stat-pill">流水线 <strong>Antigravity 四步漏斗本机版</strong></span>
+    </div>
+  </header>
+
+  <section class="section">
+          <h2 class="section-title">今日核心脉络 · Pulse Themes</h2>
+          <div class="themes-grid"><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”</h3>
+                    <div class="chips"><span class="track-chip">A1</span><span class="track-chip">A4</span><span class="track-chip">A5</span></div>
+                  </div>
+                  <p>OpenAI Skydive 以实时音视频流将桌面操控提速 10×–26×；Anthropic Claude Code 引入基于 SEP-3415 的 MCP 事件订阅与语音编程；OpenAI Codex CLI 默认切换至支持 24 小时 Persistent Mode 的 GPT-6.3 Astra。交互形态正从“单轮拉取/截图等待”裂变为“实时多模态副驾 + 后台事件驱动自治”。</p>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>RSI 进入“技术路线分化 + 实验室红线明晰”双轨期</h3>
+                    <div class="chips"><span class="track-chip">A3</span><span class="track-chip">A8</span></div>
+                  </div>
+                  <p>学术界在记忆巩固（BoRSI）、在线自适应改写任务（ArtRL）与文本梯度自演化（AgentDescent）上持续推进；与此同时，OpenAI 正式放弃 Full RSI 并将团队更名为 Research Intelligence，Anthropic 同步呼吁立法引入嵌入式独立评估机构（IVO），标志着 RSI 治理首次落地为组织与政策硬边界。</p>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”</h3>
+                    <div class="chips"><span class="track-chip">A1</span><span class="track-chip">A2</span><span class="track-chip">A7</span></div>
+                  </div>
+                  <p>CertMem 引入不一致数据库偏序修复以消除记忆幻觉，LCM-X 提出消息出现契约审计真实写入路径，eBay Open AIRun 与 Okta MCP CVE 则从生产失败率与间接提示词注入两侧警示：MCP 与记忆插件的工程护栏已成为生产部署的决定性瓶颈。</p>
+                </div></div>
+        </section>
+  <section class="section">
+          <h2 class="section-title">今日必读 Top 5 突破</h2>
+          <div class="picks-box"><div class="pick-row">
+                  <div class="pick-num">1</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A5</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.9</span>
+                      <a class="pick-title" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI 发布 Skydive：macOS 实时音视频流驱动的高速 Computer-Use 桌面智能体 ↗</a>
+                    </div>
+                    <div class="pick-entity">OpenAI</div>
+                    <div class="pick-why">彻底跳出“截图-推理-点击”慢速循环，以实时视频流+语音 Token 将桌面操控提速 10×–26× 并支持随时打断与屏幕标注教学。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">2</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A4</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      <span class="score-pill">★ 4.8</span>
+                      <a class="pick-title" href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">DeepSeek 发布 DeepSeek-V4.1-Flash-1214（MIT 开源）：原生并行工具调用与 OSWorld 83.3 跃升 ↗</a>
+                    </div>
+                    <div class="pick-entity">DeepSeek</div>
+                    <div class="pick-why">MIT 开源模型在 Terminal-Bench 4.1 跃升至 61.1、OSWorld V2.1 离线子集达 83.3，且原生并行工具调用直接适配 Claude Code/Codex Harness。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">3</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A3</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.7</span>
+                      <a class="pick-title" href="https://openai.com/index/preserving-human-understanding/" target="_blank" rel="noopener">OpenAI 宣布不追求 Full RSI，将 RSI 团队更名为 Research Intelligence 并划定人工评审红线 ↗</a>
+                    </div>
+                    <div class="pick-entity">OpenAI (Kai Chen)</div>
+                    <div class="pick-why">前沿实验室首次在组织架构与安全治理层面对“完全递归自改进”与“人类在环科研加速”划出硬性分界线。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">4</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A4</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="score-pill">★ 4.6</span>
+                      <a class="pick-title" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" target="_blank" rel="noopener">Anthropic Claude Code v2.1.348 发布，MCP Event Subscriptions Beta 与语音编程同步落地 ↗</a>
+                    </div>
+                    <div class="pick-entity">Anthropic</div>
+                    <div class="pick-why">基于 SEP-3415 的 MCP 异步事件推送使编码 Agent 可由 CI/Webhook 自动唤醒，补齐后台长时自治研发的协议拼图。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">5</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A2</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.5</span>
+                      <a class="pick-title" href="https://arxiv.org/abs/2612.24625" target="_blank" rel="noopener">CertMem：基于不一致数据库理论的确定性 Agent 长期记忆系统（开源） ↗</a>
+                    </div>
+                    <div class="pick-entity">Enhao Huang et al. (EonHao/CertMem)</div>
+                    <div class="pick-why">打破“冲突事实必有单一胜者”的脆弱假设，通过偏序修复仅输出确定性答案或显式拒答，从根源压降记忆幻觉。</div>
+                  </div>
+                </div></div>
+        </section>
+
+  <div class="toolbar">
+    <div class="tabs" id="trackTabs"><button class="tab active" data-track="all">全部赛道 (20)</button><button class="tab" data-track="A1">A1 编排骨架与运行时 (3)</button><button class="tab" data-track="A2">A2 记忆与持续状态 (3)</button><button class="tab" data-track="A3">A3 递归自我改进与自演化 (4)</button><button class="tab" data-track="A4">A4 编程与研发智能体 (3)</button><button class="tab" data-track="A5">A5 操作型与通用/垂直 Agent (1)</button><button class="tab" data-track="A6">A6 多智能体与群体协作 (2)</button><button class="tab" data-track="A7">A7 评测、可观测性与安全 (1)</button><button class="tab" data-track="A8">A8 其它重要动态 (3)</button></div>
+    <div class="sub-filters">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <select id="signalFilter">
+          <option value="all">全部信号标签</option>
+          <option value="paradigm_shift">🔥 范式突破</option>
+          <option value="engineering_pattern">🛠️ 工程最佳实践</option>
+          <option value="product_milestone">🚀 产品与开源里程碑</option>
+          <option value="benchmark_sota">📊 评测与基准刷新</option>
+        </select>
+        <select id="channelFilter">
+          <option value="all">全部信源渠道</option>
+          <option value="x">𝕏 X 平台</option>
+          <option value="paper">📄 论文/报告</option>
+          <option value="github">💻 GitHub</option>
+          <option value="blog">✍️ 工程博客</option>
+          <option value="product">🚀 产品发布</option>
+        </select>
+      </div>
+      <input type="search" id="searchInput" placeholder="搜索项目、技术关键词、@handle...">
+    </div>
+  </div>
+
+  <main id="tracksContainer">
+    <section class="track-section" data-track-section="A1">
+              <div class="track-header">
+                <h2><span class="track-id">A1</span> Agent Harness &amp; Runtime <span class="track-zh">· 编排骨架与运行时</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A1" data-signal="paradigm_shift" data-channel="paper" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 anchoropt：面向 agent harness 运行时决策的结构化优化框架 wei sun et al. (anchoropt) 将 agent harness 中高度耦合的运行时决策（工具调用、持久状态修改、错误恢复）分解为固定循环内的局部决策点，先基于残差失败进行后向定位，再在可用观测信号下搜索局部策略并在停滞时扩展信号表示，最后按序安装控制器并按终端任务收益评估。在 bfcl agent memory 与 appworld 上跨多宿主模型稳定提分，且与全局 prompt 优化（gepa）可产生叠加收益。 区别于把整个 harness 当黑盒做全局 prompt 进化，anchoropt 将优化粒度下沉到具体运行时控制钩子，避免局部改写引发连锁退化；局限在于目前仍假设外层 agent loop 结构相对固定。 构建自研 harness 时，应把错误恢复、状态写入与工具路由显式抽象为可观测、可单独替换的局部策略模块，便于后续自动化调优。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.25069" target="_blank" rel="noopener">AnchorOpt：面向 Agent Harness 运行时决策的结构化优化框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Wei Sun et al. (AnchorOpt)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>将 Agent Harness 中高度耦合的运行时决策（工具调用、持久状态修改、错误恢复）分解为固定循环内的局部决策点，先基于残差失败进行后向定位，再在可用观测信号下搜索局部策略并在停滞时扩展信号表示，最后按序安装控制器并按终端任务收益评估。在 BFCL Agent Memory 与 AppWorld 上跨多宿主模型稳定提分，且与全局 Prompt 优化（GEPA）可产生叠加收益。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>区别于把整个 Harness 当黑盒做全局 Prompt 进化，AnchorOpt 将优化粒度下沉到具体运行时控制钩子，避免局部改写引发连锁退化；局限在于目前仍假设外层 Agent Loop 结构相对固定。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>构建自研 Harness 时，应把错误恢复、状态写入与工具路由显式抽象为可观测、可单独替换的局部策略模块，便于后续自动化调优。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.25069" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="paper" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 open airun：ebay 生产级 mcp 工具 6 个月故障驱动演进复盘 ebay (abhijeet apsunde et al.) 复盘 ebay 服务消息基础设施排障 agent 的生产级 mcp 服务器 airun：系统归纳人类 api 不可见的 agent 特有故障（漏加分区查询约束、误解模糊 schema、长查询静默超时），提出“插桩-观测-诊断-修复-验证”五里程碑演进闭环（在工具描述内嵌反模式示例、长查询异步化、工具膨胀期 token 瘦身）。在 1,200+ 生产查询中成功率从 60% 升至 85%，分区过滤遗漏率从 75% 降至 5%；2026 年 12 月最新 1,446 次网关调用成功率达 93.6%。 多数 mcp 教程停留在封装 rest api 层面，ebay 用半年生产日志证明直接暴露人类接口会导致高达 40% 的失败率，必须围绕 agent 失败模式重写工具契约与描述。 企业落地 mcp server 时，务必为所有工具调用埋点记录失败轨迹，并在 schema 描述中显式加入反模式警告与强制约束校验。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.21382" target="_blank" rel="noopener">Open AIRun：eBay 生产级 MCP 工具 6 个月故障驱动演进复盘 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>eBay (Abhijeet Apsunde et al.)</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>复盘 eBay 服务消息基础设施排障 Agent 的生产级 MCP 服务器 AIRun：系统归纳人类 API 不可见的 Agent 特有故障（漏加分区查询约束、误解模糊 Schema、长查询静默超时），提出“插桩-观测-诊断-修复-验证”五里程碑演进闭环（在工具描述内嵌反模式示例、长查询异步化、工具膨胀期 Token 瘦身）。在 1,200+ 生产查询中成功率从 60% 升至 85%，分区过滤遗漏率从 75% 降至 5%；2026 年 12 月最新 1,446 次网关调用成功率达 93.6%。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>多数 MCP 教程停留在封装 REST API 层面，eBay 用半年生产日志证明直接暴露人类接口会导致高达 40% 的失败率，必须围绕 Agent 失败模式重写工具契约与描述。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>企业落地 MCP Server 时，务必为所有工具调用埋点记录失败轨迹，并在 Schema 描述中显式加入反模式警告与强制约束校验。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.21382" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="product_milestone" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 cloudflare agents sdk v0.37.0：为 ai sdk、think harness 与 piharness 补齐原生 otlp genai 追踪 cloudflare (cloudflare/agents) 发布 agents@0.37.0，为 vercel ai sdk v6/v7（wrapaisdk / cloudflaretelemetry）、think harness 与 aichatagent 提供原生 otlp genai 追踪，自动将 invoke_agent、chat、execute_tool span 上报至 cloudflare dashboard agents 视图，并在 piharness 与 pitracing() 中默认记录 prompt 与工具 payload。 将边缘无服务器长时 agent 的可观测性直接对齐 opentelemetry genai 语义规范，免去手动拼装链路追踪中间件的工程负担。 边缘运行时（durable objects 等）上的 agent 基础设施正快速标准化 otlp genai 埋点，自研 runtime 建议优先采用同一 span 规范。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 3.7</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/cloudflare/agents/releases/tag/agents%400.37.0" target="_blank" rel="noopener">Cloudflare Agents SDK v0.37.0：为 AI SDK、Think Harness 与 PiHarness 补齐原生 OTLP GenAI 追踪 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Cloudflare (cloudflare/agents)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>发布 agents@0.37.0，为 Vercel AI SDK v6/v7（wrapAISDK / cloudflareTelemetry）、Think Harness 与 AIChatAgent 提供原生 OTLP GenAI 追踪，自动将 invoke_agent、chat、execute_tool Span 上报至 Cloudflare Dashboard Agents 视图，并在 PiHarness 与 piTracing() 中默认记录 Prompt 与工具 Payload。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>将边缘无服务器长时 Agent 的可观测性直接对齐 OpenTelemetry GenAI 语义规范，免去手动拼装链路追踪中间件的工程负担。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>边缘运行时（Durable Objects 等）上的 Agent 基础设施正快速标准化 OTLP GenAI 埋点，自研 Runtime 建议优先采用同一 Span 规范。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/cloudflare/agents/releases/tag/agents%400.37.0" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A2">
+              <div class="track-header">
+                <h2><span class="track-id">A2</span> Memory &amp; State Systems <span class="track-zh">· 记忆与持续状态</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A2" data-signal="paradigm_shift" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 certmem：基于不一致数据库理论的确定性 agent 长期记忆系统 enhao huang et al. (eonhao/certmem) 引入不一致数据库理论的“确定答案（certain answers）”机制：将抽取事实按主键约束、依赖规则与删除操作版本化存储，依据信源权威度与有效时间构建偏序优先级，仅当某值在所有首选修复（preferred repairs）中一致成立时才返回答案，否则显式声明未确定及冲突来源。满足写序无关性与根路径多项式时间查询，在 3 个基准、2 个 harness 与 3 个骨干模型上大幅降低错误率且读取 token 远少于全上下文。 突破现有向量/图谱记忆隐式假设“冲突事实必有唯一胜者”的缺陷，解决迟到记录、未核实消息与依赖变更引发的高置信度幻觉；前提是领域实体与主键约束需合理建模。 高可靠性业务 agent（客服、合规、个人助理）的记忆层不应强行覆盖旧值，而应保留冲突版本并在证据不足时主动拒答或追问。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.5</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24625" target="_blank" rel="noopener">CertMem：基于不一致数据库理论的确定性 Agent 长期记忆系统 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Enhao Huang et al. (EonHao/CertMem)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>引入不一致数据库理论的“确定答案（certain answers）”机制：将抽取事实按主键约束、依赖规则与删除操作版本化存储，依据信源权威度与有效时间构建偏序优先级，仅当某值在所有首选修复（preferred repairs）中一致成立时才返回答案，否则显式声明未确定及冲突来源。满足写序无关性与根路径多项式时间查询，在 3 个基准、2 个 Harness 与 3 个骨干模型上大幅降低错误率且读取 Token 远少于全上下文。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>突破现有向量/图谱记忆隐式假设“冲突事实必有唯一胜者”的缺陷，解决迟到记录、未核实消息与依赖变更引发的高置信度幻觉；前提是领域实体与主键约束需合理建模。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>高可靠性业务 Agent（客服、合规、个人助理）的记忆层不应强行覆盖旧值，而应保留冲突版本并在证据不足时主动拒答或追问。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24625" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/EonHao/CertMem" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A2" data-signal="benchmark_sota" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 memforage：用强化学习训练层次化情景记忆的多轮“觅食”探索 naen xu et al. (memforage) 将长程对话记忆利用建模为端到端 rl 驱动的多轮自适应“觅食（foraging）”过程：结合无损层次化情景记忆、按问题复杂度动态调节搜索深度的多轮探索策略，以及细粒度过程奖励（弃权惩罚、冗余检索惩罚、整合奖励）。7b 模型在 locomo 基准刷新 sota（超越最强基线 +4.84 f1、+2.76 accuracy），并可零样本迁移至 longmemeval。 相比固定 top-k 单轮检索或有损摘要压缩，memforage 让小模型学会按需多步钻取无损记忆并抑制无效检索；但端到端 rl 训练依赖高质量多轮记忆标注环境。 记忆检索正从静态 rag 演进为“agentic 主动探索”，过程级冗余惩罚是控制多轮检索延迟与 token 成本的关键技巧。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.23512" target="_blank" rel="noopener">MemForage：用强化学习训练层次化情景记忆的多轮“觅食”探索 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Naen Xu et al. (MemForage)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>将长程对话记忆利用建模为端到端 RL 驱动的多轮自适应“觅食（foraging）”过程：结合无损层次化情景记忆、按问题复杂度动态调节搜索深度的多轮探索策略，以及细粒度过程奖励（弃权惩罚、冗余检索惩罚、整合奖励）。7B 模型在 LoCoMo 基准刷新 SOTA（超越最强基线 +4.84 F1、+2.76 Accuracy），并可零样本迁移至 LongMemEval。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比固定 Top-K 单轮检索或有损摘要压缩，MemForage 让小模型学会按需多步钻取无损记忆并抑制无效检索；但端到端 RL 训练依赖高质量多轮记忆标注环境。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>记忆检索正从静态 RAG 演进为“Agentic 主动探索”，过程级冗余惩罚是控制多轮检索延迟与 Token 成本的关键技巧。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.23512" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A2" data-signal="engineering_pattern" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 lossless is not a benchmark score：agent 记忆出现契约与存储完整性审计 andrew ryan (lcm-x / hermes agent) 提出面向嵌入式记忆插件的“消息出现契约（occurrence contract）”与逐条存储审计方法，针对宿主 harness 的重放、重试、合并与重启行为验证“零丢消息、无静默重复”。对 hermes agent 的无损上下文管理插件 lcm-x（至 v0.30.4）进行 938 次调用、932 条 prompt 实测审计，复现并定位了 1 例无时间戳/消息 id 修改回复导致的真实丢消息 bug。 直指 longmemeval / omnimemeval / personamem-v2 等离线基准仅评测检索问答而未覆盖真实压缩与宿主写入路径的盲区。 任何宣称“无损上下文/持久化记忆”的插件，上线前都必须建立写入-重放-重启一致性测试集，不能只看离线检索榜单。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.25039" target="_blank" rel="noopener">Lossless Is Not a Benchmark Score：Agent 记忆出现契约与存储完整性审计 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Andrew Ryan (LCM-X / Hermes Agent)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>提出面向嵌入式记忆插件的“消息出现契约（occurrence contract）”与逐条存储审计方法，针对宿主 Harness 的重放、重试、合并与重启行为验证“零丢消息、无静默重复”。对 Hermes Agent 的无损上下文管理插件 LCM-X（至 v0.30.4）进行 938 次调用、932 条 Prompt 实测审计，复现并定位了 1 例无时间戳/消息 ID 修改回复导致的真实丢消息 Bug。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>直指 LongMemEval / OmniMemEval / PersonaMem-v2 等离线基准仅评测检索问答而未覆盖真实压缩与宿主写入路径的盲区。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>任何宣称“无损上下文/持久化记忆”的插件，上线前都必须建立写入-重放-重启一致性测试集，不能只看离线检索榜单。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.25039" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A3">
+              <div class="track-header">
+                <h2><span class="track-id">A3</span> RSI &amp; Self-Evolving Agents <span class="track-zh">· 递归自我改进与自演化</span></h2>
+                <span class="track-count">4 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="blog" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 openai 宣布不追求 full rsi，将内部 rsi 团队更名为 research intelligence openai (alignment lead kai chen) openai 正式声明不追求“完全递归自我改进（full rsi，即 ai 无人类监督自主设计、训练并部署下一代模型）”，并将原 rsi 团队更名为 research intelligence。新边界允许 ai 大规模跑实验与生成合成数据，但强制要求人类研究负责人（human research owner）辩护实验证据、通过专家同行评审并形成安全案例（safety cases）后方可进入下一代大模型训练与部署。该声明在 x 引发行业广泛讨论。 首次由顶级前沿实验室在组织命名与研发流程上硬性切割“无约束闭环 rsi”与“人类在环科研加速”，明确了可审计性优先于纯自动化迭代速度。 后续跟踪前沿实验室 rsi 进展时，需区分“局部实验自动化（research intelligence）”与“端到端自主换代（full rsi）”两条口径。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.7</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://openai.com/index/preserving-human-understanding/" target="_blank" rel="noopener">OpenAI 宣布不追求 Full RSI，将内部 RSI 团队更名为 Research Intelligence ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>OpenAI (Alignment Lead Kai Chen)</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>OpenAI 正式声明不追求“完全递归自我改进（full RSI，即 AI 无人类监督自主设计、训练并部署下一代模型）”，并将原 RSI 团队更名为 Research Intelligence。新边界允许 AI 大规模跑实验与生成合成数据，但强制要求人类研究负责人（human research owner）辩护实验证据、通过专家同行评审并形成安全案例（safety cases）后方可进入下一代大模型训练与部署。该声明在 X 引发行业广泛讨论。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>首次由顶级前沿实验室在组织命名与研发流程上硬性切割“无约束闭环 RSI”与“人类在环科研加速”，明确了可审计性优先于纯自动化迭代速度。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>后续跟踪前沿实验室 RSI 进展时，需区分“局部实验自动化（Research Intelligence）”与“端到端自主换代（Full RSI）”两条口径。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://openai.com/index/preserving-human-understanding/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 borsi：受脑科学互补学习与睡眠巩固启发的递归自改进智能体 南京大学 / 南开大学 / ntu / 南京理工大学 借鉴互补学习系统（cls）与睡眠记忆巩固机制，构建情景/长期/工作三层记忆的递归自改进架构 borsi：通过“抽象”将诊断片段提炼为带角色、关系与适用边界的经验锚点，再经“反向落地（reverse grounding）”将抽象角色绑定至新环境实体并重构推理链，辅以独立验证闭环防止过拟合与旧知识灾难性遗忘。在留出集 deepswe 任务解决率达 83.93%，appworld 达 94.64%（在 x 学术圈引发与权重/harness 改写路线的对比讨论）。 相比直接堆叠原始轨迹或修改权重，borsi 通过结构化经验抽象与反向落地提升了跨任务迁移稳定性，在非参数 rsi 路线上给出亮眼实测数据。 自演化 agent 的经验沉淀不应只是把历史成功案例塞进 prompt，而应提炼为带触发边界与角色槽位的结构化经验模板。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.5</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24958" target="_blank" rel="noopener">BoRSI：受脑科学互补学习与睡眠巩固启发的递归自改进智能体 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>南京大学 / 南开大学 / NTU / 南京理工大学</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>借鉴互补学习系统（CLS）与睡眠记忆巩固机制，构建情景/长期/工作三层记忆的递归自改进架构 BoRSI：通过“抽象”将诊断片段提炼为带角色、关系与适用边界的经验锚点，再经“反向落地（Reverse Grounding）”将抽象角色绑定至新环境实体并重构推理链，辅以独立验证闭环防止过拟合与旧知识灾难性遗忘。在留出集 DeepSWE 任务解决率达 83.93%，AppWorld 达 94.64%（在 X 学术圈引发与权重/Harness 改写路线的对比讨论）。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比直接堆叠原始轨迹或修改权重，BoRSI 通过结构化经验抽象与反向落地提升了跨任务迁移稳定性，在非参数 RSI 路线上给出亮眼实测数据。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>自演化 Agent 的经验沉淀不应只是把历史成功案例塞进 Prompt，而应提炼为带触发边界与角色槽位的结构化经验模板。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24958" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="engineering_pattern" data-channel="blog" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 anthropic 发布嵌入式独立评估机构（ivo）政策原则，直指 rsi 闭环治理 anthropic / the anthropic institute 呼吁通过立法要求前沿 ai 实验室引入驻场独立评估组织（ivo，如 metr）持续审计自动化研发与 rsi 闭环风险。该政策紧接其 12 月 10 日发布的 rsi 经济学工作论文（测算 anthropic 版 epoch 能力指数 aeci 当前约 186，年增速已翻倍至 32+ 分/年，若无干预 69% 情景下将在 2028 年底前突破 300）。在 x 上与 openai 放弃 full rsi 的声明形成对照热议。 将外部安全评估从“发布前一次性黑盒抽检”推向“研发全周期驻场白盒审计”，直接针对自动化科研加速带来的评估滞后问题。 企业与实验室构建高自治自演化系统时，评估验证器必须与优化器保持组织和权限上的物理独立，避免“自评自改”失控。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" target="_blank" rel="noopener">Anthropic 发布嵌入式独立评估机构（IVO）政策原则，直指 RSI 闭环治理 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Anthropic / The Anthropic Institute</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>呼吁通过立法要求前沿 AI 实验室引入驻场独立评估组织（IVO，如 METR）持续审计自动化研发与 RSI 闭环风险。该政策紧接其 12 月 10 日发布的 RSI 经济学工作论文（测算 Anthropic 版 Epoch 能力指数 AECI 当前约 186，年增速已翻倍至 32+ 分/年，若无干预 69% 情景下将在 2028 年底前突破 300）。在 X 上与 OpenAI 放弃 Full RSI 的声明形成对照热议。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>将外部安全评估从“发布前一次性黑盒抽检”推向“研发全周期驻场白盒审计”，直接针对自动化科研加速带来的评估滞后问题。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>企业与实验室构建高自治自演化系统时，评估验证器必须与优化器保持组织和权限上的物理独立，避免“自评自改”失控。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.anthropic.com/news/policy-principles-embedded-evaluators" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://www.anthropic.com/research/working-papers/2026-04" target="_blank" rel="noopener">RSI Working Paper 2026-04 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="product_milestone" data-channel="github" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 agentdescent：把 agent 自身当作参数做梯度下降的开源自演化框架 thinkflowlab 开源并行异步 agent 自演化框架（2026-12-16 最新提交推送），将系统 prompt、skill.md 技能定义、执行 harness 或小型代码库的文本 diff 抽象为“梯度”，通过聚合器（aggregator）充当优化器，在样本批次上并行生成多路编辑，仅合入在留出集奖励（held-out rewards）上产生净提升的变更。 将 textgrad 式优化从单一 prompt 扩展到 skill.md 与 harness 代码级异步并行演化，并强制引入留出集门控防止过拟合。 适合作为中小团队低成本实验“skill/harness 自动迭代”的轻量基座，关键在于设计高信噪比的留出验证集。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.8</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/ThinkFlowLab/agentdescent" target="_blank" rel="noopener">AgentDescent：把 Agent 自身当作参数做梯度下降的开源自演化框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>ThinkFlowLab</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>开源并行异步 Agent 自演化框架（2026-12-16 最新提交推送），将系统 Prompt、SKILL.md 技能定义、执行 Harness 或小型代码库的文本 diff 抽象为“梯度”，通过聚合器（aggregator）充当优化器，在样本批次上并行生成多路编辑，仅合入在留出集奖励（held-out rewards）上产生净提升的变更。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>将 TextGrad 式优化从单一 Prompt 扩展到 SKILL.md 与 Harness 代码级异步并行演化，并强制引入留出集门控防止过拟合。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>适合作为中小团队低成本实验“Skill/Harness 自动迭代”的轻量基座，关键在于设计高信噪比的留出验证集。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/ThinkFlowLab/agentdescent" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A4">
+              <div class="track-header">
+                <h2><span class="track-id">A4</span> Coding &amp; Engineering Agents <span class="track-zh">· 编程与研发智能体</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A4" data-signal="benchmark_sota" data-channel="product" data-search="a4 coding &amp; engineering agents 编程与研发智能体 deepseek 发布 deepseek-v4.1-flash-1214（mit 开源）：原生并行工具调用，terminal-bench 4.1 跃至 61.1 deepseek mit 协议开源权重，采用非对称 moe 架构降低 kv-cache 开销并支持 1m 上下文，新增原生并行工具调用（parallel tool calls）与专项强化 computer use，直接适配 deepseek harness、claude code 与 codex。官方指标较前代 1017 大幅跃升：terminal-bench 4.1（39.2 → 61.1）、terminal-bench science 0.1（11.3 → 46.5）、swe-sweep（4.9 → 13.1）、osworld v2.1 离线子集（74.9 → 83.3）。海内外开发者在 x 密集实测其并行调用吞吐与成本优势。 显著缩小开源 flash 级低成本模型与闭源旗舰在终端工程（terminal-bench）与桌面操控（osworld）上的代差，同时原生并行工具调用大幅压低多步 agent 端到端时延。 对多子任务并行的 coding/research agent 而言，底层模型原生并行工具调用 + 1m 低成本上下文可直接重构 harness 的并发调度策略。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.8</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">DeepSeek 发布 DeepSeek-V4.1-Flash-1214（MIT 开源）：原生并行工具调用，Terminal-Bench 4.1 跃至 61.1 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>DeepSeek</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>MIT 协议开源权重，采用非对称 MoE 架构降低 KV-Cache 开销并支持 1M 上下文，新增原生并行工具调用（Parallel Tool Calls）与专项强化 Computer Use，直接适配 DeepSeek Harness、Claude Code 与 Codex。官方指标较前代 1017 大幅跃升：Terminal-Bench 4.1（39.2 → 61.1）、Terminal-Bench Science 0.1（11.3 → 46.5）、SWE-sweep（4.9 → 13.1）、OSWorld V2.1 离线子集（74.9 → 83.3）。海内外开发者在 X 密集实测其并行调用吞吐与成本优势。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>显著缩小开源 Flash 级低成本模型与闭源旗舰在终端工程（Terminal-Bench）与桌面操控（OSWorld）上的代差，同时原生并行工具调用大幅压低多步 Agent 端到端时延。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>对多子任务并行的 Coding/Research Agent 而言，底层模型原生并行工具调用 + 1M 低成本上下文可直接重构 Harness 的并发调度策略。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://www.deepseek.com/en/news/deepseek-v4-1-flash/" target="_blank" rel="noopener">DeepSeek 官方新闻 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="github" data-search="a4 coding &amp; engineering agents 编程与研发智能体 anthropic claude code v2.1.348 发布：mcp 异步事件订阅 beta 与语音编程对话落地 anthropic v2.1.348 为 userpromptsubmit hooks 新增 attachments 输入字段、支持 ~/.claude.json 损坏自动备份恢复；同步推出两大平台能力：1）mcp event subscriptions beta（基于 sep-3415 标准），支持 mcp 服务端向会话异步推送 ci 完成、webhook 等事件自动唤醒 agent；2）web 与桌面端 voice conversations 语音编程（敏感权限与方案审批仍需屏幕确认）。x 开发者社区对“事件驱动异步唤醒”反响强烈。 打破 mcp 长期以来只能由 agent 主动“拉取/轮询”的限制，首次在主流 coding agent 中跑通外部事件主动推醒会话的异步闭环。 结合 mcp 事件订阅与 hooks 附件传递，开发者可将 ci 告警、pr 评审与监控事件直接接入后台常驻 coding agent。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.6</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" target="_blank" rel="noopener">Anthropic Claude Code v2.1.348 发布：MCP 异步事件订阅 Beta 与语音编程对话落地 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Anthropic</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>v2.1.348 为 UserPromptSubmit hooks 新增 attachments 输入字段、支持 ~/.claude.json 损坏自动备份恢复；同步推出两大平台能力：1）MCP Event Subscriptions Beta（基于 SEP-3415 标准），支持 MCP 服务端向会话异步推送 CI 完成、Webhook 等事件自动唤醒 Agent；2）Web 与桌面端 Voice Conversations 语音编程（敏感权限与方案审批仍需屏幕确认）。X 开发者社区对“事件驱动异步唤醒”反响强烈。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>打破 MCP 长期以来只能由 Agent 主动“拉取/轮询”的限制，首次在主流 Coding Agent 中跑通外部事件主动推醒会话的异步闭环。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>结合 MCP 事件订阅与 Hooks 附件传递，开发者可将 CI 告警、PR 评审与监控事件直接接入后台常驻 Coding Agent。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.348" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://claude.com/changelog/mcp-event-subscriptions-in-claude-code" target="_blank" rel="noopener">MCP Event Subscriptions Changelog ↗</a><a class="rel-link" href="https://claude.com/changelog/voice-conversations-in-claude-code" target="_blank" rel="noopener">Voice Conversations Changelog ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="github" data-search="a4 coding &amp; engineering agents 编程与研发智能体 openai codex cli v0.178.0 稳定版：默认切换 gpt-6.3 astra 并强化云端长程任务流 openai codex cli 稳定版 rust-v0.178.0 默认将新会话切换至旗舰模型 gpt-6.3 astra（支持原生音视频理解、更强项目规范遵循及最长 24 小时 persistent mode），新增会话内临时模型切换（不改全局配置）与独立 /goal 指令；配合近期 --cloud 终端直启云端任务与共享 mcp 连接，强化异步后台研发体验（x 开发者重点讨论其与统一配额 3× 提额后的长程任务性价比）。 将命令行本地编码工具与 24 小时云端持久会话深度打通，推动 coding agent 从交互式结对编程进一步向长周期异步交付演进。 长程 persistent mode + 独立 /goal 目标约束的组合，正在成为后台自主软件工程的标准交互范式。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener">OpenAI Codex CLI v0.178.0 稳定版：默认切换 GPT-6.3 Astra 并强化云端长程任务流 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>OpenAI</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>Codex CLI 稳定版 rust-v0.178.0 默认将新会话切换至旗舰模型 GPT-6.3 Astra（支持原生音视频理解、更强项目规范遵循及最长 24 小时 Persistent Mode），新增会话内临时模型切换（不改全局配置）与独立 /goal 指令；配合近期 --cloud 终端直启云端任务与共享 MCP 连接，强化异步后台研发体验（X 开发者重点讨论其与统一配额 3× 提额后的长程任务性价比）。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>将命令行本地编码工具与 24 小时云端持久会话深度打通，推动 Coding Agent 从交互式结对编程进一步向长周期异步交付演进。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>长程 Persistent Mode + 独立 /goal 目标约束的组合，正在成为后台自主软件工程的标准交互范式。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/openai/codex/releases/tag/rust-v0.178.0" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://learn.chatgpt.com/docs/changelog?type=codex-cli" target="_blank" rel="noopener">Codex CLI Changelog ↗</a>
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A5">
+              <div class="track-header">
+                <h2><span class="track-id">A5</span> Computer-Use &amp; Vertical Agents <span class="track-zh">· 操作型与通用/垂直 Agent</span></h2>
+                <span class="track-count">1 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A5" data-signal="paradigm_shift" data-channel="blog" data-search="a5 computer-use &amp; vertical agents 操作型与通用/垂直 agent openai 发布 skydive：macos 实时音视频流驱动的高速 computer-use 桌面智能体 openai 在 macos 版 chatgpt 桌面应用中正式推出 skydive：直接将桌面实时视频流与麦克风音频 token 输入多模态基座（gpt-6.1 terra 架构），实现边说话边操作的超低延迟桌面控制，速度较此前 chatgpt computer-use 提升 10×–26×。支持随时语音/鼠标打断改向，提供屏幕文字叠加、圈选标注与交互式教学引导；敏感操作（发消息、删文件）自动暂停等待人工确认。在 x 社区刷屏，被视为桌面 gui agent 交互拐点。 告别传统“截静态图 → 编码视觉 token → 预测坐标 → 等待下一帧”的高延迟异步循环，首次在消费级桌面产品中将实时多模态流与 gui 执行融合，并引入“标注引导”替代纯接管。 未来 computer-use 产品的核心竞争将转向“全双工实时音视频流延迟 + 人机随时平滑接管（interruptibility）+ 屏幕叠加引导 ui”。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A5</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">OpenAI 发布 Skydive：macOS 实时音视频流驱动的高速 Computer-Use 桌面智能体 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>OpenAI</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>在 macOS 版 ChatGPT 桌面应用中正式推出 Skydive：直接将桌面实时视频流与麦克风音频 Token 输入多模态基座（GPT-6.1 Terra 架构），实现边说话边操作的超低延迟桌面控制，速度较此前 ChatGPT computer-use 提升 10×–26×。支持随时语音/鼠标打断改向，提供屏幕文字叠加、圈选标注与交互式教学引导；敏感操作（发消息、删文件）自动暂停等待人工确认。在 X 社区刷屏，被视为桌面 GUI Agent 交互拐点。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>告别传统“截静态图 → 编码视觉 Token → 预测坐标 → 等待下一帧”的高延迟异步循环，首次在消费级桌面产品中将实时多模态流与 GUI 执行融合，并引入“标注引导”替代纯接管。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>未来 Computer-Use 产品的核心竞争将转向“全双工实时音视频流延迟 + 人机随时平滑接管（interruptibility）+ 屏幕叠加引导 UI”。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://openai.com/index/meet-skydive/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A6">
+              <div class="track-header">
+                <h2><span class="track-id">A6</span> Multi-Agent Systems &amp; Swarms <span class="track-zh">· 多智能体与群体协作</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A6" data-signal="paradigm_shift" data-channel="paper" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 more agents, more echo：揭示 llm 多智能体扩展中的“隐藏信息陷阱”与指纹回传通道 浙江大学 / 南洋理工大学 (enhao huang et al.) 系统揭示多智能体扩容时准确率不升反降的“隐藏信息陷阱（hidden-profile trap）”：多轮讨论中共享信息被反复复述放大（回声效应），反而淹没仅由单个智能体掌握的关键独有事实。论文提出基于内容字节指纹（byte fingerprints）的轻量级回传通道（back-channel），确保每条独有事实精准进入最终决策一次，显著提升多模型协作准确率。 相比靠堆叠 debate 轮次或扩大 swarm 规模，该方法从信息论去重角度直接消除群体回声偏差，计算开销极低。 设计多 agent 聚合层（如研究汇总、多视角代码评审）时，应对子代理输出做去重后的“独有证据显式提权”，防止多数派共识掩盖关键单点线索。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24280" target="_blank" rel="noopener">More Agents, More Echo：揭示 LLM 多智能体扩展中的“隐藏信息陷阱”与指纹回传通道 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>浙江大学 / 南洋理工大学 (Enhao Huang et al.)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>系统揭示多智能体扩容时准确率不升反降的“隐藏信息陷阱（hidden-profile trap）”：多轮讨论中共享信息被反复复述放大（回声效应），反而淹没仅由单个智能体掌握的关键独有事实。论文提出基于内容字节指纹（byte fingerprints）的轻量级回传通道（back-channel），确保每条独有事实精准进入最终决策一次，显著提升多模型协作准确率。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比靠堆叠 Debate 轮次或扩大 Swarm 规模，该方法从信息论去重角度直接消除群体回声偏差，计算开销极低。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>设计多 Agent 聚合层（如研究汇总、多视角代码评审）时，应对子代理输出做去重后的“独有证据显式提权”，防止多数派共识掩盖关键单点线索。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24280" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A6" data-signal="engineering_pattern" data-channel="paper" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 lost between agents：量化多智能体交接中的指令漂移与 commaudit 审计协议 上海交通大学 / 上海人工智能实验室 / uc berkeley 研究任务指令与约束在多智能体顺序交接（handoff）中的漂移退化，提出 commaudit 审计协议，解耦度量“暴露度（exposure，约束被改写频率）”与“影响度（impact，对下游执行的破坏程度）”，发现最高频的指令措辞变异往往并非造成最严重下游失败的主因。 打破“指令传递越像原文越安全”的直觉误区，提供了可定位高破坏性隐式约束丢失的审计框架。 在长链路多 agent 流水线中，关键硬约束（如安全红线、输出 schema、拒答条件）不应靠自然语言逐跳复述，而应以结构化只读上下文透传。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.21020" target="_blank" rel="noopener">Lost Between Agents：量化多智能体交接中的指令漂移与 CommAudit 审计协议 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>上海交通大学 / 上海人工智能实验室 / UC Berkeley</strong></span>
+                    <span>日期：2026-12-13</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>研究任务指令与约束在多智能体顺序交接（handoff）中的漂移退化，提出 CommAudit 审计协议，解耦度量“暴露度（exposure，约束被改写频率）”与“影响度（impact，对下游执行的破坏程度）”，发现最高频的指令措辞变异往往并非造成最严重下游失败的主因。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>打破“指令传递越像原文越安全”的直觉误区，提供了可定位高破坏性隐式约束丢失的审计框架。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>在长链路多 Agent 流水线中，关键硬约束（如安全红线、输出 Schema、拒答条件）不应靠自然语言逐跳复述，而应以结构化只读上下文透传。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.21020" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A7">
+              <div class="track-header">
+                <h2><span class="track-id">A7</span> Evaluation, Observability &amp; Security <span class="track-zh">· 评测、可观测性与安全</span></h2>
+                <span class="track-count">1 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A7" data-signal="engineering_pattern" data-channel="product" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 cve-2026-135413：okta 开源 mcp server（&lt; 1.1.9）系统日志间接提示词注入漏洞 okta / nvd (nist) nvd 公开高关注度 mcp 生产漏洞 cve-2026-135413（cvss v3.1 5.9）：okta-mcp-server 1.1.9 之前版本未对系统日志字段（如外部可控的 http user-agent 头）做内容边界隔离即直接返回 llm。当管理员用 agent 排查日志且 mcp 客户端不支持协议级 elicitation 确认时，攻击者可通过日志注入在已授权 oauth 权限内触发未预期状态修改。官方已于 1.1.9 修复。 真实生产级身份认证 mcp 服务暴露的典型“日志投毒 → 越权写操作”攻击链，印证只靠 oauth 授权不足以防御间接提示词注入。 所有读取外部不可信日志/网页的 mcp 工具必须与写操作权限严格分离，并对高危工具强制启用客户端 elicitation 人工二次确认。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://nvd.nist.gov/vuln/detail/CVE-2026-135413" target="_blank" rel="noopener">CVE-2026-135413：Okta 开源 MCP Server（&lt; 1.1.9）系统日志间接提示词注入漏洞 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Okta / NVD (NIST)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>NVD 公开高关注度 MCP 生产漏洞 CVE-2026-135413（CVSS v3.1 5.9）：okta-mcp-server 1.1.9 之前版本未对系统日志字段（如外部可控的 HTTP User-Agent 头）做内容边界隔离即直接返回 LLM。当管理员用 Agent 排查日志且 MCP 客户端不支持协议级 elicitation 确认时，攻击者可通过日志注入在已授权 OAuth 权限内触发未预期状态修改。官方已于 1.1.9 修复。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>真实生产级身份认证 MCP 服务暴露的典型“日志投毒 → 越权写操作”攻击链，印证只靠 OAuth 授权不足以防御间接提示词注入。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>所有读取外部不可信日志/网页的 MCP 工具必须与写操作权限严格分离，并对高危工具强制启用客户端 elicitation 人工二次确认。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://nvd.nist.gov/vuln/detail/CVE-2026-135413" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A8">
+              <div class="track-header">
+                <h2><span class="track-id">A8</span> Other Breakthroughs <span class="track-zh">· 其它重要动态</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A8" data-signal="paradigm_shift" data-channel="paper" data-search="a8 other breakthroughs 其它重要动态 artrl：在线自适应改写任务与验证器的 agentic rl 训练新范式 uc berkeley / meta superintelligence labs (ion stoica et al.) 针对长程 agentic rl 在固定任务分布上过快饱和或完全无解导致梯度停滞的痛点，提出在线自适应任务改写框架 artrl：当任务不再提供有效学习信号时，后台编码智能体基于执行轨迹分析（trace-guided rewriting）、双层任务记忆、解耦验证与异步刷新机制，动态改写任务指令、环境、参考解与验证器，持续生成处于能力前沿的可验证训练任务。 将静态离线数据集 rl 升级为“轨迹驱动的动态课程与环境共同演化”，在底层训练设施层架起开源模型通往自进化的桥梁。 agentic rl 的核心壁垒正从“囤积静态题库”转向“自动化环境与验证器生成器”，可重点跟踪其在代码与工具使用方向的开源落地。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.5</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.21970" target="_blank" rel="noopener">ArtRL：在线自适应改写任务与验证器的 Agentic RL 训练新范式 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>UC Berkeley / Meta Superintelligence Labs (Ion Stoica et al.)</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>针对长程 Agentic RL 在固定任务分布上过快饱和或完全无解导致梯度停滞的痛点，提出在线自适应任务改写框架 ArtRL：当任务不再提供有效学习信号时，后台编码智能体基于执行轨迹分析（trace-guided rewriting）、双层任务记忆、解耦验证与异步刷新机制，动态改写任务指令、环境、参考解与验证器，持续生成处于能力前沿的可验证训练任务。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>将静态离线数据集 RL 升级为“轨迹驱动的动态课程与环境共同演化”，在底层训练设施层架起开源模型通往自进化的桥梁。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>Agentic RL 的核心壁垒正从“囤积静态题库”转向“自动化环境与验证器生成器”，可重点跟踪其在代码与工具使用方向的开源落地。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.21970" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="engineering_pattern" data-channel="paper" data-search="a8 other breakthroughs 其它重要动态 qwenkeep：面向长轨迹 agentic rl rollout 的两阶段工作集调度器 alibaba qwen / cmu / 浙江大学 针对多轮工具调用型 agentic rl rollout 阶段因长轨迹上下文膨胀导致的显存与调度瓶颈，提出两阶段工作集调度器 qwenkeep：随轨迹增长动态权衡 kv-cache / 循环状态（recurrent-state）保留预算与解码并发度，大幅提升混合注意力与全注意力大模型在 agentic rl 中的 rollout 吞吐。 传统 llm 推理调度面向单轮请求设计，未能适配多轮工具等待与长轨迹并发特征；qwenkeep 专攻 agentic rl 基础设施的“何时保留状态 vs 何时重算”核心权衡。 agent 算力优化正下沉到训练 rollout 调度器层，混合注意力架构 + 轨迹感知 kv 调度将成为降低 agent 训练成本的关键组合。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.22039" target="_blank" rel="noopener">QwenKeep：面向长轨迹 Agentic RL Rollout 的两阶段工作集调度器 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Alibaba Qwen / CMU / 浙江大学</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>针对多轮工具调用型 Agentic RL Rollout 阶段因长轨迹上下文膨胀导致的显存与调度瓶颈，提出两阶段工作集调度器 QwenKeep：随轨迹增长动态权衡 KV-Cache / 循环状态（recurrent-state）保留预算与解码并发度，大幅提升混合注意力与全注意力大模型在 Agentic RL 中的 Rollout 吞吐。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>传统 LLM 推理调度面向单轮请求设计，未能适配多轮工具等待与长轨迹并发特征；QwenKeep 专攻 Agentic RL 基础设施的“何时保留状态 vs 何时重算”核心权衡。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>Agent 算力优化正下沉到训练 Rollout 调度器层，混合注意力架构 + 轨迹感知 KV 调度将成为降低 Agent 训练成本的关键组合。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.22039" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="engineering_pattern" data-channel="paper" data-search="a8 other breakthroughs 其它重要动态 agenttax：205 万条真实日志首次量化 coding agent 对共享基础设施的“智能体税” harvard university (minlan yu, juncheng yang et al.) 基于 205 万条匿名工具调用日志，首次从系统架构层剖析自主编程智能体（claude code、codex 等）运行在面向人类设计的共享计算基础设施（hpc 集群、登录节点、slurm 调度器）上的负载特征。定义并量化“agent tax”——由高频自动轮询、持续目录扫描与频繁调度查询引发的共享 dram、存储 i/o 与节点资源超额开销，并提出调度器-智能体协商等缓解机制。 填补了“agent 作为新型系统级工作负载”的实证空白，证明面向人类交互节奏设计的开发机与集群调度假设正在被后台 agent 击穿。 平台工程团队在大规模部署后台 coding agent 时，需结合事件唤醒（如 mcp events）替代盲目轮询，并对共享存储与登录节点实施配额与 i/o 隔离。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.22614" target="_blank" rel="noopener">AgentTax：205 万条真实日志首次量化 Coding Agent 对共享基础设施的“智能体税” ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Harvard University (Minlan Yu, Juncheng Yang et al.)</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>基于 205 万条匿名工具调用日志，首次从系统架构层剖析自主编程智能体（Claude Code、Codex 等）运行在面向人类设计的共享计算基础设施（HPC 集群、登录节点、Slurm 调度器）上的负载特征。定义并量化“Agent Tax”——由高频自动轮询、持续目录扫描与频繁调度查询引发的共享 DRAM、存储 I/O 与节点资源超额开销，并提出调度器-智能体协商等缓解机制。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>填补了“Agent 作为新型系统级工作负载”的实证空白，证明面向人类交互节奏设计的开发机与集群调度假设正在被后台 Agent 击穿。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>平台工程团队在大规模部署后台 Coding Agent 时，需结合事件唤醒（如 MCP Events）替代盲目轮询，并对共享存储与登录节点实施配额与 I/O 隔离。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.22614" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section>
+  </main>
+
+  
+  <div class="noise-note"><strong>总编降噪记录：</strong>剔除 18 条超出 48 小时窗口的 12 月上旬历史事件（如 Freehand、Graphiti 1.0 RC、HP Wolf for AI、Interoperable Context Initiative 等），保留 2026-12-13 至 2026-12-16 期间 19 条高实证一手突破。</div>
+
+  <footer>AgentPulse · Antigravity 本机自动化每日 09:00 生成</footer>
+</div>
+<script>
+  let activeTrack = "all";
+  let activeSignal = "all";
+  let activeChannel = "all";
+  let query = "";
+
+  function applyFilters() {
+    const cards = document.querySelectorAll(".event-card");
+    const q = query.trim().toLowerCase();
+    for (const card of cards) {
+      const okTrack = activeTrack === "all" || card.dataset.track === activeTrack;
+      const okSig = activeSignal === "all" || card.dataset.signal === activeSignal;
+      const okCh = activeChannel === "all" || card.dataset.channel === activeChannel;
+      const okQ = !q || (card.dataset.search || "").includes(q);
+      card.classList.toggle("hidden", !(okTrack && okSig && okCh && okQ));
+    }
+    for (const sec of document.querySelectorAll(".track-section")) {
+      const visible = sec.querySelectorAll(".event-card:not(.hidden)").length;
+      sec.classList.toggle("hidden", visible === 0);
+    }
+  }
+
+  document.getElementById("trackTabs").addEventListener("click", (ev) => {
+    const btn = ev.target.closest("button[data-track]");
+    if (!btn) return;
+    activeTrack = btn.dataset.track;
+    document.querySelectorAll("#trackTabs .tab").forEach((b) => b.classList.toggle("active", b === btn));
+    applyFilters();
+  });
+  document.getElementById("signalFilter").addEventListener("change", (ev) => {
+    activeSignal = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("channelFilter").addEventListener("change", (ev) => {
+    activeChannel = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("searchInput").addEventListener("input", (ev) => {
+    query = ev.target.value;
+    applyFilters();
+  });
+</script>
+</body>
+</html>
