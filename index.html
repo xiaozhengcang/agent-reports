@@ -263,6 +263,224 @@
     border-radius: 6px;
     color: var(--muted);
   }
+  .history-bar {
+    margin-top: 14px;
+    padding: 12px 16px;
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .history-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  select.range-select {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+    font-size: 13px;
+    color: var(--ink);
+    background: #fff;
+    cursor: pointer;
+  }
+  .visitor-wrap {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    margin-bottom: 16px;
+    overflow: hidden;
+  }
+  .visitor-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 16px;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 16px;
+    font-size: 13px;
+    background: #fcfcf9;
+  }
+  .visitor-metrics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    align-items: center;
+    color: var(--muted);
+  }
+  .visitor-metrics strong {
+    color: var(--ink);
+  }
+  .visitor-mode {
+    font-size: 11.5px;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--border);
+    font-weight: 600;
+  }
+  .visitor-mode.cloud {
+    background: #eef2ff;
+    color: #3730a3;
+    border-color: #c7d2fe;
+  }
+  .visitor-panel {
+    display: none;
+    border-top: 1px solid var(--border);
+    padding: 14px 16px 16px;
+    background: #fff;
+  }
+  .visitor-panel.open {
+    display: block;
+  }
+  .v-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .v-kpi {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .v-kpi-label {
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .v-kpi-val {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--ink);
+    line-height: 1.3;
+    margin-top: 2px;
+  }
+  .v-chart-box {
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 14px;
+  }
+  .v-chart-title {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .v-bars {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+    align-items: end;
+    height: 76px;
+  }
+  .v-bar-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+    height: 100%;
+    gap: 4px;
+  }
+  .v-bar-fill {
+    width: 100%;
+    max-width: 36px;
+    min-height: 3px;
+    background: var(--accent);
+    border-radius: 3px 3px 0 0;
+    transition: height 0.2s ease;
+  }
+  .v-bar-count {
+    font-size: 11px;
+    color: var(--ink);
+    font-weight: 600;
+  }
+  .v-bar-day {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  .v-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 10px;
+  }
+  .v-tools input[type="search"], .v-tools input[type="url"] {
+    padding: 5px 9px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font: inherit;
+    font-size: 13px;
+    min-width: 180px;
+  }
+  .v-table-wrap {
+    overflow-x: auto;
+    max-height: 300px;
+    overflow-y: auto;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+  }
+  table.v-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.5px;
+  }
+  table.v-table th, table.v-table td {
+    text-align: left;
+    padding: 7px 10px;
+    border-bottom: 1px solid #e7ece9;
+    white-space: nowrap;
+  }
+  table.v-table th {
+    position: sticky;
+    top: 0;
+    background: var(--accent-soft);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  table.v-table td code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #f2f5f3;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+  .v-api-box {
+    margin-top: 10px;
+    padding: 10px 12px;
+    background: #f8faf9;
+    border: 1px dashed var(--border);
+    border-radius: 5px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .v-api-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 6px;
+    align-items: center;
+  }
+  .v-api-row input {
+    flex: 1;
+    min-width: 240px;
+    padding: 5px 9px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    font-size: 12.5px;
+  }
   footer {
     margin-top: 28px;
     font-size: 12px;
@@ -287,6 +505,62 @@
     你可以点击右侧「选择 Agents 目录」实时扫描最新报告，或在 <code>Agents</code> 目录运行 <code>python3 -m http.server 8090</code> 后通过 <code>http://localhost:8090</code> 访问以自动更新。
   </div>
 
+  <section class="visitor-wrap" aria-label="访客统计与 IP 历史">
+    <div class="visitor-bar">
+      <div class="visitor-metrics" id="visitorSummary">
+        <span>累计访问 <strong id="vTotalPv">-</strong></span>
+        <span>独立 IP <strong id="vUniqueIp">-</strong></span>
+        <span>今日访问 <strong id="vTodayPv">-</strong></span>
+        <span>当前 IP <strong id="vCurrentIp">检测中...</strong></span>
+        <span class="visitor-mode" id="vModeBadge">本地统计</span>
+      </div>
+      <button class="btn secondary" id="toggleVisitorBtn" type="button">访客历史 (IP) ▾</button>
+    </div>
+    <div class="visitor-panel" id="visitorPanel">
+      <div class="v-grid">
+        <div class="v-kpi"><div class="v-kpi-label">累计访问次数 (PV)</div><div class="v-kpi-val" id="vKpiPv">0</div></div>
+        <div class="v-kpi"><div class="v-kpi-label">独立访客 IP (UV)</div><div class="v-kpi-val" id="vKpiUv">0</div></div>
+        <div class="v-kpi"><div class="v-kpi-label">今日访问次数</div><div class="v-kpi-val" id="vKpiToday">0</div></div>
+        <div class="v-kpi"><div class="v-kpi-label">最近 7 天访问</div><div class="v-kpi-val" id="vKpi7d">0</div></div>
+      </div>
+      <div class="v-chart-box">
+        <div class="v-chart-title">近 7 天访问趋势</div>
+        <div class="v-bars" id="vChartBars"></div>
+      </div>
+      <div class="v-tools">
+        <input type="search" id="vSearchInput" placeholder="筛选 IP、地区、设备...">
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn secondary" id="vExportCsvBtn" type="button">导出 CSV</button>
+          <button class="btn secondary" id="vClearLocalBtn" type="button">清空本地记录</button>
+        </div>
+      </div>
+      <div class="v-table-wrap">
+        <table class="v-table">
+          <thead>
+            <tr>
+              <th>访问时间</th>
+              <th>IP 地址</th>
+              <th>归属地 / 运营商</th>
+              <th>设备 / 浏览器</th>
+              <th>来源</th>
+            </tr>
+          </thead>
+          <tbody id="vHistoryBody">
+            <tr><td colspan="5" style="text-align:center;color:var(--muted);">正在加载访客记录...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="v-api-box">
+        <div><strong>统计模式说明：</strong>GitHub Pages 为纯静态托管，默认在浏览器本地记录当前设备的访客 IP 与历史。如需汇总<strong>全站所有访客</strong>的真实 IP 历史，可部署仓库内的 <code>visitor-worker/worker.js</code>（Cloudflare Workers + KV 免费额度），并将 Worker 地址填入下方：</div>
+        <div class="v-api-row">
+          <input type="url" id="vApiInput" placeholder="https://your-visitor-worker.workers.dev">
+          <button class="btn" id="vSaveApiBtn" type="button">保存并切换云端</button>
+          <button class="btn secondary" id="vResetApiBtn" type="button">恢复本地模式</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <div class="toolbar">
     <div class="tabs" id="filterTabs">
       <button class="tab active" data-filter="all">全部</button>
@@ -300,6 +574,12 @@
       <button class="tab" data-filter="type:pulse">Agent 雷达</button>
     </div>
     <div class="actions">
+      <select class="range-select" id="rangeSelect" title="报告时间范围">
+        <option value="14" selected>最近两周 (14天)</option>
+        <option value="30">最近一月 (30天)</option>
+        <option value="90">最近一季 (90天)</option>
+        <option value="all">全部历史</option>
+      </select>
       <input type="search" id="searchInput" placeholder="搜索标题、日期或文件名...">
       <button class="btn secondary" id="refreshBtn" title="重新扫描报告">刷新</button>
       <button class="btn" id="pickDirBtn" style="display:none;" title="手动选择 Agents 文件夹以实时读取">选择 Agents 目录</button>
@@ -310,6 +590,7 @@
   <main class="list" id="reportList">
     <div class="empty">正在加载报告列表...</div>
   </main>
+  <div id="historyBarWrap"></div>
 
   <footer>
     自动汇总 TechRadar/data/reports、InvestCompass/reports 与 AgentPulse/reports · 按报告日期与生成时间倒序排列（最新在最前）
@@ -347,8 +628,54 @@
 
   let allReports = [];
   let activeFilter = "all";
+  let activeRange = "14"; // 默认仅加载最近两周（14 天）报告
   let searchQuery = "";
   let sourceLabel = "";
+
+  const RANGE_LABELS = {
+    "14": "最近两周",
+    "30": "最近 30 天",
+    "90": "最近 90 天",
+    all: "全部历史"
+  };
+
+  function getTodayDateKey() {
+    const d = new Date();
+    const y = d.getFullYear();
+    const m = String(d.getMonth() + 1).padStart(2, "0");
+    const day = String(d.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function getCutoffDateKey(rangeVal) {
+    if (rangeVal === "all") return "";
+    const days = parseInt(rangeVal, 10);
+    if (!Number.isFinite(days) || days <= 0) return "";
+    const todayKey = getTodayDateKey();
+    const latestKey = allReports[0]?.dateKey || todayKey;
+    const anchorKey = latestKey > todayKey ? latestKey : todayKey;
+    const parts = anchorKey.split("-").map(Number);
+    const dt = new Date(parts[0], parts[1] - 1, parts[2]);
+    dt.setDate(dt.getDate() - (days - 1));
+    const y = dt.getFullYear();
+    const m = String(dt.getMonth() + 1).padStart(2, "0");
+    const day = String(dt.getDate()).padStart(2, "0");
+    return `${y}-${m}-${day}`;
+  }
+
+  function isReportInRange(report, cutoffKey) {
+    if (!cutoffKey) return true;
+    if (!report.dateKey) return true;
+    return report.dateKey >= cutoffKey;
+  }
+
+  function setTimeRange(nextRange) {
+    activeRange = nextRange;
+    const sel = document.getElementById("rangeSelect");
+    if (sel) sel.value = nextRange;
+    renderMetaBar();
+    renderList();
+  }
 
   function normalizeReport(source, filename, baseDir, extra = {}) {
     const cleanName = decodeURIComponent(filename.split("/").pop() || filename);
@@ -437,17 +764,20 @@
 
   function renderMetaBar() {
     const metaBar = document.getElementById("metaBar");
+    const cutoffKey = getCutoffDateKey(activeRange);
+    const inRangeReports = allReports.filter((r) => isReportInRange(r, cutoffKey));
     let techCount = 0;
     let investCount = 0;
     let pulseCount = 0;
-    for (const r of allReports) {
+    for (const r of inRangeReports) {
       if (r.source === "TechRadar") techCount++;
       else if (r.source === "InvestCompass") investCount++;
       else if (r.source === "AgentPulse") pulseCount++;
     }
     const latest = allReports[0]?.dateKey || "暂无";
+    const rangeText = RANGE_LABELS[activeRange] || "最近两周";
     metaBar.innerHTML = `
-      <span class="badge">共 <strong>${allReports.length}</strong> 份报告</span>
+      <span class="badge">当前显示 <strong>${inRangeReports.length}</strong> / 共 ${allReports.length} 份（${escapeHtml(rangeText)}）</span>
       <span class="badge">最新日期：<strong>${escapeHtml(latest)}</strong></span>
       <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount} · AgentPulse ${pulseCount}</span>
       ${sourceLabel ? `<span class="badge ${sourceLabel.includes("离线") ? "warn" : ""}">${escapeHtml(sourceLabel)}</span>` : ""}
@@ -456,8 +786,9 @@
 
   function renderList() {
     const container = document.getElementById("reportList");
+    const historyWrap = document.getElementById("historyBarWrap");
     const q = searchQuery.trim().toLowerCase();
-    const filtered = allReports.filter((r) => {
+    const matchedAll = allReports.filter((r) => {
       if (activeFilter.startsWith("source:")) {
         if (r.source !== activeFilter.slice(7)) return false;
       } else if (activeFilter.startsWith("type:")) {
@@ -472,8 +803,21 @@
       );
     });
 
+    const cutoffKey = getCutoffDateKey(activeRange);
+    const filtered = matchedAll.filter((r) => isReportInRange(r, cutoffKey));
+    const hiddenOlderCount = matchedAll.length - filtered.length;
+
     if (filtered.length === 0) {
-      container.innerHTML = `<div class="empty">没有找到匹配的报告</div>`;
+      if (hiddenOlderCount > 0) {
+        container.innerHTML = `
+          <div class="empty">
+            <p style="margin:0 0 10px;">${escapeHtml(RANGE_LABELS[activeRange] || "当前时间范围")}内没有匹配报告，但更早历史中有 <strong>${hiddenOlderCount}</strong> 份匹配报告。</p>
+            <button class="btn" type="button" onclick="setTimeRange('all')">加载全部历史报告</button>
+          </div>`;
+      } else {
+        container.innerHTML = `<div class="empty">没有找到匹配的报告</div>`;
+      }
+      historyWrap.innerHTML = "";
       return;
     }
 
@@ -506,6 +850,34 @@
         `;
       })
       .join("");
+
+    if (hiddenOlderCount > 0) {
+      const nextStep = activeRange === "14" ? "30" : activeRange === "30" ? "90" : "all";
+      const nextStepBtn =
+        nextStep !== "all"
+          ? `<button class="btn secondary" type="button" onclick="setTimeRange('${nextStep}')">扩展至${escapeHtml(RANGE_LABELS[nextStep])}</button>`
+          : "";
+      historyWrap.innerHTML = `
+        <div class="history-bar">
+          <span>当前仅加载 <strong>${escapeHtml(RANGE_LABELS[activeRange] || "")}</strong>（${escapeHtml(cutoffKey)} 起），已折叠 <strong>${hiddenOlderCount}</strong> 份更早历史报告。</span>
+          <div class="history-actions">
+            ${nextStepBtn}
+            <button class="btn" type="button" onclick="setTimeRange('all')">加载全部历史报告（+${hiddenOlderCount}）</button>
+          </div>
+        </div>
+      `;
+    } else if (activeRange !== "14" && allReports.length > 0) {
+      historyWrap.innerHTML = `
+        <div class="history-bar">
+          <span>当前已展开 <strong>${escapeHtml(RANGE_LABELS[activeRange] || "全部历史")}</strong> 共 ${filtered.length} 份报告。</span>
+          <div class="history-actions">
+            <button class="btn secondary" type="button" onclick="setTimeRange('14')">切回默认（最近两周）</button>
+          </div>
+        </div>
+      `;
+    } else {
+      historyWrap.innerHTML = "";
+    }
   }
 
   async function tryFetchJson(url) {
@@ -741,6 +1113,10 @@
     renderList();
   });
 
+  document.getElementById("rangeSelect").addEventListener("change", (e) => {
+    setTimeRange(e.target.value);
+  });
+
   document.getElementById("searchInput").addEventListener("input", (e) => {
     searchQuery = e.target.value;
     renderList();
@@ -774,6 +1150,304 @@
   });
 
   loadReports();
+
+  // ================= 访客 IP 历史记录与统计模块 =================
+  const VISITOR_STORAGE_KEY = "agents_portal_visitor_logs_v1";
+  const VISITOR_API_KEY = "agents_portal_visitor_api_v1";
+  // 如已部署 Cloudflare Worker，可将地址写死在此处，所有访客自动生效：
+  const DEFAULT_VISITOR_API = "";
+  let visitorRecords = [];
+  let visitorSearch = "";
+  let currentVisitorIpText = "未知";
+
+  function getVisitorApiEndpoint() {
+    try {
+      const saved = (localStorage.getItem(VISITOR_API_KEY) || "").trim();
+      return (saved || DEFAULT_VISITOR_API).replace(/\/+$/, "");
+    } catch {
+      return DEFAULT_VISITOR_API.replace(/\/+$/, "");
+    }
+  }
+
+  function detectDeviceSummary() {
+    const ua = navigator.userAgent || "";
+    let os = "Unknown OS";
+    if (/iPhone|iPad|iPod/i.test(ua)) os = "iOS";
+    else if (/Android/i.test(ua)) os = "Android";
+    else if (/Mac OS X|Macintosh/i.test(ua)) os = "macOS";
+    else if (/Windows/i.test(ua)) os = "Windows";
+    else if (/Linux/i.test(ua)) os = "Linux";
+
+    let browser = "Browser";
+    if (/Edg\//i.test(ua)) browser = "Edge";
+    else if (/Chrome\//i.test(ua) && !/Edg\//i.test(ua)) browser = "Chrome";
+    else if (/Safari\//i.test(ua) && !/Chrome\//i.test(ua)) browser = "Safari";
+    else if (/Firefox\//i.test(ua)) browser = "Firefox";
+    return `${os} · ${browser}`;
+  }
+
+  async function fetchJsonWithTimeout(url, timeoutMs = 4000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+      const res = await fetch(url, { signal: ctrl.signal, cache: "no-store" });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.json();
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function detectPublicIpInfo() {
+    const providers = [
+      async () => {
+        const d = await fetchJsonWithTimeout("https://ipwho.is/");
+        if (!d || d.success === false || !d.ip) throw new Error("ipwho failed");
+        const loc = [d.country, d.region, d.city].filter(Boolean).join(" ");
+        const isp = d.connection?.isp || d.connection?.org || "";
+        return { ip: d.ip, location: [loc, isp].filter(Boolean).join(" · ") || "-" };
+      },
+      async () => {
+        const d = await fetchJsonWithTimeout("https://ipapi.co/json/");
+        if (!d || !d.ip) throw new Error("ipapi failed");
+        const loc = [d.country_name, d.region, d.city].filter(Boolean).join(" ");
+        return { ip: d.ip, location: [loc, d.org].filter(Boolean).join(" · ") || "-" };
+      },
+      async () => {
+        const d = await fetchJsonWithTimeout("https://api.ipify.org?format=json");
+        if (!d || !d.ip) throw new Error("ipify failed");
+        return { ip: d.ip, location: "-" };
+      }
+    ];
+    for (const fn of providers) {
+      try {
+        return await fn();
+      } catch {
+        // try next provider
+      }
+    }
+    return { ip: "本地/离线", location: "-" };
+  }
+
+  function loadLocalVisitorLogs() {
+    try {
+      const raw = localStorage.getItem(VISITOR_STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveLocalVisitorLogs(list) {
+    try {
+      localStorage.setItem(VISITOR_STORAGE_KEY, JSON.stringify(list.slice(0, 500)));
+    } catch {
+      // ignore quota error
+    }
+  }
+
+  function getLast7DateKeys() {
+    const keys = [];
+    const now = new Date();
+    for (let i = 6; i >= 0; i--) {
+      const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() - i);
+      const y = d.getFullYear();
+      const m = String(d.getMonth() + 1).padStart(2, "0");
+      const day = String(d.getDate()).padStart(2, "0");
+      keys.push(`${y}-${m}-${day}`);
+    }
+    return keys;
+  }
+
+  function renderVisitorStats(records, modeLabel, isCloud) {
+    visitorRecords = records;
+    const todayKey = getTodayDateKey();
+    const last7 = getLast7DateKeys();
+    const last7Set = new Set(last7);
+    const dayCounts = Object.fromEntries(last7.map((k) => [k, 0]));
+    const uniqueIps = new Set();
+    let todayCount = 0;
+    let last7Count = 0;
+
+    for (const rec of records) {
+      if (rec.ip && rec.ip !== "本地/离线") uniqueIps.add(rec.ip);
+      const dk = rec.dateKey || (rec.ts ? rec.ts.slice(0, 10) : "");
+      if (dk === todayKey) todayCount++;
+      if (last7Set.has(dk)) {
+        last7Count++;
+        dayCounts[dk] = (dayCounts[dk] || 0) + 1;
+      }
+    }
+
+    document.getElementById("vTotalPv").textContent = String(records.length);
+    document.getElementById("vUniqueIp").textContent = String(uniqueIps.size);
+    document.getElementById("vTodayPv").textContent = String(todayCount);
+    document.getElementById("vCurrentIp").textContent = currentVisitorIpText;
+
+    const badge = document.getElementById("vModeBadge");
+    badge.textContent = modeLabel;
+    badge.classList.toggle("cloud", Boolean(isCloud));
+
+    document.getElementById("vKpiPv").textContent = String(records.length);
+    document.getElementById("vKpiUv").textContent = String(uniqueIps.size);
+    document.getElementById("vKpiToday").textContent = String(todayCount);
+    document.getElementById("vKpi7d").textContent = String(last7Count);
+
+    const maxVal = Math.max(1, ...Object.values(dayCounts));
+    document.getElementById("vChartBars").innerHTML = last7
+      .map((dk) => {
+        const cnt = dayCounts[dk] || 0;
+        const pct = Math.max(6, Math.round((cnt / maxVal) * 100));
+        return `
+          <div class="v-bar-col" title="${dk}：${cnt} 次访问">
+            <span class="v-bar-count">${cnt}</span>
+            <div class="v-bar-fill" style="height:${pct}%;"></div>
+            <span class="v-bar-day">${dk.slice(5)}</span>
+          </div>`;
+      })
+      .join("");
+
+    renderVisitorTable();
+  }
+
+  function renderVisitorTable() {
+    const tbody = document.getElementById("vHistoryBody");
+    const q = visitorSearch.trim().toLowerCase();
+    const list = visitorRecords
+      .filter((r) => {
+        if (!q) return true;
+        return (
+          (r.ip || "").toLowerCase().includes(q) ||
+          (r.location || "").toLowerCase().includes(q) ||
+          (r.device || "").toLowerCase().includes(q) ||
+          (r.referrer || "").toLowerCase().includes(q) ||
+          (r.ts || "").toLowerCase().includes(q)
+        );
+      })
+      .slice(0, 100);
+
+    if (list.length === 0) {
+      tbody.innerHTML = `<tr><td colspan="5" style="text-align:center;color:var(--muted);">暂无匹配的访客记录</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = list
+      .map(
+        (r) => `
+          <tr>
+            <td>${escapeHtml(formatTime(r.ts) || r.ts || "-")}</td>
+            <td><code>${escapeHtml(r.ip || "-")}</code></td>
+            <td>${escapeHtml(r.location || "-")}</td>
+            <td>${escapeHtml(r.device || "-")}</td>
+            <td>${escapeHtml(r.referrer || "直接访问")}</td>
+          </tr>`
+      )
+      .join("");
+  }
+
+  async function initVisitorTracker() {
+    const apiBase = getVisitorApiEndpoint();
+    const apiInput = document.getElementById("vApiInput");
+    if (apiInput) apiInput.value = apiBase;
+
+    const nowIso = new Date().toISOString();
+    const todayKey = getTodayDateKey();
+    const device = detectDeviceSummary();
+    const referrer = document.referrer ? document.referrer.replace(/^https?:\/\//, "").slice(0, 60) : "直接访问";
+
+    // 若配置了云端 Worker API，优先走跨访客全局统计
+    if (apiBase) {
+      try {
+        const res = await fetch(`${apiBase}/visit`, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ device, referrer, path: location.pathname })
+        });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.current) {
+            currentVisitorIpText = [data.current.ip, data.current.location].filter((x) => x && x !== "-").join(" · ") || data.current.ip || "未知";
+          }
+          if (Array.isArray(data.records)) {
+            renderVisitorStats(data.records, "云端全局统计", true);
+            return;
+          }
+        }
+      } catch {
+        // 云端不可用时自动降级为本地模式
+      }
+    }
+
+    const ipInfo = await detectPublicIpInfo();
+    currentVisitorIpText = ipInfo.location && ipInfo.location !== "-" ? `${ipInfo.ip} (${ipInfo.location.split(" · ")[0]})` : ipInfo.ip;
+    const logs = loadLocalVisitorLogs();
+    const entry = {
+      ts: nowIso,
+      dateKey: todayKey,
+      ip: ipInfo.ip,
+      location: ipInfo.location,
+      device,
+      referrer
+    };
+    const updated = [entry, ...logs].slice(0, 500);
+    saveLocalVisitorLogs(updated);
+    renderVisitorStats(updated, "本地浏览器统计", false);
+  }
+
+  document.getElementById("toggleVisitorBtn").addEventListener("click", () => {
+    const panel = document.getElementById("visitorPanel");
+    const btn = document.getElementById("toggleVisitorBtn");
+    const isOpen = panel.classList.toggle("open");
+    btn.textContent = isOpen ? "收起访客历史 ▴" : "访客历史 (IP) ▾";
+  });
+
+  document.getElementById("vSearchInput").addEventListener("input", (e) => {
+    visitorSearch = e.target.value;
+    renderVisitorTable();
+  });
+
+  document.getElementById("vExportCsvBtn").addEventListener("click", () => {
+    const header = ["访问时间", "IP地址", "归属地/运营商", "设备/浏览器", "来源"];
+    const rows = visitorRecords.map((r) => [
+      formatTime(r.ts) || r.ts || "",
+      r.ip || "",
+      r.location || "",
+      r.device || "",
+      r.referrer || ""
+    ]);
+    const csv = [header, ...rows]
+      .map((row) => row.map((v) => `"${String(v).replace(/"/g, '""')}"`).join(","))
+      .join("\n");
+    const blob = new Blob(["\uFEFF" + csv], { type: "text/csv;charset=utf-8;" });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement("a");
+    a.href = url;
+    a.download = `visitor_ip_logs_${getTodayDateKey()}.csv`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+
+  document.getElementById("vClearLocalBtn").addEventListener("click", () => {
+    if (!confirm("确定清空当前浏览器本地保存的访客 IP 历史记录吗？")) return;
+    saveLocalVisitorLogs([]);
+    renderVisitorStats([], "本地浏览器统计", false);
+  });
+
+  document.getElementById("vSaveApiBtn").addEventListener("click", () => {
+    const val = (document.getElementById("vApiInput").value || "").trim().replace(/\/+$/, "");
+    if (!val) return;
+    localStorage.setItem(VISITOR_API_KEY, val);
+    initVisitorTracker();
+  });
+
+  document.getElementById("vResetApiBtn").addEventListener("click", () => {
+    localStorage.removeItem(VISITOR_API_KEY);
+    document.getElementById("vApiInput").value = "";
+    initVisitorTracker();
+  });
+
+  initVisitorTracker();
 </script>
 </body>
 </html>
