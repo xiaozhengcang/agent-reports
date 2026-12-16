@@ -303,7 +303,7 @@
 <body>
 <div class="container">
   <header>
-    <p class="subtitle">TechRadar · InvestCompass · AgentPulse · 统一报告归档中心</p>
+    <p class="subtitle">TechRadar · InvestCompass · AgentPulse · NasdaqAttribution · 统一报告归档中心</p>
     <h1>Agents 研究报告目录</h1>
     <div class="meta-bar" id="metaBar">
       <span class="badge">正在扫描报告目录...</span>
@@ -322,11 +322,13 @@
       <button class="tab" data-filter="source:TechRadar">TechRadar</button>
       <button class="tab" data-filter="source:InvestCompass">InvestCompass</button>
       <button class="tab" data-filter="source:AgentPulse">AgentPulse</button>
+      <button class="tab" data-filter="source:NasdaqAttribution">NasdaqAttribution</button>
       <button class="tab" data-filter="type:daily">日报</button>
       <button class="tab" data-filter="type:weekly">周报</button>
       <button class="tab" data-filter="type:monthly">月报</button>
       <button class="tab" data-filter="type:brief">观点简报</button>
       <button class="tab" data-filter="type:pulse">Agent 雷达</button>
+      <button class="tab" data-filter="type:nasdaq">纳指归因</button>
     </div>
     <div class="actions">
       <select class="range-select" id="rangeSelect" title="报告时间范围">
@@ -378,6 +380,7 @@
     monthly: "月报",
     brief: "观点简报",
     pulse: "Agent 雷达",
+    nasdaq: "纳指归因",
     other: "报告"
   };
 
@@ -443,6 +446,8 @@
         type = "brief";
       } else if (source === "AgentPulse") {
         type = "pulse";
+      } else if (source === "NasdaqAttribution") {
+        type = "nasdaq";
       } else if (cleanName.includes("周报")) {
         type = "weekly";
       } else if (cleanName.includes("月报")) {
@@ -461,6 +466,8 @@
         title = dateKey && base === dateKey ? `InvestCompass 每日观点简报 · ${dateKey}` : `InvestCompass · ${base}`;
       } else if (source === "AgentPulse") {
         title = dateKey && base === dateKey ? `AgentPulse 每日技术突破雷达 · ${dateKey}` : `AgentPulse · ${base}`;
+      } else if (source === "NasdaqAttribution") {
+        title = dateKey ? `纳斯达克四层因子归因日报 · ${dateKey}` : `NasdaqAttribution · ${base}`;
       } else {
         title = base.replace(/_/g, " · ");
       }
@@ -524,17 +531,19 @@
     let techCount = 0;
     let investCount = 0;
     let pulseCount = 0;
+    let nasdaqCount = 0;
     for (const r of inRangeReports) {
       if (r.source === "TechRadar") techCount++;
       else if (r.source === "InvestCompass") investCount++;
       else if (r.source === "AgentPulse") pulseCount++;
+      else if (r.source === "NasdaqAttribution") nasdaqCount++;
     }
     const latest = allReports[0]?.dateKey || "暂无";
     const rangeText = RANGE_LABELS[activeRange] || "最近两周";
     metaBar.innerHTML = `
       <span class="badge">当前显示 <strong>${inRangeReports.length}</strong> / 共 ${allReports.length} 份（${escapeHtml(rangeText)}）</span>
       <span class="badge">最新日期：<strong>${escapeHtml(latest)}</strong></span>
-      <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount} · AgentPulse ${pulseCount}</span>
+      <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount} · AgentPulse ${pulseCount} · Nasdaq ${nasdaqCount}</span>
       ${sourceLabel ? `<span class="badge ${sourceLabel.includes("离线") ? "warn" : ""}">${escapeHtml(sourceLabel)}</span>` : ""}
     `;
   }
@@ -789,9 +798,43 @@
       }
     }
 
+    // 4. NasdaqAttribution: 扫描 NasdaqAttribution/reports/ 目录或读取 reports_index.json
+    let nasdaqLoaded = false;
+    try {
+      const nasdaqFiles = await tryFetchDirectoryHtml("./NasdaqAttribution/reports/");
+      if (nasdaqFiles.length > 0) {
+        liveSources++;
+        nasdaqLoaded = true;
+      }
+      for (const name of nasdaqFiles) {
+        const key = `NasdaqAttribution:${name}`;
+        if (!merged.has(key)) {
+          merged.set(key, normalizeReport("NasdaqAttribution", name, "./NasdaqAttribution/reports"));
+        }
+      }
+    } catch {
+      // ignore
+    }
+
+    if (!nasdaqLoaded) {
+      try {
+        const nasdaqIndex = await tryFetchJson("./NasdaqAttribution/reports/reports_index.json");
+        if (Array.isArray(nasdaqIndex)) {
+          liveSources++;
+          nasdaqLoaded = true;
+          for (const item of nasdaqIndex) {
+            const r = normalizeReport("NasdaqAttribution", item.filename, "./NasdaqAttribution/reports", item);
+            merged.set(`${r.source}:${r.filename}`, r);
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+
     if (merged.size > 0 && liveSources > 0) {
       allReports = sortReportsNewestFirst(Array.from(merged.values()));
-      sourceLabel = "实时扫描：三目录";
+      sourceLabel = "实时扫描：四目录";
       renderMetaBar();
       renderList();
       return;
