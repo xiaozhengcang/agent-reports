@@ -1154,8 +1154,8 @@
   // ================= 访客 IP 历史记录与统计模块 =================
   const VISITOR_STORAGE_KEY = "agents_portal_visitor_logs_v1";
   const VISITOR_API_KEY = "agents_portal_visitor_api_v1";
-  // 如已部署 Cloudflare Worker，可将地址写死在此处，所有访客自动生效：
-  const DEFAULT_VISITOR_API = "";
+  // 已部署的 Cloudflare Worker 全局访客统计地址（所有访客自动生效）：
+  const DEFAULT_VISITOR_API = "https://agents-visitor-stats.xiaozhengcang.workers.dev";
   let visitorRecords = [];
   let visitorSearch = "";
   let currentVisitorIpText = "未知";
