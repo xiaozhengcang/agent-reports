@@ -1,0 +1,1197 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentPulse 每日 Agent 技术与产品突破雷达 · 2026-12-17</title>
+<style>
+  :root {
+    --bg: #f8f7f2;
+    --card: #ffffff;
+    --ink: #162e2c;
+    --muted: #4b635e;
+    --accent: #0f766e;
+    --accent-2: #4f46e5;
+    --accent-soft: #e9f2f0;
+    --border: #ccd7d1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: clamp(16px, 3.5vw, 40px);
+  }
+  header {
+    border-top: 7px solid var(--accent-2);
+    padding-top: 16px;
+    margin-bottom: 22px;
+  }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    font-weight: 700;
+    margin: 0;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(24px, 3.8vw, 34px);
+    line-height: 1.22;
+  }
+  .subtitle {
+    color: var(--muted);
+    margin: 0 0 14px;
+    font-size: 14px;
+  }
+  .stats-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .stat-pill strong { color: var(--accent-2); }
+  .section { margin-bottom: 24px; }
+  .section-title {
+    font-size: 18px;
+    margin: 0 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent-2);
+  }
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 12px;
+  }
+  .theme-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .theme-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .theme-card h3 {
+    margin: 0;
+    font-size: 15px;
+    color: var(--accent-2);
+  }
+  .theme-card p {
+    margin: 0;
+    font-size: 13.5px;
+    color: var(--ink);
+  }
+  .picks-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 16px;
+  }
+  .pick-row {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf1ef;
+  }
+  .pick-row:last-child { border-bottom: none; }
+  .pick-num {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent-2);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .pick-body { flex: 1; min-width: 0; }
+  .pick-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 3px;
+  }
+  .pick-title {
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pick-title:hover { color: var(--accent-2); text-decoration: underline; }
+  .pick-entity { font-size: 12.5px; color: var(--muted); margin-bottom: 3px; }
+  .pick-why { font-size: 13.5px; color: var(--ink); }
+  .toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .tab:hover { border-color: var(--accent-2); color: var(--ink); }
+  .tab.active {
+    background: var(--accent-2);
+    border-color: var(--accent-2);
+    color: #fff;
+    font-weight: 600;
+  }
+  .sub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .sub-filters select, .sub-filters input {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 13px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .sub-filters input { min-width: 220px; flex: 1; max-width: 340px; }
+  .track-section { margin-bottom: 26px; }
+  .track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+  .track-header h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .track-id {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    font-size: 12px;
+    padding: 1px 7px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+  .track-zh { color: var(--muted); font-weight: 500; font-size: 15px; }
+  .track-count { font-size: 13px; color: var(--muted); }
+  .events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .event-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .event-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .event-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .track-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #eef2ff;
+    color: #3730a3;
+  }
+  .sig-pill, .ch-pill, .evo-pill, .score-pill {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+  }
+  .sig-paradigm { background: #fef2f2; color: #b91c1c; }
+  .sig-eng { background: #ecfdf5; color: #047857; }
+  .sig-product { background: #eff6ff; color: #1d4ed8; }
+  .sig-bench { background: #fefce8; color: #a16207; }
+  .ch-x { background: #111827; color: #fff; }
+  .ch-paper { background: #f3e8ff; color: #6b21a8; }
+  .ch-github { background: #f3f4f6; color: #1f2937; }
+  .ch-blog { background: #e0f2fe; color: #0369a1; }
+  .ch-product { background: #ffedd5; color: #9a3412; }
+  .evo-pill { background: #fef3c7; color: #92400e; }
+  .score-pill { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+  .event-title {
+    margin: 4px 0 4px;
+    font-size: 16.5px;
+    line-height: 1.35;
+  }
+  .event-title a { color: var(--ink); text-decoration: none; }
+  .event-title a:hover { color: var(--accent-2); text-decoration: underline; }
+  .event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .tri-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  .tri-box {
+    background: #fafaf7;
+    border: 1px solid #e6ece8;
+    border-radius: 6px;
+    padding: 9px 11px;
+  }
+  .tri-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  .tri-box p {
+    margin: 0;
+    font-size: 13.5px;
+    line-height: 1.55;
+  }
+  .event-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+  }
+  .primary-link {
+    color: var(--accent-2);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .rel-link {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .primary-link:hover, .rel-link:hover { text-decoration: underline; }
+  .empty-tracks-note, .noise-note {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  footer {
+    margin-top: 28px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <p class="kicker">AgentPulse · Harness · Memory · RSI · Agents · X + arXiv + GitHub</p>
+    <h1>每日 Agent 技术与产品突破雷达 · 2026-12-17</h1>
+    <p class="subtitle">覆盖 A1–A7 七大核心技术赛道 + A8 其它重要动态，融合 X 平台、arXiv、GitHub 与官方工程博客一手信源。</p>
+    <div class="stats-bar">
+      <span class="stat-pill">原始候选 <strong>52</strong></span>
+      <span class="stat-pill">去重后 <strong>40</strong></span>
+      <span class="stat-pill">终审入选 <strong>26</strong></span>
+      <span class="stat-pill">𝕏 平台信源 <strong>0</strong></span>
+      <span class="stat-pill">流水线 <strong>Antigravity 四步漏斗本机版</strong></span>
+    </div>
+  </header>
+
+  <section class="section">
+          <h2 class="section-title">今日核心脉络 · Pulse Themes</h2>
+          <div class="themes-grid"><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>单前向“决策模型”崛起：用零输出概率分布取代慢速且易受注入的自回归审批</h3>
+                    <div class="chips"><span class="track-chip">A5</span><span class="track-chip">A7</span><span class="track-chip">A1</span></div>
+                  </div>
+                  <p>Google DeepMind 发布 Gemini Decision 2（120–170 ms、$0.10/M），Jina AI 同日开源 jina-decision-v1（25.2B/3.8B 激活 MoE，Security Index v1 获 82.3 分，&gt;839 decisions/s）。两大团队不约而同将 Agent 路由、策略拒答与护栏审批从生成式文本判断剥离为单次前向无偏置概率分类，同时破解多步编排延迟与提示词解析注入瓶颈。</p>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>多 Agent 规模化迈入深水区：Team Scaling Factor 与“审批官僚摩擦”并存</h3>
+                    <div class="chips"><span class="track-chip">A6</span><span class="track-chip">A1</span></div>
+                  </div>
+                  <p>Anthropic 披露内部 4.3 万并发 Agent（72% 为 10+ 编队）实证，证实 100-Agent 团队在仅多耗 1.14× 输出 token 下实现约 10× 提速，但也暴露单日 6.1 万次权限审批请求的协同僵死；同时 GitHub Copilot 上线交互式 MCP Apps、LangGraph v1.3.4 落地追加式 TranscriptChannel，推动编排层向低膨胀、富交互与受控并发演进。</p>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>Coding Agent 竞合重构：独立 IDE 插件承压并购，能力边界向安全红队与黑盒 QA 拓展</h3>
+                    <div class="chips"><span class="track-chip">A4</span><span class="track-chip">A5</span></div>
+                  </div>
+                  <p>Replit 全股票收购 Cline（关闭云服务但保留 Apache 2.0 本地端）、Google Antigravity 原生并入 Workspace，反映独立编程插件正向全栈云平台与企业体系收拢；技术侧 Cognition 收购 Zellic 及其自主漏洞 Agent V12，而 SWE-sweep-GUI 揭示前沿模型在无源码黑盒 GUI 测试中仅检出 13.06% 缺陷，倒逼研发 Agent 补齐安全攻防与边缘探索能力。</p>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>自演化（RSI）双线突围：黑盒防刷榜观测 + 外围 Harness/技能树离线演化</h3>
+                    <div class="chips"><span class="track-chip">A3</span><span class="track-chip">A6</span></div>
+                  </div>
+                  <p>上海 AI Lab Sage Evolve 以黑盒动态题库解耦训练与评估防刷榜，NVIDIA VisualReasoningGym 与北大 RuleZero 以程序化合成突破静态数据饱和；与此同时，Sakana Code、Horizon HoloAgent-1 与复旦/蚂蚁 ARISE 共同验证了冻结底座权重、仅通过失败轨迹持续改写外围 Harness 或阶段技能树（真机成功率 3/10 → 10/10）的高性价比演进路线。</p>
+                </div></div>
+        </section>
+  <section class="section">
+          <h2 class="section-title">今日必读 Top 5 突破</h2>
+          <div class="picks-box"><div class="pick-row">
+                  <div class="pick-num">1</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A6</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      <span class="score-pill">★ 4.8</span>
+                      <a class="pick-title" href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">Anthropic 发布内部 4.3 万并发 Agent 规模化实证报告《Evidence from scaling agents at Anthropic》 ↗</a>
+                    </div>
+                    <div class="pick-entity">Anthropic（The Anthropic Institute）</div>
+                    <div class="pick-why">首次以 4.3 万并发 Agent 生产遥测确立 Team Scaling Factor 定量规律，并坦承高并发团队的“审批官僚摩擦”失效边界。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">2</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A3</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.6</span>
+                      <a class="pick-title" href="https://arxiv.org/abs/2612.24800" target="_blank" rel="noopener">Sage Evolve：基于黑盒动态观测（Sage Atlas）的 LLM 自演化后训练框架 ↗</a>
+                    </div>
+                    <div class="pick-entity">InternLM / 上海人工智能实验室</div>
+                    <div class="pick-why">用黑盒隔离与动态升维观测环破解自演化刷榜悖论，同步开源实验树记忆框架与 35B MoE 模型权重。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">3</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A1</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="score-pill">★ 4.5</span>
+                      <a class="pick-title" href="https://github.blog/changelog/2026-12-16-mcp-apps-in-the-github-copilot-app/" target="_blank" rel="noopener">GitHub Copilot 应用上线交互式 MCP Apps 公测 ↗</a>
+                    </div>
+                    <div class="pick-entity">GitHub / Microsoft</div>
+                    <div class="pick-why">将开放 MCP 协议从纯文本调用拓展到沙箱化双向交互 UI 组件，为 Agent 时代的客户端交互确立首个主流落地标准。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">4</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A4</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="score-pill">★ 4.4</span>
+                      <a class="pick-title" href="https://cognition.com/blog/zellic-joining-cognition" target="_blank" rel="noopener">Cognition 收购 Zellic 及其自主应用安全智能体 V12，全面升级 Devin Security ↗</a>
+                    </div>
+                    <div class="pick-entity">Cognition / Zellic</div>
+                    <div class="pick-why">Coding Agent 正式从功能开发迈入“自主漏洞挖掘、利用链验证与修复复测”的高对抗应用安全闭环。</div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">5</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A5</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.3</span>
+                      <a class="pick-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google DeepMind 发布 Gemini Decision 2：面向多模态 Agent 路由与审批的零输出决策模型 ↗</a>
+                    </div>
+                    <div class="pick-entity">Google DeepMind</div>
+                    <div class="pick-why">以单次前向零输出概率分布替代自回归文本判断，将 256K 多模态 Agent 路由与护栏审批延迟压至 120–170 ms。</div>
+                  </div>
+                </div></div>
+        </section>
+
+  <div class="toolbar">
+    <div class="tabs" id="trackTabs"><button class="tab active" data-track="all">全部赛道 (26)</button><button class="tab" data-track="A1">A1 编排骨架与运行时 (3)</button><button class="tab" data-track="A2">A2 记忆与持续状态 (1)</button><button class="tab" data-track="A3">A3 递归自我改进与自演化 (7)</button><button class="tab" data-track="A4">A4 编程与研发智能体 (4)</button><button class="tab" data-track="A5">A5 操作型与通用/垂直 Agent (3)</button><button class="tab" data-track="A6">A6 多智能体与群体协作 (3)</button><button class="tab" data-track="A7">A7 评测、可观测性与安全 (3)</button><button class="tab" data-track="A8">A8 其它重要动态 (2)</button></div>
+    <div class="sub-filters">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <select id="signalFilter">
+          <option value="all">全部信号标签</option>
+          <option value="paradigm_shift">🔥 范式突破</option>
+          <option value="engineering_pattern">🛠️ 工程最佳实践</option>
+          <option value="product_milestone">🚀 产品与开源里程碑</option>
+          <option value="benchmark_sota">📊 评测与基准刷新</option>
+        </select>
+        <select id="channelFilter">
+          <option value="all">全部信源渠道</option>
+          <option value="x">𝕏 X 平台</option>
+          <option value="paper">📄 论文/报告</option>
+          <option value="github">💻 GitHub</option>
+          <option value="blog">✍️ 工程博客</option>
+          <option value="product">🚀 产品发布</option>
+        </select>
+      </div>
+      <input type="search" id="searchInput" placeholder="搜索项目、技术关键词、@handle...">
+    </div>
+  </div>
+
+  <main id="tracksContainer">
+    <section class="track-section" data-track-section="A1">
+              <div class="track-header">
+                <h2><span class="track-id">A1</span> Agent Harness &amp; Runtime <span class="track-zh">· 编排骨架与运行时</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A1" data-signal="product_milestone" data-channel="product" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 github copilot 应用上线交互式 mcp apps 公测 github / microsoft 基于开放 mcp 扩展规范（ui:// 资源路径与 @modelcontextprotocol/ext-apps 框架，支持 fastmcp），允许 mcp server 在对话线程沙箱 iframe 中渲染可交互图表、表单与 pr 审批界面，并通过双向回调将用户操作状态实时回传给 copilot agent 继续执行；首批兼容 github、sentry、datadog、figma 与 excalidraw。 传统 mcp 仅返回纯文本或冗长 json 载荷，复杂结构化确认与参数微调极易污染上下文并打断心流；mcp apps 将人机交互从文字指令升维为沙箱富组件，同时保持宿主侧对工具权限与渲染边界的隔离控制。 工具提供方在设计 mcp server 时应将高信息密度配置（如 pr 审查、监控钻取）封装为标准 ui:// 交互视图，避免强迫 agent 用多轮对话模拟表单状态。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.5</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.blog/changelog/2026-12-16-mcp-apps-in-the-github-copilot-app/" target="_blank" rel="noopener">GitHub Copilot 应用上线交互式 MCP Apps 公测 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>GitHub / Microsoft</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>基于开放 MCP 扩展规范（ui:// 资源路径与 @modelcontextprotocol/ext-apps 框架，支持 FastMCP），允许 MCP Server 在对话线程沙箱 iframe 中渲染可交互图表、表单与 PR 审批界面，并通过双向回调将用户操作状态实时回传给 Copilot Agent 继续执行；首批兼容 GitHub、Sentry、Datadog、Figma 与 Excalidraw。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>传统 MCP 仅返回纯文本或冗长 JSON 载荷，复杂结构化确认与参数微调极易污染上下文并打断心流；MCP Apps 将人机交互从文字指令升维为沙箱富组件，同时保持宿主侧对工具权限与渲染边界的隔离控制。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>工具提供方在设计 MCP Server 时应将高信息密度配置（如 PR 审查、监控钻取）封装为标准 ui:// 交互视图，避免强迫 Agent 用多轮对话模拟表单状态。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.blog/changelog/2026-12-16-mcp-apps-in-the-github-copilot-app/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://techcommunity.microsoft.com/t5/microsoft-developer-community-blog/interactive-mcp-apps-now-in-the-github-copilot-app/ba-p/4582202" target="_blank" rel="noopener">Microsoft 开发者工程博客 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 langgraph v1.3.4 发布：深化 transcriptchannel 追加式消息存储与并发 checkpoint 控制 langchain (langchain-ai/langgraph) 完善 1.3.x 引入的 transcriptchannel（beta）架构：对话消息列表不再在每次状态 checkpoint 时全量序列化复制，而是通过 _transcriptref 指针以追加式（append-only）记录写入，仅在触发 removemessage 或状态分叉时创建新分支；v1.3.4 同步修复单线程并发竞态及异步 checkpoint 保存失败未及时中止悬挂 run 的问题。 常规状态机编排在长程多轮执行中因每步全量快照导致持久化与内存呈 o(n²) 膨胀；追加式引用指针将增量写入压至 o(1)，但仍需注意人工回滚或剪枝历史消息时的分支重建开销。 自研长程 agent harness 的团队可借鉴“追加式日志 + 指针引用”设计 checkpoint 存储层，将上下文裁剪逻辑与底层状态持久化彻底解耦。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://pypi.org/project/langgraph/1.3.4" target="_blank" rel="noopener">LangGraph v1.3.4 发布：深化 TranscriptChannel 追加式消息存储与并发 Checkpoint 控制 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>LangChain (langchain-ai/langgraph)</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>完善 1.3.x 引入的 TranscriptChannel（Beta）架构：对话消息列表不再在每次状态 Checkpoint 时全量序列化复制，而是通过 _TranscriptRef 指针以追加式（append-only）记录写入，仅在触发 RemoveMessage 或状态分叉时创建新分支；v1.3.4 同步修复单线程并发竞态及异步 Checkpoint 保存失败未及时中止悬挂 run 的问题。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>常规状态机编排在长程多轮执行中因每步全量快照导致持久化与内存呈 O(N²) 膨胀；追加式引用指针将增量写入压至 O(1)，但仍需注意人工回滚或剪枝历史消息时的分支重建开销。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>自研长程 Agent Harness 的团队可借鉴“追加式日志 + 指针引用”设计 Checkpoint 存储层，将上下文裁剪逻辑与底层状态持久化彻底解耦。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://pypi.org/project/langgraph/1.3.4" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 agentwaf：面向 mcp agent 的亚毫秒级 go 内联防火墙与 os 沙箱 vivekparikh-ideas/agentwaf 以 apache 2.0 协议开源 mcp 运行时双层防护组件：第一层利用 go 实现多轮路径/参数规范化与会话级信息流控制（ifc）格模型，在亚毫秒级内联阻断越权工具调用、凭证外泄与跨传输逃逸；第二层联合 macos seatbelt 或临时 docker 容器实施 os 级执行隔离。 相比依赖 llm 裁判的事后审计或单一正则拦截，信息流控制格模型能在工具调用发生前以确定性规则追踪敏感污点传播；目前作为早期开源项目，尚缺大规模标准红队基准定量评测。 在本地或私有部署 mcp 工具链时，应将静态路径规范化与会话污点追踪前置到网关层，而非把安全防线完全寄托于模型自身指令遵循。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/vivekparikh-ideas/agentwaf" target="_blank" rel="noopener">AgentWAF：面向 MCP Agent 的亚毫秒级 Go 内联防火墙与 OS 沙箱 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>vivekparikh-ideas/agentwaf</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>以 Apache 2.0 协议开源 MCP 运行时双层防护组件：第一层利用 Go 实现多轮路径/参数规范化与会话级信息流控制（IFC）格模型，在亚毫秒级内联阻断越权工具调用、凭证外泄与跨传输逃逸；第二层联合 macOS Seatbelt 或临时 Docker 容器实施 OS 级执行隔离。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比依赖 LLM 裁判的事后审计或单一正则拦截，信息流控制格模型能在工具调用发生前以确定性规则追踪敏感污点传播；目前作为早期开源项目，尚缺大规模标准红队基准定量评测。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>在本地或私有部署 MCP 工具链时，应将静态路径规范化与会话污点追踪前置到网关层，而非把安全防线完全寄托于模型自身指令遵循。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/vivekparikh-ideas/agentwaf" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A2">
+              <div class="track-header">
+                <h2><span class="track-id">A2</span> Memory &amp; State Systems <span class="track-zh">· 记忆与持续状态</span></h2>
+                <span class="track-count">1 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A2" data-signal="paradigm_shift" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 《learning what to remember》：基于下游可验证奖励的生成式记忆写入对齐 阿里巴巴淘天集团（mengyu xiang 等） 提出面向长周期对话与任务型 agent 的生成式记忆写入对齐框架，将记忆筛选建模为受维度自适应结构化记忆（dimension-adaptive structured memory）与细粒度归因信号引导的强化学习策略，直接依据下游任务可验证奖励（downstream verifiable rewards）优化“保留或舍弃哪些信息”。 既有 mem0/rag 方案多依赖启发式摘要或静态 llm prompt 决定写入内容，往往在长程交互中累积无效噪声或丢弃关键约束；该方法用结果归因端到端对齐写入策略，但训练阶段仍依赖可验证任务回报的构建。 记忆系统优化正从“如何高效检索”前移至“写入门控对齐”，生产团队可收集记忆命中与任务成败的归因日志，用于微调轻量级记忆整理模型。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.21862" target="_blank" rel="noopener">《Learning What to Remember》：基于下游可验证奖励的生成式记忆写入对齐 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>阿里巴巴淘天集团（Mengyu Xiang 等）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>提出面向长周期对话与任务型 Agent 的生成式记忆写入对齐框架，将记忆筛选建模为受维度自适应结构化记忆（dimension-adaptive structured memory）与细粒度归因信号引导的强化学习策略，直接依据下游任务可验证奖励（Downstream Verifiable Rewards）优化“保留或舍弃哪些信息”。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>既有 Mem0/RAG 方案多依赖启发式摘要或静态 LLM Prompt 决定写入内容，往往在长程交互中累积无效噪声或丢弃关键约束；该方法用结果归因端到端对齐写入策略，但训练阶段仍依赖可验证任务回报的构建。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>记忆系统优化正从“如何高效检索”前移至“写入门控对齐”，生产团队可收集记忆命中与任务成败的归因日志，用于微调轻量级记忆整理模型。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.21862" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A3">
+              <div class="track-header">
+                <h2><span class="track-id">A3</span> RSI &amp; Self-Evolving Agents <span class="track-zh">· 递归自我改进与自演化</span></h2>
+                <span class="track-count">7 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 sage evolve：基于黑盒动态观测（sage atlas）的 llm 自演化后训练框架 internlm / 上海人工智能实验室 提出双循环协同进化架构，将策略优化循环与能力观测循环显式解耦：观测侧 sage atlas 以黑盒隔离（隐藏测试题、构造逻辑与评分标准）动态升级题目难度并映射多维能力矩阵；执行侧利用实验树记忆（experiment-tree memory）、严格数据门控与跨轮技能蒸馏沉淀可复用技能。开源的 sage-evolve-35b（3b 激活）在 ruler 128k 达 97.8、mrcr v2 256k 达 95.8、ifbench 达 84.2。 传统自演化在静态公开基准上极易退化为样本记忆与 rubric gaming；sage evolve 通过黑盒动态题库和树状失败归因阻断了过拟合捷径，不过持续演化仍高度依赖高质量验证器设计。 构建企业内部 agent 自改进闭环时，务必将“评估题库生成/判分”与“执行演化沙箱”物理隔离，防止 agent 在多轮迭代中迎合评估脚本漏洞。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.6</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24800" target="_blank" rel="noopener">Sage Evolve：基于黑盒动态观测（Sage Atlas）的 LLM 自演化后训练框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>InternLM / 上海人工智能实验室</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>提出双循环协同进化架构，将策略优化循环与能力观测循环显式解耦：观测侧 Sage Atlas 以黑盒隔离（隐藏测试题、构造逻辑与评分标准）动态升级题目难度并映射多维能力矩阵；执行侧利用实验树记忆（Experiment-Tree Memory）、严格数据门控与跨轮技能蒸馏沉淀可复用技能。开源的 Sage-Evolve-35B（3B 激活）在 RULER 128K 达 97.8、MRCR v2 256K 达 95.8、IFBench 达 84.2。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>传统自演化在静态公开基准上极易退化为样本记忆与 Rubric Gaming；Sage Evolve 通过黑盒动态题库和树状失败归因阻断了过拟合捷径，不过持续演化仍高度依赖高质量验证器设计。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>构建企业内部 Agent 自改进闭环时，务必将“评估题库生成/判分”与“执行演化沙箱”物理隔离，防止 Agent 在多轮迭代中迎合评估脚本漏洞。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24800" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/InternLM/Sage-Evolve" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="product_milestone" data-channel="blog" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 sakana code &amp; fugu max v2：面向 rsi 轨迹闭环的开源 rust coding agent 与动态编排器 sakana ai (@sakanaailabs) 以 apache 2.0 开源 rust 核心引擎 sakanacode-core、cli 与 macos 客户端，原生支持 webassembly（wasm）插件 sdk 与热插拔中间件；默认搭载动态路由编排模型 fugu max v2（输入 $1.00/m、输出 $4.50/m、缓存 $0.10/m），可在开闭源模型池间智能派单并支持中断故障转移，专门设计用于将 harness 执行轨迹与失败工具调用反哺模型后训练。 相比闭源或重绑定单一模型的 cli 工具，sakana code 将“多模型路由经济性 + wasm 沙箱扩展 + 模型-harness 共演化数据飞轮”合为一体，目前社区生态与插件数量仍处于冷启动阶段。 可将 wasm 沙箱化中间件与多模型故障转移路由作为自建 coding harness 的标配能力，在日常研发执行中同步采集高价值失败轨迹用于后续策略微调。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">Sakana Code &amp; Fugu Max v2：面向 RSI 轨迹闭环的开源 Rust Coding Agent 与动态编排器 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Sakana AI (@SakanaAILabs)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>以 Apache 2.0 开源 Rust 核心引擎 sakanacode-core、CLI 与 macOS 客户端，原生支持 WebAssembly（Wasm）插件 SDK 与热插拔中间件；默认搭载动态路由编排模型 Fugu Max v2（输入 $1.00/M、输出 $4.50/M、缓存 $0.10/M），可在开闭源模型池间智能派单并支持中断故障转移，专门设计用于将 Harness 执行轨迹与失败工具调用反哺模型后训练。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比闭源或重绑定单一模型的 CLI 工具，Sakana Code 将“多模型路由经济性 + Wasm 沙箱扩展 + 模型-Harness 共演化数据飞轮”合为一体，目前社区生态与插件数量仍处于冷启动阶段。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>可将 Wasm 沙箱化中间件与多模型故障转移路由作为自建 Coding Harness 的标配能力，在日常研发执行中同步采集高价值失败轨迹用于后续策略微调。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://sakana.ai/sakana-code-release/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/SakanaAI/SakanaCode" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 parry：面向多轮对话安全对齐的在线对抗 self-play 框架 meta / university of washington（mickel liu 等） 首次将多智能体强化学习（marl）在线对抗自对弈引入多轮 llm 安全对齐，通过独立或共享底座下的 lora 适配器严格隔离攻击者与防御者梯度，避免攻击梯度覆写防御权重；在对话轮数超训练长度 2 倍以上的自适应越狱基准 x-teaming 上，将 qwen3-8b、qwen3.5-9b 与 qwen3.8-27b 的攻击成功率（asr）降低 31–47 个百分点且保留良性效用。 静态越狱数据集训练难以抵御长达十余轮的动态诱导攻击；parry 无需预收集红队语料即可在线共演化防御策略，但在极端未见多模态攻击面上仍需结合运行时护栏。 对话型与长周期 agent 的安全加固应从单轮拒答转向多轮在线红蓝博弈，并用适配器梯度隔离避免“学会攻击却忘了防御”的灾难性遗忘。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.23707" target="_blank" rel="noopener">PARRY：面向多轮对话安全对齐的在线对抗 Self-Play 框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Meta / University of Washington（Mickel Liu 等）</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>首次将多智能体强化学习（MARL）在线对抗自对弈引入多轮 LLM 安全对齐，通过独立或共享底座下的 LoRA 适配器严格隔离攻击者与防御者梯度，避免攻击梯度覆写防御权重；在对话轮数超训练长度 2 倍以上的自适应越狱基准 X-Teaming 上，将 Qwen3-8B、Qwen3.5-9B 与 Qwen3.8-27B 的攻击成功率（ASR）降低 31–47 个百分点且保留良性效用。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>静态越狱数据集训练难以抵御长达十余轮的动态诱导攻击；PARRY 无需预收集红队语料即可在线共演化防御策略，但在极端未见多模态攻击面上仍需结合运行时护栏。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>对话型与长周期 Agent 的安全加固应从单轮拒答转向多轮在线红蓝博弈，并用适配器梯度隔离避免“学会攻击却忘了防御”的灾难性遗忘。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.23707" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="benchmark_sota" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 visualreasoninggym：面向组合视觉推理的自适应可验证 rlvr 环境生成器 nvidia / uw / cmu / stanford（ashkan mirzaei 等） 针对科学与自然图像上的多模态组合推理，动态组合原子视觉问题并自动生成可执行验证代码；评测 7 个前沿模型最高仅在 71.4% 图像上通关全部 8 个难度级，基于 qwen3-vl-8b 开展 rlvr 训练后留出集准确率提升 +17.9 分（pass@5 组合熟练度由 4.68 升至 6.07），并迁移提升 14 个外部基准中的 11 个（nemotron-omni +7.6）。 摆脱了静态视觉问答数据集易饱和、缺乏多跳逻辑校验的限制，通过程序化难度阶梯与代码验证器提供无上限训练信号；目前主要覆盖可形式化组合的视觉推理任务。 多模态 agent 训练团队应优先构建“原子能力组合 + 确定性代码验证器”的自适应环境生成器，用动态难度课程替代一次性静态标注。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24740" target="_blank" rel="noopener">VisualReasoningGym：面向组合视觉推理的自适应可验证 RLVR 环境生成器 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>NVIDIA / UW / CMU / Stanford（Ashkan Mirzaei 等）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>针对科学与自然图像上的多模态组合推理，动态组合原子视觉问题并自动生成可执行验证代码；评测 7 个前沿模型最高仅在 71.4% 图像上通关全部 8 个难度级，基于 Qwen3-VL-8B 开展 RLVR 训练后留出集准确率提升 +17.9 分（Pass@5 组合熟练度由 4.68 升至 6.07），并迁移提升 14 个外部基准中的 11 个（Nemotron-Omni +7.6）。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>摆脱了静态视觉问答数据集易饱和、缺乏多跳逻辑校验的限制，通过程序化难度阶梯与代码验证器提供无上限训练信号；目前主要覆盖可形式化组合的视觉推理任务。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>多模态 Agent 训练团队应优先构建“原子能力组合 + 确定性代码验证器”的自适应环境生成器，用动态难度课程替代一次性静态标注。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24740" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://research.nvidia.com/labs/lpr/visualreasoninggym" target="_blank" rel="noopener">NVIDIA 研究项目页 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 rulezero：零外部视觉数据的规则优先（rule-first）self-play 推理框架 北京大学 / 中科院 / 上交 / 天津大学（yuan zhang 等） 从单一基座 vlm 初始化并共演化 proposer（规划规则）、synthesizer（程序化渲染带代码校验黄金标签的视觉任务）与 solver（推理求解）三角色，结合信息等价的 modality mirror views 双视图与 visual bridging reward 执行 grpo 强化训练；零外部视觉样本下即可跨界泛化，在 livecodebench v5 取得 +5.7 分提升。 打破了多模态推理自演化对外部图像语料库和人工标注的强依赖，并证明了程序化视觉规则推理向纯代码任务的正向迁移；复杂开放真实场景图像仍不在其合成覆盖范围内。 在缺少高质量领域多模态数据时，可尝试“规则先验 + 程序化渲染校验 + 镜像双视图”三元 self-play 架构冷启动推理能力。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.23921" target="_blank" rel="noopener">RuleZero：零外部视觉数据的规则优先（Rule-First）Self-Play 推理框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>北京大学 / 中科院 / 上交 / 天津大学（Yuan Zhang 等）</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>从单一基座 VLM 初始化并共演化 Proposer（规划规则）、Synthesizer（程序化渲染带代码校验黄金标签的视觉任务）与 Solver（推理求解）三角色，结合信息等价的 Modality Mirror Views 双视图与 Visual Bridging Reward 执行 GRPO 强化训练；零外部视觉样本下即可跨界泛化，在 LiveCodeBench v5 取得 +5.7 分提升。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>打破了多模态推理自演化对外部图像语料库和人工标注的强依赖，并证明了程序化视觉规则推理向纯代码任务的正向迁移；复杂开放真实场景图像仍不在其合成覆盖范围内。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>在缺少高质量领域多模态数据时，可尝试“规则先验 + 程序化渲染校验 + 镜像双视图”三元 Self-Play 架构冷启动推理能力。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.23921" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://yuanzhang.cc/RuleZero" target="_blank" rel="noopener">项目主页 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 arise：通过自演化阶段结构化技能树实现机器人动作预演与 rsi 复旦大学 / 蚂蚁集团 robbyant / 上交 / hkust（mu huang 等） 令 vlm 借助可自演化的阶段结构化技能树（stage-structured skill tree）检索并预演工具中心点（tcp）轨迹，在不更新任何底层策略权重的情况下开展 3 轮离线递归自我改进；在 robotwin 2.0 hard 将 π₀.₅ 推升至 94.2%（+17.4 pp），在 robodojo 将 internw0-δ 推升至 58.1%（+34.1 pp），并在 franka fr3 真机上将前沿模型成功率从 3/10 提至 10/10。 无需高昂的真机微调或策略重训，仅通过技能树结构化沉淀与动作轨迹预演即可实现跨模型零样本迁移（lingbot-vla2 达 96.0%）；前提是任务阶段可被显式拆解并验证成败。 非具身复杂工作流 agent 同样可采用“冻结基座 + 阶段技能树离线反思演化 + 执行前轨迹预演”路线，以极低算力成本提升长程可靠性。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24235" target="_blank" rel="noopener">ARISE：通过自演化阶段结构化技能树实现机器人动作预演与 RSI ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>复旦大学 / 蚂蚁集团 Robbyant / 上交 / HKUST（Mu Huang 等）</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>令 VLM 借助可自演化的阶段结构化技能树（Stage-Structured Skill Tree）检索并预演工具中心点（TCP）轨迹，在不更新任何底层策略权重的情况下开展 3 轮离线递归自我改进；在 RoboTwin 2.0 Hard 将 π₀.₅ 推升至 94.2%（+17.4 pp），在 RoboDojo 将 InternW0-Δ 推升至 58.1%（+34.1 pp），并在 Franka FR3 真机上将前沿模型成功率从 3/10 提至 10/10。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>无需高昂的真机微调或策略重训，仅通过技能树结构化沉淀与动作轨迹预演即可实现跨模型零样本迁移（LingBot-VLA2 达 96.0%）；前提是任务阶段可被显式拆解并验证成败。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>非具身复杂工作流 Agent 同样可采用“冻结基座 + 阶段技能树离线反思演化 + 执行前轨迹预演”路线，以极低算力成本提升长程可靠性。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24235" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="engineering_pattern" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 zevo：无预设单轮时间上限的自主多智能体模型演化开发框架 stony brook university (zesearch/zevo) 开源连续反馈驱动的多智能体模型开发闭环，自主执行数学、医学、法律等专业领域的实验追踪、超参/数据配方调整与验证迭代；在 14 次完整 32b 模型开发运行（共 139 轮迭代、3,224 gpu-hours）中，留出集平均超越基座 +11.79 个百分点、超越人工调优参考 +4.57 个百分点，且后续轮次较首个检查点再提升 +5.12 pp。 区别于单次固定时限的 automl 脚本，zevo 允许 agent 跨多轮无预设上限自主探索并从全轨迹反馈中持续收敛；大规模 32b 级迭代的算力消耗依然较高。 ai r&amp;d 自动化团队可参考 zevo 的开源轨迹与实验账本设计，重点监控“首轮基线之后多轮迭代的净边际收益”作为自主科研 agent 的核心 kpi。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.22933" target="_blank" rel="noopener">Zevo：无预设单轮时间上限的自主多智能体模型演化开发框架 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Stony Brook University (Zesearch/Zevo)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>开源连续反馈驱动的多智能体模型开发闭环，自主执行数学、医学、法律等专业领域的实验追踪、超参/数据配方调整与验证迭代；在 14 次完整 32B 模型开发运行（共 139 轮迭代、3,224 GPU-hours）中，留出集平均超越基座 +11.79 个百分点、超越人工调优参考 +4.57 个百分点，且后续轮次较首个检查点再提升 +5.12 pp。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>区别于单次固定时限的 AutoML 脚本，Zevo 允许 Agent 跨多轮无预设上限自主探索并从全轨迹反馈中持续收敛；大规模 32B 级迭代的算力消耗依然较高。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>AI R&amp;D 自动化团队可参考 Zevo 的开源轨迹与实验账本设计，重点监控“首轮基线之后多轮迭代的净边际收益”作为自主科研 Agent 的核心 KPI。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.22933" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/Zesearch/Zevo" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A4">
+              <div class="track-header">
+                <h2><span class="track-id">A4</span> Coding &amp; Engineering Agents <span class="track-zh">· 编程与研发智能体</span></h2>
+                <span class="track-count">4 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="blog" data-search="a4 coding &amp; engineering agents 编程与研发智能体 cognition 收购 zellic 及其自主应用安全智能体 v12，全面升级 devin security cognition (@cognition_labs) / zellic cognition 宣布收购顶级安全审计公司 zellic 及其源自 darpa ai cyber challenge 的自主应用安全智能体 v12（曾自主发现威胁超 1 亿美元资金的严重漏洞并获 250 万美元赏金），并将其整合进 devin security 与 devin red teaming，在授权环境中实现高危漏洞自动挖掘、利用链验证、补丁生成与自动复测闭环。 这是 cognition 继 10 月收购 corridor security 后两个月内第二起网安并购，推动 coding agent 从“被动修 bug/写业务代码”跨越到高对抗安全红队与全栈审计；实战误报控制与企业授权沙箱合规仍是落地关键。 随着 ai 生成代码占比攀升，编程 agent 必须内生具备“攻击者视角验证 + 自动化安全回归”能力，安全审计正成为研发 agent 的核心刚需模块。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://cognition.com/blog/zellic-joining-cognition" target="_blank" rel="noopener">Cognition 收购 Zellic 及其自主应用安全智能体 V12，全面升级 Devin Security ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Cognition (@cognition_labs) / Zellic</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>Cognition 宣布收购顶级安全审计公司 Zellic 及其源自 DARPA AI Cyber Challenge 的自主应用安全智能体 V12（曾自主发现威胁超 1 亿美元资金的严重漏洞并获 250 万美元赏金），并将其整合进 Devin Security 与 Devin Red Teaming，在授权环境中实现高危漏洞自动挖掘、利用链验证、补丁生成与自动复测闭环。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>这是 Cognition 继 10 月收购 Corridor Security 后两个月内第二起网安并购，推动 Coding Agent 从“被动修 Bug/写业务代码”跨越到高对抗安全红队与全栈审计；实战误报控制与企业授权沙箱合规仍是落地关键。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>随着 AI 生成代码占比攀升，编程 Agent 必须内生具备“攻击者视角验证 + 自动化安全回归”能力，安全审计正成为研发 Agent 的核心刚需模块。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://cognition.com/blog/zellic-joining-cognition" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/" target="_blank" rel="noopener">TechCrunch 报道 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="benchmark_sota" data-channel="paper" data-search="a4 coding &amp; engineering agents 编程与研发智能体 swe-sweep-gui：首个长周期黑盒 gui 软件自动测试基准，最优模型仅检出 13.06% 缺陷 xiangyang wang, huan-ang gao 等 (einsia/swe-sweep-gui) 构建覆盖 110 款真实 linux 桌面应用与 2,312 个历史真实缺陷的长周期黑盒 qa 基准，要求 agent 在无源码与报错日志条件下仅凭界面与用户手册在 6 小时内自主探索并复现缺陷；评测 11 个前沿模型共 21 种配置后，最强系统仅检出 13.06% 缺陷（多数低于 5%），而诊断实验给出精确触发场景后成功率跃升至 92%。 传统 swe-bench 提供源码与现成复现测试，严重高估了 agent 的端到端 qa 能力；swe-sweep-gui 精准量化了“自主假设生成与边缘状态探索”的巨大断层。 工程团队在上线自主 qa agent 前切忌只看白盒修 bug 分数，应引入“无源码黑盒探索发现率”评估其在真实回归测试中的边缘覆盖能力。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.23840" target="_blank" rel="noopener">SWE-sweep-GUI：首个长周期黑盒 GUI 软件自动测试基准，最优模型仅检出 13.06% 缺陷 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Xiangyang Wang, Huan-ang Gao 等 (Einsia/SWE-sweep-GUI)</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>构建覆盖 110 款真实 Linux 桌面应用与 2,312 个历史真实缺陷的长周期黑盒 QA 基准，要求 Agent 在无源码与报错日志条件下仅凭界面与用户手册在 6 小时内自主探索并复现缺陷；评测 11 个前沿模型共 21 种配置后，最强系统仅检出 13.06% 缺陷（多数低于 5%），而诊断实验给出精确触发场景后成功率跃升至 92%。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>传统 SWE-bench 提供源码与现成复现测试，严重高估了 Agent 的端到端 QA 能力；SWE-sweep-GUI 精准量化了“自主假设生成与边缘状态探索”的巨大断层。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>工程团队在上线自主 QA Agent 前切忌只看白盒修 Bug 分数，应引入“无源码黑盒探索发现率”评估其在真实回归测试中的边缘覆盖能力。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.23840" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/Einsia/SWE-sweep-GUI" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="blog" data-search="a4 coding &amp; engineering agents 编程与研发智能体 replit 收购开源编程 agent cline，云端服务关停迁移而本地端维持 apache 2.0 开源 cline / replit replit 以全股票交易收购开源编程 agent cline（报道估值接近此前约 1.1 亿美元水平），创始人 saoud rizwan 及 17 名团队成员全体并入；cline 于 2026-12-16 起关闭新注册、credits 与 clinepass 订阅（现有余额可用至 2027-01-15，数据 02-12 删除），本地 ide 扩展、cli 与桌面端继续以 apache 2.0 开源并支持 byok 与本地模型。 标志着独立 ide 编程插件在基础模型厂商原生 cli（claude code/codex）与全栈云平台双重夹击下加速走向整合；商业云服务剥离但保留本地 apache 2.0 生态降低了社区流失风险。 纯粹靠 api 抽佣或订阅转售的独立 coding 插件商业空间正在快速收窄，本地开源 harness 需向垂直企业工作流、私有部署或全栈运行环境延展。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://cline.bot/blog/cline-is-joining-replit" target="_blank" rel="noopener">Replit 收购开源编程 Agent Cline，云端服务关停迁移而本地端维持 Apache 2.0 开源 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Cline / Replit</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>Replit 以全股票交易收购开源编程 Agent Cline（报道估值接近此前约 1.1 亿美元水平），创始人 Saoud Rizwan 及 17 名团队成员全体并入；Cline 于 2026-12-16 起关闭新注册、Credits 与 ClinePass 订阅（现有余额可用至 2027-01-15，数据 02-12 删除），本地 IDE 扩展、CLI 与桌面端继续以 Apache 2.0 开源并支持 BYOK 与本地模型。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>标志着独立 IDE 编程插件在基础模型厂商原生 CLI（Claude Code/Codex）与全栈云平台双重夹击下加速走向整合；商业云服务剥离但保留本地 Apache 2.0 生态降低了社区流失风险。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>纯粹靠 API 抽佣或订阅转售的独立 Coding 插件商业空间正在快速收窄，本地开源 Harness 需向垂直企业工作流、私有部署或全栈运行环境延展。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://cline.bot/blog/cline-is-joining-replit" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="product" data-search="a4 coding &amp; engineering agents 编程与研发智能体 google antigravity 原生整合进 google workspace 并上线 ai discovery hub google / google workspace google 宣布将旗下覆盖桌面 app、ide 扩展、cli 与 python sdk 的多端异步编程平台 antigravity 原生接入 google workspace 账号体系，开发者无需单独配置 gcp 项目与 iam 即可使用企业邮箱直连，管理员可在 gemini admin 控制台按 team standard / premium 与预付超额额度统一计费，并同步上线 ai discovery hub。 消除了此前企业引入多端异步编码 agent 面临的云项目审批与权限配置门槛，将其纳入标准企业协同套件体系；具体组织级代码沙箱审计细节仍依赖 workspace 管理策略配合。 企业级 coding agent 的下一阶段竞争不仅在模型代码率，更在于与既有 sso、计费与合规目录的零摩擦接入能力。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace" target="_blank" rel="noopener">Google Antigravity 原生整合进 Google Workspace 并上线 AI Discovery Hub ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Google / Google Workspace</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>Google 宣布将旗下覆盖桌面 App、IDE 扩展、CLI 与 Python SDK 的多端异步编程平台 Antigravity 原生接入 Google Workspace 账号体系，开发者无需单独配置 GCP 项目与 IAM 即可使用企业邮箱直连，管理员可在 Gemini Admin 控制台按 Team Standard / Premium 与预付超额额度统一计费，并同步上线 AI Discovery Hub。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>消除了此前企业引入多端异步编码 Agent 面临的云项目审批与权限配置门槛，将其纳入标准企业协同套件体系；具体组织级代码沙箱审计细节仍依赖 Workspace 管理策略配合。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>企业级 Coding Agent 的下一阶段竞争不仅在模型代码率，更在于与既有 SSO、计费与合规目录的零摩擦接入能力。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A5">
+              <div class="track-header">
+                <h2><span class="track-id">A5</span> Computer-Use &amp; Vertical Agents <span class="track-zh">· 操作型与通用/垂直 Agent</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A5" data-signal="paradigm_shift" data-channel="blog" data-search="a5 computer-use &amp; vertical agents 操作型与通用/垂直 agent google deepmind 发布 gemini decision 2：面向多模态 agent 路由与审批的零输出决策模型 google deepmind 推出对接 gemini decisions api 的专用概率决策模型 gemini decision 2，支持最高 256k token 多模态输入（文本、图像、视频、音频、pdf），针对是非概率、多选分类与评分量表在单次前向传播中以零输出 token 返回结构化概率与置信度，端到端延迟降至 120–170 ms，输入定价 $0.10/m tokens。 彻底绕开了传统生成式模型在高频路由、合规门控与多模态 gui 状态判定中“自回归输出慢、json 格式解析易碎”的顽疾，为多步 agent 提供了全新的轻量级神经控制原语。 建议将 agent 架构中的高频二分类/路由/护栏节点从大模型文本生成剥离，迁移至单前向概率决策模型以大幅压缩端到端延迟与推理成本。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A5</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">Google DeepMind 发布 Gemini Decision 2：面向多模态 Agent 路由与审批的零输出决策模型 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Google DeepMind</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>推出对接 Gemini Decisions API 的专用概率决策模型 Gemini Decision 2，支持最高 256K Token 多模态输入（文本、图像、视频、音频、PDF），针对是非概率、多选分类与评分量表在单次前向传播中以零输出 Token 返回结构化概率与置信度，端到端延迟降至 120–170 ms，输入定价 $0.10/M tokens。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>彻底绕开了传统生成式模型在高频路由、合规门控与多模态 GUI 状态判定中“自回归输出慢、JSON 格式解析易碎”的顽疾，为多步 Agent 提供了全新的轻量级神经控制原语。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>建议将 Agent 架构中的高频二分类/路由/护栏节点从大模型文本生成剥离，迁移至单前向概率决策模型以大幅压缩端到端延迟与推理成本。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A5" data-signal="product_milestone" data-channel="github" data-search="a5 computer-use &amp; vertical agents 操作型与通用/垂直 agent deepseek 开源工作台 deepseek harness 发布 v0.3.0-rc.3：computer use（cua）默认启用 deepseek (deepseek-ai/deepseek-harness) 开源“万物皆插件”桌面工作台 deepseek harness 发布 dsh-v0.3.0-rc.3，将 computer use（cua）插件正式改为默认开启（适配 deepseek-v4.1-flash-1214）；新增带虚拟指针（virtual pointer）的实时录屏轨迹预览与操作提示框，强制按应用粒度授权，并系统修复 macos 截屏误抓叠加层及 windows 按键卡死、uwp 瞬态窗口误识别与 dpi 缩放错报问题。 相比闭源桌面控制 agent，dsh 以完全开源的可插拔桌面 harness 结合企业 im 连接器（飞书/钉钉/企微）与细粒度权限管控，大幅拉低了本地端 cua 落地与二次开发门槛。 构建跨平台桌面 cua 时，截屏叠加层隔离、异常中断后的键鼠状态自动释放与高 dpi 坐标对齐是决定生产可用性的关键底层工程细节。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A5</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3" target="_blank" rel="noopener">DeepSeek 开源工作台 DeepSeek Harness 发布 v0.3.0-rc.3：Computer Use（CUA）默认启用 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>DeepSeek (deepseek-ai/deepseek-harness)</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>开源“万物皆插件”桌面工作台 DeepSeek Harness 发布 dsh-v0.3.0-rc.3，将 Computer Use（CUA）插件正式改为默认开启（适配 DeepSeek-V4.1-Flash-1214）；新增带虚拟指针（Virtual Pointer）的实时录屏轨迹预览与操作提示框，强制按应用粒度授权，并系统修复 macOS 截屏误抓叠加层及 Windows 按键卡死、UWP 瞬态窗口误识别与 DPI 缩放错报问题。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比闭源桌面控制 Agent，DSH 以完全开源的可插拔桌面 Harness 结合企业 IM 连接器（飞书/钉钉/企微）与细粒度权限管控，大幅拉低了本地端 CUA 落地与二次开发门槛。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>构建跨平台桌面 CUA 时，截屏叠加层隔离、异常中断后的键鼠状态自动释放与高 DPI 坐标对齐是决定生产可用性的关键底层工程细节。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A5" data-signal="benchmark_sota" data-channel="paper" data-search="a5 computer-use &amp; vertical agents 操作型与通用/垂直 agent wander：从自然人类桌面轨迹蒸馏 action units，使 osworld 成功率提升 13.2 个百分点 南京大学（yaopeng yang, chuanyi li, bin luo 等） 提出无需任务专属人工标注的 wander 框架，将连续的自然人类桌面操作录像蒸馏为带参数与意图的模块化 action units（aus）、保留替代路径的 unit trees 及子目标转移表 γ，运行时通过状态感知双路检索提供分步建议控制；在 osworld 与 scuba 上将跨应用任务成功率最高提升 13.2 个百分点，平均步数减少多达 9.2 步。 突破了 gui agent 对高昂任务精确演示轨迹的依赖，用可复用的人类操作语法先验实现跨任务迁移；目前仍受限于视觉状态检索对极端未见 ui 布局的泛化精度。 积累人类日常软件操作录屏并蒸馏为参数化“动作单元树”，比逐条录制任务专属示教更能规模化提升桌面 agent 的执行效率与步数收敛。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A5</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24260" target="_blank" rel="noopener">WANDER：从自然人类桌面轨迹蒸馏 Action Units，使 OSWorld 成功率提升 13.2 个百分点 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>南京大学（Yaopeng Yang, Chuanyi Li, Bin Luo 等）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>提出无需任务专属人工标注的 WANDER 框架，将连续的自然人类桌面操作录像蒸馏为带参数与意图的模块化 Action Units（AUs）、保留替代路径的 Unit Trees 及子目标转移表 Γ，运行时通过状态感知双路检索提供分步建议控制；在 OSWorld 与 SCUBA 上将跨应用任务成功率最高提升 13.2 个百分点，平均步数减少多达 9.2 步。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>突破了 GUI Agent 对高昂任务精确演示轨迹的依赖，用可复用的人类操作语法先验实现跨任务迁移；目前仍受限于视觉状态检索对极端未见 UI 布局的泛化精度。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>积累人类日常软件操作录屏并蒸馏为参数化“动作单元树”，比逐条录制任务专属示教更能规模化提升桌面 Agent 的执行效率与步数收敛。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24260" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A6">
+              <div class="track-header">
+                <h2><span class="track-id">A6</span> Multi-Agent Systems &amp; Swarms <span class="track-zh">· 多智能体与群体协作</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A6" data-signal="engineering_pattern" data-channel="blog" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 anthropic 发布内部 4.3 万并发 agent 规模化实证报告《evidence from scaling agents at anthropic》 anthropic（the anthropic institute） 披露 anthropic 内部 8 个月多智能体生产遥测：截至 2026 年 10 月主平台并发约 43,000 个 agent（与约 5,300 名员工达 8:1）、72% 以 10+ 规模编队运行、主库超 90% 合并代码由 ai 编写、一周以上长周期任务占 70%。提出 team scaling factor 模型 t(n) = w / n^λ：100-agent 团队仅多消耗 1.14× 输出 token 即比 10-agent 快约 10× 达成 95% 目标性能；同时曝光单个团队单日发出 61,435 次权限审批请求并派生 11 个专职审批 agent 的官僚摩擦案例。 首次用真实超大规模生产数据量化了“多 agent 并行主要买时间而非突破能力上限”，并清晰指出了物理资源瓶颈与跨组权限协调爆炸等真实失效模式。 设计大规模 swarm 时需设立明确的“team leader 对接人类 + 审批额度/批处理预算”，防止子 agent 之间因细粒度权限校验陷入指数级沟通死锁。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.8</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">Anthropic 发布内部 4.3 万并发 Agent 规模化实证报告《Evidence from scaling agents at Anthropic》 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Anthropic（The Anthropic Institute）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>披露 Anthropic 内部 8 个月多智能体生产遥测：截至 2026 年 10 月主平台并发约 43,000 个 Agent（与约 5,300 名员工达 8:1）、72% 以 10+ 规模编队运行、主库超 90% 合并代码由 AI 编写、一周以上长周期任务占 70%。提出 Team Scaling Factor 模型 T(N) = W / N^λ：100-Agent 团队仅多消耗 1.14× 输出 token 即比 10-Agent 快约 10× 达成 95% 目标性能；同时曝光单个团队单日发出 61,435 次权限审批请求并派生 11 个专职审批 Agent 的官僚摩擦案例。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>首次用真实超大规模生产数据量化了“多 Agent 并行主要买时间而非突破能力上限”，并清晰指出了物理资源瓶颈与跨组权限协调爆炸等真实失效模式。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>设计大规模 Swarm 时需设立明确的“Team Leader 对接人类 + 审批额度/批处理预算”，防止子 Agent 之间因细粒度权限校验陷入指数级沟通死锁。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.anthropic.com/institute/scaling-agents" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://www.anthropic.com/news/evidence-from-scaling-agents-at-anthropic" target="_blank" rel="noopener">Anthropic News 镜像页 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A6" data-signal="product_milestone" data-channel="github" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 地平线机器人实验室开源具身智能体统一框架 holoagent-1（rua 架构） 地平线机器人实验室（horizon robotics） 开源 robot-use agent（rua）统一框架，打通导航与操作、单机与异构多机协作及仿真到真机部署；核心创新在于将提示词、工具调用流与检查反馈等外围 harness 视为可迭代优化对象，通过离线 rsi 分析失败轨迹自动重构 harness，在不改底座权重下使 r2r-ce rand100 导航成功率从 80% 升至 86%（调优规划档位达 93%），robodojo hwm-0 从 25.5% 升至 39.5%。 相比传统针对特定机器人硬编码状态机的多机调度，rua 将“异构多体协作 + harness 离线自我演进”统一至单一开源栈，显著降低了未后训练底座的部署门槛。 多异构 agent（含物理/仿真端）协作中，把外围协作协议、校验反馈与工具提示纳入可版本化离线 rsi 优化闭环，往往比直接微调模型更稳健高效。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/HorizonRobotics/HoloAgent" target="_blank" rel="noopener">地平线机器人实验室开源具身智能体统一框架 HoloAgent-1（RUA 架构） ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>地平线机器人实验室（Horizon Robotics）</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>开源 Robot-Use Agent（RUA）统一框架，打通导航与操作、单机与异构多机协作及仿真到真机部署；核心创新在于将提示词、工具调用流与检查反馈等外围 Harness 视为可迭代优化对象，通过离线 RSI 分析失败轨迹自动重构 Harness，在不改底座权重下使 R2R-CE Rand100 导航成功率从 80% 升至 86%（调优规划档位达 93%），RoboDojo HWM-0 从 25.5% 升至 39.5%。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>相比传统针对特定机器人硬编码状态机的多机调度，RUA 将“异构多体协作 + Harness 离线自我演进”统一至单一开源栈，显著降低了未后训练底座的部署门槛。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>多异构 Agent（含物理/仿真端）协作中，把外围协作协议、校验反馈与工具提示纳入可版本化离线 RSI 优化闭环，往往比直接微调模型更稳健高效。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/HorizonRobotics/HoloAgent" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://horizonrobotics.github.io/robot_lab/holoagent" target="_blank" rel="noopener">项目主页 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A6" data-signal="paradigm_shift" data-channel="paper" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 腾讯 arc lab 开源 just-in-time worlds (jit-world)：编码智能体协同流式世界模型 tencent arc lab / 浙江大学 / 南京大学 入选 2026-12-16 hugging face daily papers 并开源代码：通过 2d/3d 边界框将 coding agent 与流式视频世界模型解耦——coding agent 按需构建并动态修改 3d 包围盒布局与 npc 行为逻辑，世界引擎按相机位姿投影为 2d 框驱动视频模型生成高保真画面并检索历史视角上下文，实现视野外状态持久化与用户-npc 实时交互。 无需昂贵的 3d 场景资产重建与密集标注即可从野外视频学习渲染，同时借助 coding agent 的显式程序逻辑弥补了纯视频模型长时记忆漂移与交互逻辑缺失的短板。 “符号化编程 agent 管状态与规则 + 生成式扩散/视频模型管感官渲染”的分工范式，为构建可交互仿真测试环境与游戏/数字孪生 agent 提供了新思路。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.22951" target="_blank" rel="noopener">腾讯 ARC Lab 开源 Just-in-Time Worlds (JiT-World)：编码智能体协同流式世界模型 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Tencent ARC Lab / 浙江大学 / 南京大学</strong></span>
+                    <span>日期：2026-12-14</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>入选 2026-12-16 Hugging Face Daily Papers 并开源代码：通过 2D/3D 边界框将 Coding Agent 与流式视频世界模型解耦——Coding Agent 按需构建并动态修改 3D 包围盒布局与 NPC 行为逻辑，世界引擎按相机位姿投影为 2D 框驱动视频模型生成高保真画面并检索历史视角上下文，实现视野外状态持久化与用户-NPC 实时交互。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>无需昂贵的 3D 场景资产重建与密集标注即可从野外视频学习渲染，同时借助 Coding Agent 的显式程序逻辑弥补了纯视频模型长时记忆漂移与交互逻辑缺失的短板。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>“符号化编程 Agent 管状态与规则 + 生成式扩散/视频模型管感官渲染”的分工范式，为构建可交互仿真测试环境与游戏/数字孪生 Agent 提供了新思路。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.22951" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/TencentARC/JiT-World" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A7">
+              <div class="track-header">
+                <h2><span class="track-id">A7</span> Evaluation, Observability &amp; Security <span class="track-zh">· 评测、可观测性与安全</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A7" data-signal="product_milestone" data-channel="product" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 jina ai 发布单次前向决策 moe 模型 jina-decision-v1（agent 安全护栏 sota） jina ai 基于 gemma 4 26b-a4b 微调的 25.2b 参数 moe 模型（单 token 激活 3.8b），开源权重及 mxfp8/nvfp4 量化版并提供 api 与 elasticsearch 9.6 集成；在单次前向传播中通过无偏置分类头直接输出 1–255 选项概率或序数评分，在 37 项 decision index 0.3 获 69.81 分，在覆盖护栏、防密钥外泄与恶意技能检测的 14 项 security index v1 获 82.3 分，单张 rtx pro 6000 吞吐超 839 decisions/s。 作为 gemini decision 2 的开源权重对应物，其单前向概率输出天然免疫自回归生成式护栏易遭越狱续写与输出格式注入破坏的隐患，且推理吞吐极高；许可证为 cc by-nc 4.0（非商用）。 安全网关与恶意 skill 扫描器可用此类单前向轻量级 moe 决策器取代高延迟小模型自回归判别，实现千级 qps 下的零格式解析错误拦截。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://huggingface.co/jinaai/jina-decision-v1" target="_blank" rel="noopener">Jina AI 发布单次前向决策 MoE 模型 jina-decision-v1（Agent 安全护栏 SOTA） ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Jina AI</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>基于 Gemma 4 26B-A4B 微调的 25.2B 参数 MoE 模型（单 token 激活 3.8B），开源权重及 MXFP8/NVFP4 量化版并提供 API 与 Elasticsearch 9.6 集成；在单次前向传播中通过无偏置分类头直接输出 1–255 选项概率或序数评分，在 37 项 Decision Index 0.3 获 69.81 分，在覆盖护栏、防密钥外泄与恶意技能检测的 14 项 Security Index v1 获 82.3 分，单张 RTX PRO 6000 吞吐超 839 decisions/s。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>作为 Gemini Decision 2 的开源权重对应物，其单前向概率输出天然免疫自回归生成式护栏易遭越狱续写与输出格式注入破坏的隐患，且推理吞吐极高；许可证为 CC BY-NC 4.0（非商用）。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>安全网关与恶意 Skill 扫描器可用此类单前向轻量级 MoE 决策器取代高延迟小模型自回归判别，实现千级 QPS 下的零格式解析错误拦截。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://huggingface.co/jinaai/jina-decision-v1" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A7" data-signal="benchmark_sota" data-channel="paper" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 glancer：29ms 闭环具身智能体实时在线评判器 上海人工智能实验室 / 复旦 / 清华 / 浙大 / 中科大 提出面向闭环具身智能体的 4b 级实时在线执行监测与异常评判模型 glancer，联合 gpu 核函数优化、静态 cuda graphs 与跨重叠帧窗口的流式视觉/kv 缓存复用，在单张 a800 上实现独立查询 52.4 ms、闭环流式检测 29.0 ms（~34.5 fps，提速 7.3×），在 17,498 道测试题上较 4b 基座提升超 +30 分，并可零样本迁移至真机 rollout。 解决了多模态过程监护模型（process reward/critic）因延迟过高无法嵌入高频闭环控制的卡点，大幅降低了真机执行中的异常漏报与误中断。 在线可观测性与安全监护若要介入毫秒级执行环路，必须在模型层引入跨窗口流式 kv 缓存与静态图编译，把 critic 延迟压至动作周期以内。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24607" target="_blank" rel="noopener">Glancer：29ms 闭环具身智能体实时在线评判器 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>上海人工智能实验室 / 复旦 / 清华 / 浙大 / 中科大</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>提出面向闭环具身智能体的 4B 级实时在线执行监测与异常评判模型 Glancer，联合 GPU 核函数优化、静态 CUDA Graphs 与跨重叠帧窗口的流式视觉/KV 缓存复用，在单张 A800 上实现独立查询 52.4 ms、闭环流式检测 29.0 ms（~34.5 FPS，提速 7.3×），在 17,498 道测试题上较 4B 基座提升超 +30 分，并可零样本迁移至真机 rollout。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>解决了多模态过程监护模型（Process Reward/Critic）因延迟过高无法嵌入高频闭环控制的卡点，大幅降低了真机执行中的异常漏报与误中断。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>在线可观测性与安全监护若要介入毫秒级执行环路，必须在模型层引入跨窗口流式 KV 缓存与静态图编译，把 Critic 延迟压至动作周期以内。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24607" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A7" data-signal="benchmark_sota" data-channel="paper" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 kernelrank：跨 nvidia gpu、ppu 与昇腾 npu 的 rsi 算子内核优化基准 浙江大学 / 理想汽车 / 南开 / kaust（yuheng si 等） 构建涵盖语言、图像与视频负载 20 项算子内核（114 个测试用例）的 hotspot-20 套件，横跨 nvidia gpu、真武 810e（ppu）与昇腾 950pr（npu）三类异构加速器，严格限定每条搜索轨迹 80 次候选评估并与设备原生 pytorch eager 基线独立复测，建立 100 分制跨平台榜单（当前最高 57.83）及成本-加速比帕累托前沿。 填补了非 cuda 异构国产加速卡上 agentic 代码优化与底层算子 rsi 的标准化防作弊评测空白，将单任务 token 与 api 预算纳入核心对比维度。 评估 coding/rsi agent 的真实硬核工程力时，应引入严格候选尝试预算限制与异构硬件真机复测，避免无限试错掩盖搜索效率低下。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.8</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.24105" target="_blank" rel="noopener">KernelRank：跨 NVIDIA GPU、PPU 与昇腾 NPU 的 RSI 算子内核优化基准 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>浙江大学 / 理想汽车 / 南开 / KAUST（Yuheng Si 等）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>构建涵盖语言、图像与视频负载 20 项算子内核（114 个测试用例）的 Hotspot-20 套件，横跨 NVIDIA GPU、真武 810E（PPU）与昇腾 950PR（NPU）三类异构加速器，严格限定每条搜索轨迹 80 次候选评估并与设备原生 PyTorch eager 基线独立复测，建立 100 分制跨平台榜单（当前最高 57.83）及成本-加速比帕累托前沿。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>填补了非 CUDA 异构国产加速卡上 Agentic 代码优化与底层算子 RSI 的标准化防作弊评测空白，将单任务 Token 与 API 预算纳入核心对比维度。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>评估 Coding/RSI Agent 的真实硬核工程力时，应引入严格候选尝试预算限制与异构硬件真机复测，避免无限试错掩盖搜索效率低下。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.24105" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A8">
+              <div class="track-header">
+                <h2><span class="track-id">A8</span> Other Breakthroughs <span class="track-zh">· 其它重要动态</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <div class="events-list"><article class="event-card" data-track="A8" data-signal="paradigm_shift" data-channel="paper" data-search="a8 other breakthroughs 其它重要动态 flex（thanks for failing）：基于失败轨迹对比解码的免训练 test-time search meta superintelligence labs / uc berkeley（zirui wang 等） 入选 2026-12-15 hf daily papers 并开源实现：提出 failure logit extrapolation（flex），以同一模型权重并行运行干净上下文与累积失败轨迹/验证器反馈的失败条件上下文，在每步生成时对二者 logit 做对比外推，将解码主动推离既往错误路径；在 4b–235b 共 8 个模型及 6 个基准上，solve@8 较独立采样提升 +3.3 pp、较串行重试提升 +11.5 pp，数学答案多样性提升 +5.9 pp，且可显著强化后续拒绝采样后训练。 无需任何权重微调即可破解测试时计算中“并行采样重复犯错、串行重试陷入思维锁定”的顽疾；代偿是推理阶段需维护双路前向计算的显存与吞吐开销。 在 agentic rl rollout 与高难推理搜索中，可直接接入 flex 式失败条件对比解码，低成本提升有效正样本多样性与难例通过率。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.21487" target="_blank" rel="noopener">FLEx（Thanks for Failing）：基于失败轨迹对比解码的免训练 Test-Time Search ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Meta Superintelligence Labs / UC Berkeley（Zirui Wang 等）</strong></span>
+                    <span>日期：2026-12-15</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>入选 2026-12-15 HF Daily Papers 并开源实现：提出 Failure Logit Extrapolation（FLEx），以同一模型权重并行运行干净上下文与累积失败轨迹/验证器反馈的失败条件上下文，在每步生成时对二者 logit 做对比外推，将解码主动推离既往错误路径；在 4B–235B 共 8 个模型及 6 个基准上，solve@8 较独立采样提升 +3.3 pp、较串行重试提升 +11.5 pp，数学答案多样性提升 +5.9 pp，且可显著强化后续拒绝采样后训练。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>无需任何权重微调即可破解测试时计算中“并行采样重复犯错、串行重试陷入思维锁定”的顽疾；代偿是推理阶段需维护双路前向计算的显存与吞吐开销。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>在 Agentic RL Rollout 与高难推理搜索中，可直接接入 FLEx 式失败条件对比解码，低成本提升有效正样本多样性与难例通过率。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.21487" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/facebookresearch/FLEx" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="benchmark_sota" data-channel="blog" data-search="a8 other breakthroughs 其它重要动态 cloudflare《2026 radar year in review》：claude q4 占约 50% ai agent 请求，bot 流量达 60% cloudflare cloudflare 发布 2026 年度全球网络流量实测报告：自动化请求年增 94%（人类流量仅增 27%），bot 已占全网 html 请求约 60%（搜索爬虫占比翻三倍至 19%、ai 训练爬虫占 18%）；ai agent 请求格局出现结构性逆转，anthropic claude 于 2026 年 9 月反超 chatgpt 并在 q4 占据约 50% 的 ai agent 请求份额（ai gateway 上 openai 占 41%、google 占 29%）。 以全球 cdn 与边缘网关全网遥测证实互联网流量重心已由“人机浏览”彻底跨越至“agent 与自动化爬虫主导”，并提供了首个权威模型在真实 agent 生产调用中的份额实证。 面向 web 服务与开发者工具的产品团队需重新设计防爬/计费与 api-first 暴露面，同时针对多模型网关中 claude、openai 与 gemini 的真实调用分布优化兼容与缓存策略。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://radar.cloudflare.com/year-in-review/2026" target="_blank" rel="noopener">Cloudflare《2026 Radar Year in Review》：Claude Q4 占约 50% AI Agent 请求，Bot 流量达 60% ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Cloudflare</strong></span>
+                    <span>日期：2026-12-16</span>
+                  </div>
+                  <div class="tri-grid">
+                    <div class="tri-box"><div class="tri-label">核心突破</div><p>Cloudflare 发布 2026 年度全球网络流量实测报告：自动化请求年增 94%（人类流量仅增 27%），Bot 已占全网 HTML 请求约 60%（搜索爬虫占比翻三倍至 19%、AI 训练爬虫占 18%）；AI Agent 请求格局出现结构性逆转，Anthropic Claude 于 2026 年 9 月反超 ChatGPT 并在 Q4 占据约 50% 的 AI Agent 请求份额（AI Gateway 上 OpenAI 占 41%、Google 占 29%）。</p></div>
+                    <div class="tri-box"><div class="tri-label">对比差异</div><p>以全球 CDN 与边缘网关全网遥测证实互联网流量重心已由“人机浏览”彻底跨越至“Agent 与自动化爬虫主导”，并提供了首个权威模型在真实 Agent 生产调用中的份额实证。</p></div>
+                    <div class="tri-box"><div class="tri-label">工程启发</div><p>面向 Web 服务与开发者工具的产品团队需重新设计防爬/计费与 API-first 暴露面，同时针对多模型网关中 Claude、OpenAI 与 Gemini 的真实调用分布优化兼容与缓存策略。</p></div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://radar.cloudflare.com/year-in-review/2026" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section>
+  </main>
+
+  
+  <div class="noise-note"><strong>总编降噪记录：</strong>合并 3 组跨源重复报道（Anthropic 规模化报告、Sage Evolve、FLEx 共去重 5 条），对照 baseline.json 剔除 5 项已收录基线（涉及 7 条候选，含 AnchorOpt、DeepSeek-V4.1-Flash-1214、LCM-X 存储审计、Codex v0.178.0 与 Claude Code v2.1.348–350 增量补丁），进一步淘汰 8 条超出 48 小时且无新发酵的早期论文及 6 条综合评分低于 3.3 分的轻量封装/小版本修复/无实测项目（注：受搜索索引限制未直接抓取实时 x.com 状态页，已通过 HN、HF Daily Papers 与官方渠道交叉核验）。</div>
+
+  <footer>AgentPulse · Antigravity 本机自动化每日 09:00 生成</footer>
+</div>
+<script>
+  let activeTrack = "all";
+  let activeSignal = "all";
+  let activeChannel = "all";
+  let query = "";
+
+  function applyFilters() {
+    const cards = document.querySelectorAll(".event-card");
+    const q = query.trim().toLowerCase();
+    for (const card of cards) {
+      const okTrack = activeTrack === "all" || card.dataset.track === activeTrack;
+      const okSig = activeSignal === "all" || card.dataset.signal === activeSignal;
+      const okCh = activeChannel === "all" || card.dataset.channel === activeChannel;
+      const okQ = !q || (card.dataset.search || "").includes(q);
+      card.classList.toggle("hidden", !(okTrack && okSig && okCh && okQ));
+    }
+    for (const sec of document.querySelectorAll(".track-section")) {
+      const visible = sec.querySelectorAll(".event-card:not(.hidden)").length;
+      sec.classList.toggle("hidden", visible === 0);
+    }
+  }
+
+  document.getElementById("trackTabs").addEventListener("click", (ev) => {
+    const btn = ev.target.closest("button[data-track]");
+    if (!btn) return;
+    activeTrack = btn.dataset.track;
+    document.querySelectorAll("#trackTabs .tab").forEach((b) => b.classList.toggle("active", b === btn));
+    applyFilters();
+  });
+  document.getElementById("signalFilter").addEventListener("change", (ev) => {
+    activeSignal = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("channelFilter").addEventListener("change", (ev) => {
+    activeChannel = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("searchInput").addEventListener("input", (ev) => {
+    query = ev.target.value;
+    applyFilters();
+  });
+</script>
+</body>
+</html>
