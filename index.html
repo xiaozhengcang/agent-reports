@@ -204,6 +204,10 @@
     background: #4f46e5;
     color: #fff;
   }
+  .source-pill.compute {
+    background: #0369a1;
+    color: #fff;
+  }
   .type-pill {
     display: inline-block;
     font-size: 12px;
@@ -217,6 +221,7 @@
   .type-pill.monthly { background: #f3eaf8; color: #5b2875; }
   .type-pill.brief { background: #fef3c7; color: #92400e; }
   .type-pill.pulse { background: #eef2ff; color: #3730a3; }
+  .type-pill.compute { background: #e0f2fe; color: #075985; }
   .type-pill.other { background: #eef1ef; color: #49655e; }
   .item-title {
     font-size: 16px;
@@ -303,7 +308,7 @@
 <body>
 <div class="container">
   <header>
-    <p class="subtitle">TechRadar · InvestCompass · AgentPulse · NasdaqAttribution · 统一报告归档中心</p>
+    <p class="subtitle">TechRadar · InvestCompass · AgentPulse · NasdaqAttribution · ComputeWatch · 统一报告归档中心</p>
     <h1>Agents 研究报告目录</h1>
     <div class="meta-bar" id="metaBar">
       <span class="badge">正在扫描报告目录...</span>
@@ -323,12 +328,14 @@
       <button class="tab" data-filter="source:InvestCompass">InvestCompass</button>
       <button class="tab" data-filter="source:AgentPulse">AgentPulse</button>
       <button class="tab" data-filter="source:NasdaqAttribution">NasdaqAttribution</button>
+      <button class="tab" data-filter="source:ComputeWatch">ComputeWatch</button>
       <button class="tab" data-filter="type:daily">日报</button>
       <button class="tab" data-filter="type:weekly">周报</button>
       <button class="tab" data-filter="type:monthly">月报</button>
       <button class="tab" data-filter="type:brief">观点简报</button>
       <button class="tab" data-filter="type:pulse">Agent 雷达</button>
       <button class="tab" data-filter="type:nasdaq">纳指归因</button>
+      <button class="tab" data-filter="type:compute">算力监测</button>
     </div>
     <div class="actions">
       <select class="range-select" id="rangeSelect" title="报告时间范围">
@@ -350,7 +357,7 @@
   <div id="historyBarWrap"></div>
 
   <footer>
-    自动汇总 TechRadar/data/reports、InvestCompass/reports 与 AgentPulse/reports · 按报告日期与生成时间倒序排列（最新在最前）
+    自动汇总 TechRadar、InvestCompass、AgentPulse、NasdaqAttribution 与 ComputeWatch · 按报告日期与生成时间倒序排列（最新在最前）
   </footer>
 </div>
 
@@ -381,6 +388,7 @@
     brief: "观点简报",
     pulse: "Agent 雷达",
     nasdaq: "纳指归因",
+    compute: "算力监测",
     other: "报告"
   };
 
@@ -448,6 +456,8 @@
         type = "pulse";
       } else if (source === "NasdaqAttribution") {
         type = "nasdaq";
+      } else if (source === "ComputeWatch") {
+        type = "compute";
       } else if (cleanName.includes("周报")) {
         type = "weekly";
       } else if (cleanName.includes("月报")) {
@@ -468,6 +478,8 @@
         title = dateKey && base === dateKey ? `AgentPulse 每日技术突破雷达 · ${dateKey}` : `AgentPulse · ${base}`;
       } else if (source === "NasdaqAttribution") {
         title = dateKey ? `纳斯达克四层因子归因日报 · ${dateKey}` : `NasdaqAttribution · ${base}`;
+      } else if (source === "ComputeWatch") {
+        title = dateKey && base === dateKey ? `ComputeWatch 周度算力与硬件监测 · ${dateKey}` : `ComputeWatch · ${base}`;
       } else {
         title = base.replace(/_/g, " · ");
       }
@@ -532,18 +544,20 @@
     let investCount = 0;
     let pulseCount = 0;
     let nasdaqCount = 0;
+    let computeCount = 0;
     for (const r of inRangeReports) {
       if (r.source === "TechRadar") techCount++;
       else if (r.source === "InvestCompass") investCount++;
       else if (r.source === "AgentPulse") pulseCount++;
       else if (r.source === "NasdaqAttribution") nasdaqCount++;
+      else if (r.source === "ComputeWatch") computeCount++;
     }
     const latest = allReports[0]?.dateKey || "暂无";
     const rangeText = RANGE_LABELS[activeRange] || "最近两周";
     metaBar.innerHTML = `
       <span class="badge">当前显示 <strong>${inRangeReports.length}</strong> / 共 ${allReports.length} 份（${escapeHtml(rangeText)}）</span>
       <span class="badge">最新日期：<strong>${escapeHtml(latest)}</strong></span>
-      <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount} · AgentPulse ${pulseCount} · Nasdaq ${nasdaqCount}</span>
+      <span class="badge">TechRadar ${techCount} · InvestCompass ${investCount} · AgentPulse ${pulseCount} · Nasdaq ${nasdaqCount} · ComputeWatch ${computeCount}</span>
       ${sourceLabel ? `<span class="badge ${sourceLabel.includes("离线") ? "warn" : ""}">${escapeHtml(sourceLabel)}</span>` : ""}
     `;
   }
@@ -590,7 +604,7 @@
         const typeLabel = TYPE_LABELS[r.type] || TYPE_LABELS.other;
         const sizeText = formatSize(r.sizeBytes);
         const timeText = formatTime(r.generatedAt);
-        const sourceClass = r.source === "InvestCompass" ? "invest" : r.source === "AgentPulse" ? "pulse" : "";
+        const sourceClass = r.source === "InvestCompass" ? "invest" : r.source === "AgentPulse" ? "pulse" : r.source === "ComputeWatch" ? "compute" : "";
         return `
           <article class="item">
             <div class="item-main">
@@ -832,9 +846,43 @@
       }
     }
 
+    // 5. ComputeWatch: 扫描 ComputeWatch/reports/ 目录或读取 reports_index.json
+    let computeLoaded = false;
+    try {
+      const computeFiles = await tryFetchDirectoryHtml("./ComputeWatch/reports/");
+      if (computeFiles.length > 0) {
+        liveSources++;
+        computeLoaded = true;
+      }
+      for (const name of computeFiles) {
+        const key = `ComputeWatch:${name}`;
+        if (!merged.has(key)) {
+          merged.set(key, normalizeReport("ComputeWatch", name, "./ComputeWatch/reports"));
+        }
+      }
+    } catch {
+      // ignore
+    }
+
+    if (!computeLoaded) {
+      try {
+        const computeIndex = await tryFetchJson("./ComputeWatch/reports/reports_index.json");
+        if (Array.isArray(computeIndex)) {
+          liveSources++;
+          computeLoaded = true;
+          for (const item of computeIndex) {
+            const r = normalizeReport("ComputeWatch", item.filename, "./ComputeWatch/reports", item);
+            merged.set(`${r.source}:${r.filename}`, r);
+          }
+        }
+      } catch {
+        // ignore
+      }
+    }
+
     if (merged.size > 0 && liveSources > 0) {
       allReports = sortReportsNewestFirst(Array.from(merged.values()));
-      sourceLabel = "实时扫描：四目录";
+      sourceLabel = "实时扫描：五目录";
       renderMetaBar();
       renderList();
       return;
@@ -868,6 +916,9 @@
       } else if (normPath.includes("AgentPulse/reports/")) {
         const r = normalizeReport("AgentPulse", file.name, "./AgentPulse/reports", meta);
         merged.set(`${r.source}:${r.filename}`, r);
+      } else if (normPath.includes("ComputeWatch/reports/")) {
+        const r = normalizeReport("ComputeWatch", file.name, "./ComputeWatch/reports", meta);
+        merged.set(`${r.source}:${r.filename}`, r);
       }
     }
 
@@ -884,7 +935,7 @@
     for await (const entry of dirHandle.values()) {
       const relPath = prefix ? `${prefix}/${entry.name}` : entry.name;
       if (entry.kind === "file" && /\.html?$/i.test(entry.name)) {
-        if (relPath.includes("TechRadar/data/reports/") || relPath.includes("InvestCompass/reports/") || relPath.includes("AgentPulse/reports/")) {
+        if (relPath.includes("TechRadar/data/reports/") || relPath.includes("InvestCompass/reports/") || relPath.includes("AgentPulse/reports/") || relPath.includes("ComputeWatch/reports/")) {
           out.push({ relPath, file: await entry.getFile() });
         }
       } else if (entry.kind === "directory") {

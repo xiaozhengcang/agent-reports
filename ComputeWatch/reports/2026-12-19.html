@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ComputeWatch 周度算力与硬件价格监测 · 2026-12-19</title>
+<style>
+  :root {
+    --bg: #f8f7f2;
+    --card: #ffffff;
+    --ink: #162e2c;
+    --muted: #4b635e;
+    --accent: #0369a1;
+    --accent-2: #0f766e;
+    --accent-soft: #e0f2fe;
+    --border: #ccd7d1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.68 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    background: #eef3f1;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.9em;
+    color: #0f3d3e;
+  }
+  .container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: clamp(16px, 3.5vw, 40px);
+  }
+  header {
+    border-top: 7px solid var(--accent);
+    padding-top: 16px;
+    margin-bottom: 22px;
+  }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(24px, 3.6vw, 34px);
+    line-height: 1.24;
+  }
+  .subtitle {
+    color: var(--muted);
+    margin: 0 0 14px;
+    font-size: 13.5px;
+  }
+  .stats-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+  }
+  .stat-pill strong { color: var(--accent); }
+  .nav-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .nav-pill {
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 6px;
+    background: var(--accent-soft);
+    color: #075985;
+    border: 1px solid #bae6fd;
+  }
+  .nav-pill:hover { background: #bae6fd; text-decoration: none; }
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .kpi-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--accent);
+    border-radius: 8px;
+    padding: 14px 16px;
+  }
+  .kpi-teal { border-top-color: var(--accent-2); }
+  .kpi-amber { border-top-color: #b45309; }
+  .kpi-label {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
+  .kpi-value {
+    font-size: 20px;
+    font-weight: 800;
+    color: var(--ink);
+    line-height: 1.25;
+  }
+  .kpi-sub {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 5px;
+  }
+  .section-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 22px;
+  }
+  .exec-section {
+    background: linear-gradient(180deg, #ffffff 0%, #f3f9fd 100%);
+    border-left: 5px solid var(--accent);
+  }
+  .section-title {
+    margin: 0 0 16px;
+    font-size: 19px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent);
+    line-height: 1.3;
+  }
+  .sub-card {
+    margin-top: 18px;
+    padding-top: 14px;
+    border-top: 1px dashed #d6e0db;
+  }
+  .sub-card:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+  }
+  .sub-title {
+    margin: 0 0 12px;
+    font-size: 16px;
+    color: #0f3d3e;
+  }
+  .table-wrap {
+    overflow-x: auto;
+    margin: 10px 0 14px;
+  }
+  .data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13.8px;
+  }
+  .data-table th {
+    background: #f1f5f3;
+    color: var(--ink);
+    font-weight: 700;
+    text-align: left;
+    padding: 9px 11px;
+    border-bottom: 2px solid var(--border);
+    white-space: nowrap;
+  }
+  .data-table td {
+    padding: 9px 11px;
+    border-bottom: 1px solid #e6ece9;
+    vertical-align: top;
+  }
+  .data-table tbody tr:hover { background: #f9fbfa; }
+  .sig-pill {
+    display: inline-block;
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .sig-pos { background: #ecfdf5; color: #047857; border: 1px solid #a7f3d0; }
+  .sig-neg { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; }
+  .sig-neu { background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; }
+  .sig-err { background: #fefce8; color: #a16207; border: 1px solid #fde68a; }
+  .chg {
+    display: inline-block;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 1px 6px;
+    border-radius: 4px;
+    white-space: nowrap;
+  }
+  .chg-up { background: #ecfdf5; color: #047857; }
+  .chg-down { background: #fef2f2; color: #b91c1c; }
+  .chg-flat { color: var(--muted); }
+  .callout {
+    background: #f6f9fb;
+    border: 1px solid #d4e4ef;
+    border-left: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 11px 14px;
+    font-size: 13.8px;
+    color: #203a38;
+    margin: 10px 0 14px;
+  }
+  .body-para {
+    margin: 8px 0 12px;
+    font-size: 14.5px;
+  }
+  .styled-list {
+    margin: 8px 0 12px;
+    padding-left: 20px;
+  }
+  .styled-list li {
+    margin-bottom: 8px;
+    font-size: 14.3px;
+    line-height: 1.72;
+  }
+  .exec-list {
+    margin: 6px 0 4px;
+    padding-left: 22px;
+  }
+  .exec-list > li {
+    margin-bottom: 14px;
+    font-size: 14.6px;
+    line-height: 1.75;
+  }
+  .ol-head { margin-bottom: 4px; }
+  .sub-list {
+    margin: 4px 0 0;
+    padding-left: 18px;
+    color: #243b39;
+  }
+  .sub-list li { margin-bottom: 5px; font-size: 14.2px; }
+  .events-toolbar {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #f8faf9;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 12px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .tab:hover { border-color: var(--accent); color: var(--ink); }
+  .tab.active {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .sub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+  }
+  .sub-filters select, .sub-filters input {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 13px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .sub-filters input { flex: 1; min-width: 220px; max-width: 360px; }
+  .hidden { display: none !important; }
+  .empty-filter-msg {
+    text-align: center;
+    padding: 18px;
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  footer {
+    margin-top: 26px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 12.5px;
+    color: var(--muted);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <p class="kicker">ComputeWatch · Global AI Compute &amp; Hardware Price Monitor</p>
+    <h1>ComputeWatch 周度算力与硬件价格监测报告（2026-12-19）</h1>
+    <p class="subtitle">生成时间：2026-12-19 17:44:59（Asia/Shanghai） · 数据源：2027 算力基线模型 / Google News RSS / Vast.ai / DRAMeXchange</p>
+    <div class="stats-bar">
+      <span class="stat-pill">监测日期：<strong>2026-12-19</strong></span>
+      <span class="stat-pill">近 7 天事件：<strong>16</strong> 条</span>
+      <span class="stat-pill">偏多信号：<strong>3</strong></span>
+      <span class="stat-pill">偏空信号：<strong>2</strong></span>
+    </div>
+    <nav class="nav-bar"><a class="nav-pill" href="#sec-1">一、算力建设发展趋势与 2027 产能预测修正</a><a class="nav-pill" href="#sec-2">二、最新硬件成交与租赁价格监测</a><a class="nav-pill" href="#sec-3">三、本周综合研判（Agent 深度解读）</a></nav>
+  </header>
+
+  <section class="kpi-grid"><div class="kpi-card kpi-accent">
+          <div class="kpi-label">2027 年底在用算力</div>
+          <div class="kpi-value">8851.8 万张 H200e</div>
+          <div class="kpi-sub">同比 2026 +216.1% · 修正 +0.0</div>
+        </div><div class="kpi-card kpi-accent">
+          <div class="kpi-label">2027 GPU 实物出货</div>
+          <div class="kpi-value">1070.0 万张</div>
+          <div class="kpi-sub">同比 2026 +30.5% · 修正 +0.0</div>
+        </div><div class="kpi-card kpi-teal">
+          <div class="kpi-label">H200 租赁中位数</div>
+          <div class="kpi-value">$4.00/时</div>
+          <div class="kpi-sub">较 Q4 基准 +7.6% · 样本 64</div>
+        </div><div class="kpi-card kpi-teal">
+          <div class="kpi-label">B200 租赁中位数</div>
+          <div class="kpi-value">$7.81/时</div>
+          <div class="kpi-sub">较 Q4 基准 +3.6% · 样本 26</div>
+        </div><div class="kpi-card kpi-amber">
+          <div class="kpi-label">DDR5 16Gb 现货</div>
+          <div class="kpi-value">$51.333</div>
+          <div class="kpi-sub">盘口 -1.28 % · 较 Q4 -0.9%</div>
+        </div><div class="kpi-card kpi-amber">
+          <div class="kpi-label">512Gb TLC 现货</div>
+          <div class="kpi-value">$10.069</div>
+          <div class="kpi-sub">盘口 -20.46 % · 较 Q4 -0.0%</div>
+        </div></section>
+  <section class="section-card" id="sec-1">
+              <h2 class="section-title">一、算力建设发展趋势与 2027 产能预测修正</h2>
+              <div class="sub-card">
+                  <h3 class="sub-title">1.1 基准模型 vs. 事件修正后预测</h3>
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>核心指标</th><th>单位</th><th>原基准预测 (2027)</th><th>修正后预测 (2027)</th><th>修正变动</th><th>同比 2026</th></tr></thead><tbody><tr><td>全年 GPU 实物出货</td><td>万张</td><td>1070.0</td><td><strong>1070.0</strong></td><td><span class="chg chg-flat">+0.0</span></td><td><span class="chg chg-up">+30.5%</span></td></tr><tr><td>全年出货等效算力</td><td>万张 H200e</td><td>7574.0</td><td><strong>7574.0</strong></td><td><span class="chg chg-flat">+0.0</span></td><td><span class="chg chg-up">+238.1%</span></td></tr><tr><td>2027 年底在用算力</td><td>万张 H200e</td><td>8851.8</td><td><strong>8851.8</strong></td><td><span class="chg chg-flat">+0.0</span></td><td><span class="chg chg-up">+216.1%</span></td></tr><tr><td>2027 显存总需求 (含 HBM4)</td><td>EB</td><td>3.100 (2.232)</td><td><strong>3.100 (2.232)</strong></td><td><span class="chg chg-flat">+0.000</span></td><td><span class="chg chg-flat">—</span></td></tr><tr><td>Rubin 全量部署电力容量</td><td>GW</td><td>16.25</td><td><strong>16.25</strong></td><td><span class="chg chg-flat">+0.00</span></td><td><span class="chg chg-flat">—</span></td></tr></tbody></table></div><p class="body-para"><strong>本周事件情绪统计</strong>：共监测 16 条近 7 天动态，其中偏多/扩产信号 <strong>3</strong> 条、偏空/受限信号 <strong>2</strong> 条。</p><div class="callout">本周 <code>data/adjustments.json</code> 尚未设置手动增量修正（默认沿用基准情景）。如发现重大事件（如 CoWoS 扩产、Rubin 延期、出口管制升级），可更新该文件后自动重算。</div>
+                </div><div class="sub-card">
+                  <h3 class="sub-title">1.2 近 7 天算力建设与供应链关键事件</h3>
+                  
+    <div class="events-toolbar">
+      <div class="tabs" id="eventTopicTabs"><button class="tab active" data-topic="all">全部领域 (16)</button><button class="tab" data-topic="NVIDIA / Rubin / CoWoS">NVIDIA / Rubin / CoWoS (4)</button><button class="tab" data-topic="AMD / 专用芯片 / 华为昇腾">AMD / 专用芯片 / 华为昇腾 (4)</button><button class="tab" data-topic="HBM / 存储供应链">HBM / 存储供应链 (4)</button><button class="tab" data-topic="AI 数据中心与电力">AI 数据中心与电力 (4)</button></div>
+      <div class="sub-filters">
+        <select id="eventSignalFilter" aria-label="按方向信号筛选">
+          <option value="all">全部方向信号</option>
+          <option value="pos">偏多 / 扩产或上修</option>
+          <option value="neg">偏空 / 供给受限或下修</option>
+          <option value="neu">中性 / 跟踪</option>
+        </select>
+        <input type="search" id="eventSearchInput" placeholder="搜索事件标题、公司或关键词...">
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="data-table events-table">
+        <thead><tr><th>领域</th><th>方向信号</th><th>事件标题</th><th>发布时间</th></tr></thead>
+        <tbody id="eventsTableBody"><tr class="event-row" data-topic="NVIDIA / Rubin / CoWoS" data-signal="neu" data-search="nvidia / rubin / cowos 中性 / 跟踪 tsmc: 1 ai chip stock to hold through 2030, fool says - shattered.io thu, 17 dec 2026"><td>NVIDIA / Rubin / CoWoS</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGtlT1BSMUhSYWVraTV3QUFJNC13QnJGRDU4NG1zd0p6UEVCSjdpbExBTVhMVnR6WkJyOWh6WXNhNFdMZ3pwT0FwYkRhbU1KeEp3QnJWUVFzUVZNT09SN2pyWHVjMHpEdW1lM3R2cThtX1ZGdXMtdGRNVjdEa0hCejRRMHFYMEt2a2Q4?oc=5" target="_blank" rel="noopener">TSMC: 1 AI Chip Stock to Hold Through 2030, Fool Says - shattered.io ↗</a></td><td>Thu, 17 Dec 2026</td></tr><tr class="event-row" data-topic="NVIDIA / Rubin / CoWoS" data-signal="neg" data-search="nvidia / rubin / cowos 偏空 / 供给受限或下修 tsmc targets 830x ai memory bandwidth leap by 2029 with 3d-stacked sram — cowos roadmap scales to 24 hbm5e stacks on massive interposers over 12,000 mm² - tom&#x27;s hardware mon, 14 dec 2026"><td>NVIDIA / Rubin / CoWoS</td><td><span class="sig-pill sig-neg">偏空 / 供给受限或下修</span></td><td><a href="https://news.google.com/rss/articles/CBMivgJBVV95cUxPbFpINGxWR1ZXLWp0Rng0eXZnWWFXQXZDSjQ3Nl9EYnV4aFRvTWppMTRkSzdiSDd1VGtTdGt6WW9LSjRFbE9QNE1kTDZlVU01NDU0S0hFZUpvd1ZQeWFqMEczU09yc0lJVHZpNUIyMTN2dEF4VHI0S2trN1VfYjJwbHFTTG9oRlc0cW43YkswQkhmWUpZQ2xLMnVjWHhkRi1RZS1JNVNiQzNDNExscWJ5Vm9hWExjNzVreE1rMkR1bTkycFdCdURuSlZiaWRQNmg4R3J3SlFuVHlXbHBSUUJwRFJrQXEwNEpYdnNheHRWYlozdVJOdDZjUGtUd2NVSHVLZWVNdUE1b29rSmhUZC16UGZaS1kwdnFYNEE5dDlQcHFaWGNoNUZsTGlmMUZkUWVsNUN5RlU4d0RFUTNzRWc?oc=5" target="_blank" rel="noopener">TSMC targets 830x AI memory bandwidth leap by 2029 with 3D-stacked SRAM — CoWoS roadmap scales to 24 HBM5E stacks on massive interposers over 12,000 mm² - Tom&#x27;s Hardware ↗</a></td><td>Mon, 14 Dec 2026</td></tr><tr class="event-row" data-topic="NVIDIA / Rubin / CoWoS" data-signal="neu" data-search="nvidia / rubin / cowos 中性 / 跟踪 nvidia gpus vs. server cpus: the ai chip story of 2027 - i/o fund fri, 18 dec 2026"><td>NVIDIA / Rubin / CoWoS</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE1HTXRFNm1xbTJROUdmTDk3NzY2OUhFSGNEaTdKYjE1bWZhVEQtNno2SHpqc0t2UGItTmFQdEkyV2k5Y19NT0VTMS1iWkZVS0g3dVJ6b1NMMFdNdUEyOVpvY3R5bVpfVHNFTG9tRXFR?oc=5" target="_blank" rel="noopener">Nvidia GPUs vs. Server CPUs: The AI Chip Story of 2027 - I/O Fund ↗</a></td><td>Fri, 18 Dec 2026</td></tr><tr class="event-row" data-topic="NVIDIA / Rubin / CoWoS" data-signal="neu" data-search="nvidia / rubin / cowos 中性 / 跟踪 how intel is challenging tsmc in ai chip packaging｜industry｜2026-12-14｜web only - 天下雜誌 mon, 14 dec 2026"><td>NVIDIA / Rubin / CoWoS</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBZWjQ1OEl1akNxb3VtYUlFX2ZXOGVJVnhBNXlkZkRMQldxa183NW8wTTNNektsX2g0cU5Wb21aRExabXYtLTlobkk4eXA2aEw3LW92NzA2b2haNGpFM0VNNVBweFJTQ1E?oc=5" target="_blank" rel="noopener">How Intel Is Challenging TSMC in AI Chip Packaging｜Industry｜2026-12-14｜web only - 天下雜誌 ↗</a></td><td>Mon, 14 Dec 2026</td></tr><tr class="event-row" data-topic="AMD / 专用芯片 / 华为昇腾" data-signal="neu" data-search="amd / 专用芯片 / 华为昇腾 中性 / 跟踪 china&#x27;s deepseek trained its newest ai on huawei’s ascend 950dt alongside nvidia gpus — claims the v4.1 flash model now writes ascend kernels that run about 3.57x faster than its predecessor - tom&#x27;s hardware tue, 15 dec 2026"><td>AMD / 专用芯片 / 华为昇腾</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMi7gJBVV95cUxOaExfdWFFQllYaWpnNFc2a2lKekZ1RVNULUlSRXVTSHUwRUlzS3ZDeGZjRjA5M1FsQ0pRZkJTcWFELUtTSVVkMHhGM2pTSmR6b21NbUhNcHl1UVotWUg2Y3RtcW1HcGtONzF0c2VuWVZNVGlhTlNoQl9TMENNYjZCMGJXMU5JcUdjNUNOZ0tqaWdPT3ZoY1phWEdJYy15MF9wcm5ZOGJaZldQb0RKS29mdG1pM25aSXBuNXhpcVpmVU0zTE1Vci1FdG5jRUE0WHVtSWgwdmEtRERYNzItQTZma0hMdDE4T0tkUVp3S3dEenNQX0g2NDBiYVBMNXVDTmhDUThjRmU3YWVyTW8tNVhCN3htNmhCamhJdUF1Vm5UMFROYnEtUWJQS01QVXBsaUxTTUszdktOTWpBaF9fS1I0aV9VZXpHR3l5NFBkWTMzbWxYWFQ1SEhuZEZ4VEN4VkVJSW5uNS1MWmJQMWFBTXc?oc=5" target="_blank" rel="noopener">China&#x27;s DeepSeek trained its newest AI on Huawei’s Ascend 950DT alongside Nvidia GPUs — claims the V4.1 Flash model now writes Ascend kernels that run about 3.57x faster than its predecessor - Tom&#x27;s Hardware ↗</a></td><td>Tue, 15 Dec 2026</td></tr><tr class="event-row" data-topic="AMD / 专用芯片 / 华为昇腾" data-signal="neu" data-search="amd / 专用芯片 / 华为昇腾 中性 / 跟踪 huawei to capitalize on nvidia&#x27;s china troubles with ambitious ai chip push - the jerusalem post fri, 18 dec 2026"><td>AMD / 专用芯片 / 华为昇腾</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9Qa29EdFRGa1h6Q3pKMndyZFlQaHZob0laTmx5S3JLZVU5dm84eTkwLUxxeS1Sa29XM0xJT0dQcnZleUZ6dkltb0NsUXF0UElmamxrNXJzX0NqU0V4T3dmUlpDTFJNWW1PVkQ2Uw?oc=5" target="_blank" rel="noopener">Huawei to capitalize on Nvidia&#x27;s China troubles with ambitious AI chip push - The Jerusalem Post ↗</a></td><td>Fri, 18 Dec 2026</td></tr><tr class="event-row" data-topic="AMD / 专用芯片 / 华为昇腾" data-signal="pos" data-search="amd / 专用芯片 / 华为昇腾 偏多 / 扩产或上修 huawei chip surge to drive domestic shift in china ai spending: nomura - south china morning post tue, 15 dec 2026"><td>AMD / 专用芯片 / 华为昇腾</td><td><span class="sig-pill sig-pos">偏多 / 扩产或上修</span></td><td><a href="https://news.google.com/rss/articles/CBMi0AFBVV95cUxNYUtEWTlVWmdUd1RldWM2WXNQNkFTbS1nZFpSNXpRZzZ5N19sb1VnMll0c1NzLUQycHZNSWpQQlYyN0xSOEgtR0FTd2hacHRDRnp3UWRrMmhyNE1zeGJSXzM5RzRxM0poY2ZKUVZrNG8wVmpya2x4azRVY3g0Nm05Z3pSeVdGb3EyVGtfRXpjdHo1UHlRd3dFSjRCTmctV21rOVdrU0h5TTNxQS1BenlkcFludFI1WDBWM3RkSFEtazlBNXZtVXZnaDRZOTB3cm5k0gHQAUFVX3lxTFBSLVRJX1ZZT1JNeEctZkJyZU5hNHl1UG9GdFo1VHBRM0hXcndpczVtM2x0Wlp2cDVsX0RJS0JXcENpUzBwTy1sSF9oNlA3UFByRjBYRW0yQkpmdmVnMzRVOFRpZnBEUmNCcUpvZUU5NDBWRzNjM1U0Z3RtUmp6dkpkTW14aGUxTEx1WjlpcWl4M3pyUzAtTUxYNkpERGVIYkVUNW5pbVJPRTUxMGNXazdUUk90QkYxVzVramx4SHBuQWFGR3A0aG0tTmVqdGtsU3k?oc=5" target="_blank" rel="noopener">Huawei chip surge to drive domestic shift in China AI spending: Nomura - South China Morning Post ↗</a></td><td>Tue, 15 Dec 2026</td></tr><tr class="event-row" data-topic="AMD / 专用芯片 / 华为昇腾" data-signal="neu" data-search="amd / 专用芯片 / 华为昇腾 中性 / 跟踪 nvidia’s china exodus and u.s. export controls extensively reward huawei, as its ascend 950 is projected to bring $45 billion in ai chip profits for 2027 - wccftech mon, 14 dec 2026"><td>AMD / 专用芯片 / 华为昇腾</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzBLNUdGb1lMY0lpV3hjUllKQmRPZGpqZHJjeVBqR19zTWRwMmNlTkhJdFVzTWtlWHZsanNKbWhsdGJ2NThuZnN2R0U4dHdjM1E1Szd0N2NydjJ4QjlKci1vdEhFby1yS0c2RmlPazZTQVczZ2xNLW5aemIzNDNGbTZLN2U5OWMzT1lZ0gGQAUFVX3lxTFBhNjE5NVJnVWM4V3hkR0dFTEREdmJDRE92OUhRbTNtNDRuOFdEMTI1ZGYtVmhOVlBVbDM4eldmS2RNS2VPMklnMFpCdGFhUS1XR1lLTVBMNkN2QjhlTWFTUi1uSkhwQ3IyQ29rY0YwVzI3cEgzVnlUWUw1ZGpKVUZnT0E1S2NTcGdUNDhTeXR6cA?oc=5" target="_blank" rel="noopener">NVIDIA’s China Exodus And U.S. Export Controls Extensively Reward Huawei, As Its Ascend 950 Is Projected To Bring $45 billion In AI Chip Profits For 2027 - Wccftech ↗</a></td><td>Mon, 14 Dec 2026</td></tr><tr class="event-row" data-topic="HBM / 存储供应链" data-signal="neu" data-search="hbm / 存储供应链 中性 / 跟踪 [[insights] memory spot price update: ddr5 prices fall 5.28%; nand price declines expected to moderate - trendforce](https://news.google.com/rss/articles/cbmi1wfbvv95cuxnmnffdfvjr0u4n2hyzw9ankrcwkpvrkrhqmjtc3nsuhrxt2zjc1v0d000suu5duf1tvvtykrszedwc0ewwlljcfd6v1fwouh2tdzrq3lpum5zzldhrurnburix0ltqtrtn2jlbg53we0zutnib1l1cxayaky2qljvykgym2dmwdzxq1g3selccurzb2dswm5lufzmy0lgylldwm1vcdnesmvxnknxd1hrvelxtjrwwupzeho5mjzblwhtyzhkclnhuf9aumgxa2dfx1rst0vlcw?oc=5) wed, 16 dec 2026"><td>HBM / 存储供应链</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td>[[Insights] Memory Spot Price Update: DDR5 Prices Fall 5.28%; NAND Price Declines Expected to Moderate - TrendForce](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMnFfdFVjR0U4N2hyZW9aNkRCWkpvRkRHQmJtc3NSUHRXT2ZJc1V0d000SUU5dUF1TVVtYkRSZEdWc0EwWllJcFd6V1FwOUh2TDZRQ3lPUm5ZZldhRURNbURiX0lTQTRTN2JLbG53WE0zUTNIb1l1cXAyakY2QlJVYkgyM2dMWDZXQ1g3SElCcURzb2dsWm5LUFZmY0lGYllDWm1VcDNESmVxNkNxd1hrVElXTjRwWUpZeHo5MjZBLWhTYzhkclNHUF9aUmgxa2dfX1RST0Vlcw?oc=5)</td><td>Wed, 16 Dec 2026</td></tr><tr class="event-row" data-topic="HBM / 存储供应链" data-signal="neu" data-search="hbm / 存储供应链 中性 / 跟踪 consumer memory &amp; nand ssd spot prices continue to fall with reports suggesting a return to levels seen a year ago - wccftech thu, 17 dec 2026"><td>HBM / 存储供应链</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxOWU05Ujl1OUZ3X042dWFHaU1DMGNqZXNIWVM1MzQyTkhuYm1wVlR4cW1RWjFPd1V6dFpOVG5GLW9NS3FXUUhuOWJtZmhwVHFzTFBnT1c1OG5EWXZaSmlZZEpwZXJzMEpZRkYyMXJHLWdtaTB6SHlyMG1MTmdfcXVOejBwT09YSXZfTWZENVB1bUluSVF3UjRPY25WS1RvY0pC0gGmAUFVX3lxTE85SEl0eGl1cHlJMjducUhSUWhON21XenhmTnpsQjFpRGdyZXFaR2ZOdGI1X0FzUkRublVVcFFEd1lNVi1GWGFMaVlYcHkzcklrMDNVckZnanhHNjNGSGYtTno3ZVpXcndHbzJzX19pd3NnY1BWb0E4NEVZWnJmRWlROG5VSlloa3B6X21obUFpWnZ6MzlUOGFUaF9oUXJzdmxjeEhwNUE?oc=5" target="_blank" rel="noopener">Consumer Memory &amp; NAND SSD Spot Prices Continue To Fall With Reports Suggesting a Return To Levels Seen a Year Ago - Wccftech ↗</a></td><td>Thu, 17 Dec 2026</td></tr><tr class="event-row" data-topic="HBM / 存储供应链" data-signal="neu" data-search="hbm / 存储供应链 中性 / 跟踪 memory market to soften in the first half of 2027, ddr5 prices could fall to $1,700, says citi — mu, skhy, sndk in focus - yahoo finance thu, 17 dec 2026"><td>HBM / 存储供应链</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQM0dyQnIyNlk5WURxQjRoZ2dqaEZZU2Q1Z08wMldKQjlZekg0RHhqcUZpcU5PZU9VU0ZWY3VzVGNkcnFLMlkwY1Mwc05qd2lPR245cE9iZlhaRW0yTVgzUi0td1duMlVYMTlhRkxaUlNVMzlVR204eXp0RU84VTB3bnFDcnB4UmxhLTBMa1dlMXdIcThrYWNubGxFeHM?oc=5" target="_blank" rel="noopener">Memory Market To Soften In The First Half Of 2027, DDR5 Prices Could Fall To $1,700, Says Citi — MU, SKHY, SNDK In Focus - Yahoo Finance ↗</a></td><td>Thu, 17 Dec 2026</td></tr><tr class="event-row" data-topic="HBM / 存储供应链" data-signal="neg" data-search="hbm / 存储供应链 偏空 / 供给受限或下修 jpmorgan: memory prices to peak in first half of 2027; nand to plunge 23% in 2028 - biggo finance sun, 13 dec 2026"><td>HBM / 存储供应链</td><td><span class="sig-pill sig-neg">偏空 / 供给受限或下修</span></td><td><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBqV0o2aFl4MS1MemRfOHRaVjAxTk1ucS11dHRsOEU1Rm13UlF0RWgtdFd4YmFPa0NCTmpKdUZwNVdSZWY0cXBQWWVZZ3hBS3l5MnFKVWtrcTBIXzk0d0ZpMmNkcmY2ZEhSUVdqQ1lKa3otM0xoUlE?oc=5" target="_blank" rel="noopener">JPMorgan: Memory Prices to Peak in First Half of 2027; NAND to Plunge 23% in 2028 - BigGo Finance ↗</a></td><td>Sun, 13 Dec 2026</td></tr><tr class="event-row" data-topic="AI 数据中心与电力" data-signal="neu" data-search="ai 数据中心与电力 中性 / 跟踪 how one bad optical link can stall an entire ai cluster - fierce network mon, 14 dec 2026"><td>AI 数据中心与电力</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxQRXo4cVlDQkoyX0FZa0hUU2MzSnVBM1JObld1RGNpbGJZbDUwUmhhaVgxU1AxRFhOUU82cEh1YWpTYks2ZkFvS21JaXBtNEFlQVVKTFlDNjNlZW5VTWx2YTM4dzhUTk01WUxSTGd3UkI0cTRQbG1LVXQwWTV0Vjc0R1oyM2xtZFlNczB2NUV6TVpLQ3V0TXVUdQ?oc=5" target="_blank" rel="noopener">How one bad optical link can stall an entire AI cluster - Fierce Network ↗</a></td><td>Mon, 14 Dec 2026</td></tr><tr class="event-row" data-topic="AI 数据中心与电力" data-signal="pos" data-search="ai 数据中心与电力 偏多 / 扩产或上修 oracle relets microsoft’s former gpu cluster at a 12% higher rate - unite.ai tue, 15 dec 2026"><td>AI 数据中心与电力</td><td><span class="sig-pill sig-pos">偏多 / 扩产或上修</span></td><td><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxQSWlOZGVvblRsSTZoRFhVX2R0VncwX3dlOS1mTWRGaHVqY3hWUkVTVE1ZdEV0Slg0SVFUWnk3WVRLcU9iZmtMWm5iYnhTM1Z0czNtNk8zUlFLTlViWUdVc0x4Um5DbUR3ZUpCTXNYNFZTODFoeHQ1eHFPZ1RhM0pfVjBsT3I2R21HR29Kb213?oc=5" target="_blank" rel="noopener">Oracle Relets Microsoft’s Former GPU Cluster at a 12% Higher Rate - Unite.AI ↗</a></td><td>Tue, 15 Dec 2026</td></tr><tr class="event-row" data-topic="AI 数据中心与电力" data-signal="neu" data-search="ai 数据中心与电力 中性 / 跟踪 what if gpus could share their local storage? - gradient flow ｜ ben lorica tue, 15 dec 2026"><td>AI 数据中心与电力</td><td><span class="sig-pill sig-neu">中性 / 跟踪</span></td><td><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTFBDenBvd3d5bzBteDlWN2o2SHo1bWdtR0wxdzVRZC1GZURiTVhmOHNCZXhYbnlCUDQ4TTBKNFFPdF9Kc2lKVHVYRDBpXzhNczlKUXlnTmwzMm1FdzUzaFpDYTJRYkpmYkFRNFc4dm4wd2R5U1RzNFlTTQ?oc=5" target="_blank" rel="noopener">What if GPUs could share their local storage? - Gradient Flow ｜ Ben Lorica ↗</a></td><td>Tue, 15 Dec 2026</td></tr><tr class="event-row" data-topic="AI 数据中心与电力" data-signal="pos" data-search="ai 数据中心与电力 偏多 / 扩产或上修 ts2 space expands its portfolio with ai infrastructure and gpu servers - the des moines register fri, 18 dec 2026"><td>AI 数据中心与电力</td><td><span class="sig-pill sig-pos">偏多 / 扩产或上修</span></td><td><a href="https://news.google.com/rss/articles/CBMizAFBVV95cUxPcy1FaGVCWHZlcjlmMmlOaDFOaTdTWVJOUTBzeFNOVWNyOURxa2pfc2ZEcEtaRTgtaktMZDliM0tqb0VyNE52dm80eHBKanE5MFhwRW84UEROc3l4QXA5aXQ3MnktT0RtNE5UdERyMW11ekw4ajc5TWxzVDhzVlZGSmk5UmVPS0twcUVnY01rTVdZdE9RRDUzYXZZQU9MMnBFMnVMeVFpNDZYM1dGdW10VU1MN19Qanh0SWhZV1RSMlpQVzBaX1RCNFRkMjQ?oc=5" target="_blank" rel="noopener">TS2 Space Expands Its Portfolio with AI Infrastructure and GPU Servers - The Des Moines Register ↗</a></td><td>Fri, 18 Dec 2026</td></tr></tbody>
+      </table>
+    </div>
+    <div class="empty-filter-msg hidden" id="eventsEmptyMsg">当前筛选条件下无匹配事件。</div>
+    
+                </div>
+            </section><section class="section-card" id="sec-2">
+              <h2 class="section-title">二、最新硬件成交与租赁价格监测</h2>
+              <div class="sub-card">
+                  <h3 class="sub-title">2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）</h3>
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>GPU 型号</th><th>可租样本数</th><th>最低价</th><th>中位数</th><th>最高价</th><th>较上周 (WoW)</th><th>较 2026 Q4 基准</th></tr></thead><tbody><tr><td>H100</td><td>8</td><td>$1.74</td><td><strong>$3.19</strong></td><td>$3.49</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+0.1%</span></td></tr><tr><td>H200</td><td>64</td><td>$3.14</td><td><strong>$4.00</strong></td><td>$5.26</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+7.6%</span></td></tr><tr><td>B200</td><td>26</td><td>$7.00</td><td><strong>$7.81</strong></td><td>$9.06</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+3.6%</span></td></tr><tr><td>B300</td><td>18</td><td>$8.99</td><td><strong>$9.81</strong></td><td>$11.25</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-down">-7.3%</span></td></tr><tr><td>RTX 5090</td><td>64</td><td>$0.48</td><td><strong>$0.64</strong></td><td>$1.05</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-flat">n.a.</span></td></tr></tbody></table></div>
+                </div><div class="sub-card">
+                  <h3 class="sub-title">2.2 内存与存储当日现货盘口（DRAMeXchange，USD）</h3>
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>规格</th><th>当日均价</th><th>盘中低–高</th><th>盘口涨跌</th><th>较上周 (WoW)</th><th>较 2026 Q4 基准</th></tr></thead><tbody><tr><td>DDR5 16Gb (2Gx8) 4800/5600</td><td><strong>$51.333</strong></td><td>$35.00–$65.00</td><td><span class="chg chg-down">-1.28 %</span></td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-down">-0.9%</span></td></tr><tr><td>DDR5 16Gb (2Gx8) eTT</td><td><strong>$30.150</strong></td><td>$29.00–$32.00</td><td><span class="chg chg-down">-0.33 %</span></td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-flat">0.0%</span></td></tr><tr><td>DDR4 16Gb (2Gx8) 3200</td><td><strong>$67.000</strong></td><td>$38.00–$95.00</td><td><span class="chg chg-down">-0.74 %</span></td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-flat">n.a.</span></td></tr><tr><td>512Gb TLC</td><td><strong>$10.069</strong></td><td>$8.00–$15.00</td><td><span class="chg chg-down">-20.46 %</span></td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-flat">-0.0%</span></td></tr></tbody></table></div>
+                </div><div class="sub-card">
+                  <h3 class="sub-title">2.3 趋势解读与异动提示</h3>
+                  <ul class="styled-list"><li><strong>GPU 租赁代际价差</strong>：当前 B200 租赁中位数（$7.81/时）约为 H200（$4.00/时）的 <strong>1.95×</strong>，对比两者的 FP8 理论算力比（2.53×），说明 B200 性价比/供需处于具备算力性价比优势区间。</li><li><strong>DRAM 现货水位</strong>：DDR5 16Gb 颗粒当日均价 <strong>$51.333</strong>（盘口 -1.28 %），仍处于 HBM 产能挤占驱动的高位区间，需重点关注 HBM4 良率与扩产对常规 DRAM 供给的持续挤压。</li><li><strong>NAND 闪存现货</strong>：512Gb TLC 晶圆当日均价 <strong>$10.069</strong>（盘口 -20.46 %），较 2026 Q3 峰值（~$19）显著回落，渠道去库存节奏值得持续跟踪。</li><li><strong>HBM 与服务器 CPU 提示</strong>：HBM3e/HBM4 无公开现货盘口（需按季度跟踪 TrendForce/卖方合约 ASP），服务器 CPU（EPYC 9755 / Xeon 6 6980P）建议结合每周定时 Agent 检索分销渠道折扣变化补充解读。</li></ul>
+                </div>
+            </section><section class="section-card exec-section" id="sec-3">
+              <h2 class="section-title">三、本周综合研判（Agent 深度解读）</h2>
+              <ol class="exec-list"><li><div class="ol-head"><strong>2027 算力产能基准维持不变（暂无需下修或上修）</strong>：</div><ul class="sub-list"><li>本周 16 条产业链事件整体呈中性偏分化格局：一方面，Oracle 将原 Microsoft GPU 集群以高出 12% 的价格重新转租，印证一线大集群租赁需求依然坚挺；另一方面，DeepSeek 披露在华为昇腾 950DT 与 NVIDIA GPU 混合训练并显著提升昇腾算子效率，反映中国市场国产替代正在软件栈层面加速，但受限于 HBM 供应瓶颈，暂不改变全球 NVIDIA/AMD 2027 年 <code>1070 万张</code> 实物出货与 <code>8851.8 万张 H200e</code> 年底在用存量的基准预测。</li></ul></li><li><div class="ol-head"><strong>GPU 租赁盘口坚挺，B300 逐步放量</strong>：</div><ul class="sub-list"><li>Vast.ai 实时盘口显示，H100 中位数 <code>$3.19/时</code>（基本持平 Q4 基准）、H200 中位数 <code>$4.00/时</code>（高于 Q4 Neocloud 指数 <code>+7.6%</code>）、B200 中位数 <code>$7.81/时</code>（<code>+3.6%</code>），而 B300 已出现 18 个可租节点，中位数 <code>$9.81/时</code>（较前期 Ornn 结算中位回落 <code>-7.3%</code>），说明 Blackwell Ultra 供给开始向二级云扩散。</li></ul></li><li><div class="ol-head"><strong>存储现货进入高位分化与去库阶段</strong>：</div><ul class="sub-list"><li>DRAMeXchange 当日盘口显示，DDR5 16Gb 虽高位小幅回调（<code>$51.333</code>，<code>-1.28%</code>），仍处于历史极高水位；而 512Gb TLC NAND 晶圆单周大跌 <code>-20.46%</code> 至 <code>$10.069</code>，与 TrendForce 12 月 16 日“DDR5 走弱、NAND 跌幅有望趋缓”以及花旗/摩根大通对 2027 H1 存储见顶的研判相互印证。</li></ul></li></ol>
+            </section>
+
+  <footer>
+    <span>ComputeWatch · 全球算力建设与硬件价格周度追踪</span>
+    <span><a href="../../index.html">← 返回 Agents 研究报告目录</a></span>
+  </footer>
+</div>
+
+<script>
+(function() {
+  const tabs = document.getElementById("eventTopicTabs");
+  const sigSel = document.getElementById("eventSignalFilter");
+  const searchEl = document.getElementById("eventSearchInput");
+  const emptyMsg = document.getElementById("eventsEmptyMsg");
+  if (!tabs) return;
+
+  let activeTopic = "all";
+  let activeSignal = "all";
+  let query = "";
+
+  function applyFilters() {
+    const rows = document.querySelectorAll("#eventsTableBody .event-row");
+    const q = query.trim().toLowerCase();
+    let visible = 0;
+    for (const row of rows) {
+      const okTopic = activeTopic === "all" || row.dataset.topic === activeTopic;
+      const okSig = activeSignal === "all" || row.dataset.signal === activeSignal;
+      const okQ = !q || (row.dataset.search || "").includes(q);
+      const show = okTopic && okSig && okQ;
+      row.classList.toggle("hidden", !show);
+      if (show) visible++;
+    }
+    if (emptyMsg) emptyMsg.classList.toggle("hidden", visible > 0);
+  }
+
+  tabs.addEventListener("click", (ev) => {
+    const btn = ev.target.closest("button[data-topic]");
+    if (!btn) return;
+    activeTopic = btn.dataset.topic;
+    tabs.querySelectorAll(".tab").forEach((b) => b.classList.toggle("active", b === btn));
+    applyFilters();
+  });
+  if (sigSel) {
+    sigSel.addEventListener("change", (ev) => {
+      activeSignal = ev.target.value;
+      applyFilters();
+    });
+  }
+  if (searchEl) {
+    searchEl.addEventListener("input", (ev) => {
+      query = ev.target.value;
+      applyFilters();
+    });
+  }
+})();
+</script>
+</body>
+</html>
