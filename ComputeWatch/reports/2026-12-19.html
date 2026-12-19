@@ -307,6 +307,40 @@
     font-size: 12.5px;
     color: var(--muted);
   }
+  .charts-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+  }
+  .range-tabs {
+    display: inline-flex;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+    background: #fff;
+  }
+  .rtab {
+    cursor: pointer;
+    border: none;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 10px;
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .rtab + .rtab { border-left: 1px solid var(--border); }
+  .rtab.active {
+    background: var(--accent);
+    color: #fff;
+    font-weight: 600;
+  }
+  .charts-footnote {
+    margin-top: 10px;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.55;
+  }
   .baseline-toggle {
     display: inline-flex;
     align-items: center;
@@ -505,12 +539,19 @@
       <div class="charts-head">
         <div>
           <h3 class="sub-title" style="margin:0 0 4px;">周度价格走势折线图（以周为数据点）</h3>
-          <div class="charts-meta">时间跨度：2026-12-19（共 1 周快照，后续每周自动追加数据点连成折线） · 点击图例可显隐曲线并自动重算纵轴</div>
+          <div class="charts-meta">时间跨度：2025-12-20 至 2026-12-19（共 53 周：历史基准插值 52 周 + 实时抓取 1 周） · 点击图例可显隐曲线并自动重算纵轴</div>
         </div>
-        <label class="baseline-toggle">
-          <input type="checkbox" id="toggleQ4Baseline" checked>
-          <span>显示 2026 Q4 基准参考线</span>
-        </label>
+        <div class="charts-controls">
+          <div class="range-tabs" id="chartRangeTabs">
+            <button type="button" class="rtab active" data-weeks="53">近 1 年</button>
+            <button type="button" class="rtab" data-weeks="26">近 6 月</button>
+            <button type="button" class="rtab" data-weeks="13">近 3 月</button>
+          </div>
+          <label class="baseline-toggle">
+            <input type="checkbox" id="toggleQ4Baseline" checked>
+            <span>2026 Q4 基准线</span>
+          </label>
+        </div>
       </div>
       <div class="charts-grid">
         <div class="chart-card">
@@ -530,6 +571,7 @@
           <div class="chart-stage" id="memChartStage"></div>
         </div>
       </div>
+      <div class="charts-footnote">注：2025-12 至 2026-12-12 历史周度数据基于《硬件价格历史基准_2025-2026.xlsx》季度锚点（Silicon Data / SemiAnalysis / Ornn / DRAMeXchange）按周插值回填；2026-12-19 起为每周实时 API 抓取快照（实心大圆点标注）。</div>
     </div><div class="sub-card">
                   <h3 class="sub-title">2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）</h3>
                   <div class="table-wrap"><table class="data-table"><thead><tr><th>GPU 型号</th><th>可租样本数</th><th>最低价</th><th>中位数</th><th>最高价</th><th>较上周 (WoW)</th><th>较 2026 Q4 基准</th></tr></thead><tbody><tr><td>H100</td><td>8</td><td>$1.74</td><td><strong>$3.19</strong></td><td>$3.49</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+0.1%</span></td></tr><tr><td>H200</td><td>64</td><td>$3.14</td><td><strong>$4.00</strong></td><td>$5.26</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+7.6%</span></td></tr><tr><td>B200</td><td>26</td><td>$7.00</td><td><strong>$7.81</strong></td><td>$9.06</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-up">+3.6%</span></td></tr><tr><td>B300</td><td>18</td><td>$8.99</td><td><strong>$9.81</strong></td><td>$11.25</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-down">-7.3%</span></td></tr><tr><td>RTX 5090</td><td>64</td><td>$0.48</td><td><strong>$0.64</strong></td><td>$1.05</td><td><span class="chg chg-flat">n.a.</span></td><td><span class="chg chg-flat">n.a.</span></td></tr></tbody></table></div>
@@ -600,7 +642,7 @@
 })();
 
 (function() {
-  const payload = {"history": [{"date": "2026-12-19", "gpu_h100_median": 3.194, "gpu_h100_min": 1.736, "gpu_h200_median": 4.001, "gpu_h200_min": 3.144, "gpu_b200_median": 7.813, "gpu_b200_min": 7.0, "gpu_b300_median": 9.814, "gpu_rtx5090_median": 0.644, "ddr5_16gb_spot": 51.333, "ddr5_16gb_ett_spot": 30.15, "ddr4_16gb_spot": 67.0, "nand_512gb_tlc_spot": 10.069}], "anchors": {"gpu_h100_median": 3.19, "gpu_h200_median": 3.72, "gpu_b200_median": 7.54, "gpu_b300_median": 10.59, "ddr5_16gb_spot": 51.8, "ddr5_16gb_ett_spot": 30.15, "nand_512gb_tlc_spot": 10.07}};
+  const payload = {"history": [{"date": "2025-12-20", "data_type": "baseline_interp", "gpu_h100_median": 2.25, "gpu_h100_min": null, "gpu_h200_median": 2.85, "gpu_h200_min": null, "gpu_b200_median": 8.2, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 18.5, "ddr5_16gb_ett_spot": 13.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 11.5}, {"date": "2025-12-27", "data_type": "baseline_interp", "gpu_h100_median": 2.3, "gpu_h100_min": null, "gpu_h200_median": 2.837, "gpu_h200_min": null, "gpu_b200_median": 8.001, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 20.188, "ddr5_16gb_ett_spot": 14.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 11.838}, {"date": "2026-01-03", "data_type": "baseline_interp", "gpu_h100_median": 2.35, "gpu_h100_min": null, "gpu_h200_median": 2.825, "gpu_h200_min": null, "gpu_b200_median": 7.802, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 21.875, "ddr5_16gb_ett_spot": 15.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 12.175}, {"date": "2026-01-10", "data_type": "baseline_interp", "gpu_h100_median": 2.4, "gpu_h100_min": null, "gpu_h200_median": 2.812, "gpu_h200_min": null, "gpu_b200_median": 7.604, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 23.562, "ddr5_16gb_ett_spot": 16.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 12.512}, {"date": "2026-01-17", "data_type": "baseline_interp", "gpu_h100_median": 2.45, "gpu_h100_min": null, "gpu_h200_median": 2.8, "gpu_h200_min": null, "gpu_b200_median": 7.405, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 25.25, "ddr5_16gb_ett_spot": 17.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 12.85}, {"date": "2026-01-24", "data_type": "baseline_interp", "gpu_h100_median": 2.5, "gpu_h100_min": null, "gpu_h200_median": 2.788, "gpu_h200_min": null, "gpu_b200_median": 7.206, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 26.938, "ddr5_16gb_ett_spot": 18.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 13.188}, {"date": "2026-01-31", "data_type": "baseline_interp", "gpu_h100_median": 2.55, "gpu_h100_min": null, "gpu_h200_median": 2.775, "gpu_h200_min": null, "gpu_b200_median": 7.008, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 28.625, "ddr5_16gb_ett_spot": 19.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 13.525}, {"date": "2026-02-07", "data_type": "baseline_interp", "gpu_h100_median": 2.6, "gpu_h100_min": null, "gpu_h200_median": 2.763, "gpu_h200_min": null, "gpu_b200_median": 6.809, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 30.312, "ddr5_16gb_ett_spot": 20.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 13.862}, {"date": "2026-02-14", "data_type": "baseline_interp", "gpu_h100_median": 2.65, "gpu_h100_min": null, "gpu_h200_median": 2.75, "gpu_h200_min": null, "gpu_b200_median": 6.61, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 32.0, "ddr5_16gb_ett_spot": 21.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.2}, {"date": "2026-02-21", "data_type": "baseline_interp", "gpu_h100_median": 2.673, "gpu_h100_min": null, "gpu_h200_median": 2.746, "gpu_h200_min": null, "gpu_b200_median": 6.636, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 32.923, "ddr5_16gb_ett_spot": 21.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.377}, {"date": "2026-02-28", "data_type": "baseline_interp", "gpu_h100_median": 2.696, "gpu_h100_min": null, "gpu_h200_median": 2.742, "gpu_h200_min": null, "gpu_b200_median": 6.662, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 33.846, "ddr5_16gb_ett_spot": 22.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.554}, {"date": "2026-03-07", "data_type": "baseline_interp", "gpu_h100_median": 2.719, "gpu_h100_min": null, "gpu_h200_median": 2.738, "gpu_h200_min": null, "gpu_b200_median": 6.688, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 34.769, "ddr5_16gb_ett_spot": 22.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.731}, {"date": "2026-03-14", "data_type": "baseline_interp", "gpu_h100_median": 2.742, "gpu_h100_min": null, "gpu_h200_median": 2.735, "gpu_h200_min": null, "gpu_b200_median": 6.715, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 35.692, "ddr5_16gb_ett_spot": 23.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.908}, {"date": "2026-03-21", "data_type": "baseline_interp", "gpu_h100_median": 2.765, "gpu_h100_min": null, "gpu_h200_median": 2.731, "gpu_h200_min": null, "gpu_b200_median": 6.741, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 36.615, "ddr5_16gb_ett_spot": 23.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.085}, {"date": "2026-03-28", "data_type": "baseline_interp", "gpu_h100_median": 2.788, "gpu_h100_min": null, "gpu_h200_median": 2.727, "gpu_h200_min": null, "gpu_b200_median": 6.767, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 37.538, "ddr5_16gb_ett_spot": 24.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.262}, {"date": "2026-04-04", "data_type": "baseline_interp", "gpu_h100_median": 2.812, "gpu_h100_min": null, "gpu_h200_median": 2.723, "gpu_h200_min": null, "gpu_b200_median": 6.793, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 38.462, "ddr5_16gb_ett_spot": 24.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.438}, {"date": "2026-04-11", "data_type": "baseline_interp", "gpu_h100_median": 2.835, "gpu_h100_min": null, "gpu_h200_median": 2.719, "gpu_h200_min": null, "gpu_b200_median": 6.819, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 39.385, "ddr5_16gb_ett_spot": 25.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.615}, {"date": "2026-04-18", "data_type": "baseline_interp", "gpu_h100_median": 2.858, "gpu_h100_min": null, "gpu_h200_median": 2.715, "gpu_h200_min": null, "gpu_b200_median": 6.845, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 40.308, "ddr5_16gb_ett_spot": 25.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.792}, {"date": "2026-04-25", "data_type": "baseline_interp", "gpu_h100_median": 2.881, "gpu_h100_min": null, "gpu_h200_median": 2.712, "gpu_h200_min": null, "gpu_b200_median": 6.872, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 41.231, "ddr5_16gb_ett_spot": 26.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.969}, {"date": "2026-05-02", "data_type": "baseline_interp", "gpu_h100_median": 2.904, "gpu_h100_min": null, "gpu_h200_median": 2.708, "gpu_h200_min": null, "gpu_b200_median": 6.898, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 42.154, "ddr5_16gb_ett_spot": 26.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.146}, {"date": "2026-05-09", "data_type": "baseline_interp", "gpu_h100_median": 2.927, "gpu_h100_min": null, "gpu_h200_median": 2.704, "gpu_h200_min": null, "gpu_b200_median": 6.924, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 43.077, "ddr5_16gb_ett_spot": 27.0, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.323}, {"date": "2026-05-16", "data_type": "baseline_interp", "gpu_h100_median": 2.95, "gpu_h100_min": null, "gpu_h200_median": 2.7, "gpu_h200_min": null, "gpu_b200_median": 6.95, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 44.0, "ddr5_16gb_ett_spot": 27.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.5}, {"date": "2026-05-23", "data_type": "baseline_interp", "gpu_h100_median": 2.962, "gpu_h100_min": null, "gpu_h200_median": 2.742, "gpu_h200_min": null, "gpu_b200_median": 6.977, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 44.923, "ddr5_16gb_ett_spot": 27.962, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.685}, {"date": "2026-05-30", "data_type": "baseline_interp", "gpu_h100_median": 2.973, "gpu_h100_min": null, "gpu_h200_median": 2.785, "gpu_h200_min": null, "gpu_b200_median": 7.004, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 45.846, "ddr5_16gb_ett_spot": 28.423, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.869}, {"date": "2026-06-06", "data_type": "baseline_interp", "gpu_h100_median": 2.985, "gpu_h100_min": null, "gpu_h200_median": 2.827, "gpu_h200_min": null, "gpu_b200_median": 7.031, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 46.769, "ddr5_16gb_ett_spot": 28.885, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.054}, {"date": "2026-06-13", "data_type": "baseline_interp", "gpu_h100_median": 2.996, "gpu_h100_min": null, "gpu_h200_median": 2.869, "gpu_h200_min": null, "gpu_b200_median": 7.058, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 47.692, "ddr5_16gb_ett_spot": 29.346, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.238}, {"date": "2026-06-20", "data_type": "baseline_interp", "gpu_h100_median": 3.008, "gpu_h100_min": null, "gpu_h200_median": 2.912, "gpu_h200_min": null, "gpu_b200_median": 7.085, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 48.615, "ddr5_16gb_ett_spot": 29.808, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.423}, {"date": "2026-06-27", "data_type": "baseline_interp", "gpu_h100_median": 3.019, "gpu_h100_min": null, "gpu_h200_median": 2.954, "gpu_h200_min": null, "gpu_b200_median": 7.112, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 49.538, "ddr5_16gb_ett_spot": 30.269, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.608}, {"date": "2026-07-04", "data_type": "baseline_interp", "gpu_h100_median": 3.031, "gpu_h100_min": null, "gpu_h200_median": 2.996, "gpu_h200_min": null, "gpu_b200_median": 7.138, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 50.462, "ddr5_16gb_ett_spot": 30.731, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.792}, {"date": "2026-07-11", "data_type": "baseline_interp", "gpu_h100_median": 3.042, "gpu_h100_min": null, "gpu_h200_median": 3.038, "gpu_h200_min": null, "gpu_b200_median": 7.165, "gpu_b200_min": null, "gpu_b300_median": null, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 51.385, "ddr5_16gb_ett_spot": 31.192, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.977}, {"date": "2026-07-18", "data_type": "baseline_interp", "gpu_h100_median": 3.054, "gpu_h100_min": null, "gpu_h200_median": 3.081, "gpu_h200_min": null, "gpu_b200_median": 7.192, "gpu_b200_min": null, "gpu_b300_median": 11.4, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.308, "ddr5_16gb_ett_spot": 31.654, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.162}, {"date": "2026-07-25", "data_type": "baseline_interp", "gpu_h100_median": 3.065, "gpu_h100_min": null, "gpu_h200_median": 3.123, "gpu_h200_min": null, "gpu_b200_median": 7.219, "gpu_b200_min": null, "gpu_b300_median": 11.35, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 53.231, "ddr5_16gb_ett_spot": 32.115, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.346}, {"date": "2026-08-01", "data_type": "baseline_interp", "gpu_h100_median": 3.077, "gpu_h100_min": null, "gpu_h200_median": 3.165, "gpu_h200_min": null, "gpu_b200_median": 7.246, "gpu_b200_min": null, "gpu_b300_median": 11.3, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 54.154, "ddr5_16gb_ett_spot": 32.577, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.531}, {"date": "2026-08-08", "data_type": "baseline_interp", "gpu_h100_median": 3.088, "gpu_h100_min": null, "gpu_h200_median": 3.208, "gpu_h200_min": null, "gpu_b200_median": 7.273, "gpu_b200_min": null, "gpu_b300_median": 11.25, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 55.077, "ddr5_16gb_ett_spot": 33.038, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.715}, {"date": "2026-08-15", "data_type": "baseline_interp", "gpu_h100_median": 3.1, "gpu_h100_min": null, "gpu_h200_median": 3.25, "gpu_h200_min": null, "gpu_b200_median": 7.3, "gpu_b200_min": null, "gpu_b300_median": 11.2, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 56.0, "ddr5_16gb_ett_spot": 33.5, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.9}, {"date": "2026-08-22", "data_type": "baseline_interp", "gpu_h100_median": 3.107, "gpu_h100_min": null, "gpu_h200_median": 3.286, "gpu_h200_min": null, "gpu_b200_median": 7.318, "gpu_b200_min": null, "gpu_b300_median": 11.153, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 55.738, "ddr5_16gb_ett_spot": 33.323, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.778}, {"date": "2026-08-29", "data_type": "baseline_interp", "gpu_h100_median": 3.114, "gpu_h100_min": null, "gpu_h200_median": 3.322, "gpu_h200_min": null, "gpu_b200_median": 7.337, "gpu_b200_min": null, "gpu_b300_median": 11.106, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 55.477, "ddr5_16gb_ett_spot": 33.146, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.656}, {"date": "2026-09-05", "data_type": "baseline_interp", "gpu_h100_median": 3.121, "gpu_h100_min": null, "gpu_h200_median": 3.358, "gpu_h200_min": null, "gpu_b200_median": 7.355, "gpu_b200_min": null, "gpu_b300_median": 11.059, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 55.215, "ddr5_16gb_ett_spot": 32.969, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.533}, {"date": "2026-09-12", "data_type": "baseline_interp", "gpu_h100_median": 3.128, "gpu_h100_min": null, "gpu_h200_median": 3.395, "gpu_h200_min": null, "gpu_b200_median": 7.374, "gpu_b200_min": null, "gpu_b300_median": 11.012, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 54.954, "ddr5_16gb_ett_spot": 32.792, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.411}, {"date": "2026-09-19", "data_type": "baseline_interp", "gpu_h100_median": 3.135, "gpu_h100_min": null, "gpu_h200_median": 3.431, "gpu_h200_min": null, "gpu_b200_median": 7.392, "gpu_b200_min": null, "gpu_b300_median": 10.965, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 54.692, "ddr5_16gb_ett_spot": 32.615, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.289}, {"date": "2026-09-26", "data_type": "baseline_interp", "gpu_h100_median": 3.142, "gpu_h100_min": null, "gpu_h200_median": 3.467, "gpu_h200_min": null, "gpu_b200_median": 7.411, "gpu_b200_min": null, "gpu_b300_median": 10.918, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 54.431, "ddr5_16gb_ett_spot": 32.438, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.167}, {"date": "2026-10-03", "data_type": "baseline_interp", "gpu_h100_median": 3.148, "gpu_h100_min": null, "gpu_h200_median": 3.503, "gpu_h200_min": null, "gpu_b200_median": 7.429, "gpu_b200_min": null, "gpu_b300_median": 10.872, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 54.169, "ddr5_16gb_ett_spot": 32.262, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 18.044}, {"date": "2026-10-10", "data_type": "baseline_interp", "gpu_h100_median": 3.155, "gpu_h100_min": null, "gpu_h200_median": 3.539, "gpu_h200_min": null, "gpu_b200_median": 7.448, "gpu_b200_min": null, "gpu_b300_median": 10.825, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 53.908, "ddr5_16gb_ett_spot": 32.085, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.922}, {"date": "2026-10-17", "data_type": "baseline_interp", "gpu_h100_median": 3.162, "gpu_h100_min": null, "gpu_h200_median": 3.575, "gpu_h200_min": null, "gpu_b200_median": 7.466, "gpu_b200_min": null, "gpu_b300_median": 10.778, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 53.646, "ddr5_16gb_ett_spot": 31.908, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.8}, {"date": "2026-10-24", "data_type": "baseline_interp", "gpu_h100_median": 3.169, "gpu_h100_min": null, "gpu_h200_median": 3.612, "gpu_h200_min": null, "gpu_b200_median": 7.485, "gpu_b200_min": null, "gpu_b300_median": 10.731, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 53.385, "ddr5_16gb_ett_spot": 31.731, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 17.15}, {"date": "2026-10-31", "data_type": "baseline_interp", "gpu_h100_median": 3.176, "gpu_h100_min": null, "gpu_h200_median": 3.648, "gpu_h200_min": null, "gpu_b200_median": 7.503, "gpu_b200_min": null, "gpu_b300_median": 10.684, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 53.123, "ddr5_16gb_ett_spot": 31.554, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 16.5}, {"date": "2026-11-07", "data_type": "baseline_interp", "gpu_h100_median": 3.183, "gpu_h100_min": null, "gpu_h200_median": 3.684, "gpu_h200_min": null, "gpu_b200_median": 7.522, "gpu_b200_min": null, "gpu_b300_median": 10.637, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.862, "ddr5_16gb_ett_spot": 31.377, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.85}, {"date": "2026-11-14", "data_type": "baseline_interp", "gpu_h100_median": 3.19, "gpu_h100_min": null, "gpu_h200_median": 3.72, "gpu_h200_min": null, "gpu_b200_median": 7.54, "gpu_b200_min": null, "gpu_b300_median": 10.59, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.6, "ddr5_16gb_ett_spot": 31.2, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 15.2}, {"date": "2026-11-21", "data_type": "baseline_interp", "gpu_h100_median": 3.19, "gpu_h100_min": null, "gpu_h200_median": 3.755, "gpu_h200_min": null, "gpu_b200_median": 7.575, "gpu_b200_min": null, "gpu_b300_median": 10.492, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.4, "ddr5_16gb_ett_spot": 30.962, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 14.353}, {"date": "2026-11-28", "data_type": "baseline_interp", "gpu_h100_median": 3.19, "gpu_h100_min": null, "gpu_h200_median": 3.79, "gpu_h200_min": null, "gpu_b200_median": 7.61, "gpu_b200_min": null, "gpu_b300_median": 10.395, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.2, "ddr5_16gb_ett_spot": 30.725, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 13.507}, {"date": "2026-12-05", "data_type": "baseline_interp", "gpu_h100_median": 3.19, "gpu_h100_min": null, "gpu_h200_median": 3.825, "gpu_h200_min": null, "gpu_b200_median": 7.645, "gpu_b200_min": null, "gpu_b300_median": 10.297, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 52.0, "ddr5_16gb_ett_spot": 30.488, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 12.66}, {"date": "2026-12-12", "data_type": "baseline_interp", "gpu_h100_median": 3.19, "gpu_h100_min": null, "gpu_h200_median": 3.86, "gpu_h200_min": null, "gpu_b200_median": 7.68, "gpu_b200_min": null, "gpu_b300_median": 10.2, "gpu_rtx5090_median": null, "ddr5_16gb_spot": 51.8, "ddr5_16gb_ett_spot": 30.25, "ddr4_16gb_spot": null, "nand_512gb_tlc_spot": 11.4}, {"date": "2026-12-19", "data_type": "live", "gpu_h100_median": 3.194, "gpu_h100_min": 1.736, "gpu_h200_median": 4.001, "gpu_h200_min": 3.144, "gpu_b200_median": 7.813, "gpu_b200_min": 7.0, "gpu_b300_median": 9.814, "gpu_rtx5090_median": 0.644, "ddr5_16gb_spot": 51.333, "ddr5_16gb_ett_spot": 30.15, "ddr4_16gb_spot": 67.0, "nand_512gb_tlc_spot": 10.069}], "anchors": {"gpu_h100_median": 3.19, "gpu_h200_median": 3.72, "gpu_b200_median": 7.54, "gpu_b300_median": 10.59, "ddr5_16gb_spot": 51.8, "ddr5_16gb_ett_spot": 30.15, "nand_512gb_tlc_spot": 10.07}};
   const history = payload.history || [];
   const anchors = payload.anchors || {};
   if (!history.length) return;
@@ -620,6 +662,13 @@
   ];
 
   const toggleBaselineEl = document.getElementById("toggleQ4Baseline");
+  const rangeTabsEl = document.getElementById("chartRangeTabs");
+  let activeWeeks = 53;
+
+  function getVisibleHistory() {
+    if (!activeWeeks || history.length <= activeWeeks) return history;
+    return history.slice(history.length - activeWeeks);
+  }
 
   function fmtVal(v, decimals) {
     if (v === null || v === undefined || Number.isNaN(v)) return "n.a.";
@@ -650,11 +699,12 @@
     }
 
     function draw() {
+      const data = getVisibleHistory();
       const showBaseline = toggleBaselineEl ? toggleBaselineEl.checked : true;
       const activeSeries = seriesDefs.filter((s) => enabled.has(s.key));
       const vals = [];
       for (const s of activeSeries) {
-        for (const row of history) {
+        for (const row of data) {
           if (row[s.key] !== null && row[s.key] !== undefined) vals.push(Number(row[s.key]));
         }
         if (showBaseline && anchors[s.key] !== undefined) {
@@ -666,7 +716,7 @@
         return;
       }
 
-      const W = 520, H = 260;
+      const W = 520, H = 265;
       const pad = { top: 18, right: 20, bottom: 38, left: 54 };
       const plotW = W - pad.left - pad.right;
       const plotH = H - pad.top - pad.bottom;
@@ -683,9 +733,9 @@
       }
 
       const xFor = (idx) =>
-        history.length === 1
+        data.length === 1
           ? pad.left + plotW / 2
-          : pad.left + (idx / (history.length - 1)) * plotW;
+          : pad.left + (idx / (data.length - 1)) * plotW;
       const yFor = (v) => pad.top + ((maxV - v) / (maxV - minV)) * plotH;
 
       const parts = [];
@@ -702,12 +752,15 @@
       }
 
       // X-axis week labels
-      const maxLabels = 7;
-      const step = Math.max(1, Math.ceil(history.length / maxLabels));
-      for (let i = 0; i < history.length; i++) {
-        if (i % step !== 0 && i !== history.length - 1) continue;
+      const maxLabels = 6;
+      const step = Math.max(1, Math.ceil((data.length - 1) / maxLabels));
+      const spansYears = data.length > 1 && data[0].date.slice(0, 4) !== data[data.length - 1].date.slice(0, 4);
+      for (let i = 0; i < data.length; i++) {
+        const isLast = i === data.length - 1;
+        if (i % step !== 0 && !isLast) continue;
+        if (!isLast && data.length - 1 - i < step * 0.55) continue;
         const x = xFor(i);
-        const dLabel = history[i].date.slice(5); // MM-DD
+        const dLabel = spansYears ? data[i].date.slice(2, 7) : data[i].date.slice(5);
         parts.push(`<line x1="${x.toFixed(1)}" y1="${H - pad.bottom}" x2="${x.toFixed(1)}" y2="${H - pad.bottom + 4}" stroke="#94a3b8" stroke-width="1"/>`);
         parts.push(`<text x="${x.toFixed(1)}" y="${H - pad.bottom + 18}" text-anchor="middle" fill="#4b635e" font-size="11">${dLabel}</text>`);
       }
@@ -725,34 +778,35 @@
       // Hover crosshair guide line
       parts.push(`<line class="hover-guide" x1="0" y1="${pad.top}" x2="0" y2="${H - pad.bottom}" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3 3" style="display:none;"/>`);
 
-      // Series lines & points
+      // Series lines & weekly points
       for (const s of activeSeries) {
         const pts = [];
-        for (let i = 0; i < history.length; i++) {
-          const v = history[i][s.key];
+        for (let i = 0; i < data.length; i++) {
+          const v = data[i][s.key];
           if (v === null || v === undefined) continue;
-          pts.push({ idx: i, x: xFor(i), y: yFor(v), v });
+          pts.push({ idx: i, x: xFor(i), y: yFor(v), v, isLive: data[i].data_type !== "baseline_interp" });
         }
         if (pts.length >= 2) {
           const dStr = pts.map((p) => `${p.x.toFixed(1)},${p.y.toFixed(1)}`).join(" ");
-          parts.push(`<polyline fill="none" stroke="${s.color}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" points="${dStr}"/>`);
+          parts.push(`<polyline fill="none" stroke="${s.color}" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round" points="${dStr}"/>`);
         }
         for (const p of pts) {
-          const r = history.length === 1 ? 5 : 3.6;
-          parts.push(`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r}" fill="${s.color}" stroke="#ffffff" stroke-width="1.5"/>`);
-          if (history.length === 1) {
+          const r = data.length === 1 ? 5 : p.isLive ? 4.0 : (data.length > 30 ? 2.0 : 2.8);
+          const strokeW = p.isLive ? 1.5 : 0.9;
+          parts.push(`<circle cx="${p.x.toFixed(1)}" cy="${p.y.toFixed(1)}" r="${r}" fill="${s.color}" stroke="#ffffff" stroke-width="${strokeW}"/>`);
+          if (data.length === 1) {
             parts.push(`<text x="${(p.x + 9).toFixed(1)}" y="${(p.y + 4).toFixed(1)}" fill="${s.color}" font-size="11" font-weight="600">${s.label} ${fmtVal(p.v, decimals)}</text>`);
           }
         }
       }
 
       // Invisible interactive hit zones per week
-      for (let i = 0; i < history.length; i++) {
+      for (let i = 0; i < data.length; i++) {
         const cx = xFor(i);
-        const sliceW = history.length === 1 ? plotW : plotW / Math.max(1, history.length - 1);
+        const sliceW = data.length === 1 ? plotW : plotW / Math.max(1, data.length - 1);
         const rx = Math.max(pad.left, cx - sliceW / 2);
         const rw = Math.min(W - pad.right, cx + sliceW / 2) - rx;
-        parts.push(`<rect class="hit-zone" data-idx="${i}" x="${rx.toFixed(1)}" y="${pad.top}" width="${Math.max(12, rw).toFixed(1)}" height="${plotH}" fill="transparent" style="cursor:crosshair;"/>`);
+        parts.push(`<rect class="hit-zone" data-idx="${i}" x="${rx.toFixed(1)}" y="${pad.top}" width="${Math.max(8, rw).toFixed(1)}" height="${plotH}" fill="transparent" style="cursor:crosshair;"/>`);
       }
 
       parts.push("</svg>");
@@ -764,22 +818,25 @@
       const tooltip = stage.querySelector(".chart-tooltip");
 
       function showWeek(idx, clientX, clientY) {
-        const row = history[idx];
-        const prev = idx > 0 ? history[idx - 1] : null;
+        const row = data[idx];
+        const prev = idx > 0 ? data[idx - 1] : null;
         const x = xFor(idx);
         guide.setAttribute("x1", x.toFixed(1));
         guide.setAttribute("x2", x.toFixed(1));
         guide.style.display = "block";
 
+        const tag = row.data_type === "baseline_interp" ? "历史基准插值" : "实时抓取";
         const rowsHtml = activeSeries
           .map((s) => {
             const v = row[s.key];
+            if (v === null || v === undefined) return "";
             const wow = prev ? fmtPct(v, prev[s.key]) : "";
             const wowStr = wow ? ` <span style="opacity:0.8">(${wow})</span>` : "";
             return `<div class="tt-row"><span><span class="legend-dot" style="background:${s.color};margin-right:5px;"></span>${s.label}</span><strong>${fmtVal(v, decimals)}${wowStr}</strong></div>`;
           })
+          .filter(Boolean)
           .join("");
-        tooltip.innerHTML = `<div class="tt-date">${row.date}</div>${rowsHtml}`;
+        tooltip.innerHTML = `<div class="tt-date">${row.date} · <span style="font-weight:400;opacity:0.85">${tag}</span></div>${rowsHtml}`;
         tooltip.style.display = "block";
 
         const rect = stage.getBoundingClientRect();
@@ -827,6 +884,16 @@
 
   if (toggleBaselineEl) {
     toggleBaselineEl.addEventListener("change", () => {
+      if (redrawGpu) redrawGpu();
+      if (redrawMem) redrawMem();
+    });
+  }
+  if (rangeTabsEl) {
+    rangeTabsEl.addEventListener("click", (ev) => {
+      const btn = ev.target.closest("button[data-weeks]");
+      if (!btn) return;
+      activeWeeks = Number(btn.dataset.weeks) || 53;
+      rangeTabsEl.querySelectorAll(".rtab").forEach((b) => b.classList.toggle("active", b === btn));
       if (redrawGpu) redrawGpu();
       if (redrawMem) redrawMem();
     });
