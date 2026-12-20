@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-20T04:15:29.461837Z</updated>
+  <updated>2026-12-20T11:06:44.230984Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.html</id>
+    <title>ComputeWatch 周度算力与硬件监测 · 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md" title="Markdown 版本"/>
+    <updated>2026-12-20T11:06:44.230984Z</updated>
+    <published>2026-12-20T11:06:44.230984Z</published>
+    <category term="ComputeWatch" label="算力监测"/>
+    <summary type="text">本周研判：2027 算力产能基准维持不变（暂无需定量修正）；GPU 租赁盘口对比 2025–2026 历史基准显著上台阶，B300 逐步放量收敛溢价；存储现货高位分化：消费级 NAND/DDR5 季节性回吐，HBM4 与企业级 CPU 维持强溢价；Token 产出与 Agent 商业化闭环：开源权重与编程 Agent 主导 86.4%…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html</id>
     <title>InvestCompass 每日观点简报 · 2026-12-20</title>
@@ -396,15 +406,5 @@
     <published>2026-12-04T03:56:04.305Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 3 日 08:00 至 12 月 4 日 08:00 重点：剑桥科技拟15.2亿受让苏州鼎芯20%股权；巴西首场LRCAP储能拍卖批出8.69GWh；欧盟批德奥卢21.2亿欧元eSAF联合援助</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html</id>
-    <title>全球产业突破预警 · 2026-12-03</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.md" title="Markdown 版本"/>
-    <updated>2026-12-03T04:25:14.192Z</updated>
-    <published>2026-12-03T04:25:14.192Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 2 日 08:00 至 12 月 3 日 08:00 重点：HPE首批出货AMD Helios机架AI系统；默克完成113亿美元收购Bio-Techne；Archer完成收购波音旗下Wisk等三项业务</summary>
   </entry>
 </feed>

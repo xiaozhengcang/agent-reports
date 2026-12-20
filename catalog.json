@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-20T04:15:29.461837Z",
+    "updatedAt": "2026-12-20T11:06:44.230984Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 84,
-    "dynamicReports": 41,
+    "totalReports": 85,
+    "dynamicReports": 42,
     "industryResearchReports": 43,
     "latestDate": "2026-12-20",
     "bySource": {
+      "ComputeWatch": 2,
       "InvestCompass": 10,
       "AgentPulse": 5,
       "TechRadar": 22,
-      "ComputeWatch": 1,
       "NasdaqAttribution": 3,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "ComputeWatch:2026-12-20",
+      "source": "ComputeWatch",
+      "type": "compute",
+      "typeLabel": "算力监测",
+      "title": "ComputeWatch 周度算力与硬件监测 · 2026-12-20",
+      "summary": "本周研判：2027 算力产能基准维持不变（暂无需定量修正）；GPU 租赁盘口对比 2025–2026 历史基准显著上台阶，B300 逐步放量收敛溢价；存储现货高位分化：消费级 NAND/DDR5 季节性回吐，HBM4 与企业级 CPU 维持强溢价；Token 产出与 Agent 商业化闭环：开源权重与编程 Agent 主导 86.4%…",
+      "dateKey": "2026-12-20",
+      "generatedAt": "2026-12-20T11:06:44.230984Z",
+      "sizeBytes": 333260,
+      "charCount": 17211,
+      "filename": "2026-12-20.html",
+      "htmlPath": "ComputeWatch/reports/2026-12-20.html",
+      "markdownPath": "ComputeWatch/reports/2026-12-20.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md",
+      "tags": [
+        "ComputeWatch",
+        "算力监测",
+        "2026-12"
+      ]
+    },
     {
       "id": "InvestCompass:2026-12-20",
       "source": "InvestCompass",
