@@ -546,8 +546,8 @@
         </div>
         <div class="charts-controls">
           <div class="range-tabs" id="chartRangeTabs">
-            <button type="button" class="rtab active" data-weeks="210">近 4 年</button>
-            <button type="button" class="rtab" data-weeks="105">近 2 年</button>
+            <button type="button" class="rtab" data-weeks="210">近 4 年</button>
+            <button type="button" class="rtab active" data-weeks="105">近 2 年</button>
             <button type="button" class="rtab" data-weeks="53">近 1 年</button>
             <button type="button" class="rtab" data-weeks="13">近 3 月</button>
           </div>
@@ -664,7 +664,7 @@
 
   const toggleBaselineEl = document.getElementById("toggleQ4Baseline");
   const rangeTabsEl = document.getElementById("chartRangeTabs");
-  let activeWeeks = 210;
+  let activeWeeks = 105;
 
   function getVisibleHistory() {
     if (!activeWeeks || history.length <= activeWeeks) return history;
@@ -894,7 +894,7 @@
     rangeTabsEl.addEventListener("click", (ev) => {
       const btn = ev.target.closest("button[data-weeks]");
       if (!btn) return;
-      activeWeeks = Number(btn.dataset.weeks) || 210;
+      activeWeeks = Number(btn.dataset.weeks) || 105;
       rangeTabsEl.querySelectorAll(".rtab").forEach((b) => b.classList.toggle("active", b === btn));
       if (redrawGpu) redrawGpu();
       if (redrawMem) redrawMem();
