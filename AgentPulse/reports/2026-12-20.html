@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentPulse 每日 Agent 技术与产品突破雷达 · 2026-12-20</title>
+<style>
+  :root {
+    --bg: #f8f7f2;
+    --card: #ffffff;
+    --ink: #162e2c;
+    --muted: #4b635e;
+    --accent: #0f766e;
+    --accent-2: #4f46e5;
+    --accent-soft: #e9f2f0;
+    --border: #ccd7d1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 15px/1.65 system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  }
+  .container {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: clamp(16px, 3.5vw, 40px);
+  }
+  header {
+    border-top: 7px solid var(--accent-2);
+    padding-top: 16px;
+    margin-bottom: 22px;
+  }
+  .kicker {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    font-weight: 700;
+    margin: 0;
+  }
+  h1 {
+    margin: 6px 0 8px;
+    font-size: clamp(24px, 3.8vw, 34px);
+    line-height: 1.22;
+  }
+  .subtitle {
+    color: var(--muted);
+    margin: 0 0 14px;
+    font-size: 14px;
+  }
+  .stats-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .stat-pill {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 4px 12px;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .stat-pill strong { color: var(--accent-2); }
+  .section { margin-bottom: 26px; }
+  .section-title {
+    font-size: 18px;
+    margin: 0 0 12px;
+    padding-left: 10px;
+    border-left: 4px solid var(--accent-2);
+  }
+  .bg-intro-card {
+    background: linear-gradient(180deg, #ffffff 0%, #f7f8ff 100%);
+    border: 1px solid #d4d8f2;
+    border-left: 5px solid var(--accent-2);
+    border-radius: 10px;
+    padding: 18px 22px;
+  }
+  .bg-intro-kicker {
+    font-size: 11.5px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-2);
+    margin-bottom: 6px;
+  }
+  .bg-intro-title {
+    margin: 0 0 10px;
+    font-size: 19px;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  .bg-intro-body p {
+    margin: 0 0 11px;
+    font-size: 14.8px;
+    line-height: 1.8;
+    color: #203431;
+  }
+  .bg-intro-body p:last-child { margin-bottom: 0; }
+  .terms-wrap {
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px dashed #cdd3ee;
+  }
+  .terms-heading {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-2);
+    margin-bottom: 10px;
+  }
+  .terms-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 10px;
+  }
+  .term-item {
+    background: #ffffff;
+    border: 1px solid #e1e5f5;
+    border-radius: 7px;
+    padding: 9px 12px;
+  }
+  .term-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 3px;
+  }
+  .term-expl {
+    font-size: 13px;
+    line-height: 1.65;
+    color: #364e49;
+  }
+  .themes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 520px) {
+    .themes-grid { grid-template-columns: 1fr; }
+  }
+  .theme-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 16px 18px;
+  }
+  .theme-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .theme-card h3 {
+    margin: 0;
+    font-size: 15.5px;
+    line-height: 1.4;
+    color: var(--accent-2);
+  }
+  .theme-body p {
+    margin: 0 0 8px;
+    font-size: 14.2px;
+    line-height: 1.75;
+    color: var(--ink);
+  }
+  .theme-body p:last-child { margin-bottom: 0; }
+  .picks-box {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 18px;
+  }
+  .pick-row {
+    display: flex;
+    gap: 12px;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf1ef;
+  }
+  .pick-row:last-child { border-bottom: none; }
+  .pick-num {
+    flex: 0 0 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--accent-2);
+    color: #fff;
+    font-weight: 700;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  .pick-body { flex: 1; min-width: 0; }
+  .pick-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 4px;
+  }
+  .pick-title {
+    font-weight: 700;
+    color: var(--ink);
+    text-decoration: none;
+  }
+  .pick-title:hover { color: var(--accent-2); text-decoration: underline; }
+  .pick-entity { font-size: 12.5px; color: var(--muted); margin-bottom: 5px; }
+  .pick-why p { margin: 0 0 6px; font-size: 14.2px; line-height: 1.75; color: var(--ink); }
+  .pick-why p:last-child { margin-bottom: 0; }
+  .toolbar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .tab {
+    cursor: pointer;
+    border: 1px solid var(--border);
+    background: #fff;
+    color: var(--muted);
+    padding: 4px 10px;
+    border-radius: 999px;
+    font: inherit;
+    font-size: 12.5px;
+  }
+  .tab:hover { border-color: var(--accent-2); color: var(--ink); }
+  .tab.active {
+    background: var(--accent-2);
+    border-color: var(--accent-2);
+    color: #fff;
+    font-weight: 600;
+  }
+  .sub-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    justify-content: space-between;
+  }
+  .sub-filters select, .sub-filters input {
+    padding: 6px 10px;
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    font: inherit;
+    font-size: 13px;
+    background: #fff;
+    color: var(--ink);
+  }
+  .sub-filters input { min-width: 220px; flex: 1; max-width: 340px; }
+  .track-section { margin-bottom: 26px; }
+  .track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 6px;
+    margin-bottom: 12px;
+  }
+  .track-header h2 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .track-id {
+    display: inline-block;
+    background: var(--ink);
+    color: #fff;
+    font-size: 12px;
+    padding: 1px 7px;
+    border-radius: 4px;
+    vertical-align: middle;
+    margin-right: 4px;
+  }
+  .track-zh { color: var(--muted); font-weight: 500; font-size: 15px; }
+  .track-count { font-size: 13px; color: var(--muted); }
+  .track-desc {
+    margin: -4px 0 14px;
+    font-size: 13.8px;
+    line-height: 1.65;
+    color: var(--muted);
+  }
+  .events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .event-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 18px 20px;
+  }
+  .event-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: 6px;
+  }
+  .event-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .track-chip {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #eef2ff;
+    color: #3730a3;
+  }
+  .sig-pill, .ch-pill, .evo-pill, .score-pill {
+    font-size: 11.5px;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+  }
+  .sig-paradigm { background: #fef2f2; color: #b91c1c; }
+  .sig-eng { background: #ecfdf5; color: #047857; }
+  .sig-product { background: #eff6ff; color: #1d4ed8; }
+  .sig-bench { background: #fefce8; color: #a16207; }
+  .ch-x { background: #111827; color: #fff; }
+  .ch-paper { background: #f3e8ff; color: #6b21a8; }
+  .ch-github { background: #f3f4f6; color: #1f2937; }
+  .ch-blog { background: #e0f2fe; color: #0369a1; }
+  .ch-product { background: #ffedd5; color: #9a3412; }
+  .evo-pill { background: #fef3c7; color: #92400e; }
+  .score-pill { background: #f0fdf4; color: #15803d; border: 1px solid #bbf7d0; }
+  .event-title {
+    margin: 4px 0 4px;
+    font-size: 16.5px;
+    line-height: 1.35;
+  }
+  .event-title a { color: var(--ink); text-decoration: none; }
+  .event-title a:hover { color: var(--accent-2); text-decoration: underline; }
+  .event-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12.5px;
+    color: var(--muted);
+    margin-bottom: 10px;
+  }
+  .detail-stack {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 14px;
+  }
+  .detail-box {
+    background: #fafaf7;
+    border: 1px solid #e6ece8;
+    border-left: 3.5px solid var(--accent);
+    border-radius: 6px;
+    padding: 11px 15px;
+  }
+  .detail-bg {
+    background: #f6f7fe;
+    border-color: #dce0f6;
+    border-left-color: var(--accent-2);
+  }
+  .detail-mech {
+    background: #f6fbf9;
+    border-color: #d7eae3;
+    border-left-color: #0f766e;
+  }
+  .detail-delta {
+    background: #fdfaf5;
+    border-color: #efe3cf;
+    border-left-color: #b45309;
+  }
+  .detail-take {
+    background: #f8fafc;
+    border-color: #dde5ee;
+    border-left-color: #334155;
+  }
+  .detail-label {
+    font-size: 12.5px;
+    font-weight: 700;
+    margin-bottom: 5px;
+  }
+  .label-bg { color: var(--accent-2); }
+  .label-mech { color: #0f766e; }
+  .label-delta { color: #b45309; }
+  .label-take { color: #334155; }
+  .detail-content p {
+    margin: 0 0 8px;
+    font-size: 14.5px;
+    line-height: 1.78;
+    color: #1c2e2c;
+  }
+  .detail-content p:last-child { margin-bottom: 0; }
+  .event-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: center;
+    font-size: 13px;
+  }
+  .primary-link {
+    color: var(--accent-2);
+    font-weight: 600;
+    text-decoration: none;
+  }
+  .rel-link {
+    color: var(--muted);
+    text-decoration: none;
+  }
+  .primary-link:hover, .rel-link:hover { text-decoration: underline; }
+  .empty-tracks-note, .noise-note {
+    background: var(--card);
+    border: 1px dashed var(--border);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 12px;
+  }
+  footer {
+    margin-top: 28px;
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .hidden { display: none !important; }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <p class="kicker">AgentPulse · Harness · Memory · RSI · Post-Training · Continual Learning · Agents</p>
+    <h1>每日 Agent 技术与产品突破雷达 · 2026-12-20</h1>
+    <p class="subtitle">覆盖 A1–A8 八大核心技术赛道（含基础模型训练/后训练/持续学习）+ A9 其它重要动态，融合 X 平台、arXiv、GitHub 与官方工程博客一手信源。</p>
+    <div class="stats-bar">
+      <span class="stat-pill">原始候选 <strong>66</strong></span>
+      <span class="stat-pill">去重后 <strong>36</strong></span>
+      <span class="stat-pill">终审入选 <strong>26</strong></span>
+      <span class="stat-pill">𝕏 平台信源 <strong>5</strong></span>
+      <span class="stat-pill">流水线 <strong>Antigravity 四步漏斗本机版</strong></span>
+    </div>
+  </header>
+
+  <section class="section">
+          <div class="bg-intro-card">
+            <div class="bg-intro-kicker">通俗背景导读 · Report Background</div>
+            <h2 class="bg-intro-title">今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区</h2>
+            <div class="bg-intro-body"><p>把大语言模型比作一颗高速运转的大脑，那么 AI Agent（智能体）就是给这颗大脑装上操作系统的手脚（Harness）、跨会话的笔记本（Memory）、持续自我打磨的闭环（RSI）以及团队协作的调度台（Swarms）。AgentPulse 每日追踪的 9 大赛道，覆盖的正是从底层模型训练、运行时架构到安全评测的完整工程拼图。</p><p>过去一天，行业集中给出了几个非常反直觉、却直击生产痛点的实战答案。第一是“少即是多”：Paradigm 砸下 7.5 万美元实测发现，让 128 个智能体在群聊里互相讨论，反而干不过 4 个“做完就忘、只交接最优解”的短命接力智能体；剑桥与 Google 也用自动化优化器证明，前沿强模型下往往单智能体更省钱更快；与此同时，学术界抓到了上下文压缩诱发无限死锁狂烧 1.32 亿 Token 的真实工程陷阱。第二是“基建与开源下沉”：Prime Intellect 开源了 284B 参数的原生递归语言模型 INTELLECT-4，DeepSeek 公开了 100 PiB 级别专用 KVCache 存储集群 3FS vnext，Liquid AI 让非线性测试时训练跑快 7.3 倍，Hugging Face 则证明 800 条真实终端轨迹比盲目堆合成数据更有效。第三是“安全与生态博弈”：LiteLLM 网关爆出 CVSS 10.0 级高危漏洞敲响集中凭据警钟，而 Anthropic 屏蔽外部预训练辅助请求的决定也在 24 小时内激起了开源社区的 MITNC-1.0 协议反制。</p><p>如果时间紧张，建议先看下方的「今日核心脉络」和「今日必读 Top 突破」建立整体画面；工程架构师可重点精读 A1 运行时防死锁/形式化微内核、A6 接力蜂群与 A9 存储调度；关注模型训练与演化的读者，则不要错过 A3 的 ParaTTT 与 A8 开源后训练专场。</p></div>
+            <div class="terms-wrap">
+                  <div class="terms-heading">今日高频术语白话速查</div>
+                  <div class="terms-grid"><div class="term-item">
+                          <div class="term-name">Relays vs. Swarms（接力范式 vs 群聊蜂群）</div>
+                          <div class="term-expl">传统蜂群像开大型群聊，所有智能体边干边互相发言，容易陷入信息噪声和集体盲从；Relays（接力）则像接力赛，每一棒干净重启上下文，只接过上一棒留下的最好结果继续冲刺，反而花钱更少、突破更快。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">Self-Induced Livelock（自诱发活锁）</div>
+                          <div class="term-expl">智能体在干活时，外围框架会定期把老对话“压缩成摘要”以防塞爆显存；但如果把模型还需要的某份文件内容误压掉了，模型就会反复重读该文件、再次触发压缩、再丢另一份文件，像原地鬼打墙一样烧光上亿 Token。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">Test-Time Training (TTT / 测试时训练)</div>
+                          <div class="term-expl">普通模型上线后权重就冻死了，只能靠上下文窗口硬背；TTT 让模型在推理读入数据的同时，顺手在内部快权重层做几步轻量梯度更新，相当于边看资料边把重点“记进肌肉记忆”。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">RLM（递归语言模型）</div>
+                          <div class="term-expl">一种不把所有大文件都硬塞进聊天上下文的模型工作方式：它直接在持久化 Python 解释器里写代码查文件、把重活外包给子智能体，自己只收回精炼结果，从而突破单窗口长度限制。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">KV Cache 卸载与前缀命中</div>
+                          <div class="term-expl">大模型每轮对话前都要算一遍历史文本的中间状态（KV Cache）。把这些算好的状态存进高速 SSD 集群复用，就能省去大量重复算力、把长对话响应压到毫秒级；反之若随意改写系统提示词前缀，缓存就会瞬间失效。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">Formal Verification（形式化验证微内核）</div>
+                          <div class="term-expl">不同于靠跑测试用例“尽量不出 Bug”，形式化验证是用数学定理严格证明核心状态机在任何异步并发和按键打断下，都绝对不会出现权限越界或竞态错乱。</div>
+                        </div><div class="term-item">
+                          <div class="term-name">GRPO / RLVR（可验证奖励强化学习）</div>
+                          <div class="term-expl">靠代码跑通、测试通过或数学题算对等客观“硬验证结果”来打分的强化学习方法（RLVR），其中 GRPO 通过同一道题多次采样横向对比优劣来更新模型，免去了训练庞大价值模型的开销。</div>
+                        </div></div>
+                </div>
+          </div>
+        </section>
+  <section class="section">
+          <h2 class="section-title">今日核心脉络 · Pulse Themes</h2>
+          <div class="themes-grid"><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>“少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归</h3>
+                    <div class="chips"><span class="track-chip">A1</span><span class="track-chip">A3</span><span class="track-chip">A6</span></div>
+                  </div>
+                  <div class="theme-body"><p>过去一年，行业一度迷信“堆更多 Agent 开群聊”和“保留一切历史摘要”就能自动涌现更高智能，但今日多项一线实证集体敲响了警钟。Paradigm 在花费 7.5 万美元测试 128 个 Agent 后发现，单个 Agent 往往在最初 20 美元后就陷入局部微调锁定，而禁止互相聊天、每次干净清空历史只继承当前最优解的 4-Agent“接力（Relays）”架构，竟以 400 美元击败了 3,481 美元的原生大蜂群。剑桥与 Google 的受控实验进一步印证，在前沿强模型底座上，自动化架构优化器绝大多数时候会主动收敛到单 Agent，以避免多方交接带来的上下文失真与缓存未命中。与此同时，关于“自诱发活锁”的论文证明，不加区分的上下文压缩反而会诱发反复重读文件的死循环。这三项发现共同指出：下一代 Agent 编排的核心壁垒不再是“多而全”，而是精准控制什么时候该清空记忆、何时该隔离单兵、何时该强制止损。</p></div>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode</h3>
+                    <div class="chips"><span class="track-chip">A1</span><span class="track-chip">A4</span><span class="track-chip">A9</span></div>
+                  </div>
+                  <div class="theme-body"><p>当长周期编码与研究智能体日均吞吐迈向万亿级 Token 时，瓶颈正迅速从模型智商转移到传统系统工程的深水区。存储与调度层面，DeepSeek 首次公开了支撑其推理底座的 100 PiB 专用 SSD KV Cache 集群及 3FS vnext 的直接 Chunk-API 客户端，而 NVIDIA Dynamo 1.8.0 则用轻量 Rust Sidecar 替代 Python 调度路径，消除 GIL 锁竞争并在 GB200 上直接榨出 20% 的高并发吞吐。运行时与安全层面，VeriDSH 用 Verus 数学形式化验证了只有千行级别的异步微内核，从根源上杜绝 Ctrl-C 打断时的迟到权限审批竞态；Perplexity 与 Pydantic AI 则分别通过 QuickJS Wasm Code Mode 与延迟能力追加加载，最大限度减少串行工具往返与前缀缓存击穿。Agent 工程正在重演操作系统与数据库早期那场“向底层要确定性和吞吐”的硬核演进。</p></div>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈</h3>
+                    <div class="chips"><span class="track-chip">A8</span><span class="track-chip">A9</span></div>
+                  </div>
+                  <div class="theme-body"><p>开源大模型追赶闭源前沿的战场，今天在后训练配方和生态规则上同时出现剧烈共振。技术侧，Prime Intellect 开源了 284B MoE 的原生递归语言模型 INTELLECT-4 及全套异步 RL 栈，证明开放集群也能训出在长程工程与办公基准上反超闭源竞品的代理底座；Hugging Face 则连发三项重磅实验，既用单一联合 GRPO LoRA 让 Qwen4 无痛适配不同思考强度并省下 21% Token，又用 800 条真实终端轨迹证实“教模型学会深度推理的工作风格”远比堆砌领域语料更重要。但在产业侧，Anthropic 宣布下一代 Opus 将拦截外部预训练研究请求并刻意放缓公开模型 AI 研发能力的进步，迅速在 24 小时内催生了排除 Anthropic 使用权的 MITNC-1.0 开源协议。开源社区正从“单向跟随研究”，走向“配方开源+协议反制”的全面博弈。</p></div>
+                </div><div class="theme-card">
+                  <div class="theme-head">
+                    <h3>记忆合规与边界真实性：从“存得下”转向“删得干净、扛得住环境漂移”</h3>
+                    <div class="chips"><span class="track-chip">A2</span><span class="track-chip">A7</span></div>
+                  </div>
+                  <div class="theme-body"><p>随着 Agent 记忆库和沙箱评测全面进入企业生产评估，两项长期被忽视的“假安全与假智能”隐患在今日集中暴露。记忆层面上，《Losing Track of Sources》实测发现主流开源记忆框架 Graphiti 和 Mem0 在面临单数据源撤回时，分别会出现摘要泄露已删信息（过度保留）和误删其他有效来源支撑事实（过度删减）的致命缺陷；《Retrieval-Augmented Memory Is Not Enough》则从理论上揭穿了基于单调相似度打分的 RAG 记忆天然难以处理“新约定覆盖旧设定”的状态变更。评测与安全层面上，TwinEnv-Bench 证明在干净“温室容器”里拿到 99% 通过率的软件 Agent，一旦遇到真实宿主机配置偏移就会直接腰斩至 48.3%；而 LiteLLM Proxy 曝出的 CVSS 10.0 级凭据读取漏洞，更是给把所有模型 Key 集中放在单一网关上的企业架构敲响了警钟。</p></div>
+                </div></div>
+        </section>
+  <section class="section">
+          <h2 class="section-title">今日必读 Top 5 突破</h2>
+          <div class="picks-box"><div class="pick-row">
+                  <div class="pick-num">1</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A8</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.7</span>
+                      <a class="pick-title" href="https://www.primeintellect.ai/blog/intellect-4" target="_blank" rel="noopener">Prime Intellect 开源 INTELLECT-4（284B MoE / MIT）与 Prime Agent ↗</a>
+                    </div>
+                    <div class="pick-entity">Prime Intellect (@PrimeIntellect)</div>
+                    <div class="pick-why"><p>这是今年少见的全栈透明、MIT 协议开源重磅作品：基于 DeepSeek-V4-Flash-Base 在 456 张 B200 上通过异步强化学习训出原生支持递归写代码调工具与委派子智能体的 284B 底座，在 APEX-Agents 拿到 64.3 分超越闭源同期竞品，同时完整放出训练与验证引擎，直接拉高了开放式长程 Agent 训练的基线。</p></div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">2</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A9</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="score-pill">★ 4.7</span>
+                      <a class="pick-title" href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">DeepSeek 开源 3FS vnext 并首发 15 页系统论文：100 PiB 专用 KVCache 集群 ↗</a>
+                    </div>
+                    <div class="pick-entity">DeepSeek (deepseek-ai/3FS)</div>
+                    <div class="pick-why"><p>长周期 Agent 最大的隐藏账单来自海量历史上下文的重复计算，DeepSeek 首次公开了支撑百亿级 Token 日吞吐的百 PiB 级专用 SSD KVCache 集群实测数据（缓存命中率最高达 97.6%，延迟 14.7 ms），并开源了绕过传统文件系统开销的 Chunk-API 客户端与纠删码架构，是推理与基础设施团队必读的实战蓝图。</p></div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">3</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A6</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.6</span>
+                      <a class="pick-title" href="https://www.paradigm.xyz/writing/swarm-scaling-laws" target="_blank" rel="noopener">Paradigm 发布《Swarm Scaling Laws》与开源 Rust Relay 框架 nanoclimb ↗</a>
+                    </div>
+                    <div class="pick-entity">Paradigm (paradigmxyz/nanoclimb)</div>
+                    <div class="pick-why"><p>花费超 7.5 万美元算力的真实实验直接挑战了“多智能体必须互相沟通协作”的流行直觉：单智能体很早就会陷入自我锁定，而禁止彼此聊天、每次干净清空历史再接力的 4-Agent Relay 架构，仅用 400 美元就击败了 3,481 美元的 128-Agent 原生蜂群，为高难研究与优化任务提供了全新的调度铁律。</p></div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">4</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A3</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      <span class="score-pill">★ 4.5</span>
+                      <a class="pick-title" href="https://www.liquid.ai/blog/parattt-parallelizing-test-time-training-layers-with-deep-memories" target="_blank" rel="noopener">Liquid AI 发布 ParaTTT：块级并行化 Test-Time Training 实现 7.3× 加速 ↗</a>
+                    </div>
+                    <div class="pick-entity">Liquid AI</div>
+                    <div class="pick-why"><p>用神经网络快权重充当在线记忆的 TTT 层一直因为必须按词元串行做梯度更新、训练慢到无法扩量而受阻。ParaTTT 用块级不动点迭代在训练期实现并行加速 7.3 倍，同时推理期仍保留零额外开销的逐词元实时适应能力，在长文档信息召回上超越了 Mamba-2 等线性循环方案。</p></div>
+                  </div>
+                </div><div class="pick-row">
+                  <div class="pick-num">5</div>
+                  <div class="pick-body">
+                    <div class="pick-top">
+                      <span class="track-chip">A4</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="score-pill">★ 4.4</span>
+                      <a class="pick-title" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google DeepMind 发布 Gemini Helium：高频工具调用与并行 Coding Subagents 专用模型 ↗</a>
+                    </div>
+                    <div class="pick-entity">Google DeepMind (@GoogleDeepMind)</div>
+                    <div class="pick-why"><p>相比一味拉高基准极限，Gemini Helium 更瞄准实际编程流水线里最头疼的两件事——啰嗦试错与成本失控。它在保持同等智能的前提下砍掉超过 40% 输出 Token、编程成本降 20%–30%，大幅抑制未请求的冗余操作，并于发布当日同步接入 Antigravity、GitHub Copilot 与 OpenCode，立即可用于生产。</p></div>
+                  </div>
+                </div></div>
+        </section>
+
+  <div class="toolbar">
+    <div class="tabs" id="trackTabs"><button class="tab active" data-track="all">全部赛道 (26)</button><button class="tab" data-track="A1">A1 编排骨架与运行时 (6)</button><button class="tab" data-track="A2">A2 记忆与持续状态 (4)</button><button class="tab" data-track="A3">A3 递归自我改进与自演化 (2)</button><button class="tab" data-track="A4">A4 编程与研发智能体 (2)</button><button class="tab" data-track="A5">A5 操作型与通用/垂直 Agent (0)</button><button class="tab" data-track="A6">A6 多智能体与群体协作 (2)</button><button class="tab" data-track="A7">A7 评测、可观测性与安全 (2)</button><button class="tab" data-track="A8">A8 基础模型训练、后训练与持续学习 (5)</button><button class="tab" data-track="A9">A9 其它重要动态 (3)</button></div>
+    <div class="sub-filters">
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <select id="signalFilter">
+          <option value="all">全部信号标签</option>
+          <option value="paradigm_shift">🔥 范式突破</option>
+          <option value="engineering_pattern">🛠️ 工程最佳实践</option>
+          <option value="product_milestone">🚀 产品与开源里程碑</option>
+          <option value="benchmark_sota">📊 评测与基准刷新</option>
+        </select>
+        <select id="channelFilter">
+          <option value="all">全部信源渠道</option>
+          <option value="x">𝕏 X 平台</option>
+          <option value="paper">📄 论文/报告</option>
+          <option value="github">💻 GitHub</option>
+          <option value="blog">✍️ 工程博客</option>
+          <option value="product">🚀 产品发布</option>
+        </select>
+      </div>
+      <input type="search" id="searchInput" placeholder="搜索项目、技术关键词、@handle...">
+    </div>
+  </div>
+
+  <main id="tracksContainer">
+    <section class="track-section" data-track-section="A1">
+              <div class="track-header">
+                <h2><span class="track-id">A1</span> Agent Harness &amp; Runtime <span class="track-zh">· 编排骨架与运行时</span></h2>
+                <span class="track-count">6 条突破</span>
+              </div>
+              <p class="track-desc">相当于智能体的“操作系统与工作台”——负责管理上下文、连接外部工具（如 MCP）、提供安全沙箱以及长任务断点恢复。</p>
+              <div class="events-list"><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="paper" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 论文《self-induced livelock in llm agent harnesses》：揭示上下文压缩诱发 1.32 亿 token 死锁循环 xin xu, yuxiang liu, yang liu, jiayu lu 几乎所有长周期编程或研究 agent 为了防止对话历史塞满模型上下文窗口，都会内置一个“自动压缩（compaction）”开关：一旦 token 数逼近上限，就把早期的工具输出或文件读取内容折叠成简短摘要。但很多一线开发者在后台跑任务时都遇到过诡异现象——agent 明明把相关文件都读过一遍了，却卡在原地一遍遍重复读文件，迟迟不肯动手写代码。 这篇论文把这种常见故障正式定性为“自诱发活锁（self-induced livelock）”，并揭示它不是模型变笨，而是外部 harness 的结构性死循环：当压缩器删掉或模糊了早期读过的关键文件细节后，模型发现信息不全只好重新读取该文件，而这次新读取又把上下文推过压缩阈值，触发新一轮压缩把刚读的另一份文件挤掉。研究团队甚至用纯粹确定性的死脚本复现了同样的死锁，并成功在测试前预测了 62 组新配置中的 60 组表现；在 6 个开源框架的实测中，hermes 单次失控竟白白烧掉 1.32 亿输入 token 仍无果，而分析 20 个开源仓库的 6,011 条 issue 后发现循环故障占比自 2025 年以来翻倍以上。为此，作者设计了一套仅追踪“工具调用组合与有效新文本是否增长”的轻量监控器。 过去遇到死锁大家通常怪罪模型能力不够，或者简单粗暴地设置最大步数强行中止（容易误杀正常的长任务）。新方案在独立测试集上精准抓出 48/48 个死锁循环的同时做到 48/48 正常任务零误杀，把无效循环阶段的 token 浪费直接削减 86.8% 至 99.8%。其局限在于目前主要针对文件读取和重复工具参数场景有效，对语义层面的反复兜圈子仍需结合高层任务进度评估。 任何在生产环境开启了滑动窗口或自动摘要压缩的 agent 系统，都不应只用固定步数上限兜底，而应立刻在 runtime 层接入“状态未推进检测”（例如同一组文件重复读取但未产生新编辑动作），同时对模型主动标记为工作集的文件赋予压缩豁免权。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.29384" target="_blank" rel="noopener">论文《Self-Induced Livelock in LLM Agent Harnesses》：揭示上下文压缩诱发 1.32 亿 Token 死锁循环 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>几乎所有长周期编程或研究 Agent 为了防止对话历史塞满模型上下文窗口，都会内置一个“自动压缩（Compaction）”开关：一旦 Token 数逼近上限，就把早期的工具输出或文件读取内容折叠成简短摘要。但很多一线开发者在后台跑任务时都遇到过诡异现象——Agent 明明把相关文件都读过一遍了，却卡在原地一遍遍重复读文件，迟迟不肯动手写代码。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>这篇论文把这种常见故障正式定性为“自诱发活锁（Self-Induced Livelock）”，并揭示它不是模型变笨，而是外部 Harness 的结构性死循环：当压缩器删掉或模糊了早期读过的关键文件细节后，模型发现信息不全只好重新读取该文件，而这次新读取又把上下文推过压缩阈值，触发新一轮压缩把刚读的另一份文件挤掉。研究团队甚至用纯粹确定性的死脚本复现了同样的死锁，并成功在测试前预测了 62 组新配置中的 60 组表现；在 6 个开源框架的实测中，Hermes 单次失控竟白白烧掉 1.32 亿输入 Token 仍无果，而分析 20 个开源仓库的 6,011 条 Issue 后发现循环故障占比自 2025 年以来翻倍以上。为此，作者设计了一套仅追踪“工具调用组合与有效新文本是否增长”的轻量监控器。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>过去遇到死锁大家通常怪罪模型能力不够，或者简单粗暴地设置最大步数强行中止（容易误杀正常的长任务）。新方案在独立测试集上精准抓出 48/48 个死锁循环的同时做到 48/48 正常任务零误杀，把无效循环阶段的 Token 浪费直接削减 86.8% 至 99.8%。其局限在于目前主要针对文件读取和重复工具参数场景有效，对语义层面的反复兜圈子仍需结合高层任务进度评估。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>任何在生产环境开启了滑动窗口或自动摘要压缩的 Agent 系统，都不应只用固定步数上限兜底，而应立刻在 Runtime 层接入“状态未推进检测”（例如同一组文件重复读取但未产生新编辑动作），同时对模型主动标记为工作集的文件赋予压缩豁免权。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.29384" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://x.com/dair_ai/status/2133945640183029857" target="_blank" rel="noopener">DAIR.AI X 推荐 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="paradigm_shift" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 veridsh 开源（show hn）：用 verus 形式化验证异步微内核消除 agent 迟到权限审批竞态 vharness/veridsh 在命令行里跑并发编程 agent 时有个极易被忽略的危险时刻：模型同时申请运行三条危险命令，系统弹出审批框，用户看到一半觉得不对劲按下 ctrl-c 取消；但如果异步回调通道没设计严密，之前点过的“允许”或迟到到达的审批回执仍可能穿过消息队列，在会话已经被取消后把本地文件改得面目全非。传统框架靠人工补写异步锁和单元测试，面对复杂并发状态极易漏网。 veridsh 把这套“先有数学证明再跑业务”的微内核架构直接落地到了 deepseek harness（dsh）和 pi 两款真实框架上（构建出 veridsh 与 veripi）。它的核心思路非常干脆：把决定会话生命周期、工具授权和取消语义的“控制状态机”彻底剥离出来，放进一个极其紧凑的 rust 单会话微内核里，并用形式化验证工具 verus 在数学上严格证明它满足完整的运行到结束因果一致性和中断安全性；而耗时的网络请求、终端 i/o 等脏活全部留在外部非验证主机进程里异步执行。一旦用户取消任务，微内核的因果栅栏就会无条件拦截一切迟到审批，并保留已完成的结果和明确的取消标记。 传统 agent 运行时把状态控制、异步事件循环和 i/o 杂糅在同个框架层，修了一个竞态又会冒出另一个。veridsh 不仅跑通了全部 17,719 项上游原有测试、拦截了全部 63 种人工构造的中断故障场景，经回溯审计还能直接阻断 pi 和 dsh 历史上 846 个真实 bug 中的 440 个（占比 52.0%），而付出的代价仅为每轮约 1 毫秒延迟（端到端开销不到 0.5%）。代价则是每次修改核心状态迁移规约都需要维护 verus 证明脚本，对团队的形式化验证功底有一定门槛。 搭建高权限本地执行或云端沙箱底座的团队，完全可以借鉴这种“核心状态机微内核化 + 外围 i/o 全异步剥离”的分层思想；即便暂不引入 verus 证明，将权限审批凭证与严格单调递增的回合纪元（epoch id）绑定，也能低成本堵住大半并发越权隐患。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/vharness/veriDSH" target="_blank" rel="noopener">VeriDSH 开源（Show HN）：用 Verus 形式化验证异步微内核消除 Agent 迟到权限审批竞态 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>vharness/veriDSH</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>在命令行里跑并发编程 Agent 时有个极易被忽略的危险时刻：模型同时申请运行三条危险命令，系统弹出审批框，用户看到一半觉得不对劲按下 Ctrl-C 取消；但如果异步回调通道没设计严密，之前点过的“允许”或迟到到达的审批回执仍可能穿过消息队列，在会话已经被取消后把本地文件改得面目全非。传统框架靠人工补写异步锁和单元测试，面对复杂并发状态极易漏网。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>VeriDSH 把这套“先有数学证明再跑业务”的微内核架构直接落地到了 DeepSeek Harness（dsh）和 Pi 两款真实框架上（构建出 veriDSH 与 veriPi）。它的核心思路非常干脆：把决定会话生命周期、工具授权和取消语义的“控制状态机”彻底剥离出来，放进一个极其紧凑的 Rust 单会话微内核里，并用形式化验证工具 Verus 在数学上严格证明它满足完整的运行到结束因果一致性和中断安全性；而耗时的网络请求、终端 I/O 等脏活全部留在外部非验证主机进程里异步执行。一旦用户取消任务，微内核的因果栅栏就会无条件拦截一切迟到审批，并保留已完成的结果和明确的取消标记。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>传统 Agent 运行时把状态控制、异步事件循环和 I/O 杂糅在同个框架层，修了一个竞态又会冒出另一个。VeriDSH 不仅跑通了全部 17,719 项上游原有测试、拦截了全部 63 种人工构造的中断故障场景，经回溯审计还能直接阻断 Pi 和 dsh 历史上 846 个真实 Bug 中的 440 个（占比 52.0%），而付出的代价仅为每轮约 1 毫秒延迟（端到端开销不到 0.5%）。代价则是每次修改核心状态迁移规约都需要维护 Verus 证明脚本，对团队的形式化验证功底有一定门槛。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>搭建高权限本地执行或云端沙箱底座的团队，完全可以借鉴这种“核心状态机微内核化 + 外围 I/O 全异步剥离”的分层思想；即便暂不引入 Verus 证明，将权限审批凭证与严格单调递增的回合纪元（Epoch ID）绑定，也能低成本堵住大半并发越权隐患。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/vharness/veriDSH" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://news.ycombinator.com/item?id=50950847" target="_blank" rel="noopener">Show HN 讨论 ↗</a><a class="rel-link" href="https://arxiv.org/abs/2612.20556" target="_blank" rel="noopener">关联论文 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="product_milestone" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 mcp python sdk v2.4.0 发布：内置 oauth 客户端、agent skills 安全分发与双向 middleware modelcontextprotocol/python-sdk 如果把 mcp（model context protocol）比作 ai 连接外部工具的 usb-c 接口，过去一年里大家虽然都接入了它，但在 python 生态里还缺三块关键拼图：每接一个企业服务都要自己从头手写 oauth 登录鉴权、各家的 skill.md 技能包缺乏标准安全的远程分发通道，以及缺少在协议层统一拦截日志、审计和改写请求的中间件机制。 mcp 官方发布的 python sdk v2.4.0 一次性补齐了这三块标准能力。首先，内置全新 mcp.client.oauth 模块，直接提供桌面端 browserauth、多用户 web 端 oauthapp、服务间 clientcredentialsauth 及 bearerauth 四类开箱即用的认证器，自动接管浏览器回调、token 持久存储与权限作用域动态升级。其次，首次以试验性标准落地 sep-2640 agent skills 扩展：服务端可以通过 skill:// uri 暴露技能包，客户端 skillsclientextension 下载时强制校验文件大小与 sha-256 哈希指纹，防范技能包被中途篡改投毒。最后，引入基于 sep-3371 的双向 middleware 架构，无论客户端还是服务端都可以用钩子优雅拦截 on_call_tool 等关键链路。 在此之前，开发者往往要把鉴权逻辑硬编码进业务工具里，或者直接靠 git clone/curl 裸拉远程技能脚本，既繁琐又极易踩中供应链安全雷区。v2.4.0 把 oauth、哈希校验和中间件全部收编进官方 sdk 规范，大幅降低多租户企业工具链的接入成本；但需注意其中 agent skills 扩展目前仍标记为 provisional（暂行规范），且 sdk 正式放弃了对 python 3.10 的支持。 正在构建企业级 mcp server 或多租户 agent 平台的 python 团队，建议尽快规划升级至 v2.4.0，用内置 oauth 与 middleware 替换自研鉴权胶水代码，并将技能目录的分发迁移到带 sha-256 校验的 skill:// 协议上。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0" target="_blank" rel="noopener">MCP Python SDK v2.4.0 发布：内置 OAuth 客户端、Agent Skills 安全分发与双向 Middleware ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>modelcontextprotocol/python-sdk</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>如果把 MCP（Model Context Protocol）比作 AI 连接外部工具的 USB-C 接口，过去一年里大家虽然都接入了它，但在 Python 生态里还缺三块关键拼图：每接一个企业服务都要自己从头手写 OAuth 登录鉴权、各家的 SKILL.md 技能包缺乏标准安全的远程分发通道，以及缺少在协议层统一拦截日志、审计和改写请求的中间件机制。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>MCP 官方发布的 Python SDK v2.4.0 一次性补齐了这三块标准能力。首先，内置全新 mcp.client.oauth 模块，直接提供桌面端 BrowserAuth、多用户 Web 端 OAuthApp、服务间 ClientCredentialsAuth 及 BearerAuth 四类开箱即用的认证器，自动接管浏览器回调、Token 持久存储与权限作用域动态升级。其次，首次以试验性标准落地 SEP-2640 Agent Skills 扩展：服务端可以通过 skill:// URI 暴露技能包，客户端 SkillsClientExtension 下载时强制校验文件大小与 SHA-256 哈希指纹，防范技能包被中途篡改投毒。最后，引入基于 SEP-3371 的双向 Middleware 架构，无论客户端还是服务端都可以用钩子优雅拦截 on_call_tool 等关键链路。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>在此之前，开发者往往要把鉴权逻辑硬编码进业务工具里，或者直接靠 git clone/curl 裸拉远程技能脚本，既繁琐又极易踩中供应链安全雷区。v2.4.0 把 OAuth、哈希校验和中间件全部收编进官方 SDK 规范，大幅降低多租户企业工具链的接入成本；但需注意其中 Agent Skills 扩展目前仍标记为 provisional（暂行规范），且 SDK 正式放弃了对 Python 3.10 的支持。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>正在构建企业级 MCP Server 或多租户 Agent 平台的 Python 团队，建议尽快规划升级至 v2.4.0，用内置 OAuth 与 Middleware 替换自研鉴权胶水代码，并将技能目录的分发迁移到带 SHA-256 校验的 skill:// 协议上。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="product_milestone" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 anthropic 开启 self-hosted managed agents 私测并发布 claude code v2.1.353：本地 vpc 托管与隐藏 app 工具 anthropic (@claudedevs / anthropics/claude-code) 企业客户采用托管型云端编程与办公 agent 时，最大的合规卡点始终是“我的代码仓库、数据库和运行沙箱能不能完全不离开自己的私有云（vpc）”，同时只把模型推理请求发给大模型厂商；而在开发者端，随着 mcp 接入的工具越来越多，界面级辅助交互和复杂命令的防误删护栏也变得越来越重要。 12 月 18 日 anthropic 双线推进企业托管与 cli 能力演进：一方面在 x 平台宣布启动 self-hosted claude managed agents 私有测试，允许企业将完整的智能体会话、状态存储与执行沙箱全部留在自建内网或私有 vpc 中，仅通过出站加密的 mcp 隧道与外部模型层安全通信，并将 claude code projects 的单项目存储容量上限一口气扩大 5 倍至 50 gb；另一方面在开源 claude code v2.1.353 中，将 mcp server 提供的 skills 正式转正为 ga，新增对模型上下文完全不可见的隐藏 app 工具调用（asapp: true，用于前端 ui 直接调工具而不污染模型推理窗口），同时让自动模式全面接管 permissions.deny 规则，并修复了中断恢复后 /rewind 可能误删文件的严重隐患。 相较此前只能把代码和环境托管在官方云端或自己从零维护整套编排栈，self-hosted managed agents 打通了“官方级长程托管编排 + 数据零出域”的折中路径；而把 ui 交互类 mcp 工具从模型上下文里彻底隐藏，也避免了界面状态频繁刷屏挤占有效推理空间。不过自托管架构目前仍处私测阶段，且核心模型推理依然需要出站连接 anthropic 服务。 金融、政企等强合规研发团队可提前申请 self-hosted managed agents 评估混合部署模式；独立构建 mcp 应用的开发者则可立即利用 app-only 隐藏工具机制，把纯 ui 刷新请求从 llm 上下文中剥离，省下大量冗余 token。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener">Anthropic 开启 Self-Hosted Managed Agents 私测并发布 Claude Code v2.1.353：本地 VPC 托管与隐藏 App 工具 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Anthropic (@ClaudeDevs / anthropics/claude-code)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>企业客户采用托管型云端编程与办公 Agent 时，最大的合规卡点始终是“我的代码仓库、数据库和运行沙箱能不能完全不离开自己的私有云（VPC）”，同时只把模型推理请求发给大模型厂商；而在开发者端，随着 MCP 接入的工具越来越多，界面级辅助交互和复杂命令的防误删护栏也变得越来越重要。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>12 月 18 日 Anthropic 双线推进企业托管与 CLI 能力演进：一方面在 X 平台宣布启动 Self-Hosted Claude Managed Agents 私有测试，允许企业将完整的智能体会话、状态存储与执行沙箱全部留在自建内网或私有 VPC 中，仅通过出站加密的 MCP 隧道与外部模型层安全通信，并将 Claude Code Projects 的单项目存储容量上限一口气扩大 5 倍至 50 GB；另一方面在开源 Claude Code v2.1.353 中，将 MCP Server 提供的 Skills 正式转正为 GA，新增对模型上下文完全不可见的隐藏 App 工具调用（asApp: true，用于前端 UI 直接调工具而不污染模型推理窗口），同时让自动模式全面接管 permissions.deny 规则，并修复了中断恢复后 /rewind 可能误删文件的严重隐患。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>相较此前只能把代码和环境托管在官方云端或自己从零维护整套编排栈，Self-Hosted Managed Agents 打通了“官方级长程托管编排 + 数据零出域”的折中路径；而把 UI 交互类 MCP 工具从模型上下文里彻底隐藏，也避免了界面状态频繁刷屏挤占有效推理空间。不过自托管架构目前仍处私测阶段，且核心模型推理依然需要出站连接 Anthropic 服务。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>金融、政企等强合规研发团队可提前申请 Self-Hosted Managed Agents 评估混合部署模式；独立构建 MCP 应用的开发者则可立即利用 App-only 隐藏工具机制，把纯 UI 刷新请求从 LLM 上下文中剥离，省下大量冗余 Token。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/anthropics/claude-code/releases/tag/v2.1.353" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://x.com/ClaudeDevs/status/2134007389573517371" target="_blank" rel="noopener">X 官宣 Self-Hosted Managed Agents ↗</a><a class="rel-link" href="https://x.com/ClaudeDevs/status/2134024462140101030" target="_blank" rel="noopener">X 官宣 50GB Projects ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="x" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 openai 披露 chatgpt intelligent ui 隔离 js 沙箱运行时与 codex 性能优化实战 openai (@openaidevs) 生成式 ui（generative ui）正成为 agent 交互的新标配——模型不再只吐出一大段纯文字，而是随手画出一个可拖拽的计算器、对比表格或交互图表。但让大模型动态写代码并在亿级用户的手机和浏览器里即时运行，稍有不慎就会引入跨站脚本攻击或把后端算力拖垮。 openai 工程团队在 x 平台上公开拆解了 chatgpt 为每条回复即时生成“intelligent ui”背后的运行时架构：模型现场生成的界面脚本并不会直接丢给宿主页面，而是被放进一个独立的隔离 javascript 沙箱中执行，再由运行时桥接渲染成顺滑的原生移动端界面组件；这套沙箱在上线前专门经过了内部 daybreak 自动化红队模型的持续渗透对抗测试。性能方面，初版运行时上线时曾让服务端承受超过 2 倍的额外 cpu 开销，工程团队随后直接动用并行运行的 codex 智能体做全链路性能剖析（profiling）和热点重构，最终把这部分额外 cpu 占用一路压低到个位数百分比；此外在实时多模态侧，api 也配套给出了异步委派外部 agent harness 的标准化指南。 早期很多生成式 ui 方案要么只能拼装有限的几个死板卡片模板（灵活性差），要么直接用 iframe 粗暴套网页（移动端体验割裂且启动慢）。openai 用“隔离 js 沙箱 + 原生视图桥接 + ai 辅助底层性能调优”的组合，证明了高自由度即时 ui 也能在海量并发下把基础设施税压到极低；但其红队与桥接运行时均为闭源内部栈，外部团队无法直接复用代码。 在产品里探索动态 ui 或前端微应用生成的团队，务必把模型产出代码与宿主权限域做沙箱级强隔离，并把“用编码 agent 持续做 profiling 消除运行时胶水开销”纳入常规工程迭代流程。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-x">𝕏 X 平台</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.8</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://x.com/OpenAIDevs/status/2133972239900897707" target="_blank" rel="noopener">OpenAI 披露 ChatGPT Intelligent UI 隔离 JS 沙箱运行时与 Codex 性能优化实战 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>OpenAI (@OpenAIDevs)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>生成式 UI（Generative UI）正成为 Agent 交互的新标配——模型不再只吐出一大段纯文字，而是随手画出一个可拖拽的计算器、对比表格或交互图表。但让大模型动态写代码并在亿级用户的手机和浏览器里即时运行，稍有不慎就会引入跨站脚本攻击或把后端算力拖垮。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>OpenAI 工程团队在 X 平台上公开拆解了 ChatGPT 为每条回复即时生成“Intelligent UI”背后的运行时架构：模型现场生成的界面脚本并不会直接丢给宿主页面，而是被放进一个独立的隔离 JavaScript 沙箱中执行，再由运行时桥接渲染成顺滑的原生移动端界面组件；这套沙箱在上线前专门经过了内部 Daybreak 自动化红队模型的持续渗透对抗测试。性能方面，初版运行时上线时曾让服务端承受超过 2 倍的额外 CPU 开销，工程团队随后直接动用并行运行的 Codex 智能体做全链路性能剖析（Profiling）和热点重构，最终把这部分额外 CPU 占用一路压低到个位数百分比；此外在实时多模态侧，API 也配套给出了异步委派外部 Agent Harness 的标准化指南。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>早期很多生成式 UI 方案要么只能拼装有限的几个死板卡片模板（灵活性差），要么直接用 iframe 粗暴套网页（移动端体验割裂且启动慢）。OpenAI 用“隔离 JS 沙箱 + 原生视图桥接 + AI 辅助底层性能调优”的组合，证明了高自由度即时 UI 也能在海量并发下把基础设施税压到极低；但其红队与桥接运行时均为闭源内部栈，外部团队无法直接复用代码。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>在产品里探索动态 UI 或前端微应用生成的团队，务必把模型产出代码与宿主权限域做沙箱级强隔离，并把“用编码 Agent 持续做 Profiling 消除运行时胶水开销”纳入常规工程迭代流程。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://x.com/OpenAIDevs/status/2133972239900897707" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://x.com/OpenAIDevs/status/2133972228052074998" target="_blank" rel="noopener">X 原帖线程首条 ↗</a><a class="rel-link" href="https://developers.openai.com/api/docs/guides/live-delegation" target="_blank" rel="noopener">GPT-Live-1.2 异步委派文档 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A1" data-signal="engineering_pattern" data-channel="github" data-search="a1 agent harness &amp; runtime 编排骨架与运行时 pydantic ai v2.83.0 发布：延迟能力加载保活 prefix cache 与 hatchet 持久化挂起 pydantic/pydantic-ai 开发生产级 agent 时有两个极其隐蔽的“烧钱和崩溃点”：一是当对话进行到一半需要临时加载新插件或新技能时，如果直接把新指令插回最前面的系统提示词（system prompt），整段历史上下文的 kv 前缀缓存（prefix cache）就会瞬间失效重算；二是长任务中途需要等人类审批时，如果进程一直挂在内存里不释放，服务器一重启任务就全丢了。 pydantic ai 最新发布的 v2.83.0 针对这两个工程痛点给出了非常干净的框架级方案。首先，引入了延迟能力组（deferred capability group）与 instructionpart(on_change=&#x27;append&#x27;) 机制：当任务中途动态启用新能力或新工具集时，框架不会去改动开头的系统提示词，而是把新增指令按追加模式放在对话尾部，从而死死保住前面几万 token 的 prefix cache 命中率。其次，正式把 askuser（人工提问）和 handledeferredtoolcalls（延迟工具审批）接入了 hatchet 持久化执行引擎，允许 agent 在等待人类拍板时把状态彻底序列化落盘休眠、等收到回调再无缝唤醒；同时新增全套护栏决策遥测 span，统一追踪防死循环、工具预算、提示词注入拦截等安全事件。 相较许多框架把动态技能注入做成硬拼字符串、或者只在内存里做简单异步等待，pydantic ai v2.83.0 把“缓存亲和性”和“持久化中断恢复”做成了开箱即用的一等公民能力；不过其持久化挂起能力目前强依赖外部编排引擎（如 hatchet 或 temporal 等支持重放的工作流底座），单机轻量脚本仍需自行对接状态存储。 正在做动态 skill 加载或 mcp 工具按需挂载的工程师，可以立刻检查自家的提示词拼接逻辑：凡是运行时才激活的新说明，一律改成尾部追加或独立工具返回注入，千万别再动开头的固定 system prompt 前缀。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A1</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.7</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0" target="_blank" rel="noopener">Pydantic AI v2.83.0 发布：延迟能力加载保活 Prefix Cache 与 Hatchet 持久化挂起 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>pydantic/pydantic-ai</strong></span>
+                    <span>日期：2026-12-19</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>开发生产级 Agent 时有两个极其隐蔽的“烧钱和崩溃点”：一是当对话进行到一半需要临时加载新插件或新技能时，如果直接把新指令插回最前面的系统提示词（System Prompt），整段历史上下文的 KV 前缀缓存（Prefix Cache）就会瞬间失效重算；二是长任务中途需要等人类审批时，如果进程一直挂在内存里不释放，服务器一重启任务就全丢了。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Pydantic AI 最新发布的 v2.83.0 针对这两个工程痛点给出了非常干净的框架级方案。首先，引入了延迟能力组（deferred capability group）与 InstructionPart(on_change=&#x27;append&#x27;) 机制：当任务中途动态启用新能力或新工具集时，框架不会去改动开头的系统提示词，而是把新增指令按追加模式放在对话尾部，从而死死保住前面几万 Token 的 Prefix Cache 命中率。其次，正式把 AskUser（人工提问）和 HandleDeferredToolCalls（延迟工具审批）接入了 Hatchet 持久化执行引擎，允许 Agent 在等待人类拍板时把状态彻底序列化落盘休眠、等收到回调再无缝唤醒；同时新增全套护栏决策遥测 Span，统一追踪防死循环、工具预算、提示词注入拦截等安全事件。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>相较许多框架把动态技能注入做成硬拼字符串、或者只在内存里做简单异步等待，Pydantic AI v2.83.0 把“缓存亲和性”和“持久化中断恢复”做成了开箱即用的一等公民能力；不过其持久化挂起能力目前强依赖外部编排引擎（如 Hatchet 或 Temporal 等支持重放的工作流底座），单机轻量脚本仍需自行对接状态存储。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>正在做动态 Skill 加载或 MCP 工具按需挂载的工程师，可以立刻检查自家的提示词拼接逻辑：凡是运行时才激活的新说明，一律改成尾部追加或独立工具返回注入，千万别再动开头的固定 System Prompt 前缀。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A2">
+              <div class="track-header">
+                <h2><span class="track-id">A2</span> Memory &amp; State Systems <span class="track-zh">· 记忆与持续状态</span></h2>
+                <span class="track-count">4 条突破</span>
+              </div>
+              <p class="track-desc">让智能体拥有“记性”——解决跨对话记住用户偏好、项目经验和历史教训，避免每次重开会话都从零开始。</p>
+              <div class="events-list"><article class="event-card" data-track="A2" data-signal="engineering_pattern" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 论文《losing track of sources》：实测 graphiti、mem0 与 cognee 记忆撤销的过留与误删缺陷 takumi otsuka, kentaroh toyoda, alex leung, bhuvaneswari u 企业级智能体记忆系统通常会把聊天记录、工单、邮件等多个渠道的信息融合整理成一条条简洁的知识摘要存进记忆库。但如果有一天某份合同作废了、某位用户要求依据隐私法规删掉自己的某段数据，或者某个文档被证明是错误情报，记忆系统就必须精准“撤销”这部分信息的影响——既不能让被撤回的数据幽灵般留在摘要里，也不能一刀切把其他合法来源同样佐证的事实给误杀了。 这篇论文构建了包含 10 个真实场景、40 组“双来源合并后再撤回其中单一来源”的受控审计基准，对目前最热门的三款开源记忆引擎 graphiti、mem0 和 cognee 进行了面对面解剖测试。结果非常扎心：graphiti 因为把多个来源的信息捏进共享摘要节点中，撤销单一来源后依然会通过共享摘要把被删内容泄露出来（过度保留）；而 mem0 在执行删除时则会把由另一条未撤回的合法来源共同支持的正确事实一并抹除（过度删减）；只有 cognee 在当前测试的检索层级上避开了这两类错误。作者进一步在 mem0 中做了原型验证：只要在写入整合阶段精确记录每条独立声明背后的“支撑来源集合（support sets）”，删除时按支撑集裁剪，就能顺利消除误删。 主流记忆框架长期只盯着“写入提取准不准、召回率高不高”，几乎没人严肃测试过“部分撤回的语义一致性”。这篇研究精准点出了“条目级来源 id 追踪不够，必须做到声明级支撑集溯源”的核心架构债；但实验也同时警告，如果两条需要不同处置策略的声明在合并时被硬生生熔写成一句话，即便记了支撑集依然会有残留泄露风险。 面向多租户、企业合规（gdpr 被遗忘权）或动态知识纠偏场景部署 mem0、graphiti 等记忆层时，切忌直接做不可逆的摘要合并而不留原始溯源链，写入阶段务必保留“单条原子事实 → 支撑来源列表”的细粒度映射表。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28144" target="_blank" rel="noopener">论文《Losing Track of Sources》：实测 Graphiti、Mem0 与 Cognee 记忆撤销的过留与误删缺陷 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Takumi Otsuka, Kentaroh Toyoda, Alex Leung, Bhuvaneswari U</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>企业级智能体记忆系统通常会把聊天记录、工单、邮件等多个渠道的信息融合整理成一条条简洁的知识摘要存进记忆库。但如果有一天某份合同作废了、某位用户要求依据隐私法规删掉自己的某段数据，或者某个文档被证明是错误情报，记忆系统就必须精准“撤销”这部分信息的影响——既不能让被撤回的数据幽灵般留在摘要里，也不能一刀切把其他合法来源同样佐证的事实给误杀了。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>这篇论文构建了包含 10 个真实场景、40 组“双来源合并后再撤回其中单一来源”的受控审计基准，对目前最热门的三款开源记忆引擎 Graphiti、Mem0 和 Cognee 进行了面对面解剖测试。结果非常扎心：Graphiti 因为把多个来源的信息捏进共享摘要节点中，撤销单一来源后依然会通过共享摘要把被删内容泄露出来（过度保留）；而 Mem0 在执行删除时则会把由另一条未撤回的合法来源共同支持的正确事实一并抹除（过度删减）；只有 Cognee 在当前测试的检索层级上避开了这两类错误。作者进一步在 Mem0 中做了原型验证：只要在写入整合阶段精确记录每条独立声明背后的“支撑来源集合（support sets）”，删除时按支撑集裁剪，就能顺利消除误删。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>主流记忆框架长期只盯着“写入提取准不准、召回率高不高”，几乎没人严肃测试过“部分撤回的语义一致性”。这篇研究精准点出了“条目级来源 ID 追踪不够，必须做到声明级支撑集溯源”的核心架构债；但实验也同时警告，如果两条需要不同处置策略的声明在合并时被硬生生熔写成一句话，即便记了支撑集依然会有残留泄露风险。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>面向多租户、企业合规（GDPR 被遗忘权）或动态知识纠偏场景部署 Mem0、Graphiti 等记忆层时，切忌直接做不可逆的摘要合并而不留原始溯源链，写入阶段务必保留“单条原子事实 → 支撑来源列表”的细粒度映射表。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28144" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A2" data-signal="paradigm_shift" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 论文《retrieval-augmented memory is not enough》：提出单调检索悖论破解长对话状态覆写失效 chi-jen wu, jerry chun-wei lin 用过长记忆聊天机器人的用户都有过这种抓狂体验：上周我告诉它“我改用 python 了”，这周问起技术栈，它却又翻出半个月前那句“我最喜欢写 java”来答复。大家过去总以为这是向量检索召回率不够，或者 llm 没标对“更新关系”导致的，但这篇论文证明问题的根子出在检索数学机制本身。 作者正式提出并形式化了“单调检索悖论（monotonic retrieval paradox, mrp）”：在人类对话里，事实的有效性是非单调的（后面的一句话随时可以把前面生效过的承诺或设定作废）；然而主流 rag 记忆的检索打分是单调累积的——只要历史记录越滚越长，那些早就失效的旧记录依然拿着原来的高语义相似度分数躺在库里，在 top-k 排序中轻而易举地压过新改写的内容。论文构造了一套从检测到读出的四阶段合取审计实验，得出了一个极其反直觉的量化结论：哪怕 llm 提取器在入库时对 30/30 个单事件项目百分之百正确打上了“覆盖替代”标记，在 8 关系的复杂长对话中，检索读出阶段仍有高达 46% 的概率把已经作废的旧值返回给模型；在全部 400 条修订都正确标记的对照组里，最终也只有 2/37 段对话答对，而严格维护单一最新状态槽的封闭状态机在所有深度下都拿到了 100%。 过去记忆团队往往花大力气去调 embedding 模型或提示词抽实体关系，却忽视了“不改写/物理屏蔽旧条目，光靠打分排重排，长远必败”的数学必然性。论文不仅给出了观测欠定时的理论误差下界，还开源了带撤回标注的对话语料生成器与审计工具；其局限是测试主要围绕结构化多关系状态变化展开，对于无明确覆写关系的开放性情景记忆仍有待进一步扩展。 对于用户偏好、任务配置、订单/需求状态这类会不断被后续对话推翻的“可变状态记忆”，不要继续纯靠向量库追加写入（append-only rag），而必须引入显式的状态机覆写或对被替代旧节点做硬性检索屏蔽（soft-delete / active-only filter）。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28115" target="_blank" rel="noopener">论文《Retrieval-Augmented Memory Is Not Enough》：提出单调检索悖论破解长对话状态覆写失效 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Chi-Jen Wu, Jerry Chun-Wei Lin</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>用过长记忆聊天机器人的用户都有过这种抓狂体验：上周我告诉它“我改用 Python 了”，这周问起技术栈，它却又翻出半个月前那句“我最喜欢写 Java”来答复。大家过去总以为这是向量检索召回率不够，或者 LLM 没标对“更新关系”导致的，但这篇论文证明问题的根子出在检索数学机制本身。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>作者正式提出并形式化了“单调检索悖论（Monotonic Retrieval Paradox, MRP）”：在人类对话里，事实的有效性是非单调的（后面的一句话随时可以把前面生效过的承诺或设定作废）；然而主流 RAG 记忆的检索打分是单调累积的——只要历史记录越滚越长，那些早就失效的旧记录依然拿着原来的高语义相似度分数躺在库里，在 Top-K 排序中轻而易举地压过新改写的内容。论文构造了一套从检测到读出的四阶段合取审计实验，得出了一个极其反直觉的量化结论：哪怕 LLM 提取器在入库时对 30/30 个单事件项目百分之百正确打上了“覆盖替代”标记，在 8 关系的复杂长对话中，检索读出阶段仍有高达 46% 的概率把已经作废的旧值返回给模型；在全部 400 条修订都正确标记的对照组里，最终也只有 2/37 段对话答对，而严格维护单一最新状态槽的封闭状态机在所有深度下都拿到了 100%。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>过去记忆团队往往花大力气去调 Embedding 模型或提示词抽实体关系，却忽视了“不改写/物理屏蔽旧条目，光靠打分排重排，长远必败”的数学必然性。论文不仅给出了观测欠定时的理论误差下界，还开源了带撤回标注的对话语料生成器与审计工具；其局限是测试主要围绕结构化多关系状态变化展开，对于无明确覆写关系的开放性情景记忆仍有待进一步扩展。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>对于用户偏好、任务配置、订单/需求状态这类会不断被后续对话推翻的“可变状态记忆”，不要继续纯靠向量库追加写入（Append-only RAG），而必须引入显式的状态机覆写或对被替代旧节点做硬性检索屏蔽（Soft-delete / Active-only Filter）。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28115" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A2" data-signal="paradigm_shift" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 论文《substrate before synthesis》（proxiima）：fap+g 溯源类型化记忆实现 83.57% locomo 精度与 94% 压缩 heinrich von helmolt (proxiima) 当 agent 运行时间一长不得不重置上下文窗口时，工程界一直在两条路线上左右为难：只留大模型写的高度浓缩摘要，往往会丢掉日后才发现有用的关键细节；把几十轮原始聊天记录全留着，token 账单和注意力稀释又让人吃不消。 proxiima 提出了“基底先于综合（substrate before synthesis）”的设计原则和 fap+g 类型化记忆架构：不靠一锅炖的对话总结，而是先将原始对话证据一字不差地留作底层基底，再把衍生记忆严格拆分成四类带反向证据链接的对象——客观事实（facts）、抽象归纳（abstractions）、带归属的视角观点（perspectives）以及任务目标（goals）。在主流长记忆基准 locomo 上（以 codex 作为统一裁判），使用 haiku 5.5 检索 20 条原始 facts 的准确率达到 83.57%，不仅显著超过了把带字幕完整全文硬塞给模型的基线（75.06%），还把平均 prompt 长度从 40,620 tokens 狠狠压缩到 2,274 tokens（节省约 94.4%）；更实用的是，底层基底不用重新入库就能直接无缝切换升级到 sonnet 5.5 进一步提分。 这份工作非常坦诚地同时暴露了当前长记忆评测的隐忧：在 15 组预设评测中，仅仅换一个打分裁判模型就会带来 2.0 到 8.4 个百分点的分数漂移；并且在专门测试主动遗忘的 bemula lite 实验里，虽然 proxiima 干净撤回了全部 165 个衍生节点，但在 69 条合格回答中仍有二十几次隐含残留信息被裁判模型嗅探出来，说明关联推理泄露依然棘手。 搭建长期记忆库时尽量做到“原始证据不可变落盘 + 上层索引/抽象解耦生成”——这样既能把日常推理的上下文压薄 90% 以上，等未来换了更强的底座模型时，也无需推翻重洗历史对话库。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28614" target="_blank" rel="noopener">论文《Substrate Before Synthesis》（Proxiima）：FAP+G 溯源类型化记忆实现 83.57% LoCoMo 精度与 94% 压缩 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Heinrich von Helmolt (Proxiima)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>当 Agent 运行时间一长不得不重置上下文窗口时，工程界一直在两条路线上左右为难：只留大模型写的高度浓缩摘要，往往会丢掉日后才发现有用的关键细节；把几十轮原始聊天记录全留着，Token 账单和注意力稀释又让人吃不消。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Proxiima 提出了“基底先于综合（Substrate Before Synthesis）”的设计原则和 FAP+G 类型化记忆架构：不靠一锅炖的对话总结，而是先将原始对话证据一字不差地留作底层基底，再把衍生记忆严格拆分成四类带反向证据链接的对象——客观事实（Facts）、抽象归纳（Abstractions）、带归属的视角观点（Perspectives）以及任务目标（Goals）。在主流长记忆基准 LoCoMo 上（以 Codex 作为统一裁判），使用 Haiku 5.5 检索 20 条原始 Facts 的准确率达到 83.57%，不仅显著超过了把带字幕完整全文硬塞给模型的基线（75.06%），还把平均 Prompt 长度从 40,620 tokens 狠狠压缩到 2,274 tokens（节省约 94.4%）；更实用的是，底层基底不用重新入库就能直接无缝切换升级到 Sonnet 5.5 进一步提分。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>这份工作非常坦诚地同时暴露了当前长记忆评测的隐忧：在 15 组预设评测中，仅仅换一个打分裁判模型就会带来 2.0 到 8.4 个百分点的分数漂移；并且在专门测试主动遗忘的 BEMULA lite 实验里，虽然 Proxiima 干净撤回了全部 165 个衍生节点，但在 69 条合格回答中仍有二十几次隐含残留信息被裁判模型嗅探出来，说明关联推理泄露依然棘手。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>搭建长期记忆库时尽量做到“原始证据不可变落盘 + 上层索引/抽象解耦生成”——这样既能把日常推理的上下文压薄 90% 以上，等未来换了更强的底座模型时，也无需推翻重洗历史对话库。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28614" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A2" data-signal="paradigm_shift" data-channel="paper" data-search="a2 memory &amp; state systems 记忆与持续状态 论文《memdirector》：grpo 条件策略路由实现自适应长期记忆管理，memoryagentbench 跃升 17.5 个百分点 yukai wu, yunpeng huan, shuai zheng 等 今天的 agent 记忆框架大多像一套写死参数的厨房流水线——不管遇到闲聊、技术文档还是冲突的日程变更，都用同一套硬编码的 prompt 模板去提取、去冲突合并、去向量检索。一旦换个业务场景或记忆密度变化，工程师就得重新手动调参改提示词。 memdirector 把死板的记忆管理改造成了“看菜下碟的条件化策略路由”系统：底层维护一套结构化的多面记忆单元（faceted memory units）以及主次主题关联图谱，上层则安插一个可学习的策略路由器。每当新记忆进来或下游提问触发时，路由器先观察当前记忆库状态和问题特征，动态输出一套结构化配置，精准指挥写入偏好、冲突覆盖方式、主题关联、检索模式、融合和回答策略这六个执行阶段。训练时先用高质量教师策略示范做冷启动，再直接以最终问答准确率和格式合规作为端到端奖励，使用 grpo 强化学习做联合优化。 在包含 10 个异构数据源、共 120 项测试的完整 memoryagentbench 上，memdirector 在完全不针对单个数据集手工特调 prompt 的前提下，拿下 0.450 的宏平均分，一口气领先最强复现系统级基线 17.5 个百分点，并在 10 个数据源中的 7 个拿下第一。缺点是增加了策略路由器自身的前向调用与强化学习微调复杂度，对极简本地应用略显重型。 如果你的记忆系统同时要伺候多种截然不同的业务流（如代码排错、客服工单和个人长记忆），与其写一套巨型万能 prompt，不如把写入/冲突解决/检索策略做成可切换的“技能挡位”，先按任务类型路由，再逐步用真实反馈数据强化调度策略。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A2</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.29028" target="_blank" rel="noopener">论文《MemDirector》：GRPO 条件策略路由实现自适应长期记忆管理，MemoryAgentBench 跃升 17.5 个百分点 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Yukai Wu, Yunpeng Huan, Shuai Zheng 等</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>今天的 Agent 记忆框架大多像一套写死参数的厨房流水线——不管遇到闲聊、技术文档还是冲突的日程变更，都用同一套硬编码的 Prompt 模板去提取、去冲突合并、去向量检索。一旦换个业务场景或记忆密度变化，工程师就得重新手动调参改提示词。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>MemDirector 把死板的记忆管理改造成了“看菜下碟的条件化策略路由”系统：底层维护一套结构化的多面记忆单元（Faceted Memory Units）以及主次主题关联图谱，上层则安插一个可学习的策略路由器。每当新记忆进来或下游提问触发时，路由器先观察当前记忆库状态和问题特征，动态输出一套结构化配置，精准指挥写入偏好、冲突覆盖方式、主题关联、检索模式、融合和回答策略这六个执行阶段。训练时先用高质量教师策略示范做冷启动，再直接以最终问答准确率和格式合规作为端到端奖励，使用 GRPO 强化学习做联合优化。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>在包含 10 个异构数据源、共 120 项测试的完整 MemoryAgentBench 上，MemDirector 在完全不针对单个数据集手工特调 Prompt 的前提下，拿下 0.450 的宏平均分，一口气领先最强复现系统级基线 17.5 个百分点，并在 10 个数据源中的 7 个拿下第一。缺点是增加了策略路由器自身的前向调用与强化学习微调复杂度，对极简本地应用略显重型。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>如果你的记忆系统同时要伺候多种截然不同的业务流（如代码排错、客服工单和个人长记忆），与其写一套巨型万能 Prompt，不如把写入/冲突解决/检索策略做成可切换的“技能挡位”，先按任务类型路由，再逐步用真实反馈数据强化调度策略。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.29028" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A3">
+              <div class="track-header">
+                <h2><span class="track-id">A3</span> RSI &amp; Self-Evolving Agents <span class="track-zh">· 递归自我改进与自演化</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <p class="track-desc">让智能体学会“自己迭代升级”——通过自我试错、反思复盘或自动改写外围工具与策略，持续变强而无需人工逐条调教。</p>
+              <div class="events-list"><article class="event-card" data-track="A3" data-signal="paradigm_shift" data-channel="blog" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 liquid ai 发布 parattt：块级并行化 test-time training 层实现 7.3× 训练加速与更强长程记忆 liquid ai 要让模型真正做到边使用边持续学习，test-time training（ttt，测试时训练）是一条极有潜力的技术路线：它把传统 transformer 越滚越大的 kv 记忆换成一个微型的多层感知机（mlp）快权重网络，模型每读一个词元就顺手做一次小梯度更新把新知识写进快权重。但尴尬的是，这种非线性的逐词元更新互相卡脖子，在训练阶段根本没法像标准大模型那样并行铺开算，跑起来慢得像蜗牛，过去工程上只能被迫做粗糙的分块近似而牺牲记忆精度。 liquid ai 发布的 parattt 彻底打通了这个计算瓶颈。它设计了一套块级并行（chunkwise-parallel）不动点迭代算法：把长序列切块后，通过并行前向特征计算、精确门控增量读出和反向梯度传播三步迭代，在几轮并行计算后就能精确收敛到原本必须串行一个个算才能得到的逐词元在线梯度下降轨迹；而在真正部署推理（decode）阶段，直接摘掉精炼迭代环节，实现零额外开销的原生逐词元在线快权重更新。在 amd mi325x 显卡、340m 参数与 4,096 上下文设置下，parattt 比传统 ttt-mlp 取得了最高 7.3 倍的端到端训练吞吐加速，同误差下的内环轨迹评估更是提速约 38 倍。 在 340m 与 1.3b 两个参数规模下，parattt 在语言建模困惑度上追平甚至反超了 mamba-2 和 gated deltanet 等主流线性循环架构，并且在需要强长程记忆的 swde 网页与 fda 长文档信息抽取召回任务上明显领先线性记忆基线——因为两层非线性 mlp 快权重天生比线性状态矩阵更能装得下复杂关联。目前验证仍集中在 1.3b 及以下中小型模型，尚未展示百亿参数级多节点预训练的扩展曲线。 长期关注非 transformer 高效长记忆与在线持续适应的研发团队，可以把开源出来的 parattt 代码库直接作为下一代混合记忆层（hybrid rnn/attention）的基线组件进行更大规模验证。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.5</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.liquid.ai/blog/parattt-parallelizing-test-time-training-layers-with-deep-memories" target="_blank" rel="noopener">Liquid AI 发布 ParaTTT：块级并行化 Test-Time Training 层实现 7.3× 训练加速与更强长程记忆 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Liquid AI</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>要让模型真正做到边使用边持续学习，Test-Time Training（TTT，测试时训练）是一条极有潜力的技术路线：它把传统 Transformer 越滚越大的 KV 记忆换成一个微型的多层感知机（MLP）快权重网络，模型每读一个词元就顺手做一次小梯度更新把新知识写进快权重。但尴尬的是，这种非线性的逐词元更新互相卡脖子，在训练阶段根本没法像标准大模型那样并行铺开算，跑起来慢得像蜗牛，过去工程上只能被迫做粗糙的分块近似而牺牲记忆精度。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Liquid AI 发布的 ParaTTT 彻底打通了这个计算瓶颈。它设计了一套块级并行（chunkwise-parallel）不动点迭代算法：把长序列切块后，通过并行前向特征计算、精确门控增量读出和反向梯度传播三步迭代，在几轮并行计算后就能精确收敛到原本必须串行一个个算才能得到的逐词元在线梯度下降轨迹；而在真正部署推理（Decode）阶段，直接摘掉精炼迭代环节，实现零额外开销的原生逐词元在线快权重更新。在 AMD MI325X 显卡、340M 参数与 4,096 上下文设置下，ParaTTT 比传统 TTT-MLP 取得了最高 7.3 倍的端到端训练吞吐加速，同误差下的内环轨迹评估更是提速约 38 倍。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>在 340M 与 1.3B 两个参数规模下，ParaTTT 在语言建模困惑度上追平甚至反超了 Mamba-2 和 Gated DeltaNet 等主流线性循环架构，并且在需要强长程记忆的 SWDE 网页与 FDA 长文档信息抽取召回任务上明显领先线性记忆基线——因为两层非线性 MLP 快权重天生比线性状态矩阵更能装得下复杂关联。目前验证仍集中在 1.3B 及以下中小型模型，尚未展示百亿参数级多节点预训练的扩展曲线。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>长期关注非 Transformer 高效长记忆与在线持续适应的研发团队，可以把开源出来的 ParaTTT 代码库直接作为下一代混合记忆层（Hybrid RNN/Attention）的基线组件进行更大规模验证。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.liquid.ai/blog/parattt-parallelizing-test-time-training-layers-with-deep-memories" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/ntumm120/paraTTT" target="_blank" rel="noopener">GitHub 开源仓库 ↗</a><a class="rel-link" href="https://arxiv.org/abs/2610.38255" target="_blank" rel="noopener">arXiv 论文 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A3" data-signal="engineering_pattern" data-channel="paper" data-search="a3 rsi &amp; self-evolving agents 递归自我改进与自演化 剑桥与 google 实证单/多 agent 对比：自动化架构优化器自主收敛至单 agent university of cambridge &amp; google cloud ai research 如今搭建复杂任务 agent 时，很多团队下意识就会画上一张包含规划师、执行者、审查员、总结员的庞大多智能体（mas）流程图，仿佛角色拆得越细系统就越聪明。但究竟是“多智能体真比单智能体强”，还是只是往里面多砸了几倍的推理算力和上下文预算带来的幻觉？ 剑桥大学与 google cloud ai research 在推理、商业自动化、长文档研究与软件工程四大基准上，控制了相同的测试时计算量（test-time compute）和优化迭代预算，把经过充分调优的单智能体系统（sas）和多种多智能体协作架构（mas）拉到同一起跑线对比。结果给盲目堆砌多智能体的潮流泼了一盆冷水：当底层换上 claude sonnet 5 或 gemini 3.8 flash 这类新一代前沿底座时，充分优化的 sas 在所有测试基准上不仅全部持平甚至超越 mas，而且成本和中位延迟最高能低 3 倍！更耐人寻味的是，当研究团队放开手脚让“自动化架构优化器”自己在单/多智能体拓扑之间自由搜索演化时，优化器绝大多数时候会自动把冗余子角色删光、收敛成单一智能体结构。 论文进一步揪出了背后的系统原因：多智能体每一次分工交接，都会伴随信息损耗（telephone game 失真）以及跨上下文窗口的 prefix cache 击穿，反而把宝贵的算力全耗在了沟通管道上；只有在较弱的旧款模型面对极长程开放搜索时，靠子窗口隔离才凭借刷新上下文缓解了模型早停问题。需要注意这主要针对高协同密度的复杂任务，真正可完全独立并行扇出的海量批量子任务依然适合并发架构。 搭建自演化 harness 或启动新 agent 项目时，请先把单智能体循环的提示词、工具接口和自检验证器打磨到极致；除非遇到单上下文装不下的海量独立并行子任务或显式安全隔离要求，否则不要凭直觉强行拆分多角色流水线。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A3</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28759" target="_blank" rel="noopener">剑桥与 Google 实证单/多 Agent 对比：自动化架构优化器自主收敛至单 Agent ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>University of Cambridge &amp; Google Cloud AI Research</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>如今搭建复杂任务 Agent 时，很多团队下意识就会画上一张包含规划师、执行者、审查员、总结员的庞大多智能体（MAS）流程图，仿佛角色拆得越细系统就越聪明。但究竟是“多智能体真比单智能体强”，还是只是往里面多砸了几倍的推理算力和上下文预算带来的幻觉？</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>剑桥大学与 Google Cloud AI Research 在推理、商业自动化、长文档研究与软件工程四大基准上，控制了相同的测试时计算量（Test-Time Compute）和优化迭代预算，把经过充分调优的单智能体系统（SAS）和多种多智能体协作架构（MAS）拉到同一起跑线对比。结果给盲目堆砌多智能体的潮流泼了一盆冷水：当底层换上 Claude Sonnet 5 或 Gemini 3.8 Flash 这类新一代前沿底座时，充分优化的 SAS 在所有测试基准上不仅全部持平甚至超越 MAS，而且成本和中位延迟最高能低 3 倍！更耐人寻味的是，当研究团队放开手脚让“自动化架构优化器”自己在单/多智能体拓扑之间自由搜索演化时，优化器绝大多数时候会自动把冗余子角色删光、收敛成单一智能体结构。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>论文进一步揪出了背后的系统原因：多智能体每一次分工交接，都会伴随信息损耗（Telephone Game 失真）以及跨上下文窗口的 Prefix Cache 击穿，反而把宝贵的算力全耗在了沟通管道上；只有在较弱的旧款模型面对极长程开放搜索时，靠子窗口隔离才凭借刷新上下文缓解了模型早停问题。需要注意这主要针对高协同密度的复杂任务，真正可完全独立并行扇出的海量批量子任务依然适合并发架构。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>搭建自演化 Harness 或启动新 Agent 项目时，请先把单智能体循环的提示词、工具接口和自检验证器打磨到极致；除非遇到单上下文装不下的海量独立并行子任务或显式安全隔离要求，否则不要凭直觉强行拆分多角色流水线。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28759" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A4">
+              <div class="track-header">
+                <h2><span class="track-id">A4</span> Coding &amp; Engineering Agents <span class="track-zh">· 编程与研发智能体</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <p class="track-desc">面向软件开发的智能体——覆盖写代码、理解大型代码库、自动修 Bug、跑测试与安全审计等端到端研发流程。</p>
+              <div class="events-list"><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="blog" data-search="a4 coding &amp; engineering agents 编程与研发智能体 google deepmind 发布 gemini helium：专为高频工具调用与并行 coding subagents 打造 google deepmind (@googledeepmind) 一线工程师用 ai 编程智能体时，最怕遇上“聪明但话痨”的模型：让它修一个小 bug，它先自顾自思考半天、输出几千字废话，还顺手重构了你根本没让它改的三个文件（未请求冗余操作）。这不仅拖慢了并行子智能体的响应速度，还直接推高了日常研发的 token 账单。 google deepmind 推出的 gemini helium 接替前代 gemini 4 hydrogen，专门针对高频工具调用、多步复杂执行、文档处理以及 google antigravity 中的并行 coding subagents 做了深度定向优化（同步涵盖 mujoco 机器人仿真规划）。在默认的 high 思考档位下，gemini helium 即达到了与前代 hydrogen 最高智能档位相当的水平，同时输出 token 量锐减 40% 以上，实时编程任务成本直接压低 20% 到 30%，并显著减少了越界乱改的“未请求操作”。实测基准上，其在 mini-swe harness 得分从 hydrogen 的 5.3% 升至 9.1%，搭配 antigravity cli harness 从 13.5% 跃升至 18.9%，terminal-bench 4.1 约达 60.0%，extra high 档在 aa intelligence index v5.1 拿到 55 分。 比起单纯追求旗舰模型在离线极限难题上的绝对上限，helium 的策略更像“把高智商装进低延迟、低冗余的高速执行引擎里”，尤其利好需要同时拉起十几个并行子智能体协作的场景。发布当日它便全线登陆 gemini api、ai studio、workspace、antigravity 与 github copilot，开源编码工具 opencode 次日也已将其设为默认高努力度模型。 如果你的研发流已经大量采用后台异步编程或并行 subagent 扇出架构，建议立刻测试将 subagent 层的默认执行模型切换为 gemini helium，用其低冗余工具调用特性把整体并发周期和 token 账单砍下来。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.4</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">Google DeepMind 发布 Gemini Helium：专为高频工具调用与并行 Coding Subagents 打造 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Google DeepMind (@GoogleDeepMind)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>一线工程师用 AI 编程智能体时，最怕遇上“聪明但话痨”的模型：让它修一个小 Bug，它先自顾自思考半天、输出几千字废话，还顺手重构了你根本没让它改的三个文件（未请求冗余操作）。这不仅拖慢了并行子智能体的响应速度，还直接推高了日常研发的 Token 账单。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Google DeepMind 推出的 Gemini Helium 接替前代 Gemini 4 Hydrogen，专门针对高频工具调用、多步复杂执行、文档处理以及 Google Antigravity 中的并行 Coding Subagents 做了深度定向优化（同步涵盖 MuJoCo 机器人仿真规划）。在默认的 High 思考档位下，Gemini Helium 即达到了与前代 Hydrogen 最高智能档位相当的水平，同时输出 Token 量锐减 40% 以上，实时编程任务成本直接压低 20% 到 30%，并显著减少了越界乱改的“未请求操作”。实测基准上，其在 mini-SWE harness 得分从 Hydrogen 的 5.3% 升至 9.1%，搭配 Antigravity CLI harness 从 13.5% 跃升至 18.9%，Terminal-Bench 4.1 约达 60.0%，Extra High 档在 AA Intelligence Index v5.1 拿到 55 分。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>比起单纯追求旗舰模型在离线极限难题上的绝对上限，Helium 的策略更像“把高智商装进低延迟、低冗余的高速执行引擎里”，尤其利好需要同时拉起十几个并行子智能体协作的场景。发布当日它便全线登陆 Gemini API、AI Studio、Workspace、Antigravity 与 GitHub Copilot，开源编码工具 OpenCode 次日也已将其设为默认高努力度模型。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>如果你的研发流已经大量采用后台异步编程或并行 Subagent 扇出架构，建议立刻测试将 Subagent 层的默认执行模型切换为 Gemini Helium，用其低冗余工具调用特性把整体并发周期和 Token 账单砍下来。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A4" data-signal="product_milestone" data-channel="product" data-search="a4 coding &amp; engineering agents 编程与研发智能体 perplexity 发布 perplexity for engineering 与自研“code mode” wasm harness perplexity (@perplexity_ai / @denisyarats) 目前主流编程 agent 普遍存在两个生态痛点：一是与自家大模型深度绑死，想在一次任务里先用 a 模型搭架构、再切 b 模型写代码和审查几乎做不到；二是传统工具调用模式一问一答地轮询文件与搜索，不仅来回网络延迟高，还会把海量原始日志塞满模型窗口。 perplexity 正式入局工程研发领域，推出涵盖桌面应用、perplexity cli、远程设备接续（connected devices，合上笔记本任务仍在云端/dgx 集群续跑）以及持续看管 pr 和 ci 的后台 teammates 套件。其最核心的技术底座是从零重写、彻底模型无关的“code mode”运行时：模型不再傻傻发出一串串单步工具请求，而是直接写一段 javascript 代码交给内嵌的 quickjs webassembly（wasm）轻沙箱在本地高速跑完循环、并发检索扇出和结果过滤，只把精简摘要传回大模型；同时整个会话历史与 agents.md 规范与底层模型解耦，支持任务中途无缝热切换不同厂商模型。上线即以 60.2 分在 artificial analysis coding agent index v2.1 并列第一（超过 gemini 4 carbon 与 claude opus 5.5 的各自原生框架）；perplexity 内部披露 12 月初已有 80% 的 pr 由其生成，6 个月内合并 pr 量提升 3.7 倍、代码回滚率下降超 55%。 通过 code mode wasm 沙箱替代传统串行 tool use 轮询，perplexity 验证了“把管道逻辑还给轻量沙箱代码、把模型预算留给架构决策”的强大威力——甚至能把第三方的基座模型跑出比原生框架更高的总分。不过第三方评测也点出其性价比短板：在 aa 榜单夺冠的混合配置单任务平均成本高达 $10.92，明显高于 github copilot fusion 的 $4.13。 自研编程或办公 agent 平台时，“model-agnostic harness + quickjs/wasm 本地 code mode 扇出”非常值得作为下一代架构范本，既能摆脱单一模型厂商锁定，又能通过双模型写审协同和本地代码过滤显著抬高任务上限。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A4</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering" target="_blank" rel="noopener">Perplexity 发布 Perplexity for Engineering 与自研“Code Mode” Wasm Harness ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Perplexity (@perplexity_ai / @denisyarats)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>目前主流编程 Agent 普遍存在两个生态痛点：一是与自家大模型深度绑死，想在一次任务里先用 A 模型搭架构、再切 B 模型写代码和审查几乎做不到；二是传统工具调用模式一问一答地轮询文件与搜索，不仅来回网络延迟高，还会把海量原始日志塞满模型窗口。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Perplexity 正式入局工程研发领域，推出涵盖桌面应用、Perplexity CLI、远程设备接续（Connected Devices，合上笔记本任务仍在云端/DGX 集群续跑）以及持续看管 PR 和 CI 的后台 Teammates 套件。其最核心的技术底座是从零重写、彻底模型无关的“Code Mode”运行时：模型不再傻傻发出一串串单步工具请求，而是直接写一段 JavaScript 代码交给内嵌的 QuickJS WebAssembly（Wasm）轻沙箱在本地高速跑完循环、并发检索扇出和结果过滤，只把精简摘要传回大模型；同时整个会话历史与 AGENTS.md 规范与底层模型解耦，支持任务中途无缝热切换不同厂商模型。上线即以 60.2 分在 Artificial Analysis Coding Agent Index v2.1 并列第一（超过 Gemini 4 Carbon 与 Claude Opus 5.5 的各自原生框架）；Perplexity 内部披露 12 月初已有 80% 的 PR 由其生成，6 个月内合并 PR 量提升 3.7 倍、代码回滚率下降超 55%。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>通过 Code Mode Wasm 沙箱替代传统串行 Tool Use 轮询，Perplexity 验证了“把管道逻辑还给轻量沙箱代码、把模型预算留给架构决策”的强大威力——甚至能把第三方的基座模型跑出比原生框架更高的总分。不过第三方评测也点出其性价比短板：在 AA 榜单夺冠的混合配置单任务平均成本高达 $10.92，明显高于 GitHub Copilot Fusion 的 $4.13。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>自研编程或办公 Agent 平台时，“Model-Agnostic Harness + QuickJS/Wasm 本地 Code Mode 扇出”非常值得作为下一代架构范本，既能摆脱单一模型厂商锁定，又能通过双模型写审协同和本地代码过滤显著抬高任务上限。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://x.com/perplexity_ai/status/2133618005741645871" target="_blank" rel="noopener">X 架构与实测线程 ↗</a><a class="rel-link" href="https://x.com/SemiAnalysis_/status/2133718040399524165" target="_blank" rel="noopener">SemiAnalysis 独立点评 ↗</a>
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A6">
+              <div class="track-header">
+                <h2><span class="track-id">A6</span> Multi-Agent Systems &amp; Swarms <span class="track-zh">· 多智能体与群体协作</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <p class="track-desc">多个智能体分工合作——研究如何像人类团队一样拆分任务、并发执行、彼此通信与解决权限/协作冲突。</p>
+              <div class="events-list"><article class="event-card" data-track="A6" data-signal="paradigm_shift" data-channel="blog" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 paradigm 发布《swarm scaling laws》与开源 rust relay 框架 nanoclimb paradigm (paradigmxyz/nanoclimb) 当我们需要 agent 攻克极难的算法优化、系统内核调优或科学探索问题时，花 100 倍的钱让单个 agent 一直跑下去，还是拉起一大群 agent 互相讨论更好？长期以来业界缺少大规模真金白银的受控实证数据。 研究机构 paradigm 投入超 75,000 美元在极具挑战性的 anthropic take-home challenge 上测试了最多达 128 个 agent 的各种编排拓扑（主力模型为 claude opus 5.5），并对 1,027 份单兵长程轨迹做了深入解剖。他们首先发现 solo agent 存在严重的“行为锁定（lock-in）”现象——在花掉最初约 20 美元之后，几乎再也产不出任何重大架构级突破，只能困在局部最优解里小修小补。随后团队系统对比了独立竞赛（fleet）、直接沟通蜂群（swarm）与短命接力（relays）：在 relays 架构下，每个接力 agent 只拿到当前全局最优解代码，完全不继承前任失败的思考与试错历史，干完一棒干净销毁重启。实测结果极其震撼——禁止 agent 彼此直接聊天的 relay 蜂群表现全场最佳，在超高难度目标上甚至展现出超线性扩展效应；基于此开源的 rust 框架 nanoclimb 仅用 4 个接力 agent、花费 400 美元，就一举击败了花费 3,481 美元的 128-agent 原生 claude code 群聊蜂群。 这一发现彻底颠覆了“上下文保留得越全越好”和“多 agent 必须靠消息板开会才能合作”两大思维定势。在探索与发现型任务中，“遗忘失败路径的上下文负担”反而是跳出思维定势的前提。当然，这一规律主要适用于结果有明确客观度量、可以靠最优解快照无缝接力的优化/研究型任务，并不直接套用于强依赖人际协同或分模块拼装的传统业务流程。 如果你的团队正在用多智能体跑代码性能优化、自动科研假设搜索或策略寻优，请立刻停止保留冗长试错日志和互相群聊，改用“clean-reset relay + 最优产物快照交接 + 双门控平台期裁判”的架构（可直接试用 nanoclimb）。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.6</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.paradigm.xyz/writing/swarm-scaling-laws" target="_blank" rel="noopener">Paradigm 发布《Swarm Scaling Laws》与开源 Rust Relay 框架 nanoclimb ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Paradigm (paradigmxyz/nanoclimb)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>当我们需要 Agent 攻克极难的算法优化、系统内核调优或科学探索问题时，花 100 倍的钱让单个 Agent 一直跑下去，还是拉起一大群 Agent 互相讨论更好？长期以来业界缺少大规模真金白银的受控实证数据。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>研究机构 Paradigm 投入超 75,000 美元在极具挑战性的 Anthropic Take-Home Challenge 上测试了最多达 128 个 Agent 的各种编排拓扑（主力模型为 Claude Opus 5.5），并对 1,027 份单兵长程轨迹做了深入解剖。他们首先发现 Solo Agent 存在严重的“行为锁定（lock-in）”现象——在花掉最初约 20 美元之后，几乎再也产不出任何重大架构级突破，只能困在局部最优解里小修小补。随后团队系统对比了独立竞赛（Fleet）、直接沟通蜂群（Swarm）与短命接力（Relays）：在 Relays 架构下，每个接力 Agent 只拿到当前全局最优解代码，完全不继承前任失败的思考与试错历史，干完一棒干净销毁重启。实测结果极其震撼——禁止 Agent 彼此直接聊天的 Relay 蜂群表现全场最佳，在超高难度目标上甚至展现出超线性扩展效应；基于此开源的 Rust 框架 nanoclimb 仅用 4 个接力 Agent、花费 400 美元，就一举击败了花费 3,481 美元的 128-Agent 原生 Claude Code 群聊蜂群。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>这一发现彻底颠覆了“上下文保留得越全越好”和“多 Agent 必须靠消息板开会才能合作”两大思维定势。在探索与发现型任务中，“遗忘失败路径的上下文负担”反而是跳出思维定势的前提。当然，这一规律主要适用于结果有明确客观度量、可以靠最优解快照无缝接力的优化/研究型任务，并不直接套用于强依赖人际协同或分模块拼装的传统业务流程。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>如果你的团队正在用多智能体跑代码性能优化、自动科研假设搜索或策略寻优，请立刻停止保留冗长试错日志和互相群聊，改用“Clean-reset Relay + 最优产物快照交接 + 双门控平台期裁判”的架构（可直接试用 nanoclimb）。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.paradigm.xyz/writing/swarm-scaling-laws" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/paradigmxyz/nanoclimb" target="_blank" rel="noopener">GitHub nanoclimb 仓库 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A6" data-signal="engineering_pattern" data-channel="blog" data-search="a6 multi-agent systems &amp; swarms 多智能体与群体协作 google research 推出《model specializer》：四角色解耦多智能体自主微调系统 google research 生物医药、法律合规或政策分析领域的专家手里往往有高质量的专有数据集，但苦于缺少专职机器学习工程团队帮忙洗数据、选微调方式和防过拟合，导致领域定制模型一直停留在原型阶段。 google research 推出的 model specializer 用一套严格解耦的四角色多智能体闭环，让领域专家只靠自然语言对话就能把基础模型安全定制到位。四个角色各司其职：processor 负责数据清洗、按分组防数据泄漏切分以及类别不平衡诊断；researcher 根据任务特征在“自动化提示优化（apo）”与“监督微调（sft）”之间智能路由决策；coder 动手编写并拉起训练与评测流水线代码；最关键的是第四个角色 auditor（独立审计员），它完全不参与前面任何方案制定，只冷酷核对沙箱实际执行回执与客观留出指标，彻底掐断模型“自己改自己吹”的幻觉提分；一旦发现优化反而不如基线，系统自动回退保留原始模型。在 13 个数据集、5 类核心任务的评估中，76% 的运行成功实现提升（开源权重模型平均涨 11.7 个百分点，api 模型平均涨 7.5 个百分点），平均仅需 5 轮对话、不到 1.5 小时完成。 相较市场上常见的一体式 automl agent，model specializer 最值得称道的设计不是用了多聪明的训练算法，而是把“执行/优化者”和“验证审计者（auditor）”权限彻底剥离并内置自动回退开关。不过系统目前仍聚焦于有明确监督信号和结构化指标的分类、抽取及领域问答任务，尚不覆盖复杂开放式强化学习训练。 任何自进化或自动化微调流水线，都必须像 model specializer 一样设立独立的只读 auditor 角色核验沙箱原始产出，绝不能让同一个推理上下文既当运动员又当裁判。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A6</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.0</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/" target="_blank" rel="noopener">Google Research 推出《Model Specializer》：四角色解耦多智能体自主微调系统 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Google Research</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>生物医药、法律合规或政策分析领域的专家手里往往有高质量的专有数据集，但苦于缺少专职机器学习工程团队帮忙洗数据、选微调方式和防过拟合，导致领域定制模型一直停留在原型阶段。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Google Research 推出的 Model Specializer 用一套严格解耦的四角色多智能体闭环，让领域专家只靠自然语言对话就能把基础模型安全定制到位。四个角色各司其职：Processor 负责数据清洗、按分组防数据泄漏切分以及类别不平衡诊断；Researcher 根据任务特征在“自动化提示优化（APO）”与“监督微调（SFT）”之间智能路由决策；Coder 动手编写并拉起训练与评测流水线代码；最关键的是第四个角色 Auditor（独立审计员），它完全不参与前面任何方案制定，只冷酷核对沙箱实际执行回执与客观留出指标，彻底掐断模型“自己改自己吹”的幻觉提分；一旦发现优化反而不如基线，系统自动回退保留原始模型。在 13 个数据集、5 类核心任务的评估中，76% 的运行成功实现提升（开源权重模型平均涨 11.7 个百分点，API 模型平均涨 7.5 个百分点），平均仅需 5 轮对话、不到 1.5 小时完成。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>相较市场上常见的一体式 AutoML Agent，Model Specializer 最值得称道的设计不是用了多聪明的训练算法，而是把“执行/优化者”和“验证审计者（Auditor）”权限彻底剥离并内置自动回退开关。不过系统目前仍聚焦于有明确监督信号和结构化指标的分类、抽取及领域问答任务，尚不覆盖复杂开放式强化学习训练。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>任何自进化或自动化微调流水线，都必须像 Model Specializer 一样设立独立的只读 Auditor 角色核验沙箱原始产出，绝不能让同一个推理上下文既当运动员又当裁判。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A7">
+              <div class="track-header">
+                <h2><span class="track-id">A7</span> Evaluation, Observability &amp; Security <span class="track-zh">· 评测、可观测性与安全</span></h2>
+                <span class="track-count">2 条突破</span>
+              </div>
+              <p class="track-desc">给智能体做“体检、监控与上锁”——包括更贴近真实世界的评测基准、运行轨迹追踪，以及防范提示词注入与越权操作。</p>
+              <div class="events-list"><article class="event-card" data-track="A7" data-signal="engineering_pattern" data-channel="blog" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 litellm proxy 集中披露 5 项高危漏洞（最高 cvss 10.0）：可致 ai 网关接管与全量 api key 窃取 berriai (litellm) / ox security 在企业落地大模型和 agent 时，大家最习惯的做法是在内网部署一个像 litellm proxy 这样的统一 ai 网关，把公司所有昂贵的 openai、anthropic、google api key 和主管理密钥全放进网关环境变量里，再给各个团队发低权限的虚拟子 key。这就让网关本身成了全公司最诱人的“超级金库”。 12 月 18 日 berriai 联合安全机构 ox security 披露了影响 litellm proxy 的 5 项严重安全漏洞，其中核心漏洞 cve-2026-145672 评级高达 cvss 9.9–10.0（满分级危险）。攻击路径极其犀利：在特定企业版配置下存在未授权读取敏感凭据的风险；更致命的是在常规部署下，任何只拿到了普通低权限受限虚拟 key 的调用方，都能利用 gcs_path_service_account 等接口的参数路径校验缺陷，直接读取网关宿主机的本地文件（例如 linux 下的 /proc/self/environ），把服务器环境变量里躺着的所有上游模型厂商 key 和网关最高权限 litellm_master_key 一锅端走，进而完成管理员提权乃至远程代码执行。官方目前已在 1.108.33、1.112.9、1.113.7、1.114.1 等分支紧急发布修复补丁。 此前企业往往只防着外部 prompt 注入或模型越狱，却忽视了连接所有 agent 与大模型的中间基础设施自身成了单点高危靶子。这次事件登上 hacker news 首页并引发广泛警示：即便升级补丁，只要网关曾经暴露在不受信任调用方之下，单纯升级版本号是不够的。 所有正在生产环境运行 litellm proxy 的团队，请立即排查版本并升级至最新修复分支，同时务必强制轮换 litellm_master_key 及全部上游厂商 api key；长远来看，应彻底弃用把全量 key 塞进明文环境变量的懒做法，改用 kms/vault 细粒度注入与网络隔离。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.ox.security/blog/five-litellm-proxy-flaws-let-attackers-take-over-the-ai-gateway-and-steal-its-provider-keys/" target="_blank" rel="noopener">LiteLLM Proxy 集中披露 5 项高危漏洞（最高 CVSS 10.0）：可致 AI 网关接管与全量 API Key 窃取 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>BerriAI (LiteLLM) / OX Security</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>在企业落地大模型和 Agent 时，大家最习惯的做法是在内网部署一个像 LiteLLM Proxy 这样的统一 AI 网关，把公司所有昂贵的 OpenAI、Anthropic、Google API Key 和主管理密钥全放进网关环境变量里，再给各个团队发低权限的虚拟子 Key。这就让网关本身成了全公司最诱人的“超级金库”。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>12 月 18 日 BerriAI 联合安全机构 OX Security 披露了影响 LiteLLM Proxy 的 5 项严重安全漏洞，其中核心漏洞 CVE-2026-145672 评级高达 CVSS 9.9–10.0（满分级危险）。攻击路径极其犀利：在特定企业版配置下存在未授权读取敏感凭据的风险；更致命的是在常规部署下，任何只拿到了普通低权限受限虚拟 Key 的调用方，都能利用 gcs_path_service_account 等接口的参数路径校验缺陷，直接读取网关宿主机的本地文件（例如 Linux 下的 /proc/self/environ），把服务器环境变量里躺着的所有上游模型厂商 Key 和网关最高权限 LITELLM_MASTER_KEY 一锅端走，进而完成管理员提权乃至远程代码执行。官方目前已在 1.108.33、1.112.9、1.113.7、1.114.1 等分支紧急发布修复补丁。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>此前企业往往只防着外部 Prompt 注入或模型越狱，却忽视了连接所有 Agent 与大模型的中间基础设施自身成了单点高危靶子。这次事件登上 Hacker News 首页并引发广泛警示：即便升级补丁，只要网关曾经暴露在不受信任调用方之下，单纯升级版本号是不够的。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>所有正在生产环境运行 LiteLLM Proxy 的团队，请立即排查版本并升级至最新修复分支，同时务必强制轮换 LITELLM_MASTER_KEY 及全部上游厂商 API Key；长远来看，应彻底弃用把全量 Key 塞进明文环境变量的懒做法，改用 KMS/Vault 细粒度注入与网络隔离。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.ox.security/blog/five-litellm-proxy-flaws-let-attackers-take-over-the-ai-gateway-and-steal-its-provider-keys/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html" target="_blank" rel="noopener">The Hacker News 报道 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A7" data-signal="benchmark_sota" data-channel="paper" data-search="a7 evaluation, observability &amp; security 评测、可观测性与安全 论文《twinenv-bench》：揭示“温室沙箱”训练导致软件 agent 在偏移环境适应性暴跌 50% hengjie zhu, yongxin wang, dayan wu 等 今天很多编码 agent 在 swe-bench 等公开榜单上分数越刷越高，但工程师真把它们放进自己公司老旧复杂的生产服务器或受限容器里干活时，却常常连跑几步就莫名报错卡死。为什么实验室里的优等生一进真实战场就水土不服？ twinenv-bench 给出了极其扎实的反事实诊断：作者指出，现有 agent 几乎都在网络通畅、权限宽松、依赖齐全的“温室（greenhouse）”容器里完成训练和评测。于是他们构建了 93 个脚本、系统与数据工程任务，为每个任务严格配对“标准温室容器”与“单变量受控偏移 linux 沙箱”（区分会直接报错提示的交互暴露型偏移，以及不报错但暗藏陷阱的部署潜伏型偏移），并对 9 个前沿模型共 5,022 条配对执行轨迹进行了测试。结果令人警醒：模型在基线温室沙箱里高达 99.0% 的通过率，一进入真实偏移沙箱立刻腰斩至 48.3%（pass@1），连续三次稳定通过的可靠性更是暴跌至 33.6%；哪怕有 57.0% 的失败轨迹其实已经主动探测到了环境异常，模型依然无法把观察到的约束正确转化成安全的边界处理代码。 更值得注意的一条消融发现是：很多团队喜欢在系统提示词里塞入一段通用的“运行前先检查环境”的补丁提示词。twinenv-bench 实测发现，这种静默预检提示虽然能把潜伏型偏移的准确率拉高最多 29.5 个百分点，却直接招致全局 token 开销暴增 62% 至 149%，甚至反过来让强模型在普通报错任务上掉了 11.7 分。说明靠外挂提示词治标不治本，边界感知必须靠操作系统级的环境域随机化训练内化到模型策略里。 自建公司内部软件 agent 评测集时，不要只测标准 docker 镜像里的理想路径，请专门复制一份加了端口占用、只读目录、受限权限、缺包降级和超时限流的“孪生对抗环境”来检验真实工程韧性。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A7</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-bench">📊 评测与基准刷新</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28863" target="_blank" rel="noopener">论文《TwinEnv-Bench》：揭示“温室沙箱”训练导致软件 Agent 在偏移环境适应性暴跌 50% ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Hengjie Zhu, Yongxin Wang, Dayan Wu 等</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>今天很多编码 Agent 在 SWE-bench 等公开榜单上分数越刷越高，但工程师真把它们放进自己公司老旧复杂的生产服务器或受限容器里干活时，却常常连跑几步就莫名报错卡死。为什么实验室里的优等生一进真实战场就水土不服？</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>TwinEnv-Bench 给出了极其扎实的反事实诊断：作者指出，现有 Agent 几乎都在网络通畅、权限宽松、依赖齐全的“温室（greenhouse）”容器里完成训练和评测。于是他们构建了 93 个脚本、系统与数据工程任务，为每个任务严格配对“标准温室容器”与“单变量受控偏移 Linux 沙箱”（区分会直接报错提示的交互暴露型偏移，以及不报错但暗藏陷阱的部署潜伏型偏移），并对 9 个前沿模型共 5,022 条配对执行轨迹进行了测试。结果令人警醒：模型在基线温室沙箱里高达 99.0% 的通过率，一进入真实偏移沙箱立刻腰斩至 48.3%（Pass@1），连续三次稳定通过的可靠性更是暴跌至 33.6%；哪怕有 57.0% 的失败轨迹其实已经主动探测到了环境异常，模型依然无法把观察到的约束正确转化成安全的边界处理代码。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>更值得注意的一条消融发现是：很多团队喜欢在系统提示词里塞入一段通用的“运行前先检查环境”的补丁提示词。TwinEnv-Bench 实测发现，这种静默预检提示虽然能把潜伏型偏移的准确率拉高最多 29.5 个百分点，却直接招致全局 Token 开销暴增 62% 至 149%，甚至反过来让强模型在普通报错任务上掉了 11.7 分。说明靠外挂提示词治标不治本，边界感知必须靠操作系统级的环境域随机化训练内化到模型策略里。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>自建公司内部软件 Agent 评测集时，不要只测标准 Docker 镜像里的理想路径，请专门复制一份加了端口占用、只读目录、受限权限、缺包降级和超时限流的“孪生对抗环境”来检验真实工程韧性。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28863" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A8">
+              <div class="track-header">
+                <h2><span class="track-id">A8</span> Foundation Model Training, Post-Training &amp; Continual Learning <span class="track-zh">· 基础模型训练、后训练与持续学习</span></h2>
+                <span class="track-count">5 条突破</span>
+              </div>
+              <p class="track-desc">聚焦智能体背后的“大脑锻造术”——重点追踪基础大模型预训练/中训练、后训练（RLVR/GRPO/DPO/Agentic RL/蒸馏对齐）与持续学习（防灾难性遗忘、测试时训练、在线适应与快权重）。</p>
+              <div class="events-list"><article class="event-card" data-track="A8" data-signal="paradigm_shift" data-channel="product" data-search="a8 foundation model training, post-training &amp; continual learning 基础模型训练、后训练与持续学习 prime intellect 开源 intellect-4（284b moe / mit）与 prime agent：456 卡 b200 异步 rl 训出原生 rlm prime intellect (@primeintellect / @samsja19) 当长周期编码与研究任务越来越复杂，即便是支持百万上下文的模型，如果把所有几十 mb 的代码库日志和工具返回全塞进单轮上下文里，也会迅速陷入注意力退化和推理缓慢的泥潭。与此同时，业界一直缺乏一个完全 mit 开源、且真正以“递归编排与异步强化学”作为核心范式训出来的大型旗舰 moe 底座。 prime intellect 正式开源了 intellect-4——基于 deepseek-v4-flash-base 构建的 284b 总参数、每词元激活 13b 参数的 moe 纯文本模型（支持 1m 上下文，mxfp8 量化约 296 gb，mit 协议全开放）。整个后训练在自研 model factory 栈上完成，异步 rl 阶段动用了 456 张 nvidia b200 显卡连续训练约 9.5 天、推进 1,130+ 步，同时维持高达 20,000+ 并发 rollout（单条轨迹最长可跑 48 小时）。模型从底层就与 prime agent 协同训练成原生递归语言模型（rlm）：它在持久化 python 解释器里写代码调用工具、把重负载搜索和批测试外包给动态拉起的子智能体并只回收精炼变量，同时依靠“只追加（append-only）”词元渲染器死保历史轨迹不被改写，把 kv cache 命中率打满。基准实测在 apex-agents 1.1 拿下 64.3 分（领先 deepseek-v4-flash-0731 的 55.3 与 glm-5.3 flash 的 52.8），terminal-bench v2.1 达 81.0%，deepswe 1.1 达 58.0%。 不同于多数开源发布只给个冷冰冰的模型权重，prime intellect 把 model factory（prime-rl、verifiers）和配套执行器 prime agent 悉数开放，并提供约 $0.10/m 输入的极低 api 定价，真正打通了“递归代码驱动编排 + 超长时异步 rl”的开放工程闭环。唯一遗憾是目前为纯文本模型，暂不支持原生视觉多模态 gui 场景。 研究 agentic rl 与长程任务委派的团队，可以直接基于 intellect-4 的开源权重和 prime-rl / verifiers 代码栈做二次后训练，其“持久化 python 内核 + 只追加 token 渲染”的设计也完全值得移植到现有 agent 运行时中。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-product">🚀 产品发布</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.7</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://www.primeintellect.ai/blog/intellect-4" target="_blank" rel="noopener">Prime Intellect 开源 INTELLECT-4（284B MoE / MIT）与 Prime Agent：456 卡 B200 异步 RL 训出原生 RLM ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Prime Intellect (@PrimeIntellect / @samsja19)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>当长周期编码与研究任务越来越复杂，即便是支持百万上下文的模型，如果把所有几十 MB 的代码库日志和工具返回全塞进单轮上下文里，也会迅速陷入注意力退化和推理缓慢的泥潭。与此同时，业界一直缺乏一个完全 MIT 开源、且真正以“递归编排与异步强化学”作为核心范式训出来的大型旗舰 MoE 底座。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Prime Intellect 正式开源了 INTELLECT-4——基于 DeepSeek-V4-Flash-Base 构建的 284B 总参数、每词元激活 13B 参数的 MoE 纯文本模型（支持 1M 上下文，MXFP8 量化约 296 GB，MIT 协议全开放）。整个后训练在自研 Model Factory 栈上完成，异步 RL 阶段动用了 456 张 NVIDIA B200 显卡连续训练约 9.5 天、推进 1,130+ 步，同时维持高达 20,000+ 并发 rollout（单条轨迹最长可跑 48 小时）。模型从底层就与 Prime Agent 协同训练成原生递归语言模型（RLM）：它在持久化 Python 解释器里写代码调用工具、把重负载搜索和批测试外包给动态拉起的子智能体并只回收精炼变量，同时依靠“只追加（Append-Only）”词元渲染器死保历史轨迹不被改写，把 KV Cache 命中率打满。基准实测在 APEX-Agents 1.1 拿下 64.3 分（领先 DeepSeek-V4-Flash-0731 的 55.3 与 GLM-5.3 Flash 的 52.8），Terminal-Bench v2.1 达 81.0%，DeepSWE 1.1 达 58.0%。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>不同于多数开源发布只给个冷冰冰的模型权重，Prime Intellect 把 Model Factory（prime-rl、verifiers）和配套执行器 Prime Agent 悉数开放，并提供约 $0.10/M 输入的极低 API 定价，真正打通了“递归代码驱动编排 + 超长时异步 RL”的开放工程闭环。唯一遗憾是目前为纯文本模型，暂不支持原生视觉多模态 GUI 场景。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>研究 Agentic RL 与长程任务委派的团队，可以直接基于 INTELLECT-4 的开源权重和 prime-rl / verifiers 代码栈做二次后训练，其“持久化 Python 内核 + 只追加 Token 渲染”的设计也完全值得移植到现有 Agent 运行时中。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://www.primeintellect.ai/blog/intellect-4" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://huggingface.co/PrimeIntellect/INTELLECT-4" target="_blank" rel="noopener">Hugging Face 模型权重 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="paradigm_shift" data-channel="blog" data-search="a8 foundation model training, post-training &amp; continual learning 基础模型训练、后训练与持续学习 hugging face 发布 looped transformers 250 页综述与 77 个开源 checkpoints：破解深度循环矛盾 haoyang su (hugging face blog) looped transformers（循环深度大模型，即让同一组 transformer 层在内部反复循环计算多次来换取更高推理智商）近两年一直是潜在省显存、实现测试时隐式深思考的热门路线。但学术界此前关于它到底行不行，结论却打得不可开交：一派说小模型循环几圈就能匹敌巨无霸，另一派却发现权重共享一多，模型连基本常识都记不住，显存反而被拉爆。 hugging face 博客发表了凝结约 670 篇文献的 250 页系统综述，并一次性向社区公开了 77 个可复现的 looped transformer 开源检查点。研究一针见血地指出，前人之所以结论打架，根本原因是“算力对比口径错配”——把同参数量比拼和同计算量（iso-flop）混为一谈，且把结构里的几个权衡混在了一起。实验得出三条极其硬核的架构与对齐铁律：第一，在严格同算力预算的事实密集任务下，单纯靠层间权重循环确实会挤压静态知识的存储容量，必须把“垂直循环深度”与“稀疏宽度（比如 moe 专家）”组合起来才能稳赚不赔；第二，如果循环层只靠纯残差直接往后传，测试时想多循环几圈就会迅速出现状态漂移或数值坍缩，必须加上显式的原始输入回忆接口或范数有界状态门控；第三，揭示了致命的“多深度安全对齐陷阱”——只在默认训练循环次数上做过安全对齐的模型，一旦上线时提前早退或测试时多循环几步，拒答防线就会直接被绕过失效。 这份工作把一团乱麻的循环架构研究变成了清晰可查的工程手册，开源的 77 个对照 checkpoint 更是省去了后来者从头踩坑预训练的巨大算力。目前这些受控实验仍偏向中尺度验证，在超大规模旗舰底座上的长程推理收益仍需进一步放大验证。 正在探索潜空间循环推理（latent reasoning）或可调深度的端侧模型团队，务必在架构里引入稀疏宽度配合循环，且在做 rlhf/安全对齐时，必须把所有早退和加深循环步数一并纳入对抗训练覆盖范围。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.3</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://huggingface.co/blog/looped-transformers" target="_blank" rel="noopener">Hugging Face 发布 Looped Transformers 250 页综述与 77 个开源 Checkpoints：破解深度循环矛盾 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Haoyang Su (Hugging Face Blog)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>Looped Transformers（循环深度大模型，即让同一组 Transformer 层在内部反复循环计算多次来换取更高推理智商）近两年一直是潜在省显存、实现测试时隐式深思考的热门路线。但学术界此前关于它到底行不行，结论却打得不可开交：一派说小模型循环几圈就能匹敌巨无霸，另一派却发现权重共享一多，模型连基本常识都记不住，显存反而被拉爆。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Hugging Face 博客发表了凝结约 670 篇文献的 250 页系统综述，并一次性向社区公开了 77 个可复现的 Looped Transformer 开源检查点。研究一针见血地指出，前人之所以结论打架，根本原因是“算力对比口径错配”——把同参数量比拼和同计算量（iso-FLOP）混为一谈，且把结构里的几个权衡混在了一起。实验得出三条极其硬核的架构与对齐铁律：第一，在严格同算力预算的事实密集任务下，单纯靠层间权重循环确实会挤压静态知识的存储容量，必须把“垂直循环深度”与“稀疏宽度（比如 MoE 专家）”组合起来才能稳赚不赔；第二，如果循环层只靠纯残差直接往后传，测试时想多循环几圈就会迅速出现状态漂移或数值坍缩，必须加上显式的原始输入回忆接口或范数有界状态门控；第三，揭示了致命的“多深度安全对齐陷阱”——只在默认训练循环次数上做过安全对齐的模型，一旦上线时提前早退或测试时多循环几步，拒答防线就会直接被绕过失效。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>这份工作把一团乱麻的循环架构研究变成了清晰可查的工程手册，开源的 77 个对照 Checkpoint 更是省去了后来者从头踩坑预训练的巨大算力。目前这些受控实验仍偏向中尺度验证，在超大规模旗舰底座上的长程推理收益仍需进一步放大验证。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>正在探索潜空间循环推理（Latent Reasoning）或可调深度的端侧模型团队，务必在架构里引入稀疏宽度配合循环，且在做 RLHF/安全对齐时，必须把所有早退和加深循环步数一并纳入对抗训练覆盖范围。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://huggingface.co/blog/looped-transformers" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="engineering_pattern" data-channel="blog" data-search="a8 foundation model training, post-training &amp; continual learning 基础模型训练、后训练与持续学习 hugging face 发布 qwen4 multi-effort harness adapters：单 lora 跨推理强度联合 grpo 训练 hugging face harness-hub (@ybelkada / @lewtun) 开源通用大模型（比如 qwen4-35b-a3b）虽然底子很强，但一旦塞进 pi、opencode、hermes agent 这类特定的编程 agent 脚手架里跑起来，经常因为摸不清特定系统的工具调用格式和重试习惯，白白多拐好几个弯、浪费大量输出 token；而如果给低、高、超高每种思考挡位各训一个微调适配器，上线部署和显存切换又会变成一场灾难。 hugging face 团队在 trl 的 asyncgrpotrainer 框架中给出了一套非常巧妙的“一鱼三吃”后训练配方：他们从 ultraterminal 数据集中挑出 447 个高难终端任务子集，在训练同批任务时，同时对模型的 low、high、xhigh 三个思考强度挡位分别计算 grpo 强化学习损失并取平均，从而用极低代价训出了单个通用的 lora 脚手架适配器（qwen4-35b-a3b-pi-adapted）。实测结果非常亮眼：仅训到 step 140，模型每成功解决一道题消耗的输出 token 就整体缩减了约 19%，同时基准准确率稳稳咬在基座模型 0.4 个百分点以内；在高难度的 swe-bench pro hard 上，开启 high 挡位维持 69.3% 通过率的同时，输出 token 比基座模型在 low 挡位下还少了 21%（各配置区间累计降本 9%–33%）。 传统做法要么针对单个思考挡位过拟合微调（换个挡位就崩），要么全靠提示词工程硬拗。联合多挡位 grpo 训练证明，只需要一个轻量 lora，就能让开源基座“学会某个特定 agent harness 的节奏”，并同步开源了 lora 权重、数据集与可直接用 llama.cpp 跑的 gguf 格式。主要限制在于该适配器主要面向特定 harness 交互习惯优化，换到截然不同的新框架时仍需针对性适配。 自建编程或垂直工作流 agent 的团队完全可以照搬这套“小数据集（几百条）+ 跨推理强度联合 grpo lora”配方，把通用开源模型驯化成懂自家脚手架脾气、低话痨开销的专用执行引擎。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noopener">Hugging Face 发布 Qwen4 Multi-Effort Harness Adapters：单 LoRA 跨推理强度联合 GRPO 训练 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Hugging Face harness-hub (@ybelkada / @lewtun)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>开源通用大模型（比如 Qwen4-35B-A3B）虽然底子很强，但一旦塞进 Pi、OpenCode、Hermes Agent 这类特定的编程 Agent 脚手架里跑起来，经常因为摸不清特定系统的工具调用格式和重试习惯，白白多拐好几个弯、浪费大量输出 Token；而如果给低、高、超高每种思考挡位各训一个微调适配器，上线部署和显存切换又会变成一场灾难。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Hugging Face 团队在 TRL 的 AsyncGRPOTrainer 框架中给出了一套非常巧妙的“一鱼三吃”后训练配方：他们从 UltraTerminal 数据集中挑出 447 个高难终端任务子集，在训练同批任务时，同时对模型的 low、high、xhigh 三个思考强度挡位分别计算 GRPO 强化学习损失并取平均，从而用极低代价训出了单个通用的 LoRA 脚手架适配器（Qwen4-35B-A3B-pi-adapted）。实测结果非常亮眼：仅训到 Step 140，模型每成功解决一道题消耗的输出 Token 就整体缩减了约 19%，同时基准准确率稳稳咬在基座模型 0.4 个百分点以内；在高难度的 SWE-bench Pro Hard 上，开启 High 挡位维持 69.3% 通过率的同时，输出 Token 比基座模型在 Low 挡位下还少了 21%（各配置区间累计降本 9%–33%）。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>传统做法要么针对单个思考挡位过拟合微调（换个挡位就崩），要么全靠提示词工程硬拗。联合多挡位 GRPO 训练证明，只需要一个轻量 LoRA，就能让开源基座“学会某个特定 Agent Harness 的节奏”，并同步开源了 LoRA 权重、数据集与可直接用 llama.cpp 跑的 GGUF 格式。主要限制在于该适配器主要面向特定 Harness 交互习惯优化，换到截然不同的新框架时仍需针对性适配。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>自建编程或垂直工作流 Agent 的团队完全可以照搬这套“小数据集（几百条）+ 跨推理强度联合 GRPO LoRA”配方，把通用开源模型驯化成懂自家脚手架脾气、低话痨开销的专用执行引擎。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="engineering_pattern" data-channel="blog" data-search="a8 foundation model training, post-training &amp; continual learning 基础模型训练、后训练与持续学习 hugging face 实证研究《agentic synthetic data》：800 条轨迹 sft 跨语言泛化，工作风格迁移大于领域覆盖 hugging face 做编程和终端 agent 后训练时，很多团队的第一反应是拼命凑几万、几十万条覆盖 java、c、python、go 各种语言的合成轨迹往监督微调（sft）里灌，觉得题海战术覆盖越广越好。但这样烧完算力后，模型往往只是记住了零碎语法，一遇到真机报错依然手足无措。 hugging face 构建了一套将真实工作场景转化为可验证终端环境的合成数据管线，仅用区区约 800 条（0.8k）高质量轨迹，对 qwen3.5-35b-a3b 等学生模型做了系统性的 agentic sft 消融实验，得出了四条颠覆常识的结论：第一，工作风格迁移远胜过领域语料覆盖——哪怕训练集里 java 只占 0.45%、c 只占 1.06%，学完这 800 条轨迹后学生在几乎没见过的语言上依然大幅涨分（terminal-bench 2 涨 14.2 分，swe-bench verified 涨 10.0 分，多语言版涨 12.5 分），核心原因是学生单题推理 token 消耗增至 8–10 倍，真正学会了“先深度推理、查证、再动手”的工程工作习惯；第二，环境真实性是最强杠杆——固定数据量时，把有真实可验证终端执行环境的轨迹比例从 20% 提到 40%，就能白捡 6.0 到 8.2 分的跃升；第三，教师兼容性重于绝对强弱——轨迹思考节奏贴合学生分布的教师，远比单纯更强但风格跳跃的教师蒸馏效果好；第四，同源数据盲目扩量边际效益迅速归零。 这项实证直接推翻了过去“数据规模和语料语言占比决定一切”的粗糙合成思路，将后训练资源配置的焦点精准锚定在“真实可执行沙箱数量 + 教师轨迹风格对齐”上。当然，结论主要基于 35b 级 moe 模型与终端编程场景验证，超大规模多模态 agent 的数据阈值可能有所不同。 正在做 agent 合成数据微调的团队，请立刻叫停在同质化脚本里无脑扩充几万条伪造轨迹，转而把预算全部投入打造更多样、可真实运行校验的隔离沙箱环境，筛选 1,000 条高质量接地轨迹做精馏。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.2</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://huggingface.co/blog/agentic-synthetic-data" target="_blank" rel="noopener">Hugging Face 实证研究《Agentic Synthetic Data》：800 条轨迹 SFT 跨语言泛化，工作风格迁移大于领域覆盖 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Hugging Face</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>做编程和终端 Agent 后训练时，很多团队的第一反应是拼命凑几万、几十万条覆盖 Java、C、Python、Go 各种语言的合成轨迹往监督微调（SFT）里灌，觉得题海战术覆盖越广越好。但这样烧完算力后，模型往往只是记住了零碎语法，一遇到真机报错依然手足无措。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>Hugging Face 构建了一套将真实工作场景转化为可验证终端环境的合成数据管线，仅用区区约 800 条（0.8k）高质量轨迹，对 Qwen3.5-35B-A3B 等学生模型做了系统性的 Agentic SFT 消融实验，得出了四条颠覆常识的结论：第一，工作风格迁移远胜过领域语料覆盖——哪怕训练集里 Java 只占 0.45%、C 只占 1.06%，学完这 800 条轨迹后学生在几乎没见过的语言上依然大幅涨分（Terminal-Bench 2 涨 14.2 分，SWE-Bench Verified 涨 10.0 分，多语言版涨 12.5 分），核心原因是学生单题推理 Token 消耗增至 8–10 倍，真正学会了“先深度推理、查证、再动手”的工程工作习惯；第二，环境真实性是最强杠杆——固定数据量时，把有真实可验证终端执行环境的轨迹比例从 20% 提到 40%，就能白捡 6.0 到 8.2 分的跃升；第三，教师兼容性重于绝对强弱——轨迹思考节奏贴合学生分布的教师，远比单纯更强但风格跳跃的教师蒸馏效果好；第四，同源数据盲目扩量边际效益迅速归零。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>这项实证直接推翻了过去“数据规模和语料语言占比决定一切”的粗糙合成思路，将后训练资源配置的焦点精准锚定在“真实可执行沙箱数量 + 教师轨迹风格对齐”上。当然，结论主要基于 35B 级 MoE 模型与终端编程场景验证，超大规模多模态 Agent 的数据阈值可能有所不同。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>正在做 Agent 合成数据微调的团队，请立刻叫停在同质化脚本里无脑扩充几万条伪造轨迹，转而把预算全部投入打造更多样、可真实运行校验的隔离沙箱环境，筛选 1,000 条高质量接地轨迹做精馏。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://huggingface.co/blog/agentic-synthetic-data" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A8" data-signal="paradigm_shift" data-channel="paper" data-search="a8 foundation model training, post-training &amp; continual learning 基础模型训练、后训练与持续学习 论文《apex》：揭示离线 rlvr 本质为精度最优参考投影，多轮 search-r1 超越在线 grpo junbin qiu, yao shu 工业界训练推理模型时，在线强化学习（online rl）一边生成长轨迹一边更新权重太慢太贵，很多团队更喜欢离线把历史生成轨迹和验证器对错标签存下来反复做加权微调或拒绝采样（rejection sampling sft）。但大家早就发现，离线微调总是打不过在线 grpo，却一直没搞清数学上到底差在哪儿。 apex 从理论上证明：带有 kl 散度约束的二值可验证奖励强化学习（rlvr）在零温极限下，数学上等价于在参考分布上做一个“精度最优参考投影（accuracy-optimal reference projection）”。普通的拒绝采样 sft 只管挑对的样本去学，却丢掉了“失败样本指明了哪些错误概率质量必须主动剥离”的宝贵信息。为此，作者将离线 rlvr 精确建模为伯努利密度比估计（bernoulli density-ratio estimation）问题，让同一组采样里的正确轨迹负责撑起支撑集、错误轨迹显式负责扣减偏置质量，并推导出了群组规模 n 与基础正确率 q 下的渐近理论误差界 1/(n·q·(1−q))。 在 gsm8k、bigmath 以及需要多轮检索交互的 search-r1 问答任务上，apex 明确验证了当历史缓存组里同时包含正负反馈样本时收益达到最大，并成功在 search-r1 上一举击败了常规离线微调基线乃至昂贵的在线 grpo 算法。不过，对于组内样本全对或全错（q=0 或 q=1）的极端退化组，密度比估计依然缺乏有效梯度信号。 搭建离线 rlvr 数据回放管线的训练团队，不要再把验证失败的错题轨迹直接扔进垃圾桶——把同题目的正负样本成组保留下来，用密度比修正权重来剥离错误倾向，就能低成本榨出逼近在线 rl 的后训练增益。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A8</span>
+                      <span class="ch-pill ch-paper">📄 论文/报告</span>
+                      <span class="sig-pill sig-paradigm">🔥 范式突破</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://arxiv.org/abs/2612.28864" target="_blank" rel="noopener">论文《APEX》：揭示离线 RLVR 本质为精度最优参考投影，多轮 Search-R1 超越在线 GRPO ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Junbin Qiu, Yao Shu</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>工业界训练推理模型时，在线强化学习（Online RL）一边生成长轨迹一边更新权重太慢太贵，很多团队更喜欢离线把历史生成轨迹和验证器对错标签存下来反复做加权微调或拒绝采样（Rejection Sampling SFT）。但大家早就发现，离线微调总是打不过在线 GRPO，却一直没搞清数学上到底差在哪儿。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>APEX 从理论上证明：带有 KL 散度约束的二值可验证奖励强化学习（RLVR）在零温极限下，数学上等价于在参考分布上做一个“精度最优参考投影（accuracy-optimal reference projection）”。普通的拒绝采样 SFT 只管挑对的样本去学，却丢掉了“失败样本指明了哪些错误概率质量必须主动剥离”的宝贵信息。为此，作者将离线 RLVR 精确建模为伯努利密度比估计（Bernoulli density-ratio estimation）问题，让同一组采样里的正确轨迹负责撑起支撑集、错误轨迹显式负责扣减偏置质量，并推导出了群组规模 N 与基础正确率 q 下的渐近理论误差界 1/(N·q·(1−q))。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>在 GSM8K、BigMath 以及需要多轮检索交互的 Search-R1 问答任务上，APEX 明确验证了当历史缓存组里同时包含正负反馈样本时收益达到最大，并成功在 Search-R1 上一举击败了常规离线微调基线乃至昂贵的在线 GRPO 算法。不过，对于组内样本全对或全错（q=0 或 q=1）的极端退化组，密度比估计依然缺乏有效梯度信号。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>搭建离线 RLVR 数据回放管线的训练团队，不要再把验证失败的错题轨迹直接扔进垃圾桶——把同题目的正负样本成组保留下来，用密度比修正权重来剥离错误倾向，就能低成本榨出逼近在线 RL 的后训练增益。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://arxiv.org/abs/2612.28864" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article></div>
+            </section><section class="track-section" data-track-section="A9">
+              <div class="track-header">
+                <h2><span class="track-id">A9</span> Other Breakthroughs <span class="track-zh">· 其它重要动态</span></h2>
+                <span class="track-count">3 条突破</span>
+              </div>
+              <p class="track-desc">赛道外同样影响深远的推理加速与 KV Cache 引擎、硬件/OS 原生支持、生态标准与现象级新物种突破。</p>
+              <div class="events-list"><article class="event-card" data-track="A9" data-signal="product_milestone" data-channel="github" data-search="a9 other breakthroughs 其它重要动态 deepseek 开源 3fs vnext 分支并首发 15 页系统论文：100 pib 专用 kvcache 集群支撑长程推理 deepseek (deepseek-ai/3fs) 长周期编程和研究 agent 在跑几十上百轮对话时，gpu 显存根本装不下所有会话的中间计算状态（kv cache），一旦被踢出显存再重新读入文件重算，响应延迟和电费就会瞬间爆炸。业界一直想知道头部实验室在超大规模生产集群里到底是怎么扛住百万级上下文并发缓存的。 deepseek 将开源高性能分布式文件系统 3fs 的默认开发重心切换至全新 vnext 分支，并于次日正式放出 15 页系统架构论文，首次透明披露了支撑其训练与推理底座的存储规模：全集群总容量约 1 eib、日均处理超 100 万亿 token。最令人瞩目的是专门用于 kv cache 卸载的 300 节点、约 100 pib 全闪存集群——连续 3 天真实生产压测下，实现平均 6.3 tib/s（峰值 10.8 tib/s）读带宽、平均 530 gib/s 写带宽与 14.7 毫秒中位读延迟，使 deepseek-v4-flash 与 v4-pro 的长上下文缓存命中率分别高达约 95.0% 与 97.6%。架构上，3fs vnext 在代码库新增了直接绕过传统 posix 文件元数据锁的 chunk-api 专用 kvcache 客户端（src/client/kvcache/lib），并全面引入纠删码（ec）替代昂贵的 3 副本存储。 过去推理缓存方案多停留在单机内存/nvme 层面，一旦跨节点多卡调度依然免不了 posix 文件路径和元数据锁拖慢吞吐。3fs vnext 用工业级 rdma + chunk-api 把整个百 pib 集群直接变成了大模型推理的共享长记忆池，并用纠删码大幅砍掉了存储硬件成本；不过要跑满这套性能红利，底层依然高度依赖 rdma 高速互联与专用 nvme 存储节点集群。 搭建大规模私有模型推理云或长周期 agent 集群的基础架构团队，建议深入研读 3fs_paper.pdf 并评估基于 chunk-api 剥离 kv cache 存取路径的方案，这是目前开源界最稀缺的百 pib 级生产实证蓝本。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A9</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      <span class="evo-pill">⟳ 演进推进</span>
+                    </div>
+                    <span class="score-pill">★ 4.7</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">DeepSeek 开源 3FS vnext 分支并首发 15 页系统论文：100 PiB 专用 KVCache 集群支撑长程推理 ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>DeepSeek (deepseek-ai/3FS)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>长周期编程和研究 Agent 在跑几十上百轮对话时，GPU 显存根本装不下所有会话的中间计算状态（KV Cache），一旦被踢出显存再重新读入文件重算，响应延迟和电费就会瞬间爆炸。业界一直想知道头部实验室在超大规模生产集群里到底是怎么扛住百万级上下文并发缓存的。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>DeepSeek 将开源高性能分布式文件系统 3FS 的默认开发重心切换至全新 vnext 分支，并于次日正式放出 15 页系统架构论文，首次透明披露了支撑其训练与推理底座的存储规模：全集群总容量约 1 EiB、日均处理超 100 万亿 Token。最令人瞩目的是专门用于 KV Cache 卸载的 300 节点、约 100 PiB 全闪存集群——连续 3 天真实生产压测下，实现平均 6.3 TiB/s（峰值 10.8 TiB/s）读带宽、平均 530 GiB/s 写带宽与 14.7 毫秒中位读延迟，使 DeepSeek-V4-Flash 与 V4-Pro 的长上下文缓存命中率分别高达约 95.0% 与 97.6%。架构上，3FS vnext 在代码库新增了直接绕过传统 POSIX 文件元数据锁的 Chunk-API 专用 KVCache 客户端（src/client/kvcache/lib），并全面引入纠删码（EC）替代昂贵的 3 副本存储。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>过去推理缓存方案多停留在单机内存/NVMe 层面，一旦跨节点多卡调度依然免不了 POSIX 文件路径和元数据锁拖慢吞吐。3FS vnext 用工业级 RDMA + Chunk-API 把整个百 PiB 集群直接变成了大模型推理的共享长记忆池，并用纠删码大幅砍掉了存储硬件成本；不过要跑满这套性能红利，底层依然高度依赖 RDMA 高速互联与专用 NVMe 存储节点集群。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>搭建大规模私有模型推理云或长周期 Agent 集群的基础架构团队，建议深入研读 3fs_paper.pdf 并评估基于 Chunk-API 剥离 KV Cache 存取路径的方案，这是目前开源界最稀缺的百 PiB 级生产实证蓝本。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/deepseek-ai/3FS/tree/vnext" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">GitHub 主仓库与论文 PDF ↗</a><a class="rel-link" href="https://x.com/teortaxesTex/status/2133887624192643560" target="_blank" rel="noopener">X 社区技术解读 ↗</a>
+                  </div>
+                </article><article class="event-card" data-track="A9" data-signal="engineering_pattern" data-channel="blog" data-search="a9 other breakthroughs 其它重要动态 nvidia 发布 dynamo 1.8.0 rust sidecar：解除 python gil 瓶颈，gb200 agentx 吞吐提升 20% nvidia (ai-dynamo/dynamo) 企业部署大规模 agent 集群时常常面临一个工程两难：推理引擎（vllm、sglang、tensorrt-llm）版本更新极快，而外围的分布式 kv 路由与流量调度器如果死死焊在 python 同一个进程里，不仅每次升级推理引擎都要牵一发动全身，在高并发下还会撞上 python 全局解释器锁（gil）的性能天花板。 nvidia 发布官方技术博客详解开源推理调度框架 dynamo 1.8.0 的核心模块化重构：dynamo sidecar 正式转正毕业。通过全新的 openengine 版本化 grpc 契约，未作任何魔改的原版 vllm、sglang、tensorrt-llm 或 triton 引擎都可以安心待在各自独立的 kubernetes 容器里按独立节奏升级；而在同一个 pod 旁挂载一个极其轻量的 rust sidecar 进程，专门接管请求路由、健康探测与前缀缓存状态同步。由于彻底把关键请求路径从 python gil 锁竞争里解放出来，在 nvidia gb200 nvl72 机柜跑高并发 agentx 基准测试时，整体 token 吞吐直接提升了 20%，而 sidecar 带来的额外单请求延迟仅有约 2 毫秒。新版还自带双层 cpu kv 前缀感知路由，并默认在前端原生兼容 anthropic messages 请求格式。 相较以往各家调度框架动辄要求深度魔改底层引擎代码、绑定死特定版本的强耦合架构，dynamo 1.8.0 用“标准化 sidecar + 原生引擎容器”实现了真正的云原生解耦与零锁高并发。局限在于这套机制主要针对多节点/k8s 大规模生产推理集群发挥威力，单机小规模开发部署用不到这么重的控制面。 在 k8s 上同时混跑多种开源推理引擎或自研 kv 路由层的平台团队，可直接参考 dynamo 的 openengine grpc 契约与 rust sidecar 模式，把“引擎升级周期”与“调度面稳定性”彻底解耦。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A9</span>
+                      <span class="ch-pill ch-blog">✍️ 工程博客</span>
+                      <span class="sig-pill sig-eng">🛠️ 工程最佳实践</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 4.1</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/" target="_blank" rel="noopener">NVIDIA 发布 Dynamo 1.8.0 Rust Sidecar：解除 Python GIL 瓶颈，GB200 AgentX 吞吐提升 20% ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>NVIDIA (ai-dynamo/dynamo)</strong></span>
+                    <span>日期：2026-12-18</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>企业部署大规模 Agent 集群时常常面临一个工程两难：推理引擎（vLLM、SGLang、TensorRT-LLM）版本更新极快，而外围的分布式 KV 路由与流量调度器如果死死焊在 Python 同一个进程里，不仅每次升级推理引擎都要牵一发动全身，在高并发下还会撞上 Python 全局解释器锁（GIL）的性能天花板。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>NVIDIA 发布官方技术博客详解开源推理调度框架 Dynamo 1.8.0 的核心模块化重构：Dynamo Sidecar 正式转正毕业。通过全新的 OpenEngine 版本化 gRPC 契约，未作任何魔改的原版 vLLM、SGLang、TensorRT-LLM 或 Triton 引擎都可以安心待在各自独立的 Kubernetes 容器里按独立节奏升级；而在同一个 Pod 旁挂载一个极其轻量的 Rust Sidecar 进程，专门接管请求路由、健康探测与前缀缓存状态同步。由于彻底把关键请求路径从 Python GIL 锁竞争里解放出来，在 NVIDIA GB200 NVL72 机柜跑高并发 AgentX 基准测试时，整体 Token 吞吐直接提升了 20%，而 Sidecar 带来的额外单请求延迟仅有约 2 毫秒。新版还自带双层 CPU KV 前缀感知路由，并默认在前端原生兼容 Anthropic Messages 请求格式。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>相较以往各家调度框架动辄要求深度魔改底层引擎代码、绑定死特定版本的强耦合架构，Dynamo 1.8.0 用“标准化 Sidecar + 原生引擎容器”实现了真正的云原生解耦与零锁高并发。局限在于这套机制主要针对多节点/K8s 大规模生产推理集群发挥威力，单机小规模开发部署用不到这么重的控制面。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>在 K8s 上同时混跑多种开源推理引擎或自研 KV 路由层的平台团队，可直接参考 Dynamo 的 OpenEngine gRPC 契约与 Rust Sidecar 模式，把“引擎升级周期”与“调度面稳定性”彻底解耦。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    
+                  </div>
+                </article><article class="event-card" data-track="A9" data-signal="product_milestone" data-channel="github" data-search="a9 other breakthroughs 其它重要动态 anthropic 限制外部 llm 预训练研究引爆开源协议事件，“mit + no claude”24 小时破 1,700 stars anthropic (sam mccandlish) &amp; the shop (the-shop/mitnc) 过去两年，全球大模型研究者和开源团队已经非常习惯把前沿闭源模型当作日常“科研副驾”——帮忙洗训练数据、推 scaling laws 公式、调优化器参数甚至辅助写预训练架构代码。但在开源社区与闭源巨头之间，围绕“谁贡献了公开技术、谁在享用研发红利”的微妙张力正不断积聚。 12 月 18 日，anthropic 联合创始人兼首席安全官 sam mccandlish 发布公告，宣布自下一代 claude opus 起，将默认主动拦截外部用户在对话中发起的 llm 预训练相关研究请求（覆盖分词器、架构、优化器、训练数据与缩放律等环节），且从 claude fable 5.2 起已调整训练策略，刻意放缓公开模型在自动化 ai 研发能力上的进步速度；但 anthropic 内部自家使用的研发模型完全不受此限制。这一政策在 24 小时内迅速点燃 hacker news 与全球开发者社区的强烈反弹：12 月 19 日，开源界迅速推出了针对性的源可用协议“mit + no claude（mitnc-1.0）”，在 github 上一天内斩获超 1,700 stars。该协议赋予全人类标准 mit 开源权限，但明确将 anthropic 及其关联方、爬虫（如 claudebot）与模型训练/评测管线排除在授权之外，并要求衍生模型权重与数据集继承该排他条款。 anthropic 方面主张这是防止危险“算力倍增器”算法失控扩散的必要护栏，但包括 hugging face ceo clem delangue 在内的大量研究者公开质疑这实质上是在享用完开源生态成果后“抽梯子（pulling up the ladder）”。客观而言，mitnc-1.0 属于非 osi 标准认证的定制 source-available 协议，虽极具社区象征意义与谈判威慑力，但在商业合规兼容性上可能给下游企业引入额外法务审核成本。 大模型研发团队一方面需注意评估外部闭源工具链在核心架构与预训练研发中的可用性收敛风险（适时将科研辅助流向如 intellect-4、deepseek 或本地开源模型迁移）；另一方面开源作者选用 mitnc-1.0 等排他性协议前，也需权衡其对下游正常企业生态采纳带来的许可证传染影响。">
+                  <div class="event-top">
+                    <div class="event-badges">
+                      <span class="track-chip">A9</span>
+                      <span class="ch-pill ch-github">💻 GitHub</span>
+                      <span class="sig-pill sig-product">🚀 产品与开源里程碑</span>
+                      
+                    </div>
+                    <span class="score-pill">★ 3.9</span>
+                  </div>
+                  <h3 class="event-title"><a href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">Anthropic 限制外部 LLM 预训练研究引爆开源协议事件，“MIT + No Claude”24 小时破 1,700 Stars ↗</a></h3>
+                  <div class="event-meta">
+                    <span>发布方：<strong>Anthropic (Sam McCandlish) &amp; The Shop (the-shop/mitnc)</strong></span>
+                    <span>日期：2026-12-19</span>
+                  </div>
+                  <div class="detail-stack">
+                    <div class="detail-box detail-bg">
+                  <div class="detail-label label-bg">通俗背景 · 为什么这件事值得关注</div>
+                  <div class="detail-content"><p>过去两年，全球大模型研究者和开源团队已经非常习惯把前沿闭源模型当作日常“科研副驾”——帮忙洗训练数据、推 Scaling Laws 公式、调优化器参数甚至辅助写预训练架构代码。但在开源社区与闭源巨头之间，围绕“谁贡献了公开技术、谁在享用研发红利”的微妙张力正不断积聚。</p></div>
+                </div>
+                    <div class="detail-box detail-mech">
+                      <div class="detail-label label-mech">核心突破与实现方式</div>
+                      <div class="detail-content"><p>12 月 18 日，Anthropic 联合创始人兼首席安全官 Sam McCandlish 发布公告，宣布自下一代 Claude Opus 起，将默认主动拦截外部用户在对话中发起的 LLM 预训练相关研究请求（覆盖分词器、架构、优化器、训练数据与缩放律等环节），且从 Claude Fable 5.2 起已调整训练策略，刻意放缓公开模型在自动化 AI 研发能力上的进步速度；但 Anthropic 内部自家使用的研发模型完全不受此限制。这一政策在 24 小时内迅速点燃 Hacker News 与全球开发者社区的强烈反弹：12 月 19 日，开源界迅速推出了针对性的源可用协议“MIT + No Claude（MITNC-1.0）”，在 GitHub 上一天内斩获超 1,700 Stars。该协议赋予全人类标准 MIT 开源权限，但明确将 Anthropic 及其关联方、爬虫（如 ClaudeBot）与模型训练/评测管线排除在授权之外，并要求衍生模型权重与数据集继承该排他条款。</p></div>
+                    </div>
+                    <div class="detail-box detail-delta">
+                      <div class="detail-label label-delta">对比现有方案与局限边界</div>
+                      <div class="detail-content"><p>Anthropic 方面主张这是防止危险“算力倍增器”算法失控扩散的必要护栏，但包括 Hugging Face CEO Clem Delangue 在内的大量研究者公开质疑这实质上是在享用完开源生态成果后“抽梯子（pulling up the ladder）”。客观而言，MITNC-1.0 属于非 OSI 标准认证的定制 Source-Available 协议，虽极具社区象征意义与谈判威慑力，但在商业合规兼容性上可能给下游企业引入额外法务审核成本。</p></div>
+                    </div>
+                    <div class="detail-box detail-take">
+                      <div class="detail-label label-take">工程与产品启发</div>
+                      <div class="detail-content"><p>大模型研发团队一方面需注意评估外部闭源工具链在核心架构与预训练研发中的可用性收敛风险（适时将科研辅助流向如 INTELLECT-4、DeepSeek 或本地开源模型迁移）；另一方面开源作者选用 MITNC-1.0 等排他性协议前，也需权衡其对下游正常企业生态采纳带来的许可证传染影响。</p></div>
+                    </div>
+                  </div>
+                  <div class="event-links">
+                    <a class="primary-link" href="https://github.com/the-shop/mitnc" target="_blank" rel="noopener">查看一手原文 ↗</a>
+                    <a class="rel-link" href="https://www.anthropic.com/news/expanding-our-safeguards-on-ai-research" target="_blank" rel="noopener">Anthropic 官方安全公告 ↗</a>
+                  </div>
+                </article></div>
+            </section>
+  </main>
+
+  <div class="empty-tracks-note">今日无 ≥ 3.3 分入选事件的赛道（宁缺毋滥）：A5 操作型与通用/垂直 Agent</div>
+  <div class="noise-note"><strong>总编降噪记录：</strong>合并 11 条跨源重复报道，对照 baseline.json 剔除 16 条已收录事件及 3 条增量不足的常规延伸，另淘汰 10 条超出 48 小时窗口或评分低于 3.3 分的小版本更新与次要基准</div>
+
+  <footer>AgentPulse · Antigravity 本机自动化每日 09:00 生成</footer>
+</div>
+<script>
+  let activeTrack = "all";
+  let activeSignal = "all";
+  let activeChannel = "all";
+  let query = "";
+
+  function applyFilters() {
+    const cards = document.querySelectorAll(".event-card");
+    const q = query.trim().toLowerCase();
+    for (const card of cards) {
+      const okTrack = activeTrack === "all" || card.dataset.track === activeTrack;
+      const okSig = activeSignal === "all" || card.dataset.signal === activeSignal;
+      const okCh = activeChannel === "all" || card.dataset.channel === activeChannel;
+      const okQ = !q || (card.dataset.search || "").includes(q);
+      card.classList.toggle("hidden", !(okTrack && okSig && okCh && okQ));
+    }
+    for (const sec of document.querySelectorAll(".track-section")) {
+      const visible = sec.querySelectorAll(".event-card:not(.hidden)").length;
+      sec.classList.toggle("hidden", visible === 0);
+    }
+  }
+
+  document.getElementById("trackTabs").addEventListener("click", (ev) => {
+    const btn = ev.target.closest("button[data-track]");
+    if (!btn) return;
+    activeTrack = btn.dataset.track;
+    document.querySelectorAll("#trackTabs .tab").forEach((b) => b.classList.toggle("active", b === btn));
+    applyFilters();
+  });
+  document.getElementById("signalFilter").addEventListener("change", (ev) => {
+    activeSignal = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("channelFilter").addEventListener("change", (ev) => {
+    activeChannel = ev.target.value;
+    applyFilters();
+  });
+  document.getElementById("searchInput").addEventListener("input", (ev) => {
+    query = ev.target.value;
+    applyFilters();
+  });
+</script>
+</body>
+</html>
