@@ -1,0 +1,44 @@
+# Agents Research Reports - Search Engine & AI Agent Friendly Policy
+# Human portal:   https://xiaozhengcang.github.io/agent-reports/
+# LLMs index:     https://xiaozhengcang.github.io/agent-reports/llms.txt
+# JSON catalog:   https://xiaozhengcang.github.io/agent-reports/catalog.json
+# Atom feed:      https://xiaozhengcang.github.io/agent-reports/feed.xml
+
+User-agent: *
+Allow: /
+
+# Explicitly welcome major search engines and AI research agents
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://xiaozhengcang.github.io/agent-reports/sitemap.xml

@@ -1,0 +1,635 @@
+# Agents 研究报告目录 · Full Agent Digest (llms-full.txt)
+
+> 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
+
+Updated: 2026-12-20 | Dynamic Reports: 41 | Industry Baseline Volumes: 43
+JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
+
+## 1. Latest Highlights By Module
+
+### InvestCompass — InvestCompass 每日观点简报 · 2026-12-20
+- Date: 2026-12-20 | Type: 观点简报 | Chars: 12,547
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html
+- Summary: 核心议题：#DeClaude 抵制潮与 AI 开源/开放科学之争；递归自改进（RSI）分化、AI 编译器与硬件周期审视；Agent 单位经济学、企业上下文护城河与初级就业冲击；物理 AI 零样本突破与加密金融基础设施演进。Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免）…
+- Key Sections:
+  - 1. 今日核心议题聚类
+  - #DeClaude 抵制潮与 AI 开源/开放科学之争
+  - 递归自改进（RSI）分化、AI 编译器与硬件周期审视
+  - Agent 单位经济学、企业上下文护城河与初级就业冲击
+  - 物理 AI 零样本突破与加密金融基础设施演进
+  - 2. 高价值独立观点精选
+  - 3. 反共识与观点分歧
+  - 4. 值得关注的新信号
+
+### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-20
+- Date: 2026-12-20 | Type: Agent 雷达 | Chars: 28,285
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.html
+- Summary: 今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区。核心脉络：“少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归；Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode；开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈
+- Key Sections:
+  - 今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区
+  - 今日核心脉络 · Pulse Themes
+  - “少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归
+  - Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode
+  - 开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈
+  - 记忆合规与边界真实性：从“存得下”转向“删得干净、扛得住环境漂移”
+  - 今日必读 Top 5 突破
+  - A1 Agent Harness & Runtime · 编排骨架与运行时
+
+### TechRadar — 全球产业突破预警 · 2026-12-20
+- Date: 2026-12-20 | Type: 日报 | Chars: 41,133
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html
+- Summary: 12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测
+- Key Sections:
+  - 今日预警
+  - 人工智能模型与应用
+  - 本日行业综述
+  - 基础模型与推理
+  - 多模态与世界模型
+  - 智能体与企业软件
+  - 科学与行业应用
+  - AI安全与网络安全
+
+### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-19
+- Date: 2026-12-19 | Type: 算力监测 | Chars: 16,416
+- Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html
+- Summary: 本周研判：2027 算力产能基准维持不变（暂无需下修或上修）；GPU 租赁盘口坚挺，B300 逐步放量；存储现货进入高位分化与去库阶段；Token 需求与 Agent 变现高速扩张，2026 Q4 推理算力负载偏紧（86.4%）
+- Key Sections:
+  - 本周综合研判（Agent 深度解读）
+  - 一、算力建设发展趋势与 2027 产能预测修正
+  - 1.1 基准模型 vs. 事件修正后预测
+  - 1.2 近 7 天算力建设与供应链关键事件
+  - 晶圆产能与扩产预测（主要厂家 · 2024 Q4 – 2028 Q4）
+  - 二、最新硬件成交与租赁价格监测
+  - 周度价格走势折线图（以周为数据点）
+  - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
+
+### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-18
+- Date: 2026-12-18 | Type: 纳指归因 | Chars: 21,982
+- Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html
+- Summary: 截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…
+- Key Sections:
+  - 纳斯达克因子归因自动解读报告（截至 2026-12-17）
+  - 一、核心行情概览
+  - 二、宏观环境历史水位诊断
+  - 三、近 1 月驱动主线拆解（外部宏观 vs 内部结构）
+  - 四、核心权重龙头下钻（Layer 3）
+  - 五、极端异动日与模型健康度
+  - 宏观与市场因子历史水位快照（无未来函数扩展分位）
+  - 核心权重龙头近 1 月归因榜（按近似权重贡献排序）
+
+## 2. All Dynamic Reports Catalog
+
+### [2026-12-20] InvestCompass 每日观点简报 · 2026-12-20
+- Source: InvestCompass | Type: 观点简报 | Size: 97,898 B | Chars: 12,547
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html
+- Summary: 核心议题：#DeClaude 抵制潮与 AI 开源/开放科学之争；递归自改进（RSI）分化、AI 编译器与硬件周期审视；Agent 单位经济学、企业上下文护城河与初级就业冲击；物理 AI 零样本突破与加密金融基础设施演进。Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免）…
+
+### [2026-12-20] AgentPulse 每日技术突破雷达 · 2026-12-20
+- Source: AgentPulse | Type: Agent 雷达 | Size: 214,418 B | Chars: 28,285
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.html
+- Summary: 今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区。核心脉络：“少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归；Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode；开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈
+
+### [2026-12-20] 全球产业突破预警 · 2026-12-20
+- Source: TechRadar | Type: 日报 | Size: 194,646 B | Chars: 41,133
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html
+- Summary: 12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测
+
+### [2026-12-19] ComputeWatch 周度算力与硬件监测 · 2026-12-19
+- Source: ComputeWatch | Type: 算力监测 | Size: 330,332 B | Chars: 16,416
+- Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html
+- Summary: 本周研判：2027 算力产能基准维持不变（暂无需下修或上修）；GPU 租赁盘口坚挺，B300 逐步放量；存储现货进入高位分化与去库阶段；Token 需求与 Agent 变现高速扩张，2026 Q4 推理算力负载偏紧（86.4%）
+
+### [2026-12-19] AgentPulse 每日技术突破雷达 · 2026-12-19
+- Source: AgentPulse | Type: Agent 雷达 | Size: 265,992 B | Chars: 33,991
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html
+- Summary: 今日背景导读：AI 开始亲自优化芯片内核与模型后训练，“高自治”呼唤刚性审计护栏。核心脉络：AI 开始亲自打磨 AI 基础设施：从算子内核到端到端后训练的闭环加速；小模型与端侧迎来性价比奇点：后训练榨干 30B 潜力，缓存调度让 1.6T 跑进笔记本；交互与运行时底座步入标准化：全双工视听、Rust 原生重构与开放轨迹协议
+
+### [2026-12-19] 全球产业突破预警 · 2026-12-19
+- Source: TechRadar | Type: 日报 | Size: 185,181 B | Chars: 39,243
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.html
+- Summary: 12 月 18 日 08:00 至 12 月 19 日 08:00 重点：威科集团最高3000万欧收购法律AI平台Zeno；微软将混合后量子密码迁移提前两年至2027年底；爱立信携手沃达丰完成荷兰6GHz实测
+
+### [2026-12-19] 全球产业趋势周报 · 2026-12-19
+- Source: TechRadar | Type: 周报 | Size: 629,049 B | Chars: 147,402
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.html
+- Summary: 12 月 12 日 08:00 至 12 月 19 日 08:00 重点：Databricks融40亿美元估值达2360亿；美BIS封禁47实体并拟一月内强推芯片锁死；伊顿中压固态变压器获UL液冷认证
+
+### [2026-12-19] InvestCompass 每日观点简报 · 2026-12-19
+- Source: InvestCompass | Type: 观点简报 | Size: 109,538 B | Chars: 14,132
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.html
+- Summary: 核心议题：任务级算力经济学与 SaaS 资本大轮动；多模型软件工厂 vs. 上下文图谱协作者；Nvidia“产业银行”化、算力租赁与 2028 存储隐忧；开源权重保卫战、反垄断封堵与州级训练禁令。名义 Token 单价正掩盖高达 11 倍的“单任务成本”剪刀差，企业选型重心已从 API 牌价转向任务完成效率；资本市场则上演剧烈分化，应用…
+
+### [2026-12-18] AgentPulse 每日技术突破雷达 · 2026-12-18
+- Source: AgentPulse | Type: Agent 雷达 | Size: 284,269 B | Chars: 37,347
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html
+- Summary: 今日背景导读：当智能体开始“自己改造自己”，效率跃升与失控隐忧同时摆上桌面。核心脉络：自主演进进入“双刃剑”时刻：鲁莽风险实证与防退化安全门控同日交锋；多智能体告别“人海战术浪费”：小模型自蒸馏、主动退役与预测市场定胜负；长程记忆与推理系统“减脂增肌”：让上下文既记得住又不再撑爆显存
+
+### [2026-12-18] 全球产业突破预警 · 2026-12-18
+- Source: TechRadar | Type: 日报 | Size: 207,376 B | Chars: 45,740
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.html
+- Summary: 12 月 17 日 08:00 至 12 月 18 日 08:00 重点：Mistral开源Mistral 5双模型；美光Q1营收636亿美元毛利率87%；Wolfspeed与美光签6亿SiC合作
+
+### [2026-12-18] 纳斯达克四层因子归因日报 · 2026-12-18
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 1,919,536 B | Chars: 21,982
+- Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html
+- Summary: 截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…
+
+### [2026-12-18] InvestCompass 每日观点简报 · 2026-12-18
+- Source: InvestCompass | Type: 观点简报 | Size: 98,807 B | Chars: 13,413
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.html
+- Summary: 核心议题：智能体平台保卫战与非人类中心软件架构；评测体系失真、Trajectory 审计与工程基建成熟；电网瓶颈、芯片下行周期与硬科技逆向布局；公链抗量子时间表与密码学架构路线之争。随着企业内部 Agent 数量远超人类员工，平台巨头正收紧第三方访问通道（如 Meta 封杀 WhatsApp 上的 Instinct、Google 限制外…
+
+### [2026-12-17] AgentPulse 每日技术突破雷达 · 2026-12-17
+- Source: AgentPulse | Type: Agent 雷达 | Size: 222,648 B | Chars: 28,412
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.html
+- Summary: 今日背景导读：当 AI 智能体从“单兵聊天”迈向“万人协作与自主进化”。核心脉络：单前向“决策模型”崛起：用零输出概率分布取代慢速且易受注入的自回归审批；多 Agent 规模化迈入深水区：团队加速定律与“审批官僚摩擦”同时浮出水面；Coding Agent 竞合重构：独立插件承压并购，能力边界向安全红队与黑盒 QA 拓展
+
+### [2026-12-17] 纳斯达克四层因子归因日报 · 2026-12-17
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 1,977,258 B | Chars: 21,347
+- Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html
+- Summary: 截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…
+
+### [2026-12-17] InvestCompass 每日观点简报 · 2026-12-17
+- Source: InvestCompass | Type: 观点简报 | Size: 97,790 B | Chars: 13,485
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html
+- Summary: 核心议题：智能流路由、上下文主权与 Agent 原生组织重构；推理 ASIC 延迟边界、GPU 云定价权与供应链重塑；前沿 AI 攻防不对称、安全红线与开源监管博弈；动作原生世界模型、科研验证瓶颈与抗量子升级。Stripe 斥资 75 亿美元收购 OpenRouter 与 Databricks 以 2,360 亿美元估值开源 Unity…
+
+### [2026-12-17] 全球产业突破预警 · 2026-12-17
+- Source: TechRadar | Type: 日报 | Size: 220,822 B | Chars: 50,143
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html
+- Summary: 12 月 16 日 08:00 至 12 月 17 日 08:00 重点：Pi完成超15亿融资估值206亿并发π1；字节发Seed 2.2 Turbo并披露ARR超500亿；三星在美追加960亿美元建3座2nm以下厂
+
+### [2026-12-16] 纳斯达克四层因子归因日报 · 2026-12-16
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 1,975,983 B | Chars: 21,368
+- Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html
+- Summary: 截至 2026-12-14 ，纳斯达克综合指数收于 23,308.75 （2026 YTD +0.29 pp ），近期走势显著承压回撤（近 1 月 -8.46 pp ，近 1 周 -2.20 pp ）。宏观底色呈现 「高实际利率偏紧（99.3% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（9.1% 分位…
+
+### [2026-12-16] InvestCompass 每日观点简报 · 2026-12-16
+- Source: InvestCompass | Type: 观点简报 | Size: 96,350 B | Chars: 13,127
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.html
+- Summary: 核心议题：AI 监管立法博弈：嵌入式独立审计（IVO）与联邦监管 vs 监管俘获；智能体工程拐点：实时桌面交互、多人协作架构与 Harness 护城河；推理经济学与软件估值重构：Token 暴跌 84% 下的 SaaS 生死辩；平台生态洗牌与加密协议防御升级：苹果“App 倒置”与 160-bit 抗量子基线。Anthropic 发布七…
+
+### [2026-12-16] AgentPulse 每日技术突破雷达 · 2026-12-16
+- Source: AgentPulse | Type: Agent 雷达 | Size: 96,089 B | Chars: 10,250
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html
+- Summary: 核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”
+
+### [2026-12-16] 全球产业突破预警 · 2026-12-16
+- Source: TechRadar | Type: 日报 | Size: 201,976 B | Chars: 46,060
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.html
+- Summary: 12 月 15 日 08:00 至 12 月 16 日 08:00 重点：Cloudflare签86亿美元7年期AI与CPU算力协议；源杰科技斩获17.80亿元激光器芯片大单；美FCC批准Rocket Lab 80亿美元收购Iridium
+
+### [2026-12-15] InvestCompass 每日观点简报 · 2026-12-15
+- Source: InvestCompass | Type: 观点简报 | Size: 101,443 B | Chars: 14,583
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html
+- Summary: 核心议题：Token 经济学与企业级 AI 商业模式重构；开源权重保卫战与 AI 安全“监管俘获”争议；算力债市承压与 AI“第二张资产负债表”；五强模型竞赛、评测冰山与后 iPhone 终端入口。从 P&L 利润表视角审视，AI 原生应用高达 20%–100%+ 的 COGS Token 成本与 R&D 编码 Agent 支出正重塑软…
+
+### [2026-12-15] 全球产业突破预警 · 2026-12-15
+- Source: TechRadar | Type: 日报 | Size: 191,867 B | Chars: 42,157
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.html
+- Summary: 12 月 14 日 08:00 至 12 月 15 日 08:00 重点：TeraWulf发52.5亿票据建AI园区；国行Apple智能上线接入阿里千问；羲禾科技科创板IPO定价88.7元募资28.87亿
+
+### [2026-12-14] InvestCompass 每日观点简报 · 2026-12-14
+- Source: InvestCompass | Type: 观点简报 | Size: 77,106 B | Chars: 11,032
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.html
+- Summary: 核心议题：AI 安全叙事与开源监管激辩：递归自改进隐忧 vs. “监管俘获”反击；Agentic 架构与软件范式跃迁：JIT 系统合成、无痛换模型与 NRR 压缩；中美欧大模型技术谱系互嵌与供应链管制暗战；资本市场大分化：超级 IPO 虹吸、鹰派加息与 AI 宏观阵痛期。Dario Amodei 在《60 Minutes》完整专访中披露…
+
+### [2026-12-14] 全球产业突破预警 · 2026-12-14
+- Source: TechRadar | Type: 日报 | Size: 163,651 B | Chars: 35,722
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html
+- Summary: 12 月 13 日 08:00 至 12 月 14 日 08:00 重点：WhatsApp封禁第三方AI，英CMA介入；NemesIIS漏洞升级勒索爆发，CISA修补到期；韩国启动半导体集群申报最高供100%基建补贴
+
+### [2026-12-13] InvestCompass 每日观点简报 · 2026-12-13
+- Source: InvestCompass | Type: 观点简报 | Size: 105,049 B | Chars: 14,792
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.html
+- Summary: 核心议题：前沿模型经济学重塑：3–6 个月商业寿命、单任务效率与动态路由降本；AI 算力基础设施大分化：电力与电工瓶颈、Neocloud 信贷收紧与芯片估值重构；开源 AI 监管拉锯战：TRACE 法案、闭源安全外溢与“评估感知”风险；Agent 范式外溢：App 倒置、超越 Vibe Coding 与企业级实盘落地。随着 GPT-6…
+
+### [2026-12-13] 全球产业突破预警 · 2026-12-13
+- Source: TechRadar | Type: 日报 | Size: 515,396 B | Chars: 114,569
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-13.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-13.html
+- Summary: 12 月 12 日 08:00 至 12 月 13 日 08:00 重点：美国BIS对背面供电EDA与工艺实施全球管制；Tessera体内LNP改写灵长类87%HSC；医保局支持职工个账买商保及双目录结算
+
+### [2026-12-12] InvestCompass 每日观点简报 · 2026-12-12
+- Source: InvestCompass | Type: 观点简报 | Size: 72,415 B | Chars: 9,991
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-12.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-12.html
+- Summary: 核心议题：AI Capex 分化、企业吸收率与“真实 ARR”验证；Agentic 工程基础设施深化：沙盒评测、无头浏览器与分发独立；抗量子密码竞速与 AI 安全监管的路线博弈；一级市场范式重构：万亿 IPO 时代与跨界壁垒。云巨头 AI Capex 占营收比重已攀升至约 50% 并溢出至信贷市场融资，但企业端中位支出仍偏浅层、大企业…
+
+### [2026-12-12] 全球产业突破预警 · 2026-12-12
+- Source: TechRadar | Type: 日报 | Size: 801,155 B | Chars: 175,647
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.html
+- Summary: 12 月 11 日 08:00 至 12 月 12 日 08:00 重点：Soluna联手Applied签10.5亿算力租约；美国商务部对进口电池、储能系统及逆变器启动232调查；蒂森克虏伯获Repsol 150MW电解槽合同
+
+### [2026-12-12] 全球产业趋势周报 · 2026-12-12
+- Source: TechRadar | Type: 周报 | Size: 923,022 B | Chars: 203,921
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-12.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-12.html
+- Summary: 12 月 5 日 08:00 至 12 月 12 日 08:00 重点：OpenAI发布GPT-6.3 Astra旗舰模型；澜起科技Q4互连芯片在手订单27.9亿；德国LEAG与阳光电源签4GWh储能
+
+### [2026-12-11] InvestCompass 每日观点简报 · 2026-12-11
+- Source: InvestCompass | Type: 观点简报 | Size: 43,122 B | Chars: 5,515
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-11.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-11.html
+- Summary: 核心议题：AI 算力债务危机与“苦涩账单”：Scaling 经济学重构；Agent 经济下的 SaaS 重定价与 B2B 护城河转移；后量子密码危机（PQC）：Crypto 圈的“战时状态” vs 渐进派；Physical AI 与科学前沿：世界模型可解释性与隐性知识工程化。多位顶级投资人与创始人开始质疑单纯靠烧钱堆算力的 ROI：El…
+
+### [2026-12-11] 全球产业突破预警 · 2026-12-11
+- Source: TechRadar | Type: 日报 | Size: 765,580 B | Chars: 167,534
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.html
+- Summary: 12 月 10 日 08:00 至 12 月 11 日 08:00 重点：格芯获3亿CHIPS拨款扩PsiQuantum硅光合作；“能储一号”泰安350MW压气储能并网；欧议会环委会与成员国批准CBAM扩围至417种下游品
+
+### [2026-12-10] 全球产业突破预警 · 2026-12-10
+- Source: TechRadar | Type: 日报 | Size: 657,628 B | Chars: 142,742
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.html
+- Summary: 12 月 9 日 08:00 至 12 月 10 日 08:00 重点：博通FY26 Q4 AI芯片暴增245%至223亿美元；Broadwing获29亿美元融资并启动400MW碳捕集电厂；科伦博泰/默沙东芦康沙妥珠单抗一线TNBC登NEJM
+
+### [2026-12-09] 全球产业突破预警 · 2026-12-09
+- Source: TechRadar | Type: 日报 | Size: 661,053 B | Chars: 137,354
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.html
+- Summary: 12 月 8 日 08:00 至 12 月 9 日 08:00 重点：欧盟依DMA将AWS与Azure指定为云“守门人”；三星145亿美元全现金收购美AI液冷龙头Modexus；Oobli发酵法索马甜获FDA首张GRAS无异议函
+
+### [2026-12-08] 全球产业突破预警 · 2026-12-08
+- Source: TechRadar | Type: 日报 | Size: 527,902 B | Chars: 105,811
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-08.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-08.html
+- Summary: 12 月 7 日 08:00 至 12 月 8 日 08:00 重点：阿达尼卡夫达储能投运达10.14GWh；ADC Therapeutics淋巴瘤药获日受理；特斯拉与SpaceX向SEC备案终止合并谈判
+
+### [2026-12-07] 全球产业趋势周报 · 2026-12-07
+- Source: TechRadar | Type: 周报 | Size: 537,677 B | Chars: 114,124
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-07.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-07.html
+- Summary: 11 月 30 日 08:00 至 12 月 7 日 08:00 重点：AWS开源万亿参数前沿推理模型Amazon Ergo；Marvell递交收购Lumentum 1150亿美元S-4文件；欧盟达成CBAM扩围临时协议新增417种下游产品
+
+### [2026-12-07] 全球产业突破预警 · 2026-12-07
+- Source: TechRadar | Type: 日报 | Size: 300,321 B | Chars: 55,666
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.html
+- Summary: 12 月 6 日 08:00 至 12 月 7 日 08:00 重点：摩尔线程MTT S5000完成单体2万卡交付点亮；国科能源兰州一期投产下线588Ah电芯；印度石油IOCL批约12亿美元50万吨绿氨立项
+
+### [2026-12-06] 全球产业突破预警 · 2026-12-06
+- Source: TechRadar | Type: 日报 | Size: 299,564 B | Chars: 60,372
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.html
+- Summary: 12 月 5 日 08:00 至 12 月 6 日 08:00 重点：Rigetti获英850万镑108比特量子系统合同；ACME印度4h储能增68.88MWh商运；复宏汉霖HLX43首披II期海外数据
+
+### [2026-12-05] 全球产业突破预警 · 2026-12-05
+- Source: TechRadar | Type: 日报 | Size: 325,679 B | Chars: 65,482
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-05.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-05.html
+- Summary: 12 月 4 日 08:00 至 12 月 5 日 08:00 重点：SK海力士Solidigm取消纽约450亿美元NAND厂；英国Ofgem批复首批7.65GW长时储能项目；NMPA发布CGT审评审批优化公告
+
+### [2026-12-04] 全球产业突破预警 · 2026-12-04
+- Source: TechRadar | Type: 日报 | Size: 293,687 B | Chars: 57,866
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.html
+- Summary: 12 月 3 日 08:00 至 12 月 4 日 08:00 重点：剑桥科技拟15.2亿受让苏州鼎芯20%股权；巴西首场LRCAP储能拍卖批出8.69GWh；欧盟批德奥卢21.2亿欧元eSAF联合援助
+
+### [2026-12-03] 全球产业突破预警 · 2026-12-03
+- Source: TechRadar | Type: 日报 | Size: 228,492 B | Chars: 46,962
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html
+- Summary: 12 月 2 日 08:00 至 12 月 3 日 08:00 重点：HPE首批出货AMD Helios机架AI系统；默克完成113亿美元收购Bio-Techne；Archer完成收购波音旗下Wisk等三项业务
+
+### [2026-12-02] 全球产业突破预警 · 2026-12-02
+- Source: TechRadar | Type: 日报 | Size: 177,873 B | Chars: 34,537
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-02.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-02.html
+- Summary: 12 月 1 日 08:00 至 12 月 2 日 08:00 重点：EC2 P7-VeraRubin实例全面可用；NRC向GLE颁发激光铀浓缩商业许可证；力箭一号遥十七首次海上机动发射成功
+
+## 3. IndustryResearch 43-Volume Baseline Index
+
+### 01-01 基础模型与推理｜全球行业深度研究报告
+- Group: 01 人工智能模型与应用 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 14,205
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-01%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%8E%A8%E7%90%86.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-01%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%8E%A8%E7%90%86.html
+- Summary: 2025–2026 年，大模型竞争主轴从单纯的“预训练参数竞赛”全面转向“可验证强化学习（RLVR）+ 推理时算力扩展（Test-time Compute）+ 稀疏/循环架构降本”。至 2026 年 12 月，前沿模型已跨入 24 小时跨昼夜持续自主推理（Persistent Mode）与预训练前移安全治理的新阶段，当单 Token 价…
+- Chapters: 范式迁移：从预训练缩放走向 RLVR 与 Test-time Compute / 为什么 RLVR 替代 RLHF 成为推理能力的核心引擎？ / 2025–2026 全球旗舰基础与推理模型图谱 / 底层架构突破：MoE 稀疏化、MLA 与原生稀疏注意力（NSA） / 推理经济学与“推理成本悖论”：单价暴跌 vs. 单任务重估 / 商业化与单位经济性（UE）：头部 ARR 飙升背后的毛利现实
+
+### 01-02 多模态与世界模型｜全球行业深度研究报告
+- Group: 01 人工智能模型与应用 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 13,570
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-02%20%E5%A4%9A%E6%A8%A1%E6%80%81%E4%B8%8E%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-02%20%E5%A4%9A%E6%A8%A1%E6%80%81%E4%B8%8E%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html
+- Summary: 当 AI 从“读懂像素与文本”跨入“分层可编辑资产生成、45 秒长镜头与预测物理动作后果”，技术路线正在加速分化与纵向整合，而决定商业成败的核心问题是： 谁能把模型能力转化为可验收、可复购的持续收入？
+- Chapters: 一、执行摘要与核心判断 / 二、研究边界与技术全景 / 三、多模态基础模型：从感知走向统一智能 / 3.1 四个发展阶段（并行演进而非简单替代） / 3.2 五大主流架构差异 / 3.3 生产工作流原生嵌入：分层可编辑资产、长镜头视频与全双工语音
+
+### 01-03 智能体与企业软件｜全球行业深度研究报告
+- Group: 01 人工智能模型与应用 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 13,522
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-03%20%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E4%BC%81%E4%B8%9A%E8%BD%AF%E4%BB%B6.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-03%20%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E4%BC%81%E4%B8%9A%E8%BD%AF%E4%BB%B6.html
+- Summary: 2025–2026 年，企业软件正经历自云化（SaaS）以来最剧烈的底层范式切换。截至 2026 年 12 月，Anthropic 获纳斯达克 100 指数快速纳入、MCP/A2A 之外再添组织共享记忆协议（CSP）与独立 Agent 身份体系，Salesforce 与 ServiceNow 加速推进用量与结果计费，企业级 AI 的核心…
+- Chapters: 一、执行摘要与核心判断 / 二、范式跃迁：从 Copilot 辅助到自主工作流编排 / 三、核心赛道深潜：Coding、客服与销售 Agent 的真实商业闭环 / 3.1 Coding Agent：软件工程率先进入“自主交付”时代 / 3.2 客服与销售 Agent：Intercom Fin 的结果计费与“Klarna 反转” / 3.3 企业级 SaaS 巨头与工作流编排：财报里的真实数字
+
+### 01-04 科学与行业应用｜全球行业深度研究报告
+- Group: 01 人工智能模型与应用 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 12,983
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-04%20%E7%A7%91%E5%AD%A6%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%BA%94%E7%94%A8.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-04%20%E7%A7%91%E5%AD%A6%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%BA%94%E7%94%A8.html
+- Summary: 2025–2026 年，AI for Science 正式告别“论文级加速”叙事，进入临床读出、业务化运行与机器人湿实验闭环的硬核验证期。截至 2026 年 12 月，前沿范式正加速从静态结构预测延伸至动态细胞信号（AlphaFold Kinome）、科研仪器原始信号自主解构、国家电网毫秒级物理约束调度与上市后临床实时审计。本报告深度拆…
+- Chapters: 核心判断与范式跃迁：算力只是入场券，物理与临床过审才是护城河 / 四大赛道核心判断、一手证据与反证信号总览 / AI 制药：Phase I 显著提效，Phase II 仍是“生物学真理”的试金石 / 头部标杆 2025–2026 关键进展拆解 / AI 材料发现：从 GNoME 百万预测到 MatterGen 逆向生成，直面“可算不可合成”魔咒 / AI 气象预报：AI4S 最先实现全球业务化落地的标杆赛道
+
+### 01-05 AI安全与网络安全｜全球行业深度研究报告
+- Group: 01 人工智能模型与应用 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 13,078
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-05%20AI%E5%AE%89%E5%85%A8%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-05%20AI%E5%AE%89%E5%85%A8%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8.html
+- Summary: 2025–2026 年，企业安全防线正经历过去二十年最剧烈的底层重构：自主智能体（Agentic AI）将非人身份（NHI）与人类员工之比推升至 45:1 至 144:1，攻击速度由“小时级人工横向移动”坍缩至“秒级机器链式调用”。与此同时，全球信息安全支出跨过 2,400 亿美元关口，头部厂商以数百亿美元级并购完成“端点 + 身份 +…
+- Chapters: 范式重构：Agentic AI 时代的攻击面膨胀与攻防失衡 / OWASP Agentic Top 10：从静态文本风险转向运行时失控 / 非人身份（NHI）危机：当机器实体超出人类员工百倍 / 为什么传统 IAM/PAM 无法管住 AI 智能体？ / AI 模型安全、自动化红队与预训练对齐治理 / 全球前沿 AI 安全治理三层架构对比
+
+### 02-01 异构计算与芯片架构｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 14,926
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-01%20%E5%BC%82%E6%9E%84%E8%AE%A1%E7%AE%97%E4%B8%8E%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-01%20%E5%BC%82%E6%9E%84%E8%AE%A1%E7%AE%97%E4%B8%8E%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84.html
+- Summary: 截至 2026 年 12 月，全球 AI 算力基础设施已从“单卡 FLOPS 竞赛”全面迈入“机柜级 800V 直流/无水液冷 + HBM4 带宽 + 全球供应链合规”的系统工程阶段。随着 SEMI 将 2026 年全球半导体设备销额预期上调至 1,820 亿美元、美国 BIS 将出口管制延伸至背面供电（BSPD）EDA 工具链以及国产…
+- Chapters: 范式定调：从“单芯片算力竞赛”到“机柜级异构计算工厂” / 通用 GPU 双雄：NVIDIA Vera Rubin 领跑与 AMD Helios 破局 / 主流机柜级/超节点异构平台横向参数对比（2026年12月口径） / 云厂自研 ASIC 博弈：TPU v7、Trainium3、MTIA 与博通/Marvell 收费站 / 产业链最大确定性赢家：博通与 Marvell 的定制 ASIC“双寡头收费站” / 软件护城河重估：CUDA 统治力、Triton/PyTorch 抽象层与 AI 自动迁移
+
+### 02-02 先进半导体制造与设备｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 11,985
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-02%20%E5%85%88%E8%BF%9B%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%88%B6%E9%80%A0%E4%B8%8E%E8%AE%BE%E5%A4%87.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-02%20%E5%85%88%E8%BF%9B%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%88%B6%E9%80%A0%E4%B8%8E%E8%AE%BE%E5%A4%87.html
+- Summary: 2025–2026 年，全球半导体制造正式跨入“全环绕栅极（GAA）+ 背面供电网络（BSPD）+ 埃米级（Angstrom）”三重架构拐点。AI 算力与 HBM 需求将 2026 年全球晶圆厂设备（WFE）支出推升至 1,567 亿美元历史新高，台积电 N2 晶圆单价突破 3 万美元且年资本开支迈向 520–640 亿美元区间；与此同…
+- Chapters: 工艺代际跃迁：GAA 纳米片、2nm/A16 与背面供电（BSPD） / 背面供电（BSPD）的三种技术路线与工程取舍 / 晶圆代工四极竞逐：TSMC、Intel、Samsung 与 Rapidus / 极紫外光刻演进：ASML 的绝对垄断与 High-NA EUV 量产拐点 / 从 Low-NA（0.33 NA）到 High-NA（0.55 NA）：EXE:5000 与 EXE:5200 商业化拆解 / 刻蚀、沉积与量检测设备格局及中国国产替代深度进展
+
+### 02-03 存算融合与先进存储｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 12,422
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-03%20%E5%AD%98%E7%AE%97%E8%9E%8D%E5%90%88%E4%B8%8E%E5%85%88%E8%BF%9B%E5%AD%98%E5%82%A8.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-03%20%E5%AD%98%E7%AE%97%E8%9E%8D%E5%90%88%E4%B8%8E%E5%85%88%E8%BF%9B%E5%AD%98%E5%82%A8.html
+- Summary: 当 AI 推理与长上下文 Agentic 工作流全面撞上“内存墙”，存储芯片正从算力的附属品跃升为决定单卡 BOM 成本（占比超 65%）、集群吞吐上限与云厂商利润分配的核心枢纽。
+- Chapters: 内存墙本质：为什么 2025–2026 年是存储重估的拐点 / HBM3E 到 HBM4：三强博弈、良率爬坡与基础晶粒代工革命 / 三强竞争格局与关键工艺分歧 / 单卡 BOM 拆解与显存带宽瓶颈的量化算账 / CXL 内存池化：打破单机孤岛与 Agentic KV Cache 分层 / 近存计算（PNM）与存内计算（CIM）：商业化分水岭已现
+
+### 02-04 光互连与先进封装｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 14,439
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-04%20%E5%85%89%E4%BA%92%E8%BF%9E%E4%B8%8E%E5%85%88%E8%BF%9B%E5%B0%81%E8%A3%85.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-04%20%E5%85%89%E4%BA%92%E8%BF%9E%E4%B8%8E%E5%85%88%E8%BF%9B%E5%B0%81%E8%A3%85.html
+- Summary: 当单芯片晶体管微缩触及光罩与功耗极限，AI 基础设施的竞争重心已从“单卡算力”全面转向“芯片内封装密度 × 集群间光互连能效”。本报告基于截至 2026 年 12 月的最新财报、产能与量产进展，系统拆解 800G/1.6T 光模块、CPO/硅光、224G 铜光边界与 CoWoS-L/SoIC/玻璃基板的真实商业账本。
+- Chapters: 执行摘要：为什么“互连与封装”决定万卡集群的有效算力 / 三大核心判断、一手证据与反证信号 / 800G 全面放量与 1.6T 商用元年：光模块的结构性跃迁 / 1.6T 放量背后的三大核心技术与供给变量 / CPO（共封装光学）与硅光集成拐点：从实验室走向万卡机房 / 双雄路线对比：NVIDIA 垂直整合 vs Broadcom 开放商用芯片
+
+### 02-05 下一代通信｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 11,698
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-05%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%80%9A%E4%BF%A1.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-05%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%80%9A%E4%BF%A1.html
+- Summary: 当传统无线代际更迭不再带来新一轮 Capex 超级周期，通信产业的真实增量正转向三大主线：3GPP Rel-20 与美欧 7 GHz 频谱牵引的 6G 架构预研、低轨卫星直连手机（D2C）及便携脱网终端的商业闭环验证，以及 AI-RAN 与通感一体化（ISAC）驱动的存量资产变现。
+- Chapters: 核心判断：通信业告别“建网红利”，进入存量提效与空天/算力跨界周期 / 5G-A 规模商用与 6G 标准化路线：3GPP Rel-19 至 Rel-21 的真实刻度 / 一、3GPP 版本演进：为什么 2026 年是 6G 研究的“定义之年” / 二、2026 年 5G-A 现网商用盘点：从“演示速率”转向“分场景变现” / 三、7 GHz 黄金频段争夺、MRSS 平滑演进与多极 6G 阵营成型 / 低轨卫星直连手机（D2C）：两条工程路线与中美万星竞速
+
+### 02-06 量子计算｜全球行业深度研究报告
+- Group: 02 计算与通信 (日报(前5) + 周/月报(全6)) | Updated: 2026-12-13 | Chars: 12,654
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-06%20%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-06%20%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97.html
+- Summary: 当 Google Willow 证实“阈值以下”指数级抑错、IBM 与 QuEra 锁定 2028–2029 年百级逻辑比特交付、中国“祖冲之”与“九章”同步迈入商业云端，量子计算正彻底告别单纯比拼物理比特数的 NISQ 时代，进入“纠错效率 + 低温测控 + 资本耐力”的深水区。
+- Chapters: 核心判断与 2026 拐点：告别 NISQ，进入早期容错（Early Fault-Tolerant）时代 / 容错纠错拐点与全球头部玩家进展全览 / 全球七大标杆力量 2025–2026 关键突破 / 五大物理路线深度对比：没有“全能冠军”，只有工程权衡 / 为什么硅自旋与光量子是 2030 年后的“长期黑马”？ / 低温制冷与测控产业链价值池：谁先赚到确定性的钱？
+
+### 03-01 工业与物流具身机器人｜全球行业深度研究报告
+- Group: 03 具身智能与机器人 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 13,887
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-01%20%E5%B7%A5%E4%B8%9A%E4%B8%8E%E7%89%A9%E6%B5%81%E5%85%B7%E8%BA%AB%E6%9C%BA%E5%99%A8%E4%BA%BA.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-01%20%E5%B7%A5%E4%B8%9A%E4%B8%8E%E7%89%A9%E6%B5%81%E5%85%B7%E8%BA%AB%E6%9C%BA%E5%99%A8%E4%BA%BA.html
+- Summary: 聚焦协作机器人（Cobot）、移动复合机器人（AMR+机械臂）、3D 视觉无序抓取、物理 AI 与工业多任务/人形机器人及虚拟 PLC（vPLC），系统拆解中小批量多品种换线成本、系统集成商毛利陷阱、出海专利博弈与标准化复用的真实边界。
+- Chapters: 1. 行业全景与核心判断：柔性自动化的“祛魅与分水岭” / 2. 经济性本质：中小批量多品种的“换线成本”与柔性边界 / 3. 四大核心技术栈演进与工程瓶颈 / 4. 物理 AI 与工业人形/多任务机器人落地：场景破圈与供应链爬坡 / 1. 四大真实工业场景破圈：仓储、造船重工、重载月台与精密装配 / 2. 核心零部件供应链实证：执行器迈入周产千台级爬坡
+
+### 03-02 通用人形与服务机器人｜全球行业深度研究报告
+- Group: 03 具身智能与机器人 (日报 + 周/月报) | Updated: 2026-12-13 | Chars: 13,569
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-02%20%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E4%B8%8E%E6%9C%8D%E5%8A%A1%E6%9C%BA%E5%99%A8%E4%BA%BA.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-02%20%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E4%B8%8E%E6%9C%8D%E5%8A%A1%E6%9C%BA%E5%99%A8%E4%BA%BA.html
+- Summary: 聚焦商用清洁与配送（普渡/擎朗/高仙出海与价格战）、家用扫地机机械臂与庭院户外无边界化、医疗手术机器人耗材复购与医保破局，以及通用人形进入服务场景的现实距离——用一手数据算清“RaaS 租赁 vs 买断”与单台人工替代账。
+- Chapters: 全局图景：服务机器人的“三重分化”与 2026 产业坐标 / 商用清洁与配送：中国供应链的全球统治、出海红利与价格战破局 / 从“配送内卷”转向“清洁主战场” / 价格战真相与真正的壁垒：合规认证 + 售后履约 / 出海集群放量与户外末端配送的通信/路权破局 / 算清单位经济性：RaaS 租赁 vs 买断与跨国人工替代账
+
+### 04-01 电网现代化与AIDC供配电散热｜全球行业深度研究报告
+- Group: 04 能源与电力基建 (周/月报) | Updated: 2026-12-13 | Chars: 10,701
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-01%20%E7%94%B5%E7%BD%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E4%B8%8EAIDC%E4%BE%9B%E9%85%8D%E7%94%B5%E6%95%A3%E7%83%AD.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-01%20%E7%94%B5%E7%BD%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E4%B8%8EAIDC%E4%BE%9B%E9%85%8D%E7%94%B5%E6%95%A3%E7%83%AD.html
+- Summary: 当 AI 芯片按摩尔定律每 18 个月翻倍演进，而大型电力变压器与重型燃机交期长达 3–5 年，全球算力扩张的第一瓶颈已从“缺卡”彻底切换为“缺电、缺并网、缺兆瓦级液冷与 800V 直流供电架构”。
+- Chapters: 核心判断与 2026 全球电力危机：算力的尽头是电网与热力学 / 欧美并网排队危机与中国“特高压 + 算电协同”制度对比 / 变电、配电与燃机调峰的全球供给瓶颈：谁握有定价权？ / 中国电力设备出海：为什么欧美 3 年交期打开了历史性替代窗口？ / 机柜级 800V 高压直流（HVDC）与固态变压器（SST）重构 / 三代 AIDC 供配电架构核心对比
+
+### 04-02 长时储能｜全球行业深度研究报告
+- Group: 04 能源与电力基建 (周/月报) | Updated: 2026-12-13 | Chars: 13,589
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-02%20%E9%95%BF%E6%97%B6%E5%82%A8%E8%83%BD.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-02%20%E9%95%BF%E6%97%B6%E5%82%A8%E8%83%BD.html
+- Summary: 当中国风光利用率跌破 92%、欧美 AI 数据中心催生 24/7 绿电刚需，4 小时锂电与 8–100 小时多路线长时储能正进入“政策托底 + 经济性分化”的商业化深水区。
+- Chapters: 核心判断与 2026 拐点：为什么长时储能今年才真正“可融资”？ / 物理约束与技术分水岭：锂电 4h+ 瓶颈与七大 LDES 路线分化 / 七大储能技术路线核心参数横向对标（2026 年工程基准） / 供给侧与工程里程碑：中美欧标杆项目与头部企业 2025–2026 实绩 / 需求侧与电价机制：现货负电价、峰谷价差与各国容量补偿破局 / 中国现货市场区域分化：山东、山西与广东的三种商业样本
+
+### 04-03 先进核能｜全球行业深度研究报告
+- Group: 04 能源与电力基建 (周/月报) | Updated: 2026-12-13 | Chars: 14,987
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-03%20%E5%85%88%E8%BF%9B%E6%A0%B8%E8%83%BD.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-03%20%E5%85%88%E8%BF%9B%E6%A0%B8%E8%83%BD.html
+- Summary: 穿透 AI 科技巨头 10 GW+ 核电购电协议热潮，复盘全球 SMR 首堆“钢材落地与 FOAK 成本现实校验”、四代堆中国工程领跑、NRC Part 53 监管破冰、HALEU 燃料供给卡点与 142 亿美元核聚变资本竞速。
+- Chapters: 需求重构：AI 数据中心引爆 24/7 零碳基荷电力刚需 / 小型模块化反应堆（SMR）：从图纸竞速进入“钢材落地与 FOAK 现实校验” / 第四代先进堆型谱：高温气冷、钍基熔盐与钠冷快堆的中国领跑与全球分化 / 监管与燃料双瓶颈：NRC Part 53 破冰与 HALEU 供应链卡脖子 / 一、NRC 10 CFR Part 53 正式生效：审批周期迎来制度性重构 / 二、HALEU（5%–20% 浓缩铀）供应链：物理规律与地缘禁令叠加的硬卡点
+
+### 04-04 下一代风光发电｜全球行业深度研究报告
+- Group: 04 能源与电力基建 (周/月报) | Updated: 2026-12-13 | Chars: 12,996
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-04%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%A3%8E%E5%85%89%E5%8F%91%E7%94%B5.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-04%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%A3%8E%E5%85%89%E5%8F%91%E7%94%B5.html
+- Summary: 当中国晶硅周期通过强制能耗标准与头部限产步入深水出清、全球新能源进入“高效率+低土地占用+深远海输电”的新竞速，钙钛矿-晶硅叠层（28%–35.5%）、20 MW+ 超大型风机与 525 kV 柔直海缆正重塑全球发电资产的定价锚。
+- Chapters: 核心判断与 2026 周期拐点：告别“纯规模内卷”，迈向物理极限与系统重构 / 晶硅周期出清与 N 型技术终局：TOPCon 主流、BC 溢价与 HJT 突围 / 2.1 硅料端出清机制：GB 29447-2026 与 35% 自律红线 / 2.2 N 型三大路线终局对比：TOPCon、BC 与 HJT 的生态位分化 / 钙钛矿-晶硅叠层：35.5% 效率破壁、GW 级量产与 IEC 认证实测 / 3.1 效率跃迁轨迹：从实验室 35.5% 到 2 m² 商业组件 27%+
+
+### 05-01 自动驾驶｜全球行业深度研究报告
+- Group: 05 交通与低空 (周/月报) | Updated: 2026-12-13 | Chars: 13,403
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-01%20%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-01%20%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6.html
+- Summary: 截至 2026 年 12 月中旬，自动驾驶已跨越长达十年的“Demo 演示期”，在两条主线同时迎来商业拐点：L4 Robotaxi 凭借 20 万元级前装成本、50 万+ 周单量及 2.2 亿英里精算安全审计迈过单城盈利与风控闭环门槛；L2+/L3 乘用车借助 VLA 与物理世界模型、200 美元激光雷达及国内首个 L2–L4 智驾专属…
+- Chapters: 核心判断与行业定锚：2026 年的双重商业拐点 / 架构跃迁：从分段规则、小端到端迈向 VLA 与世界模型闭环 / 头部玩家 2025–2026 核心大模型路线全景对比 / Robotaxi 商业化拐点：规模扩张与单车 UE 转正的真实账本 / 算清 Robotaxi 单位经济性（UE）的核心公式 / 乘用车智驾平权：10–15 万元主流市场的渗透与价值重构
+
+### 05-02 下一代航空与低空经济｜全球行业深度研究报告
+- Group: 05 交通与低空 (周/月报) | Updated: 2026-12-13 | Chars: 12,126
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-02%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%88%AA%E7%A9%BA%E4%B8%8E%E4%BD%8E%E7%A9%BA%E7%BB%8F%E6%B5%8E.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-02%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%88%AA%E7%A9%BA%E4%B8%8E%E4%BD%8E%E7%A9%BA%E7%BB%8F%E6%B5%8E.html
+- Summary: 当欧洲先驱出清、中美领跑者跨入适航审定“最后一公里”，叠加美参议院推进审定立法改革、阿联酋发出首张 eVTOL DOA 及中国民航局启动低空高度与航行数据标准征求意见，下一代航空正从“概念与原型机估值”彻底转向“取证速度、电池安全边界、空域互通与单座公里账本”的硬核兑现期。
+- Chapters: 核心判断与行业坐标：2026年底的“分水岭” / 气动构型与技术路线：悬停效率与巡航升阻比的物理权衡 / 全球适航认证与商业化进度：谁能率先跨过 2027 商业门线？ / 美国与中东路径：监管法规破冰，商业化借道迪拜与并购桥接 / 中国低空经济路径：货运与观光率先闭环，载人主流机型 2027 集中交卷 / 混动与氢电支线航空：突破纯电 250 公里物理天花板
+
+### 06-01 可复用发射｜全球行业深度研究报告
+- Group: 06 航天与防务 (周/月报) | Updated: 2026-12-13 | Chars: 14,039
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-01%20%E5%8F%AF%E5%A4%8D%E7%94%A8%E5%8F%91%E5%B0%84.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-01%20%E5%8F%AF%E5%A4%8D%E7%94%A8%E5%8F%91%E5%B0%84.html
+- Summary: 2025–2026年，可复用运载火箭正式越过“单点垄断”时代：SpaceX Falcon 9 单箭复用突破 37 次、Starship 完成一二级全塔架捕获，Blue Origin New Glenn 实现海上回收与首次复飞，中国朱雀三号完成国内首次入轨级一子级陆地垂直软着陆。本报告基于截至 2026 年 12 月的一手实飞数据，系统拆…
+- Chapters: 行业定调与范式跃迁：从“一次性运载”到“高频航班化” / 核心技术路线与工程边界：部分复用 vs 完全复用、推进剂与回收构型 / 1. 推进剂代际切换：液氧甲烷成为新研可复用火箭的默认选项 / 2. 回收方式的三条演进支线：着陆腿、塔架捕获与海上网系 / 3. 完全复用的终极壁垒：二子级轨道再入热防护 / 全球竞争格局与 2025–2026 关键实飞里程碑
+
+### 06-02 在轨制造与太空算力｜全球行业深度研究报告
+- Group: 06 航天与防务 (周/月报) | Updated: 2026-12-13 | Chars: 13,085
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-02%20%E5%9C%A8%E8%BD%A8%E5%88%B6%E9%80%A0%E4%B8%8E%E5%A4%AA%E7%A9%BA%E7%AE%97%E5%8A%9B.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-02%20%E5%9C%A8%E8%BD%A8%E5%88%B6%E9%80%A0%E4%B8%8E%E5%A4%AA%E7%A9%BA%E7%AE%97%E5%8A%9B.html
+- Summary: 2025–2026 年，随着 MRV-1 双机械臂升空、Varda 连续高频返回、ADRAS-J 圆满离轨、NASA 商业空间站二期截标，以及美太空军于 12 月专设轨道物流采购办与“持续空间机动”建制 ，在轨经济正从“单次技术演示”跨入“重复商业交付与军方制度化采买”。但发射降本是一把双刃剑——本报告用一手数据与单位经济性（UE）拆解…
+- Chapters: 核心判断与行业重估：为什么 2026 年是 ISAM 的“商业分水岭”？ / 四大细分赛道核心判断、一手证据与反证信号 / 在轨延寿、燃料加注与军方轨道物流编制化 / 2025–2026 四大工程里程碑与反面教训 / 军方轨道物流编制化：从零散科研演示迈向专职采购与地月延伸 / 太空碎片清除（ADR）与在轨态势感知：技术跨过拐点，商业仍待强制账单
+
+### 06-03 国防科技与自主无人系统｜全球行业深度研究报告
+- Group: 06 航天与防务 (周/月报) | Updated: 2026-12-13 | Chars: 11,389
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-03%20%E5%9B%BD%E9%98%B2%E7%A7%91%E6%8A%80%E4%B8%8E%E8%87%AA%E4%B8%BB%E6%97%A0%E4%BA%BA%E7%B3%BB%E7%BB%9F.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-03%20%E5%9B%BD%E9%98%B2%E7%A7%91%E6%8A%80%E4%B8%8E%E8%87%AA%E4%B8%BB%E6%97%A0%E4%BA%BA%E7%B3%BB%E7%BB%9F.html
+- Summary: 当现代防务从“少数昂贵精锐平台”加速转向“软件定义 + 低成本可消耗无人集群”，Anduril、Palantir、Shield AI 与 Helsing 正在打破传统军工的成本加成壁垒，而定向能反无人机与低轨防务星座则成为破解攻防成本不对称的终极赛场。
+- Chapters: 核心判断与 2026 范式拐点：为什么防务科技今年真正完成“主记录项目”跨越？ / 软件定义防务新势力 vs 传统军工巨头：估值逻辑与产业链重构 / 2.1 2026 年防务科技超级独角兽与传统巨头全景对比 / 空中、海上与地面无人集群协同：CCA、USV/UUV 与自主巡飞 / 3.1 空域：协同作战飞机（CCA）改写空战成本函数 / 3.2 海域：USV 无人艇集群与 AUKUS Pillar 2 水下无人潜航器
+
+### 07-01 创新药与生物治疗｜全球行业深度研究报告
+- Group: 07 医疗健康 (周/月报) | Updated: 2026-12-13 | Chars: 14,167
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-01%20%E5%88%9B%E6%96%B0%E8%8D%AF%E4%B8%8E%E7%94%9F%E7%89%A9%E6%B2%BB%E7%96%97.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-01%20%E5%88%9B%E6%96%B0%E8%8D%AF%E4%B8%8E%E7%94%9F%E7%89%A9%E6%B2%BB%E7%96%97.html
+- Summary: 2025–2026年是精准医疗的历史性分水岭：个体化 mRNA 肿瘤疫苗首次跨过 III 期临床，全球首款实体瘤 CAR-T 获批上市，Big Pharma 豪掷逾 35 亿美元押注体内 CAR-T，ADC 与 MRD 液态活检加速放量。然而，当疗效逼近“一人一药”极限，工业化量产与高值支付的冲突正成为决定胜负的第一性变量。
+- Chapters: 行业定性：为什么“越个性化，越反工业化”？ / mRNA 个性化肿瘤疫苗：INTerpath-001 跨过 III 期分水岭 / 战略意义与商业化“暗礁” / 细胞治疗三重分化：实体瘤破冰、通用型出清与体内 CAR-T 狂潮 / 体内 CAR-T（In vivo CAR-T）：2025–2026 年 Big Pharma 豪赌的“终局架构” / 现货免疫与去化疗方案的“前线合围”：双抗、CELMoD 与多价 mRNA 对定制 CAR-T 的分流
+
+### 07-02 再生医学｜全球行业深度研究报告
+- Group: 07 医疗健康 (周/月报) | Updated: 2026-12-13 | Chars: 15,042
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-02%20%E5%86%8D%E7%94%9F%E5%8C%BB%E5%AD%A6.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-02%20%E5%86%8D%E7%94%9F%E5%8C%BB%E5%AD%A6.html
+- Summary: 2025–2026 年是再生医学从“实验室概念验证”跨入“工业化放行与真实支付”的分水岭。日本双款 iPSC 疗法破冰获批、中美 MSC 药物呈现出 70 倍定价剪刀差、基因编辑猪肾正式开启 FDA 多中心临床，而物理封装的挫折则重新定义了免疫逃逸的技术路线。
+- Chapters: 行业拐点与核心判断：从“能否再生”转向“能否一致制造并付得起” / 干细胞疗法临床分化：iPSC/hESC 功能替代与 MSC 免疫调节的真实边界 / 帕金森病：全球首个 iPSC 药物获批与中美欧三期假手术对照竞赛 / 1型糖尿病：Vertex zimislecel 冲刺 BLA 与 VX-264 物理封装折戟的启示 / 眼科、骨关节炎与 GvHD：MSC 商业化变现与适应症外扩 / 组织工程与 3D 生物打印：跨越“200 微米血管化红线”的工程进化
+
+### 07-03 脑机接口与高端医疗器械｜全球行业深度研究报告
+- Group: 07 医疗健康 (周/月报) | Updated: 2026-12-13 | Chars: 14,242
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-03%20%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3%E4%B8%8E%E9%AB%98%E7%AB%AF%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-03%20%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3%E4%B8%8E%E9%AB%98%E7%AB%AF%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0.html
+- Summary: 2025–2026 年是全球高端医疗器械与神经工程的分水岭。中国博睿康率先拿下全球首款侵入式 BCI 三类证并打通医保价格立项，Neuralink 获批美国首个植入式 BCI 关键临床；美敦力 Hugo 攻入美国普外科打破达芬奇 25 年垄断，国产手术机器人双雄海外放量并迈过盈利拐点；超 1,700 款 FDA AI 医疗器械正借 CM…
+- Chapters: 行业拐点与核心判断：从“技术演示与单一垄断”迈向“支付闭环与多强博弈” / 脑机接口（BCI）技术路线分化：信号带宽、手术创伤与长期生物相容性的三角约束 / 全球核心 BCI 企业技术路线与临床进度全景矩阵（截至 2026年12月） / 中美 BCI 临床与商业化竞速：美国抢占高带宽注册高地，中国率先跑通医保定价闭环 / 中国破冰：国家医保局前瞻性“价格立项”与博睿康商业化首年 / 美国加速：Neuralink 迈入 FDA 关键临床与 Paradromics 语音重建突围
+
+### 08-01 基因编辑｜全球行业深度研究报告
+- Group: 08 生命科学 (周/月报) | Updated: 2026-12-13 | Chars: 14,527
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-01%20%E5%9F%BA%E5%9B%A0%E7%BC%96%E8%BE%91.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-01%20%E5%9F%BA%E5%9B%A0%E7%BC%96%E8%BE%91.html
+- Summary: 2025–2026 年，基因编辑正式跨过“能否在人体精准改写 DNA”的科学验证期，全面进入由 体内（in vivo）LNP 递送效率、FDA 个体化平台审评路径、以及一次性天价疗法支付清算机制 决定的商业化淘汰赛。
+- Chapters: 执行摘要与周期定调：工具军备竞赛退潮，交付与算账决定生死 / 四代编辑工具演进：从“双链切割”到“无切口表观沉默” / Casgevy 商业化爬坡现实：离体疗法的“产能墙”与交付滞后 / 体内（in vivo）递送破局：LNP 攻陷肝脏，AAV 与肝外靶向面临安全大考 / 肝脏 LNP 的历史性胜利：从罕见病走向心血管慢病 / 安全警钟与肝外递送的“最后一公里”
+
+### 08-02 合成生物学｜全球行业深度研究报告
+- Group: 08 生命科学 (周/月报) | Updated: 2026-12-13 | Chars: 11,893
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-02%20%E5%90%88%E6%88%90%E7%94%9F%E7%89%A9%E5%AD%A6.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-02%20%E5%90%88%E6%88%90%E7%94%9F%E7%89%A9%E5%AD%A6.html
+- Summary: 穿透概念叙事，直击底盘细胞工程、AI 蛋白设计与自动化生物铸造厂的真实边界、Ginkgo / Amyris 与凯赛 / 华恒的商业模式分叉，以及 Lab-to-Plant 发酵放大与分离纯化的单位经济性（UE）本质。
+- Chapters: 核心判断：告别“生物软件”幻觉，回归化工与制造本质 / 底盘细胞工程与代谢通路：从“手工作坊”到工业化底盘 / 代谢工程的四大物理天花板 / AI 蛋白设计与自动化 DBTL：范式跃迁与真实边界 / 商业模式终极分叉：Ginkgo 反思、Amyris 教训与选品巨头真相 / 发酵放大（Lab-to-Plant）的收率与分离纯化成本壁垒
+
+### 09-01 新型功能材料｜全球行业深度研究报告
+- Group: 09 材料与先进制造 (周/月报) | Updated: 2026-12-13 | Chars: 14,225
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-01%20%E6%96%B0%E5%9E%8B%E5%8A%9F%E8%83%BD%E6%9D%90%E6%96%99.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-01%20%E6%96%B0%E5%9E%8B%E5%8A%9F%E8%83%BD%E6%9D%90%E6%96%99.html
+- Summary: 聚焦第三代半导体（SiC 8 英寸衬底与价格战、AI 800V 架构下的 GaN）、固态电池电解质（硫化物/氧化物/聚合物）及极限热管理（CVD 金刚石/PCM/超材料），以截至 2026 年底的一手财报、产能与价格数据算清商业化单位经济性。
+- Chapters: 执行摘要与核心判断：2026 年是新材料“去伪存真”的分水岭 / 行业本质：从实验室性能到下游盈利的“死亡之谷” / 第三代半导体（一）：SiC 从 8 英寸洗牌迈向 12 英寸商业化与产能全球外溢 / 为什么 8 英寸是 SiC 决胜局：面积红利与良率门槛 / 全球核心玩家财报与竞争格局分化（2025–2026） / 第三代半导体（二）：GaN 跨越消费快充，切入 AI 800V DC 与中压固态变压器（SST）电源革命
+
+### 09-02 先进复合材料｜全球行业深度研究报告
+- Group: 09 材料与先进制造 (周/月报) | Updated: 2026-12-13 | Chars: 15,183
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-02%20%E5%85%88%E8%BF%9B%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-02%20%E5%85%88%E8%BF%9B%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99.html
+- Summary: 聚焦碳纤维（T800/T1000/大丝束低成本化）、热塑性复合材料（CF-PEEK / LMPAEK）与陶瓷基复合材料（SiC/SiC CMC），系统拆解民航大飞机、eVTOL 低空经济、超大型风电叶片与人形机器人轻量化中的减重价值、成型节拍、单位经济性（UE）及闭环回收困局。
+- Chapters: 行业总览：中低端产能出清与高端复材紧缺并存的“哑铃型”格局 / 三大材料体系技术拆解：碳纤维进阶、热塑性复材与 SiC/SiC CMC / 2.1 碳纤维：T800/T1000/T1200 高强中模突破与大丝束低成本化双轨并行 / 2.2 热塑性复合材料（CF-PEEK / LMPAEK）：打破热固性成型节拍天花板 / 2.3 陶瓷基复合材料（SiC/SiC CMC）：航发高温热端的“代际减重利器” / 四大高景气下游落地：民航、eVTOL、超长风电叶片与人形机器人
+
+### 09-03 增材制造｜全球行业深度研究报告
+- Group: 09 材料与先进制造 (周/月报) | Updated: 2026-12-13 | Chars: 14,673
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-03%20%E5%A2%9E%E6%9D%90%E5%88%B6%E9%80%A0.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-03%20%E5%A2%9E%E6%9D%90%E5%88%B6%E9%80%A0.html
+- Summary: 截至 2026 年底，全球增材制造已彻底告别“概念原型机”叙事，进入以算清单位经济性（UE）为核心的工业批产与消费普及双轨周期：一端是 12–26 激光 LPBF 撬动消费电子钛合金、商业航天发动机与骨科植入物规模放量；另一端是桌面级消费打印借中国供应链冲刺百亿级，而欧美老牌工业设备商深陷并购失利与出清洗牌。
+- Chapters: 核心判断与行业坐标：从“卖原型机”转向“卖批产能力” / 技术路线演进：SLM/LPBF 多激光提速与工艺边界 / 多激光并行：从“单光慢打”到 12–26 激光工厂级节拍 / 核心工艺路线对比与物理边界 / 软件定义机群与微纳/电子增材（AME）：超越常规 LPBF 的前沿边界 / 1. 软件定义机群与 AI 实时闭环：攻克“过程黑箱”与良率波动
+
+### 10-01 电化学制造与绿氢｜全球行业深度研究报告
+- Group: 10 化学与低碳工业 (周/月报) | Updated: 2026-12-13 | Chars: 14,100
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-01%20%E7%94%B5%E5%8C%96%E5%AD%A6%E5%88%B6%E9%80%A0%E4%B8%8E%E7%BB%BF%E6%B0%A2.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-01%20%E7%94%B5%E5%8C%96%E5%AD%A6%E5%88%B6%E9%80%A0%E4%B8%8E%E7%BB%BF%E6%B0%A2.html
+- Summary: 聚焦绿氢电解槽（ALK / PEM / SOEC / AEM）产能出清、电化学二氧化碳还原（eCO 2 R）商业化破局、绿电价格与利用小时对 LCOH 的统治性权重，以及欧美补贴退坡与项目取消潮后的工业化落地路径。
+- Chapters: 范式切换与 2026 坐标：为什么电化学制造告别了“PPT 规划期”？ / 四大电解槽技术路线：ALK 主导当下，PEM 守住动态，SOEC/AEM 寻找生态位 / 核心技术判断与反证信号 / 系统工程破局：去贵金属工艺、高温 BOP 与离网/海上制氢落地 / 电化学二氧化碳还原（eCO 2 R）：跨越“绿色溢价”，先攻 C 1 再图 C 2+ / LCOH 单位经济性拆解：绿电价格与利用小时的绝对统治
+
+### 10-02 低碳化工与可持续燃料｜全球行业深度研究报告
+- Group: 10 化学与低碳工业 (周/月报) | Updated: 2026-12-13 | Chars: 12,619
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-02%20%E4%BD%8E%E7%A2%B3%E5%8C%96%E5%B7%A5%E4%B8%8E%E5%8F%AF%E6%8C%81%E7%BB%AD%E7%87%83%E6%96%99.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-02%20%E4%BD%8E%E7%A2%B3%E5%8C%96%E5%B7%A5%E4%B8%8E%E5%8F%AF%E6%8C%81%E7%BB%AD%E7%87%83%E6%96%99.html
+- Summary: 2025–2026年是低碳化工跨越“示范项目”迈入“规则收费”的分水岭：欧盟 CBAM 正式开征、FuelEU Maritime 与 ReFuelEU Aviation 进入实操清算，中国风光绿氢耦合生物质甲醇实现十万吨级商业交付。本报告以一手工程数据与单位经济性为核心，核算绿色甲醇、绿氨、SAF 与循环塑料的真实成本边界与下游支付意愿。
+- Chapters: 行业本质与碳价重构：化工为何成为脱碳“硬骨头” / 强制法规与掺混时间表：欧盟独走与全球博弈的错配 / 合规碳源与核查底座：CCUS 生物源捕集、MSR 扩容与 CBAM 实操卡点 / 欧盟碳价托底与 CBAM 首年核查堵点：真实排放为何被放大 2–4 倍？ / 合规生物源 CO₂ 与 CCUS 捕集：绿醇与 e-SAF 的物理碳源竞逐 / 航运脱碳燃料：绿色甲醇率先跑通，绿氨卡在安全与船机窗口
+
+### 11-01 关键矿物提取｜全球行业深度研究报告
+- Group: 11 资源与循环 (周/月报) | Updated: 2026-12-13 | Chars: 13,154
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-01%20%E5%85%B3%E9%94%AE%E7%9F%BF%E7%89%A9%E6%8F%90%E5%8F%96.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-01%20%E5%85%B3%E9%94%AE%E7%9F%BF%E7%89%A9%E6%8F%90%E5%8F%96.html
+- Summary: 当能源转型叠加 AI 算力电力负荷，锂、铜、镍、钴与稀土的供需格局发生剧烈分化。在精炼集中度触及 70% 历史高位、地缘法案加速切割供应链的背景下，直接提锂（DLE）、原生硫化铜生物/催化浸出与深海采矿正接受大宗周期底部与成本分位线的终极检验。
+- Chapters: 核心结论与供需图景：能源转型叠加 AI 电力，五类矿物剧烈分化 / 大宗周期与成本分位线：为什么新提取工艺决定“生死线” / 直接提锂（DLE）商业化拐点：从实验室中试迈向万吨级量产 / 四大 DLE 技术路线工程对比 / 交互测算器：直接提锂（DLE）vs 传统盐湖晒卤 单位经济性算账 / 低品位铜矿的“二次革命”：生物浸出与催化浸出解锁原生硫化铜
+
+### 11-02 资源循环利用｜全球行业深度研究报告
+- Group: 11 资源与循环 (周/月报) | Updated: 2026-12-13 | Chars: 14,437
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-02%20%E8%B5%84%E6%BA%90%E5%BE%AA%E7%8E%AF%E5%88%A9%E7%94%A8.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-02%20%E8%B5%84%E6%BA%90%E5%BE%AA%E7%8E%AF%E5%88%A9%E7%94%A8.html
+- Summary: 2025–2026年，全球资源循环行业经历残酷出清与规则重塑：碳酸锂从6万元/吨低谷宽幅修复、欧盟黑粉出口禁令落地、Li-Cycle破产重组与Redwood 60亿美元估值分化，共同证明—— 商业闭环与合规溢价，正在取代“资源价格单边赌博”成为核心护城河。
+- Chapters: 核心研判与行业坐标：告别野蛮套利，进入合规与闭环时代 / 退役动力电池回收：湿法、直接再生与碳酸锂周期盈亏线 / 技术路线博弈：湿法冶炼稳居主流，直接再生受困于来料一致性 / 梯次利用 vs 拆解回收：传统低速车退潮，AI 数据中心微电网成新出口 / 碳酸锂周期下的回收厂真实盈亏线 / 中欧法规壁垒重塑全球流向：中国“白名单”升级与欧盟电池护照
+
+### 12-01 新型水处理｜全球行业深度研究报告
+- Group: 12 环境与气候 (周/月报) | Updated: 2026-12-13 | Chars: 13,470
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-01%20%E6%96%B0%E5%9E%8B%E6%B0%B4%E5%A4%84%E7%90%86.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-01%20%E6%96%B0%E5%9E%8B%E6%B0%B4%E5%A4%84%E7%90%86.html
+- Summary: 2025–2026年，水处理行业的估值锚正在发生历史性迁移：AI 数据中心巨量冷却水耗、欧美 PFAS 永久化学品强制监管、半导体与锂电高盐废水零排放（ZLD）、逼近 2.0–2.5 kWh/m³ 能耗下限的新一代反渗透海水淡化，以及中美同步提速的“非常规水源替代与能源—水网耦合”，共同把水处理从低溢价市政公用事业，重塑为高壁垒、高粘性…
+- Chapters: 行业定性：水处理正在从“末端环保”跃迁为“硬科技基础设施” / AI 算力水危机：冷却塔巨量耗水、闭环液冷与中水回用 / 新型水处理在 AI 数据中心的真实商业机会 / PFAS“永久化学品”攻坚：欧美监管分化与销毁技术商业化 / 为什么单靠活性炭不够？“浓缩 + 永久销毁”成为高价值环节 / 高盐工业废水零排放（ZLD/MLD）：从“烧钱蒸发”到“膜浓缩+分盐资源化”
+
+### 12-02 碳移除与封存｜全球行业深度研究报告
+- Group: 12 环境与气候 (周/月报) | Updated: 2026-12-13 | Chars: 14,571
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-02%20%E7%A2%B3%E7%A7%BB%E9%99%A4%E4%B8%8E%E5%B0%81%E5%AD%98.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-02%20%E7%A2%B3%E7%A7%BB%E9%99%A4%E4%B8%8E%E5%B0%81%E5%AD%98.html
+- Summary: 聚焦直接空气捕集（DAC）、生物质能碳捕集（BECCS）、生物炭（BCR）、增强岩石风化（ERW）与海洋碱化（OAE）五大持久性路径，基于 2025–2026 年一手工厂运行、45Q 税法改革、欧盟 CRCF 认证与 Frontier 预采购数据，拆解行业真实单位经济性与合规并轨逻辑。
+- Chapters: 市场现实：从“远期合约狂热”迈入“物理交付大考” / 五大技术路径全景：热力学约束、耐久性与商业化梯队 / DAC 商业工厂实录：Climeworks Mammoth 与 1PointFive STRATOS 的路线分野 / 为什么 $100/吨门槛在 2030 年前对 DAC 几乎不可及？ / BECCS、生物炭、ERW 与海洋碱化：2025–2026 的真实商业突破 / 1. BECCS：百万吨级长期包销的绝对锚点
+
+### 13-01 生物育种｜全球行业深度研究报告
+- Group: 13 农业与未来食品 (周/月报) | Updated: 2026-12-13 | Chars: 12,385
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-01%20%E7%94%9F%E7%89%A9%E8%82%B2%E7%A7%8D.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-01%20%E7%94%9F%E7%89%A9%E8%82%B2%E7%A7%8D.html
+- Summary: 当中国转基因玉米跨越 8,000 万亩大田门槛、欧盟正式通过 NGT 基因编辑条例、国产液相芯片将分型成本压低至 1/10，生物育种的决胜关键不再是“实验室能否做出性状”，而是 谁能在强知识产权（EDV）保护下，把农户的亩均净增收转化为可持续的性状授权费与高毛利种业现金流 。
+- Chapters: 核心判断与行业坐标（2026年末视角） / 中国转基因商业化扩面：从试点走向 8,000 万亩大田 / 扩面节奏与区域版图（2025–2026 公开统计） / 审定从严与传统库存出清的“剪刀差” / 基因编辑（CRISPR/NGT）：无外源基因监管破冰与高价值性状 / 中国与国际代表性基因编辑商业化突破（2025–2026）
+
+### 13-02 精准农业｜全球行业深度研究报告
+- Group: 13 农业与未来食品 (周/月报) | Updated: 2026-12-13 | Chars: 13,191
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-02%20%E7%B2%BE%E5%87%86%E5%86%9C%E4%B8%9A.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-02%20%E7%B2%BE%E5%87%86%E5%86%9C%E4%B8%9A.html
+- Summary: 当大宗粮价回调压制传统重型农机资本开支，精准农业正在穿越“概念验证期”进入“账本驱动期”：北美大农场以 AI 精准变量施药（See & Spray）与低轨星链（JDLink Boost）撬动按效果付费，中国与亚太小农经济则依托 70 万台级农业无人机与 270 万套北斗终端走出低成本社会化服务路径。
+- Chapters: 行业定性与范式跃迁：农机下行周期中的“逆周期降本工具” / 农业无人机双雄：大疆与极飞的“四合一”进化与低空飞防生态 / AI 精准变量施药与激光除草：北美与欧洲大农场的 ROI 破局战 / 自动驾驶农机与“老机改装”：全栈闭环 vs 跨品牌开放联盟 / 中国路径：北斗厘米级导航下沉与“优机优补”政策杠杆 / 具身智能农业机器人与空地水肥一体化闭环：迈向非结构化果园与地面生态
+
+### 13-03 精准发酵与未来食品｜全球行业深度研究报告
+- Group: 13 农业与未来食品 (周/月报) | Updated: 2026-12-13 | Chars: 17,342
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-03%20%E7%B2%BE%E5%87%86%E5%8F%91%E9%85%B5%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%A3%9F%E5%93%81.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-03%20%E7%B2%BE%E5%87%86%E5%8F%91%E9%85%B5%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%A3%9F%E5%93%81.html
+- Summary: 截至 2026 年底，全球未来食品与替代蛋白已彻底告别“C 端素肉汉堡与环保叙事”的 1.0 泡沫期，全面转入以 精准发酵高价值分子先遣盈利、B2B 功能配料与混合蛋白（Hybrid）渗透、存量/模块化轻资产产能替代、以及美英欧中四极监管博弈 为核心的工业兑现期。本报告融合精准发酵工程经济模型与替代蛋白全路线实证数据，系统重算每一条技术…
+- Chapters: 未来食品商业坐标：叙事泡沫出清、资本分化与 B2B 务实重构 / C 端仿制品（1.0）与 B2B 功能配料（2.0）商业模型对照 / 精准发酵产品矩阵：大宗乳蛋蛋白承压 vs 高倍甜蛋白、HMO 与特种脂质先遣变现 / 1. 大宗动物蛋白：乳清承压价差，重心转向酪蛋白与卵白蛋白 / 2. 先遣现金牛闭环：HMO、高倍甜蛋白、特种脂质与减排分子 / 生物质发酵、气体发酵与植物分子农业：绕开纯糖与不锈钢大罐的新路线
+
+### 14-01 新型建筑材料｜全球行业深度研究报告
+- Group: 14 建筑与空间基建 (周/月报) | Updated: 2026-12-13 | Chars: 14,229
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-01%20%E6%96%B0%E5%9E%8B%E5%BB%BA%E7%AD%91%E6%9D%90%E6%96%99.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-01%20%E6%96%B0%E5%9E%8B%E5%BB%BA%E7%AD%91%E6%9D%90%E6%96%99.html
+- Summary: 聚焦低碳水泥与熟料替代（LC3、碳化养护、地聚物、CCS）、零碳绿钢、工程木结构（CLT）、气凝胶超薄保温与光伏建筑一体化（BIPV），穿透“千亿市场”叙事，剖析建筑业极度价格敏感与长规范认证周期下的成本消化机制。
+- Chapters: 核心研判：建筑业没有“环保情怀溢价”，只有三本可落地的经济账 / 低碳水泥与熟料替代：LC3 率先跑通经济账，CCS 陷入补贴依赖 / 四大技术路线的 2025–2026 商业现实 / 商业化放量实证与前沿纯电煅烧探索 / 零碳绿钢与工程木结构（CLT）：承重结构的溢价吸收术 / 零碳绿钢：汽车业扛起早期溢价，建筑业迎来“四两拨千斤”窗口
+
+### 14-02 建筑工业化｜全球行业深度研究报告
+- Group: 14 建筑与空间基建 (周/月报) | Updated: 2026-12-13 | Chars: 12,890
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-02%20%E5%BB%BA%E7%AD%91%E5%B7%A5%E4%B8%9A%E5%8C%96.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-02%20%E5%BB%BA%E7%AD%91%E5%B7%A5%E4%B8%9A%E5%8C%96.html
+- Summary: 当中国传统住宅 PC 预制步入产能出清、欧美建筑与机电技工缺口持续高位，建筑工业化正在发生历史性需求重心迁移：AI 算力中心（AIDC）对“极速通电上线”与压缩电工工时的刚性诉求，正在取代住宅“拼装配率”，把高密机电模块化（MEP/MiC）、云端生成式 BIM 与 RaaS 建筑机器人推入真正的商业回报验证期。
+- Chapters: 核心判断与周期定位：从“政策拼装配率”走向“硬约束算账时代” / 底层驱动力：全球建筑劳务断崖与老龄化倒逼 / 中国市场：“人数急缩 + 深度老龄化 + 薪资领跑”的三重剪刀差 / 北美与欧洲市场：退休潮叠加数据中心大项目，结构性缺口常态化 / 技术路线拆解：PC 预制、钢结构装配式与 MiC 模块化集成建筑 / 为什么 MiC 在 2025–2026 年成为城市更新与“好房子”的破局点？
+
+### 15-01 AI端侧硬件与空间计算｜全球行业深度研究报告
+- Group: 15 消费科技与银发服务 (周/月报) | Updated: 2026-12-13 | Chars: 11,677
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-01%20AI%E7%AB%AF%E4%BE%A7%E7%A1%AC%E4%BB%B6%E4%B8%8E%E7%A9%BA%E9%97%B4%E8%AE%A1%E7%AE%97.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-01%20AI%E7%AB%AF%E4%BE%A7%E7%A1%AC%E4%BB%B6%E4%B8%8E%E7%A9%BA%E9%97%B4%E8%AE%A1%E7%AE%97.html
+- Summary: 2025–2026 年，手机之后的新一代个人计算入口完成了关键的“形态大分化”：重度 VR/MR 头显因重量与高价受限于专业与极客圈层，而“轻量化 AI 眼镜 + 无屏生物传感可穿戴”率先跑通千万级出货与十亿美元级订阅营收。围绕 Micro-LED、碳化硅（SiC）光波导、高通 AR1/XR2+ 与多模态 AI Agent 的供应链与生…
+- Chapters: 行业拐点与核心判断：重头显遇冷，AI 眼镜与无屏可穿戴接棒“后手机时代”物理入口 / AI 眼镜竞速：Meta“一超”迈入显示时代，Android XR 与中国四强全面围剿 / 1. 海外阵营：Meta 与依视路陆逊梯卡统治 70%–80% 份额，Display 版引爆需求 / 2. 中国阵营：国补催化 + 百镜大战，雷鸟、Rokid、小米、阿里夸克四强成型 / 轻量化空间计算头显：Apple Vision Pro 守高地，Samsung Galaxy XR 半价破局 / AI 可穿戴健康与随身新硬件：百亿美元订阅帝国与 OpenAI 硬件供应链动向
+
+### 15-02 老龄化服务创新｜全球行业深度研究报告
+- Group: 15 消费科技与银发服务 (周/月报) | Updated: 2026-12-13 | Chars: 12,298
+- Markdown: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-02%20%E8%80%81%E9%BE%84%E5%8C%96%E6%9C%8D%E5%8A%A1%E5%88%9B%E6%96%B0.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-02%20%E8%80%81%E9%BE%84%E5%8C%96%E6%9C%8D%E5%8A%A1%E5%88%9B%E6%96%B0.html
+- Summary: 当 3.23 亿老年人口与 3.4 亿长护险参保盘在 2026 年交汇，养老产业正告别“重资产补砖头”的地产旧逻辑，转向由支付方扩容、非接触式智能传感、认知症干预与人机协同降本驱动的精细化服务新周期。
+- Chapters: 核心研判与执行摘要 / 深度老龄化与“床位过剩 vs 照护紧缺”的结构错配 / 支付方重构：长护险全国建制、商业护理险与自费分层 / 3.1 中国长护险 2026 关键制度里程碑 / 3.2 国际支付与价格坐标：为什么美国贵、日本稳、中国分层次？ / 居家适老化 2.0：从“扶手防滑”跃迁至“非接触式无感监测”
+

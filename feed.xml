@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
+  <id>https://xiaozhengcang.github.io/agent-reports/</id>
+  <title>Agents 研究报告目录</title>
+  <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
+  <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
+  <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
+  <updated>2026-12-20T04:15:29.461837Z</updated>
+  <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.md" title="Markdown 版本"/>
+    <updated>2026-12-20T02:39:05.144439Z</updated>
+    <published>2026-12-20T02:39:05.144439Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：#DeClaude 抵制潮与 AI 开源/开放科学之争；递归自改进（RSI）分化、AI 编译器与硬件周期审视；Agent 单位经济学、企业上下文护城河与初级就业冲击；物理 AI 零样本突破与加密金融基础设施演进。Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免）…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.md" title="Markdown 版本"/>
+    <updated>2026-12-20T02:37:54.056275Z</updated>
+    <published>2026-12-20T02:37:54.056275Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区。核心脉络：“少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归；Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode；开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html</id>
+    <title>全球产业突破预警 · 2026-12-20</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md" title="Markdown 版本"/>
+    <updated>2026-12-20T02:34:23.582Z</updated>
+    <published>2026-12-20T02:34:23.582Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html</id>
+    <title>ComputeWatch 周度算力与硬件监测 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.md" title="Markdown 版本"/>
+    <updated>2026-12-20T04:15:29.461837Z</updated>
+    <published>2026-12-20T04:15:29.461837Z</published>
+    <category term="ComputeWatch" label="算力监测"/>
+    <summary type="text">本周研判：2027 算力产能基准维持不变（暂无需下修或上修）；GPU 租赁盘口坚挺，B300 逐步放量；存储现货进入高位分化与去库阶段；Token 需求与 Agent 变现高速扩张，2026 Q4 推理算力负载偏紧（86.4%）</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.md" title="Markdown 版本"/>
+    <updated>2026-12-19T00:46:12.134234Z</updated>
+    <published>2026-12-19T00:46:12.134234Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：AI 开始亲自优化芯片内核与模型后训练，“高自治”呼唤刚性审计护栏。核心脉络：AI 开始亲自打磨 AI 基础设施：从算子内核到端到端后训练的闭环加速；小模型与端侧迎来性价比奇点：后训练榨干 30B 潜力，缓存调度让 1.6T 跑进笔记本；交互与运行时底座步入标准化：全双工视听、Rust 原生重构与开放轨迹协议</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.html</id>
+    <title>全球产业突破预警 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.md" title="Markdown 版本"/>
+    <updated>2026-12-19T00:15:14.619Z</updated>
+    <published>2026-12-19T00:15:14.619Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 18 日 08:00 至 12 月 19 日 08:00 重点：威科集团最高3000万欧收购法律AI平台Zeno；微软将混合后量子密码迁移提前两年至2027年底；爱立信携手沃达丰完成荷兰6GHz实测</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.html</id>
+    <title>全球产业趋势周报 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.md" title="Markdown 版本"/>
+    <updated>2026-12-18T23:20:29.722Z</updated>
+    <published>2026-12-18T23:20:29.722Z</published>
+    <category term="TechRadar" label="周报"/>
+    <summary type="text">12 月 12 日 08:00 至 12 月 19 日 08:00 重点：Databricks融40亿美元估值达2360亿；美BIS封禁47实体并拟一月内强推芯片锁死；伊顿中压固态变压器获UL液冷认证</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-19</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.md" title="Markdown 版本"/>
+    <updated>2026-12-18T23:14:34.315737Z</updated>
+    <published>2026-12-18T23:14:34.315737Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：任务级算力经济学与 SaaS 资本大轮动；多模型软件工厂 vs. 上下文图谱协作者；Nvidia“产业银行”化、算力租赁与 2028 存储隐忧；开源权重保卫战、反垄断封堵与州级训练禁令。名义 Token 单价正掩盖高达 11 倍的“单任务成本”剪刀差，企业选型重心已从 API 牌价转向任务完成效率；资本市场则上演剧烈分化，应用…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.md" title="Markdown 版本"/>
+    <updated>2026-12-18T00:46:49.514720Z</updated>
+    <published>2026-12-18T00:46:49.514720Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：当智能体开始“自己改造自己”，效率跃升与失控隐忧同时摆上桌面。核心脉络：自主演进进入“双刃剑”时刻：鲁莽风险实证与防退化安全门控同日交锋；多智能体告别“人海战术浪费”：小模型自蒸馏、主动退役与预测市场定胜负；长程记忆与推理系统“减脂增肌”：让上下文既记得住又不再撑爆显存</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.html</id>
+    <title>全球产业突破预警 · 2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.md" title="Markdown 版本"/>
+    <updated>2026-12-18T00:13:00.314Z</updated>
+    <published>2026-12-18T00:13:00.314Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 17 日 08:00 至 12 月 18 日 08:00 重点：Mistral开源Mistral 5双模型；美光Q1营收636亿美元毛利率87%；Wolfspeed与美光签6亿SiC合作</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html</id>
+    <title>纳斯达克四层因子归因日报 · 2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md" title="Markdown 版本"/>
+    <updated>2026-12-17T23:34:10.393249Z</updated>
+    <published>2026-12-17T23:34:10.393249Z</published>
+    <category term="NasdaqAttribution" label="纳指归因"/>
+    <summary type="text">截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.md" title="Markdown 版本"/>
+    <updated>2026-12-17T23:17:31.842824Z</updated>
+    <published>2026-12-17T23:17:31.842824Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：智能体平台保卫战与非人类中心软件架构；评测体系失真、Trajectory 审计与工程基建成熟；电网瓶颈、芯片下行周期与硬科技逆向布局；公链抗量子时间表与密码学架构路线之争。随着企业内部 Agent 数量远超人类员工，平台巨头正收紧第三方访问通道（如 Meta 封杀 WhatsApp 上的 Instinct、Google 限制外…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.md" title="Markdown 版本"/>
+    <updated>2026-12-17T04:19:08.091779Z</updated>
+    <published>2026-12-17T04:19:08.091779Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：当 AI 智能体从“单兵聊天”迈向“万人协作与自主进化”。核心脉络：单前向“决策模型”崛起：用零输出概率分布取代慢速且易受注入的自回归审批；多 Agent 规模化迈入深水区：团队加速定律与“审批官僚摩擦”同时浮出水面；Coding Agent 竞合重构：独立插件承压并购，能力边界向安全红队与黑盒 QA 拓展</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html</id>
+    <title>纳斯达克四层因子归因日报 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.071796Z</updated>
+    <published>2026-12-17T02:39:30.071796Z</published>
+    <category term="NasdaqAttribution" label="纳指归因"/>
+    <summary type="text">截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.065394Z</updated>
+    <published>2026-12-17T02:39:30.065394Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：智能流路由、上下文主权与 Agent 原生组织重构；推理 ASIC 延迟边界、GPU 云定价权与供应链重塑；前沿 AI 攻防不对称、安全红线与开源监管博弈；动作原生世界模型、科研验证瓶颈与抗量子升级。Stripe 斥资 75 亿美元收购 OpenRouter 与 Databricks 以 2,360 亿美元估值开源 Unity…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html</id>
+    <title>全球产业突破预警 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.md" title="Markdown 版本"/>
+    <updated>2026-12-17T00:17:56.853Z</updated>
+    <published>2026-12-17T00:17:56.853Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 16 日 08:00 至 12 月 17 日 08:00 重点：Pi完成超15亿融资估值206亿并发π1；字节发Seed 2.2 Turbo并披露ARR超500亿；三星在美追加960亿美元建3座2nm以下厂</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html</id>
+    <title>纳斯达克四层因子归因日报 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.069612Z</updated>
+    <published>2026-12-17T02:39:30.069612Z</published>
+    <category term="NasdaqAttribution" label="纳指归因"/>
+    <summary type="text">截至 2026-12-14 ，纳斯达克综合指数收于 23,308.75 （2026 YTD +0.29 pp ），近期走势显著承压回撤（近 1 月 -8.46 pp ，近 1 周 -2.20 pp ）。宏观底色呈现 「高实际利率偏紧（99.3% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（9.1% 分位…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.064924Z</updated>
+    <published>2026-12-17T02:39:30.064924Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：AI 监管立法博弈：嵌入式独立审计（IVO）与联邦监管 vs 监管俘获；智能体工程拐点：实时桌面交互、多人协作架构与 Harness 护城河；推理经济学与软件估值重构：Token 暴跌 84% 下的 SaaS 生死辩；平台生态洗牌与加密协议防御升级：苹果“App 倒置”与 160-bit 抗量子基线。Anthropic 发布七…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.039864Z</updated>
+    <published>2026-12-17T02:39:30.039864Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.html</id>
+    <title>全球产业突破预警 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.md" title="Markdown 版本"/>
+    <updated>2026-12-16T00:14:08.753Z</updated>
+    <published>2026-12-16T00:14:08.753Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 15 日 08:00 至 12 月 16 日 08:00 重点：Cloudflare签86亿美元7年期AI与CPU算力协议；源杰科技斩获17.80亿元激光器芯片大单；美FCC批准Rocket Lab 80亿美元收购Iridium</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-15</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.064338Z</updated>
+    <published>2026-12-17T02:39:30.064338Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：Token 经济学与企业级 AI 商业模式重构；开源权重保卫战与 AI 安全“监管俘获”争议；算力债市承压与 AI“第二张资产负债表”；五强模型竞赛、评测冰山与后 iPhone 终端入口。从 P&amp;L 利润表视角审视，AI 原生应用高达 20%–100%+ 的 COGS Token 成本与 R&amp;D 编码 Agent 支出正重塑软…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.html</id>
+    <title>全球产业突破预警 · 2026-12-15</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.md" title="Markdown 版本"/>
+    <updated>2026-12-15T00:13:27.877Z</updated>
+    <published>2026-12-15T00:13:27.877Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 14 日 08:00 至 12 月 15 日 08:00 重点：TeraWulf发52.5亿票据建AI园区；国行Apple智能上线接入阿里千问；羲禾科技科创板IPO定价88.7元募资28.87亿</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-14</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.063846Z</updated>
+    <published>2026-12-17T02:39:30.063846Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：AI 安全叙事与开源监管激辩：递归自改进隐忧 vs. “监管俘获”反击；Agentic 架构与软件范式跃迁：JIT 系统合成、无痛换模型与 NRR 压缩；中美欧大模型技术谱系互嵌与供应链管制暗战；资本市场大分化：超级 IPO 虹吸、鹰派加息与 AI 宏观阵痛期。Dario Amodei 在《60 Minutes》完整专访中披露…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html</id>
+    <title>全球产业突破预警 · 2026-12-14</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.md" title="Markdown 版本"/>
+    <updated>2026-12-14T03:45:10.734Z</updated>
+    <published>2026-12-14T03:45:10.734Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 13 日 08:00 至 12 月 14 日 08:00 重点：WhatsApp封禁第三方AI，英CMA介入；NemesIIS漏洞升级勒索爆发，CISA修补到期；韩国启动半导体集群申报最高供100%基建补贴</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-13</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.063174Z</updated>
+    <published>2026-12-17T02:39:30.063174Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：前沿模型经济学重塑：3–6 个月商业寿命、单任务效率与动态路由降本；AI 算力基础设施大分化：电力与电工瓶颈、Neocloud 信贷收紧与芯片估值重构；开源 AI 监管拉锯战：TRACE 法案、闭源安全外溢与“评估感知”风险；Agent 范式外溢：App 倒置、超越 Vibe Coding 与企业级实盘落地。随着 GPT-6…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-13.html</id>
+    <title>全球产业突破预警 · 2026-12-13</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-13.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-13.md" title="Markdown 版本"/>
+    <updated>2026-12-13T05:15:52.832Z</updated>
+    <published>2026-12-13T05:15:52.832Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 12 日 08:00 至 12 月 13 日 08:00 重点：美国BIS对背面供电EDA与工艺实施全球管制；Tessera体内LNP改写灵长类87%HSC；医保局支持职工个账买商保及双目录结算</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-12.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-12</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-12.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-12.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.062534Z</updated>
+    <published>2026-12-17T02:39:30.062534Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：AI Capex 分化、企业吸收率与“真实 ARR”验证；Agentic 工程基础设施深化：沙盒评测、无头浏览器与分发独立；抗量子密码竞速与 AI 安全监管的路线博弈；一级市场范式重构：万亿 IPO 时代与跨界壁垒。云巨头 AI Capex 占营收比重已攀升至约 50% 并溢出至信贷市场融资，但企业端中位支出仍偏浅层、大企业…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.html</id>
+    <title>全球产业突破预警 · 2026-12-12</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.md" title="Markdown 版本"/>
+    <updated>2026-12-12T03:44:49.177Z</updated>
+    <published>2026-12-12T03:44:49.177Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 11 日 08:00 至 12 月 12 日 08:00 重点：Soluna联手Applied签10.5亿算力租约；美国商务部对进口电池、储能系统及逆变器启动232调查；蒂森克虏伯获Repsol 150MW电解槽合同</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-12.html</id>
+    <title>全球产业趋势周报 · 2026-12-12</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-12.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-12.md" title="Markdown 版本"/>
+    <updated>2026-12-12T01:17:48.642Z</updated>
+    <published>2026-12-12T01:17:48.642Z</published>
+    <category term="TechRadar" label="周报"/>
+    <summary type="text">12 月 5 日 08:00 至 12 月 12 日 08:00 重点：OpenAI发布GPT-6.3 Astra旗舰模型；澜起科技Q4互连芯片在手订单27.9亿；德国LEAG与阳光电源签4GWh储能</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-11.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-11</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-11.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-11.md" title="Markdown 版本"/>
+    <updated>2026-12-17T02:39:30.062126Z</updated>
+    <published>2026-12-17T02:39:30.062126Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：AI 算力债务危机与“苦涩账单”：Scaling 经济学重构；Agent 经济下的 SaaS 重定价与 B2B 护城河转移；后量子密码危机（PQC）：Crypto 圈的“战时状态” vs 渐进派；Physical AI 与科学前沿：世界模型可解释性与隐性知识工程化。多位顶级投资人与创始人开始质疑单纯靠烧钱堆算力的 ROI：El…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.html</id>
+    <title>全球产业突破预警 · 2026-12-11</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.md" title="Markdown 版本"/>
+    <updated>2026-12-11T03:47:13.160Z</updated>
+    <published>2026-12-11T03:47:13.160Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 10 日 08:00 至 12 月 11 日 08:00 重点：格芯获3亿CHIPS拨款扩PsiQuantum硅光合作；“能储一号”泰安350MW压气储能并网；欧议会环委会与成员国批准CBAM扩围至417种下游品</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.html</id>
+    <title>全球产业突破预警 · 2026-12-10</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.md" title="Markdown 版本"/>
+    <updated>2026-12-10T03:45:30.729Z</updated>
+    <published>2026-12-10T03:45:30.729Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 9 日 08:00 至 12 月 10 日 08:00 重点：博通FY26 Q4 AI芯片暴增245%至223亿美元；Broadwing获29亿美元融资并启动400MW碳捕集电厂；科伦博泰/默沙东芦康沙妥珠单抗一线TNBC登NEJM</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.html</id>
+    <title>全球产业突破预警 · 2026-12-09</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.md" title="Markdown 版本"/>
+    <updated>2026-12-09T03:51:51.699Z</updated>
+    <published>2026-12-09T03:51:51.699Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 8 日 08:00 至 12 月 9 日 08:00 重点：欧盟依DMA将AWS与Azure指定为云“守门人”；三星145亿美元全现金收购美AI液冷龙头Modexus；Oobli发酵法索马甜获FDA首张GRAS无异议函</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-08.html</id>
+    <title>全球产业突破预警 · 2026-12-08</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-08.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-08.md" title="Markdown 版本"/>
+    <updated>2026-12-08T04:10:49.302Z</updated>
+    <published>2026-12-08T04:10:49.302Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 7 日 08:00 至 12 月 8 日 08:00 重点：阿达尼卡夫达储能投运达10.14GWh；ADC Therapeutics淋巴瘤药获日受理；特斯拉与SpaceX向SEC备案终止合并谈判</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-07.html</id>
+    <title>全球产业趋势周报 · 2026-12-07</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-07.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-07.md" title="Markdown 版本"/>
+    <updated>2026-12-07T04:50:54.072Z</updated>
+    <published>2026-12-07T04:50:54.072Z</published>
+    <category term="TechRadar" label="周报"/>
+    <summary type="text">11 月 30 日 08:00 至 12 月 7 日 08:00 重点：AWS开源万亿参数前沿推理模型Amazon Ergo；Marvell递交收购Lumentum 1150亿美元S-4文件；欧盟达成CBAM扩围临时协议新增417种下游产品</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.html</id>
+    <title>全球产业突破预警 · 2026-12-07</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.md" title="Markdown 版本"/>
+    <updated>2026-12-07T03:55:52.742Z</updated>
+    <published>2026-12-07T03:55:52.742Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 6 日 08:00 至 12 月 7 日 08:00 重点：摩尔线程MTT S5000完成单体2万卡交付点亮；国科能源兰州一期投产下线588Ah电芯；印度石油IOCL批约12亿美元50万吨绿氨立项</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.html</id>
+    <title>全球产业突破预警 · 2026-12-06</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.md" title="Markdown 版本"/>
+    <updated>2026-12-06T05:27:47.499Z</updated>
+    <published>2026-12-06T05:27:47.499Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 5 日 08:00 至 12 月 6 日 08:00 重点：Rigetti获英850万镑108比特量子系统合同；ACME印度4h储能增68.88MWh商运；复宏汉霖HLX43首披II期海外数据</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-05.html</id>
+    <title>全球产业突破预警 · 2026-12-05</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-05.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-05.md" title="Markdown 版本"/>
+    <updated>2026-12-05T13:04:59.363Z</updated>
+    <published>2026-12-05T13:04:59.363Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 4 日 08:00 至 12 月 5 日 08:00 重点：SK海力士Solidigm取消纽约450亿美元NAND厂；英国Ofgem批复首批7.65GW长时储能项目；NMPA发布CGT审评审批优化公告</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.html</id>
+    <title>全球产业突破预警 · 2026-12-04</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.md" title="Markdown 版本"/>
+    <updated>2026-12-04T03:56:04.305Z</updated>
+    <published>2026-12-04T03:56:04.305Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 3 日 08:00 至 12 月 4 日 08:00 重点：剑桥科技拟15.2亿受让苏州鼎芯20%股权；巴西首场LRCAP储能拍卖批出8.69GWh；欧盟批德奥卢21.2亿欧元eSAF联合援助</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html</id>
+    <title>全球产业突破预警 · 2026-12-03</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.md" title="Markdown 版本"/>
+    <updated>2026-12-03T04:25:14.192Z</updated>
+    <published>2026-12-03T04:25:14.192Z</published>
+    <category term="TechRadar" label="日报"/>
+    <summary type="text">12 月 2 日 08:00 至 12 月 3 日 08:00 重点：HPE首批出货AMD Helios机架AI系统；默克完成113亿美元收购Bio-Techne；Archer完成收购波音旗下Wisk等三项业务</summary>
+  </entry>
+</feed>

@@ -56,23 +56,355 @@
   .g-cadence { font-size: 11.5px; font-weight: 600; color: var(--accent); background: #f0fdfa; border: 1px solid #ccfbf1; padding: 2px 8px; border-radius: 999px; }
   .r-list { display: flex; flex-direction: column; gap: 10px; }
   .report-item {
-    display: block; text-decoration: none; padding: 12px 14px; border-radius: 8px;
+    display: block; padding: 12px 14px; border-radius: 8px;
     border: 1px solid #eef2f6; background: #f8fafc; transition: all .15s ease;
   }
   .report-item:hover { border-color: #93c5fd; background: #eff6ff; transform: translateY(-1px); }
   .r-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; flex-wrap: wrap; }
-  .r-title { font-size: 14.8px; font-weight: 700; color: var(--text); }
-  .report-item:hover .r-title { color: var(--primary); }
+  .r-title { font-size: 14.8px; font-weight: 700; color: var(--text); text-decoration: none; }
+  .r-title:hover, .report-item:hover .r-title { color: var(--primary); }
   .r-meta { font-size: 11.5px; color: var(--muted); white-space: nowrap; }
+  .r-md { color: var(--accent); text-decoration: none; font-weight: 600; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+  .r-md:hover { text-decoration: underline; }
   .r-sub { font-size: 12.8px; color: var(--secondary); margin-top: 4px; line-height: 1.5; }
+  .hero-nav { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 14px; font-size: 13px; }
+  .hero-nav a { color: #93c5fd; text-decoration: none; }
+  .hero-nav a:hover { text-decoration: underline; }
   [hidden] { display: none !important; }
   footer { text-align: center; font-size: 12.5px; color: var(--muted); padding: 12px 24px 40px; }
   @media (max-width: 860px) { .groups, .kpis { grid-template-columns: 1fr; } }
 </style>
+<!-- AGENT-SEO:START -->
+<meta name="description" content="全球前沿产业深度研究报告全集（15 大行业 × 43 个核心细分赛道），与 TechRadar 日报及周/月报 1:1 对齐，涵盖人工智能、计算通信、具身机器人、能源电力、交通低空、航天防务、医疗健康、生命科学、先进材料等方向，提供 HTML 交互研报与纯 Markdown 双版本。">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://xiaozhengcang.github.io/agent-reports/IndustryResearch/index.html">
+<link rel="home" href="https://xiaozhengcang.github.io/agent-reports/">
+<link rel="alternate" type="text/markdown" title="LLMs.txt" href="https://xiaozhengcang.github.io/agent-reports/llms.txt">
+<link rel="alternate" type="application/json" title="JSON Catalog" href="https://xiaozhengcang.github.io/agent-reports/catalog.json">
+<link rel="alternate" type="application/atom+xml" title="Atom Feed" href="https://xiaozhengcang.github.io/agent-reports/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agents 研究报告目录">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:title" content="全球前沿产业深度研究报告目录（15行业43册）">
+<meta property="og:description" content="全球前沿产业深度研究报告全集（15 大行业 × 43 个核心细分赛道），与 TechRadar 日报及周/月报 1:1 对齐，涵盖人工智能、计算通信、具身机器人、能源电力、交通低空、航天防务、医疗健康、生命科学、先进材料等方向，提供 HTML 交互研报与纯 Markdown 双版本。">
+<meta property="og:url" content="https://xiaozhengcang.github.io/agent-reports/IndustryResearch/index.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="全球前沿产业深度研究报告目录（15行业43册）">
+<meta name="twitter:description" content="全球前沿产业深度研究报告全集（15 大行业 × 43 个核心细分赛道），与 TechRadar 日报及周/月报 1:1 对齐，涵盖人工智能、计算通信、具身机器人、能源电力、交通低空、航天防务、医疗健康、生命科学、先进材料等方向，提供 HTML 交互研报与纯 Markdown 双版本。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "name": "全球前沿产业深度研究报告目录（15 行业 43 册）",
+      "description": "全球前沿产业深度研究报告全集（15 大行业 × 43 个核心细分赛道），与 TechRadar 日报及周/月报 1:1 对齐，涵盖人工智能、计算通信、具身机器人、能源电力、交通低空、航天防务、医疗健康、生命科学、先进材料等方向，提供 HTML 交互研报与纯 Markdown 双版本。",
+      "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/index.html",
+      "inLanguage": "zh-CN",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Agents 研究报告目录",
+        "url": "https://xiaozhengcang.github.io/agent-reports/"
+      }
+    },
+    {
+      "@type": "ItemList",
+      "numberOfItems": 43,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "01-01 基础模型与推理｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-01%20%E5%9F%BA%E7%A1%80%E6%A8%A1%E5%9E%8B%E4%B8%8E%E6%8E%A8%E7%90%86.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "01-02 多模态与世界模型｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-02%20%E5%A4%9A%E6%A8%A1%E6%80%81%E4%B8%8E%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "01-03 智能体与企业软件｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-03%20%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%8E%E4%BC%81%E4%B8%9A%E8%BD%AF%E4%BB%B6.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "01-04 科学与行业应用｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-04%20%E7%A7%91%E5%AD%A6%E4%B8%8E%E8%A1%8C%E4%B8%9A%E5%BA%94%E7%94%A8.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "01-05 AI安全与网络安全｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/01-05%20AI%E5%AE%89%E5%85%A8%E4%B8%8E%E7%BD%91%E7%BB%9C%E5%AE%89%E5%85%A8.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "02-01 异构计算与芯片架构｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-01%20%E5%BC%82%E6%9E%84%E8%AE%A1%E7%AE%97%E4%B8%8E%E8%8A%AF%E7%89%87%E6%9E%B6%E6%9E%84.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "02-02 先进半导体制造与设备｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-02%20%E5%85%88%E8%BF%9B%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%88%B6%E9%80%A0%E4%B8%8E%E8%AE%BE%E5%A4%87.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "02-03 存算融合与先进存储｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-03%20%E5%AD%98%E7%AE%97%E8%9E%8D%E5%90%88%E4%B8%8E%E5%85%88%E8%BF%9B%E5%AD%98%E5%82%A8.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "02-04 光互连与先进封装｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-04%20%E5%85%89%E4%BA%92%E8%BF%9E%E4%B8%8E%E5%85%88%E8%BF%9B%E5%B0%81%E8%A3%85.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "02-05 下一代通信｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-05%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%80%9A%E4%BF%A1.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "name": "02-06 量子计算｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/02-06%20%E9%87%8F%E5%AD%90%E8%AE%A1%E7%AE%97.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "name": "03-01 工业与物流具身机器人｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-01%20%E5%B7%A5%E4%B8%9A%E4%B8%8E%E7%89%A9%E6%B5%81%E5%85%B7%E8%BA%AB%E6%9C%BA%E5%99%A8%E4%BA%BA.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "name": "03-02 通用人形与服务机器人｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/03-02%20%E9%80%9A%E7%94%A8%E4%BA%BA%E5%BD%A2%E4%B8%8E%E6%9C%8D%E5%8A%A1%E6%9C%BA%E5%99%A8%E4%BA%BA.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "name": "04-01 电网现代化与AIDC供配电散热｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-01%20%E7%94%B5%E7%BD%91%E7%8E%B0%E4%BB%A3%E5%8C%96%E4%B8%8EAIDC%E4%BE%9B%E9%85%8D%E7%94%B5%E6%95%A3%E7%83%AD.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "name": "04-02 长时储能｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-02%20%E9%95%BF%E6%97%B6%E5%82%A8%E8%83%BD.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "name": "04-03 先进核能｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-03%20%E5%85%88%E8%BF%9B%E6%A0%B8%E8%83%BD.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "name": "04-04 下一代风光发电｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/04-04%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%A3%8E%E5%85%89%E5%8F%91%E7%94%B5.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "name": "05-01 自动驾驶｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-01%20%E8%87%AA%E5%8A%A8%E9%A9%BE%E9%A9%B6.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "name": "05-02 下一代航空与低空经济｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/05-02%20%E4%B8%8B%E4%B8%80%E4%BB%A3%E8%88%AA%E7%A9%BA%E4%B8%8E%E4%BD%8E%E7%A9%BA%E7%BB%8F%E6%B5%8E.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "name": "06-01 可复用发射｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-01%20%E5%8F%AF%E5%A4%8D%E7%94%A8%E5%8F%91%E5%B0%84.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "name": "06-02 在轨制造与太空算力｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-02%20%E5%9C%A8%E8%BD%A8%E5%88%B6%E9%80%A0%E4%B8%8E%E5%A4%AA%E7%A9%BA%E7%AE%97%E5%8A%9B.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "name": "06-03 国防科技与自主无人系统｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/06-03%20%E5%9B%BD%E9%98%B2%E7%A7%91%E6%8A%80%E4%B8%8E%E8%87%AA%E4%B8%BB%E6%97%A0%E4%BA%BA%E7%B3%BB%E7%BB%9F.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "name": "07-01 创新药与生物治疗｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-01%20%E5%88%9B%E6%96%B0%E8%8D%AF%E4%B8%8E%E7%94%9F%E7%89%A9%E6%B2%BB%E7%96%97.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "name": "07-02 再生医学｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-02%20%E5%86%8D%E7%94%9F%E5%8C%BB%E5%AD%A6.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "name": "07-03 脑机接口与高端医疗器械｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/07-03%20%E8%84%91%E6%9C%BA%E6%8E%A5%E5%8F%A3%E4%B8%8E%E9%AB%98%E7%AB%AF%E5%8C%BB%E7%96%97%E5%99%A8%E6%A2%B0.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "name": "08-01 基因编辑｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-01%20%E5%9F%BA%E5%9B%A0%E7%BC%96%E8%BE%91.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "name": "08-02 合成生物学｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/08-02%20%E5%90%88%E6%88%90%E7%94%9F%E7%89%A9%E5%AD%A6.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "name": "09-01 新型功能材料｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-01%20%E6%96%B0%E5%9E%8B%E5%8A%9F%E8%83%BD%E6%9D%90%E6%96%99.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "name": "09-02 先进复合材料｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-02%20%E5%85%88%E8%BF%9B%E5%A4%8D%E5%90%88%E6%9D%90%E6%96%99.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "name": "09-03 增材制造｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/09-03%20%E5%A2%9E%E6%9D%90%E5%88%B6%E9%80%A0.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "name": "10-01 电化学制造与绿氢｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-01%20%E7%94%B5%E5%8C%96%E5%AD%A6%E5%88%B6%E9%80%A0%E4%B8%8E%E7%BB%BF%E6%B0%A2.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "name": "10-02 低碳化工与可持续燃料｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/10-02%20%E4%BD%8E%E7%A2%B3%E5%8C%96%E5%B7%A5%E4%B8%8E%E5%8F%AF%E6%8C%81%E7%BB%AD%E7%87%83%E6%96%99.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 33,
+          "name": "11-01 关键矿物提取｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-01%20%E5%85%B3%E9%94%AE%E7%9F%BF%E7%89%A9%E6%8F%90%E5%8F%96.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 34,
+          "name": "11-02 资源循环利用｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/11-02%20%E8%B5%84%E6%BA%90%E5%BE%AA%E7%8E%AF%E5%88%A9%E7%94%A8.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 35,
+          "name": "12-01 新型水处理｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-01%20%E6%96%B0%E5%9E%8B%E6%B0%B4%E5%A4%84%E7%90%86.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 36,
+          "name": "12-02 碳移除与封存｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/12-02%20%E7%A2%B3%E7%A7%BB%E9%99%A4%E4%B8%8E%E5%B0%81%E5%AD%98.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 37,
+          "name": "13-01 生物育种｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-01%20%E7%94%9F%E7%89%A9%E8%82%B2%E7%A7%8D.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 38,
+          "name": "13-02 精准农业｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-02%20%E7%B2%BE%E5%87%86%E5%86%9C%E4%B8%9A.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 39,
+          "name": "13-03 精准发酵与未来食品｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/13-03%20%E7%B2%BE%E5%87%86%E5%8F%91%E9%85%B5%E4%B8%8E%E6%9C%AA%E6%9D%A5%E9%A3%9F%E5%93%81.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 40,
+          "name": "14-01 新型建筑材料｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-01%20%E6%96%B0%E5%9E%8B%E5%BB%BA%E7%AD%91%E6%9D%90%E6%96%99.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 41,
+          "name": "14-02 建筑工业化｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/14-02%20%E5%BB%BA%E7%AD%91%E5%B7%A5%E4%B8%9A%E5%8C%96.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 42,
+          "name": "15-01 AI端侧硬件与空间计算｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-01%20AI%E7%AB%AF%E4%BE%A7%E7%A1%AC%E4%BB%B6%E4%B8%8E%E7%A9%BA%E9%97%B4%E8%AE%A1%E7%AE%97.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 43,
+          "name": "15-02 老龄化服务创新｜全球行业深度研究报告",
+          "url": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/15-02%20%E8%80%81%E9%BE%84%E5%8C%96%E6%9C%8D%E5%8A%A1%E5%88%9B%E6%96%B0.html"
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Agents 研究报告目录",
+          "item": "https://xiaozhengcang.github.io/agent-reports/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "全球前沿产业深度研究报告目录",
+          "item": "https://xiaozhengcang.github.io/agent-reports/IndustryResearch/index.html"
+        }
+      ]
+    }
+  ]
+}
+</script>
+<!-- AGENT-SEO:END -->
 </head>
 <body>
 <header class="hero">
   <div class="hero-inner">
+    <nav class="hero-nav" aria-label="站点导航">
+      <a href="../index.html">← 返回 Agents 研究报告总目录</a>
+      <span>·</span>
+      <a href="../llms.txt">llms.txt</a>
+      <span>·</span>
+      <a href="../catalog.json">catalog.json</a>
+      <span>·</span>
+      <a href="../feed.xml">Atom 订阅</a>
+    </nav>
     <div class="badge">全球前沿产业研究 · V2 升级版（2026年12月）</div>
     <h1>全球产业投资与技术演进研究（43 册全集）</h1>
     <p class="hero-desc">覆盖 15 大前沿行业 × 43 个核心细分赛道，与 TechRadar 日报（AI / 算力通信 / 具身机器人共 12 方向）及周报/月报（全量 43 方向）1:1 对齐，融合一手财报/监管/学术检索、矢量图表与交互式单位经济性（UE）测算器。</p>
@@ -93,377 +425,377 @@
       <section class="group" data-group="人工智能模型与应用">
         <div class="g-head"><span class="g-num">01</span><h2>人工智能模型与应用</h2><span class="g-cadence">日报 + 周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="01-01 基础模型与推理.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">01-01 基础模型与推理</span>
-            <span class="r-meta">8,590 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="01-01 基础模型与推理.html">01-01 基础模型与推理</a>
+            <span class="r-meta">8,590 字 · 5 图 · 9 章 · <a class="r-md" href="01-01 基础模型与推理.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，大模型竞争主轴从单纯的“预训练参数竞赛”全面转向“可验证强化学习（RLVR）+ 推理时算力扩展（Test-time Compute）+ 稀疏/循环架构降本”。至 20…</div>
-        </a>
-        <a class="report-item" href="01-02 多模态与世界模型.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">01-02 多模态与世界模型</span>
-            <span class="r-meta">10,442 字 · 6 图 · 10 章</span>
+            <a class="r-title" href="01-02 多模态与世界模型.html">01-02 多模态与世界模型</a>
+            <span class="r-meta">10,442 字 · 6 图 · 10 章 · <a class="r-md" href="01-02 多模态与世界模型.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当 AI 从“读懂像素与文本”跨入“分层可编辑资产生成、45 秒长镜头与预测物理动作后果”，技术路线正在加速分化与纵向整合，而决定商业成败的核心问题是： 谁能把模型能力转化为可验收、可复购的…</div>
-        </a>
-        <a class="report-item" href="01-03 智能体与企业软件.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">01-03 智能体与企业软件</span>
-            <span class="r-meta">7,554 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="01-03 智能体与企业软件.html">01-03 智能体与企业软件</a>
+            <span class="r-meta">7,554 字 · 5 图 · 9 章 · <a class="r-md" href="01-03 智能体与企业软件.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，企业软件正经历自云化（SaaS）以来最剧烈的底层范式切换。截至 2026 年 12 月，Anthropic 获纳斯达克 100 指数快速纳入、MCP/A2A 之外再添…</div>
-        </a>
-        <a class="report-item" href="01-04 科学与行业应用.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">01-04 科学与行业应用</span>
-            <span class="r-meta">8,917 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="01-04 科学与行业应用.html">01-04 科学与行业应用</a>
+            <span class="r-meta">8,917 字 · 5 图 · 9 章 · <a class="r-md" href="01-04 科学与行业应用.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，AI for Science 正式告别“论文级加速”叙事，进入临床读出、业务化运行与机器人湿实验闭环的硬核验证期。截至 2026 年 12 月，前沿范式正加速从静态结…</div>
-        </a>
-        <a class="report-item" href="01-05 AI安全与网络安全.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">01-05 AI安全与网络安全</span>
-            <span class="r-meta">7,889 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="01-05 AI安全与网络安全.html">01-05 AI安全与网络安全</a>
+            <span class="r-meta">7,889 字 · 3 图 · 9 章 · <a class="r-md" href="01-05 AI安全与网络安全.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，企业安全防线正经历过去二十年最剧烈的底层重构：自主智能体（Agentic AI）将非人身份（NHI）与人类员工之比推升至 45:1 至 144:1，攻击速度由“小时级…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="计算与通信">
         <div class="g-head"><span class="g-num">02</span><h2>计算与通信</h2><span class="g-cadence">日报(前5) + 周/月报(全6)</span></div>
         <div class="r-list">
-        <a class="report-item" href="02-01 异构计算与芯片架构.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-01 异构计算与芯片架构</span>
-            <span class="r-meta">7,550 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="02-01 异构计算与芯片架构.html">02-01 异构计算与芯片架构</a>
+            <span class="r-meta">7,550 字 · 5 图 · 9 章 · <a class="r-md" href="02-01 异构计算与芯片架构.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">截至 2026 年 12 月，全球 AI 算力基础设施已从“单卡 FLOPS 竞赛”全面迈入“机柜级 800V 直流/无水液冷 + HBM4 带宽 + 全球供应链合规”的系统工程阶段。随着…</div>
-        </a>
-        <a class="report-item" href="02-02 先进半导体制造与设备.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-02 先进半导体制造与设备</span>
-            <span class="r-meta">7,026 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="02-02 先进半导体制造与设备.html">02-02 先进半导体制造与设备</a>
+            <span class="r-meta">7,026 字 · 3 图 · 9 章 · <a class="r-md" href="02-02 先进半导体制造与设备.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，全球半导体制造正式跨入“全环绕栅极（GAA）+ 背面供电网络（BSPD）+ 埃米级（Angstrom）”三重架构拐点。AI 算力与 HBM 需求将 2026 年全球晶…</div>
-        </a>
-        <a class="report-item" href="02-03 存算融合与先进存储.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-03 存算融合与先进存储</span>
-            <span class="r-meta">7,459 字 · 5 图 · 10 章</span>
+            <a class="r-title" href="02-03 存算融合与先进存储.html">02-03 存算融合与先进存储</a>
+            <span class="r-meta">7,459 字 · 5 图 · 10 章 · <a class="r-md" href="02-03 存算融合与先进存储.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当 AI 推理与长上下文 Agentic 工作流全面撞上“内存墙”，存储芯片正从算力的附属品跃升为决定单卡 BOM 成本（占比超 65%）、集群吞吐上限与云厂商利润分配的核心枢纽。</div>
-        </a>
-        <a class="report-item" href="02-04 光互连与先进封装.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-04 光互连与先进封装</span>
-            <span class="r-meta">8,004 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="02-04 光互连与先进封装.html">02-04 光互连与先进封装</a>
+            <span class="r-meta">8,004 字 · 5 图 · 9 章 · <a class="r-md" href="02-04 光互连与先进封装.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当单芯片晶体管微缩触及光罩与功耗极限，AI 基础设施的竞争重心已从“单卡算力”全面转向“芯片内封装密度 × 集群间光互连能效”。本报告基于截至 2026 年 12 月的最新财报、产能与量产进…</div>
-        </a>
-        <a class="report-item" href="02-05 下一代通信.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-05 下一代通信</span>
-            <span class="r-meta">7,279 字 · 5 图 · 8 章</span>
+            <a class="r-title" href="02-05 下一代通信.html">02-05 下一代通信</a>
+            <span class="r-meta">7,279 字 · 5 图 · 8 章 · <a class="r-md" href="02-05 下一代通信.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当传统无线代际更迭不再带来新一轮 Capex 超级周期，通信产业的真实增量正转向三大主线：3GPP Rel-20 与美欧 7 GHz 频谱牵引的 6G 架构预研、低轨卫星直连手机（D2C）及…</div>
-        </a>
-        <a class="report-item" href="02-06 量子计算.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">02-06 量子计算</span>
-            <span class="r-meta">7,854 字 · 4 图 · 9 章</span>
+            <a class="r-title" href="02-06 量子计算.html">02-06 量子计算</a>
+            <span class="r-meta">7,854 字 · 4 图 · 9 章 · <a class="r-md" href="02-06 量子计算.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当 Google Willow 证实“阈值以下”指数级抑错、IBM 与 QuEra 锁定 2028–2029 年百级逻辑比特交付、中国“祖冲之”与“九章”同步迈入商业云端，量子计算正彻底告别…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="具身智能与机器人">
         <div class="g-head"><span class="g-num">03</span><h2>具身智能与机器人</h2><span class="g-cadence">日报 + 周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="03-01 工业与物流具身机器人.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">03-01 工业与物流具身机器人</span>
-            <span class="r-meta">9,453 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="03-01 工业与物流具身机器人.html">03-01 工业与物流具身机器人</a>
+            <span class="r-meta">9,453 字 · 5 图 · 9 章 · <a class="r-md" href="03-01 工业与物流具身机器人.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦协作机器人（Cobot）、移动复合机器人（AMR+机械臂）、3D 视觉无序抓取、物理 AI 与工业多任务/人形机器人及虚拟 PLC（vPLC），系统拆解中小批量多品种换线成本、系统集成商…</div>
-        </a>
-        <a class="report-item" href="03-02 通用人形与服务机器人.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">03-02 通用人形与服务机器人</span>
-            <span class="r-meta">9,986 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="03-02 通用人形与服务机器人.html">03-02 通用人形与服务机器人</a>
+            <span class="r-meta">9,986 字 · 5 图 · 9 章 · <a class="r-md" href="03-02 通用人形与服务机器人.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦商用清洁与配送（普渡/擎朗/高仙出海与价格战）、家用扫地机机械臂与庭院户外无边界化、医疗手术机器人耗材复购与医保破局，以及通用人形进入服务场景的现实距离——用一手数据算清“RaaS 租赁…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="能源与电力基建">
         <div class="g-head"><span class="g-num">04</span><h2>能源与电力基建</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="04-01 电网现代化与AIDC供配电散热.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">04-01 电网现代化与AIDC供配电散热</span>
-            <span class="r-meta">6,978 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="04-01 电网现代化与AIDC供配电散热.html">04-01 电网现代化与AIDC供配电散热</a>
+            <span class="r-meta">6,978 字 · 3 图 · 9 章 · <a class="r-md" href="04-01 电网现代化与AIDC供配电散热.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当 AI 芯片按摩尔定律每 18 个月翻倍演进，而大型电力变压器与重型燃机交期长达 3–5 年，全球算力扩张的第一瓶颈已从“缺卡”彻底切换为“缺电、缺并网、缺兆瓦级液冷与 800V 直流供电…</div>
-        </a>
-        <a class="report-item" href="04-02 长时储能.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">04-02 长时储能</span>
-            <span class="r-meta">8,481 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="04-02 长时储能.html">04-02 长时储能</a>
+            <span class="r-meta">8,481 字 · 5 图 · 9 章 · <a class="r-md" href="04-02 长时储能.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当中国风光利用率跌破 92%、欧美 AI 数据中心催生 24/7 绿电刚需，4 小时锂电与 8–100 小时多路线长时储能正进入“政策托底 + 经济性分化”的商业化深水区。</div>
-        </a>
-        <a class="report-item" href="04-03 先进核能.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">04-03 先进核能</span>
-            <span class="r-meta">9,109 字 · 6 图 · 9 章</span>
+            <a class="r-title" href="04-03 先进核能.html">04-03 先进核能</a>
+            <span class="r-meta">9,109 字 · 6 图 · 9 章 · <a class="r-md" href="04-03 先进核能.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">穿透 AI 科技巨头 10 GW+ 核电购电协议热潮，复盘全球 SMR 首堆“钢材落地与 FOAK 成本现实校验”、四代堆中国工程领跑、NRC Part 53 监管破冰、HALEU 燃料供给…</div>
-        </a>
-        <a class="report-item" href="04-04 下一代风光发电.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">04-04 下一代风光发电</span>
-            <span class="r-meta">8,934 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="04-04 下一代风光发电.html">04-04 下一代风光发电</a>
+            <span class="r-meta">8,934 字 · 3 图 · 9 章 · <a class="r-md" href="04-04 下一代风光发电.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当中国晶硅周期通过强制能耗标准与头部限产步入深水出清、全球新能源进入“高效率+低土地占用+深远海输电”的新竞速，钙钛矿-晶硅叠层（28%–35.5%）、20 MW+ 超大型风机与 525 k…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="交通与低空">
         <div class="g-head"><span class="g-num">05</span><h2>交通与低空</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="05-01 自动驾驶.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">05-01 自动驾驶</span>
-            <span class="r-meta">10,115 字 · 6 图 · 9 章</span>
+            <a class="r-title" href="05-01 自动驾驶.html">05-01 自动驾驶</a>
+            <span class="r-meta">10,115 字 · 6 图 · 9 章 · <a class="r-md" href="05-01 自动驾驶.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">截至 2026 年 12 月中旬，自动驾驶已跨越长达十年的“Demo 演示期”，在两条主线同时迎来商业拐点：L4 Robotaxi 凭借 20 万元级前装成本、50 万+ 周单量及 2.2…</div>
-        </a>
-        <a class="report-item" href="05-02 下一代航空与低空经济.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">05-02 下一代航空与低空经济</span>
-            <span class="r-meta">8,491 字 · 6 图 · 9 章</span>
+            <a class="r-title" href="05-02 下一代航空与低空经济.html">05-02 下一代航空与低空经济</a>
+            <span class="r-meta">8,491 字 · 6 图 · 9 章 · <a class="r-md" href="05-02 下一代航空与低空经济.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当欧洲先驱出清、中美领跑者跨入适航审定“最后一公里”，叠加美参议院推进审定立法改革、阿联酋发出首张 eVTOL DOA 及中国民航局启动低空高度与航行数据标准征求意见，下一代航空正从“概念与…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="航天与防务">
         <div class="g-head"><span class="g-num">06</span><h2>航天与防务</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="06-01 可复用发射.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">06-01 可复用发射</span>
-            <span class="r-meta">9,131 字 · 6 图 · 10 章</span>
+            <a class="r-title" href="06-01 可复用发射.html">06-01 可复用发射</a>
+            <span class="r-meta">9,131 字 · 6 图 · 10 章 · <a class="r-md" href="06-01 可复用发射.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026年，可复用运载火箭正式越过“单点垄断”时代：SpaceX Falcon 9 单箭复用突破 37 次、Starship 完成一二级全塔架捕获，Blue Origin New…</div>
-        </a>
-        <a class="report-item" href="06-02 在轨制造与太空算力.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">06-02 在轨制造与太空算力</span>
-            <span class="r-meta">9,072 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="06-02 在轨制造与太空算力.html">06-02 在轨制造与太空算力</a>
+            <span class="r-meta">9,072 字 · 5 图 · 9 章 · <a class="r-md" href="06-02 在轨制造与太空算力.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，随着 MRV-1 双机械臂升空、Varda 连续高频返回、ADRAS-J 圆满离轨、NASA 商业空间站二期截标，以及美太空军于 12 月专设轨道物流采购办与“持续空…</div>
-        </a>
-        <a class="report-item" href="06-03 国防科技与自主无人系统.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">06-03 国防科技与自主无人系统</span>
-            <span class="r-meta">7,703 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="06-03 国防科技与自主无人系统.html">06-03 国防科技与自主无人系统</a>
+            <span class="r-meta">7,703 字 · 3 图 · 9 章 · <a class="r-md" href="06-03 国防科技与自主无人系统.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当现代防务从“少数昂贵精锐平台”加速转向“软件定义 + 低成本可消耗无人集群”，Anduril、Palantir、Shield AI 与 Helsing 正在打破传统军工的成本加成壁垒，而定…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="医疗健康">
         <div class="g-head"><span class="g-num">07</span><h2>医疗健康</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="07-01 创新药与生物治疗.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">07-01 创新药与生物治疗</span>
-            <span class="r-meta">7,702 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="07-01 创新药与生物治疗.html">07-01 创新药与生物治疗</a>
+            <span class="r-meta">7,702 字 · 5 图 · 9 章 · <a class="r-md" href="07-01 创新药与生物治疗.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026年是精准医疗的历史性分水岭：个体化 mRNA 肿瘤疫苗首次跨过 III 期临床，全球首款实体瘤 CAR-T 获批上市，Big Pharma 豪掷逾 35 亿美元押注体内 C…</div>
-        </a>
-        <a class="report-item" href="07-02 再生医学.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">07-02 再生医学</span>
-            <span class="r-meta">9,730 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="07-02 再生医学.html">07-02 再生医学</a>
+            <span class="r-meta">9,730 字 · 5 图 · 9 章 · <a class="r-md" href="07-02 再生医学.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年是再生医学从“实验室概念验证”跨入“工业化放行与真实支付”的分水岭。日本双款 iPSC 疗法破冰获批、中美 MSC 药物呈现出 70 倍定价剪刀差、基因编辑猪肾正式开启…</div>
-        </a>
-        <a class="report-item" href="07-03 脑机接口与高端医疗器械.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">07-03 脑机接口与高端医疗器械</span>
-            <span class="r-meta">10,088 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="07-03 脑机接口与高端医疗器械.html">07-03 脑机接口与高端医疗器械</a>
+            <span class="r-meta">10,088 字 · 3 图 · 9 章 · <a class="r-md" href="07-03 脑机接口与高端医疗器械.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年是全球高端医疗器械与神经工程的分水岭。中国博睿康率先拿下全球首款侵入式 BCI 三类证并打通医保价格立项，Neuralink 获批美国首个植入式 BCI 关键临床；美敦…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="生命科学">
         <div class="g-head"><span class="g-num">08</span><h2>生命科学</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="08-01 基因编辑.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">08-01 基因编辑</span>
-            <span class="r-meta">9,514 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="08-01 基因编辑.html">08-01 基因编辑</a>
+            <span class="r-meta">9,514 字 · 5 图 · 9 章 · <a class="r-md" href="08-01 基因编辑.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，基因编辑正式跨过“能否在人体精准改写 DNA”的科学验证期，全面进入由 体内（in vivo）LNP 递送效率、FDA 个体化平台审评路径、以及一次性天价疗法支付清算…</div>
-        </a>
-        <a class="report-item" href="08-02 合成生物学.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">08-02 合成生物学</span>
-            <span class="r-meta">8,745 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="08-02 合成生物学.html">08-02 合成生物学</a>
+            <span class="r-meta">8,745 字 · 5 图 · 9 章 · <a class="r-md" href="08-02 合成生物学.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">穿透概念叙事，直击底盘细胞工程、AI 蛋白设计与自动化生物铸造厂的真实边界、Ginkgo / Amyris 与凯赛 / 华恒的商业模式分叉，以及 Lab-to-Plant 发酵放大与分离纯化…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="材料与先进制造">
         <div class="g-head"><span class="g-num">09</span><h2>材料与先进制造</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="09-01 新型功能材料.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">09-01 新型功能材料</span>
-            <span class="r-meta">9,553 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="09-01 新型功能材料.html">09-01 新型功能材料</a>
+            <span class="r-meta">9,553 字 · 5 图 · 9 章 · <a class="r-md" href="09-01 新型功能材料.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦第三代半导体（SiC 8 英寸衬底与价格战、AI 800V 架构下的 GaN）、固态电池电解质（硫化物/氧化物/聚合物）及极限热管理（CVD 金刚石/PCM/超材料），以截至 2026…</div>
-        </a>
-        <a class="report-item" href="09-02 先进复合材料.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">09-02 先进复合材料</span>
-            <span class="r-meta">9,472 字 · 6 图 · 10 章</span>
+            <a class="r-title" href="09-02 先进复合材料.html">09-02 先进复合材料</a>
+            <span class="r-meta">9,472 字 · 6 图 · 10 章 · <a class="r-md" href="09-02 先进复合材料.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦碳纤维（T800/T1000/大丝束低成本化）、热塑性复合材料（CF-PEEK / LMPAEK）与陶瓷基复合材料（SiC/SiC CMC），系统拆解民航大飞机、eVTOL 低空经济、超…</div>
-        </a>
-        <a class="report-item" href="09-03 增材制造.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">09-03 增材制造</span>
-            <span class="r-meta">9,634 字 · 6 图 · 10 章</span>
+            <a class="r-title" href="09-03 增材制造.html">09-03 增材制造</a>
+            <span class="r-meta">9,634 字 · 6 图 · 10 章 · <a class="r-md" href="09-03 增材制造.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">截至 2026 年底，全球增材制造已彻底告别“概念原型机”叙事，进入以算清单位经济性（UE）为核心的工业批产与消费普及双轨周期：一端是 12–26 激光 LPBF 撬动消费电子钛合金、商业航…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="化学与低碳工业">
         <div class="g-head"><span class="g-num">10</span><h2>化学与低碳工业</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="10-01 电化学制造与绿氢.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">10-01 电化学制造与绿氢</span>
-            <span class="r-meta">8,129 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="10-01 电化学制造与绿氢.html">10-01 电化学制造与绿氢</a>
+            <span class="r-meta">8,129 字 · 5 图 · 9 章 · <a class="r-md" href="10-01 电化学制造与绿氢.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦绿氢电解槽（ALK / PEM / SOEC / AEM）产能出清、电化学二氧化碳还原（eCO 2 R）商业化破局、绿电价格与利用小时对 LCOH 的统治性权重，以及欧美补贴退坡与项目取…</div>
-        </a>
-        <a class="report-item" href="10-02 低碳化工与可持续燃料.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">10-02 低碳化工与可持续燃料</span>
-            <span class="r-meta">8,667 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="10-02 低碳化工与可持续燃料.html">10-02 低碳化工与可持续燃料</a>
+            <span class="r-meta">8,667 字 · 5 图 · 9 章 · <a class="r-md" href="10-02 低碳化工与可持续燃料.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026年是低碳化工跨越“示范项目”迈入“规则收费”的分水岭：欧盟 CBAM 正式开征、FuelEU Maritime 与 ReFuelEU Aviation 进入实操清算，中国风…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="资源与循环">
         <div class="g-head"><span class="g-num">11</span><h2>资源与循环</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="11-01 关键矿物提取.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">11-01 关键矿物提取</span>
-            <span class="r-meta">8,555 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="11-01 关键矿物提取.html">11-01 关键矿物提取</a>
+            <span class="r-meta">8,555 字 · 5 图 · 9 章 · <a class="r-md" href="11-01 关键矿物提取.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当能源转型叠加 AI 算力电力负荷，锂、铜、镍、钴与稀土的供需格局发生剧烈分化。在精炼集中度触及 70% 历史高位、地缘法案加速切割供应链的背景下，直接提锂（DLE）、原生硫化铜生物/催化浸…</div>
-        </a>
-        <a class="report-item" href="11-02 资源循环利用.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">11-02 资源循环利用</span>
-            <span class="r-meta">9,747 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="11-02 资源循环利用.html">11-02 资源循环利用</a>
+            <span class="r-meta">9,747 字 · 5 图 · 9 章 · <a class="r-md" href="11-02 资源循环利用.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026年，全球资源循环行业经历残酷出清与规则重塑：碳酸锂从6万元/吨低谷宽幅修复、欧盟黑粉出口禁令落地、Li-Cycle破产重组与Redwood 60亿美元估值分化，共同证明——…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="环境与气候">
         <div class="g-head"><span class="g-num">12</span><h2>环境与气候</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="12-01 新型水处理.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">12-01 新型水处理</span>
-            <span class="r-meta">8,756 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="12-01 新型水处理.html">12-01 新型水处理</a>
+            <span class="r-meta">8,756 字 · 5 图 · 9 章 · <a class="r-md" href="12-01 新型水处理.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026年，水处理行业的估值锚正在发生历史性迁移：AI 数据中心巨量冷却水耗、欧美 PFAS 永久化学品强制监管、半导体与锂电高盐废水零排放（ZLD）、逼近 2.0–2.5 kWh…</div>
-        </a>
-        <a class="report-item" href="12-02 碳移除与封存.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">12-02 碳移除与封存</span>
-            <span class="r-meta">9,399 字 · 5 图 · 10 章</span>
+            <a class="r-title" href="12-02 碳移除与封存.html">12-02 碳移除与封存</a>
+            <span class="r-meta">9,399 字 · 5 图 · 10 章 · <a class="r-md" href="12-02 碳移除与封存.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦直接空气捕集（DAC）、生物质能碳捕集（BECCS）、生物炭（BCR）、增强岩石风化（ERW）与海洋碱化（OAE）五大持久性路径，基于 2025–2026 年一手工厂运行、45Q 税法改…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="农业与未来食品">
         <div class="g-head"><span class="g-num">13</span><h2>农业与未来食品</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="13-01 生物育种.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">13-01 生物育种</span>
-            <span class="r-meta">10,361 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="13-01 生物育种.html">13-01 生物育种</a>
+            <span class="r-meta">10,361 字 · 5 图 · 9 章 · <a class="r-md" href="13-01 生物育种.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当中国转基因玉米跨越 8,000 万亩大田门槛、欧盟正式通过 NGT 基因编辑条例、国产液相芯片将分型成本压低至 1/10，生物育种的决胜关键不再是“实验室能否做出性状”，而是 谁能在强知识…</div>
-        </a>
-        <a class="report-item" href="13-02 精准农业.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">13-02 精准农业</span>
-            <span class="r-meta">9,824 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="13-02 精准农业.html">13-02 精准农业</a>
+            <span class="r-meta">9,824 字 · 5 图 · 9 章 · <a class="r-md" href="13-02 精准农业.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当大宗粮价回调压制传统重型农机资本开支，精准农业正在穿越“概念验证期”进入“账本驱动期”：北美大农场以 AI 精准变量施药（See &amp; Spray）与低轨星链（JDLink Boost）撬动…</div>
-        </a>
-        <a class="report-item" href="13-03 精准发酵与未来食品.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">13-03 精准发酵与未来食品</span>
-            <span class="r-meta">10,469 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="13-03 精准发酵与未来食品.html">13-03 精准发酵与未来食品</a>
+            <span class="r-meta">10,469 字 · 5 图 · 9 章 · <a class="r-md" href="13-03 精准发酵与未来食品.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">截至 2026 年底，全球未来食品与替代蛋白已彻底告别“C 端素肉汉堡与环保叙事”的 1.0 泡沫期，全面转入以 精准发酵高价值分子先遣盈利、B2B 功能配料与混合蛋白（Hybrid）渗透…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="建筑与空间基建">
         <div class="g-head"><span class="g-num">14</span><h2>建筑与空间基建</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="14-01 新型建筑材料.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">14-01 新型建筑材料</span>
-            <span class="r-meta">10,152 字 · 5 图 · 10 章</span>
+            <a class="r-title" href="14-01 新型建筑材料.html">14-01 新型建筑材料</a>
+            <span class="r-meta">10,152 字 · 5 图 · 10 章 · <a class="r-md" href="14-01 新型建筑材料.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">聚焦低碳水泥与熟料替代（LC3、碳化养护、地聚物、CCS）、零碳绿钢、工程木结构（CLT）、气凝胶超薄保温与光伏建筑一体化（BIPV），穿透“千亿市场”叙事，剖析建筑业极度价格敏感与长规范认…</div>
-        </a>
-        <a class="report-item" href="14-02 建筑工业化.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">14-02 建筑工业化</span>
-            <span class="r-meta">9,344 字 · 6 图 · 9 章</span>
+            <a class="r-title" href="14-02 建筑工业化.html">14-02 建筑工业化</a>
+            <span class="r-meta">9,344 字 · 6 图 · 9 章 · <a class="r-md" href="14-02 建筑工业化.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当中国传统住宅 PC 预制步入产能出清、欧美建筑与机电技工缺口持续高位，建筑工业化正在发生历史性需求重心迁移：AI 算力中心（AIDC）对“极速通电上线”与压缩电工工时的刚性诉求，正在取代住…</div>
-        </a>
+        </article>
         </div>
       </section>
       <section class="group" data-group="消费科技与银发服务">
         <div class="g-head"><span class="g-num">15</span><h2>消费科技与银发服务</h2><span class="g-cadence">周/月报</span></div>
         <div class="r-list">
-        <a class="report-item" href="15-01 AI端侧硬件与空间计算.html">
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">15-01 AI端侧硬件与空间计算</span>
-            <span class="r-meta">7,618 字 · 3 图 · 9 章</span>
+            <a class="r-title" href="15-01 AI端侧硬件与空间计算.html">15-01 AI端侧硬件与空间计算</a>
+            <span class="r-meta">7,618 字 · 3 图 · 9 章 · <a class="r-md" href="15-01 AI端侧硬件与空间计算.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">2025–2026 年，手机之后的新一代个人计算入口完成了关键的“形态大分化”：重度 VR/MR 头显因重量与高价受限于专业与极客圈层，而“轻量化 AI 眼镜 + 无屏生物传感可穿戴”率先跑…</div>
-        </a>
-        <a class="report-item" href="15-02 老龄化服务创新.html">
+        </article>
+        <article class="report-item">
           <div class="r-top">
-            <span class="r-title">15-02 老龄化服务创新</span>
-            <span class="r-meta">9,654 字 · 5 图 · 9 章</span>
+            <a class="r-title" href="15-02 老龄化服务创新.html">15-02 老龄化服务创新</a>
+            <span class="r-meta">9,654 字 · 5 图 · 9 章 · <a class="r-md" href="15-02 老龄化服务创新.md" title="纯文本 Markdown 版本">MD</a></span>
           </div>
           <div class="r-sub">当 3.23 亿老年人口与 3.4 亿长护险参保盘在 2026 年交汇，养老产业正告别“重资产补砖头”的地产旧逻辑，转向由支付方扩容、非接触式智能传感、认知症干预与人机协同降本驱动的精细化服…</div>
-        </a>
+        </article>
         </div>
       </section>
   </div>
