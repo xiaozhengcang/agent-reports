@@ -1,0 +1,844 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>InvestCompass 每日观点简报 · 2026-12-20</title>
+<style>
+  :root { --bg:#f7f5f0; --card:#ffffff; --ink:#142422; --mute:#5c6b68; --line:#dfe5e2; --accent:#0f766e; --chip:#eef4f2; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; line-height:1.6; }
+  main { max-width:980px; margin:0 auto; padding:32px 20px 64px; }
+  header { border-bottom:2px solid var(--accent); padding-bottom:16px; margin-bottom:28px; }
+  .eyebrow { font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--accent); font-weight:700; }
+  h1 { margin:6px 0 8px; font-size:28px; }
+  .stats { color:var(--mute); font-size:14px; }
+  h2 { margin:32px 0 14px; font-size:20px; border-left:4px solid var(--accent); padding-left:10px; }
+  .themes-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:14px; }
+  .theme-card, .insight-card, .debate-card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:16px 18px; }
+  .theme-card h3 { margin:0 0 8px; font-size:16px; color:var(--accent); }
+  .theme-card p { margin:0 0 10px; font-size:14px; }
+  .chip { display:inline-block; background:var(--chip); color:var(--accent); font-size:12px; padding:2px 8px; border-radius:999px; margin:2px 4px 2px 0; }
+  .toolbar { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:14px; }
+  .toolbar input { flex:1; min-width:220px; padding:8px 12px; border:1px solid var(--line); border-radius:8px; font-size:14px; }
+  .toolbar button { padding:8px 14px; border:1px solid var(--line); background:var(--card); border-radius:8px; cursor:pointer; font-size:13px; }
+  .toolbar button.active { background:var(--accent); color:#fff; border-color:var(--accent); }
+  .insights-list { display:flex; flex-direction:column; gap:12px; }
+  .insight-card .meta { display:flex; align-items:center; gap:8px; flex-wrap:wrap; font-size:13px; margin-bottom:6px; }
+  .badge { font-size:11px; font-weight:700; padding:2px 7px; border-radius:4px; background:#e0f2fe; color:#0369a1; }
+  .badge.vc { background:#fef3c7; color:#92400e; }
+  .badge.researcher { background:#ede9fe; color:#6d28d9; }
+  .badge.analyst { background:#dcfce7; color:#15803d; }
+  .score { margin-left:auto; font-weight:700; color:var(--accent); }
+  .insight-card h4 { margin:4px 0 6px; font-size:16px; }
+  .insight-card p { margin:0 0 10px; font-size:14px; color:#243533; }
+  .foot { display:flex; align-items:center; gap:10px; font-size:12px; }
+  .foot a { margin-left:auto; color:var(--accent); text-decoration:none; font-weight:600; }
+  .mute { color:var(--mute); }
+  .debate-card { margin-bottom:12px; }
+  .debate-card h4 { margin:0 0 8px; }
+  .signals-box { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:14px 22px; }
+  .signals-box li { margin:8px 0; font-size:14px; }
+  .signals-box a { color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="eyebrow">InvestCompass · 300 位 VC、创始人、AI 研究者与产业分析师每日观点雷达</div>
+    <h1>每日技术与投资观点简报 · 2026-12-20</h1>
+    <div class="stats">原始候选：78 条 ｜ 去重后：56 条 ｜ 终审入选：48 条</div>
+  </header>
+
+  <section>
+    <h2>1. 今日核心议题聚类</h2>
+    <div class="themes-grid"><div class="theme-card">
+          <h3>#DeClaude 抵制潮与 AI 开源/开放科学之争</h3>
+          <p>Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免），叠加美国 TRACE 法案强制开源权重下载 KYC 争议，引爆研究者与 VC 强烈反弹，社区发起 #DeClaude 退订与 MITNC-1.0 协议抗议。</p>
+          <div class="speakers"><span class="chip">@ylecun</span><span class="chip">@ClementDelangue</span><span class="chip">@Thom_Wolf</span><span class="chip">@natolambert</span><span class="chip">@DavidSacks</span><span class="chip">@saranormous</span><span class="chip">@hosseeb</span><span class="chip">@rleshner</span></div>
+        </div>
+<div class="theme-card">
+          <h3>递归自改进（RSI）分化、AI 编译器与硬件周期审视</h3>
+          <p>OpenAI 将 RSI 团队更名为 Research Intelligence 并警告“认知让渡”，而一线工程界已出现 River Pilot 自写超越 clang/nvcc 的 Gödel 编译器与 Rattle 验证语言；资本市场则同步审视 RSI 是否压缩 Nvidia 与存储厂商（Micron）的长期超额利润。</p>
+          <div class="speakers"><span class="chip">@chamath</span><span class="chip">@TheZvi</span><span class="chip">@ibab</span><span class="chip">@deedydas</span><span class="chip">@martin_casado</span><span class="chip">@DivesTech</span><span class="chip">@dylan522p</span></div>
+        </div>
+<div class="theme-card">
+          <h3>Agent 单位经济学、企业上下文护城河与初级就业冲击</h3>
+          <p>高算力 Agent 商业化倒逼“收支平衡或训练数据换算力”铁律，企业 AI 准确率正从通用模型转向受治理语义上下文（如 Databricks Unity Ontology），而斯坦福最新实证显示 AI 暴露度高的初级岗位招聘已落后同侪约 19%。</p>
+          <div class="speakers"><span class="chip">@elonmusk</span><span class="chip">@matei_zaharia</span><span class="chip">@vipulved</span><span class="chip">@jasonlk</span><span class="chip">@patrickc</span><span class="chip">@erikbryn</span><span class="chip">@emollick</span></div>
+        </div>
+<div class="theme-card">
+          <h3>物理 AI 零样本突破与加密金融基础设施演进</h3>
+          <p>NVIDIA 开源人形机器人零样本基础模型 SuperSONIC 引燃 2027 物理 AI 拐点预期；加密领域则围绕“比特币信用央行”模式与以太坊未落地 EIP 的技术期权储备展开深度重构。</p>
+          <div class="speakers"><span class="chip">@DrJimFan</span><span class="chip">@zebulgar</span><span class="chip">@saylor</span><span class="chip">@VitalikButerin</span><span class="chip">@packyM</span></div>
+        </div></div>
+  </section>
+
+  <section>
+    <h2>2. 高价值独立观点精选</h2>
+    <div class="toolbar">
+      <input id="q" type="search" placeholder="搜索人物、机构、赛道或关键词...">
+      <button class="active" data-f="ALL">全部</button>
+      <button data-f="VC">VC</button>
+      <button data-f="Founder">Founder</button>
+      <button data-f="Researcher">AI 研究者/Builder</button>
+      <button data-f="Analyst">产业分析师/二级科技</button>
+    </div>
+    <div class="insights-list" id="list"><article class="insight-card" data-cat="Researcher" data-q="jim fan drjimfan nvidia 物理 ai / 人形机器人基础模型 发布并全栈开源人形机器人零样本模型 supersonic，堪称具身智能 fsd nvidia gear 实验室发布 supersonic 及 123 页技术报告，采用 50 hz 全身控制（system 0）协同 1.6 秒视觉前瞻策略（system 1），在宇树 g1 与 jetson thor 上实现野生环境 171/176 次爬楼、97% 未知房间导航及 94% 桌面抓取，无需针对任务重训即可零样本泛化。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Jim Fan</strong>
+            <span class="mute">@DrJimFan · NVIDIA</span>
+            <span class="score">★ 4.9</span>
+          </div>
+          <h4>发布并全栈开源人形机器人零样本模型 SuperSONIC，堪称具身智能 FSD</h4>
+          <p>NVIDIA GEAR 实验室发布 SuperSONIC 及 123 页技术报告，采用 50 Hz 全身控制（System 0）协同 1.6 秒视觉前瞻策略（System 1），在宇树 G1 与 Jetson Thor 上实现野生环境 171/176 次爬楼、97% 未知房间导航及 94% 桌面抓取，无需针对任务重训即可零样本泛化。</p>
+          <div class="foot">
+            <span class="chip">物理 AI / 人形机器人基础模型</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUQTe9MIue7splmoz486RncXX7eaLXIvbcHWvTU7lk2GULW6X8EwuZ2PM4HLtYUiVA94pfABBjkZOF-7mggAdYA07BnVS-zfUABLtZEf4a4sU98yWk6bz4LArDnsVPJhkZKvGIig9DoRt8LuFZ1-u63hhW73OL9nILjTNNOSPE-hh3HZG5k0LTDFVz1UD6TGd09jpDczw=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="david sacks davidsacks craft ventures ai 监管俘获 / 闭源垄断争议 炮轰 anthropic 将“竞争”定义为安全危机，借保护之名行垄断之实 针对 anthropic 限制外部用户用新模型做 llm 预训练研究的政策，sacks 直言其“最高明的把戏就是把竞争（racing）定义为安全问题”，一旦框架确立，任何反竞争封锁都成了安全措施，实则是在向监管渲染 rsi 风险的同时对 ipo 投资者将 rsi 包装为商业护城河。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>David Sacks</strong>
+            <span class="mute">@DavidSacks · Craft Ventures</span>
+            <span class="score">★ 4.8</span>
+          </div>
+          <h4>炮轰 Anthropic 将“竞争”定义为安全危机，借保护之名行垄断之实</h4>
+          <p>针对 Anthropic 限制外部用户用新模型做 LLM 预训练研究的政策，Sacks 直言其“最高明的把戏就是把竞争（racing）定义为安全问题”，一旦框架确立，任何反竞争封锁都成了安全措施，实则是在向监管渲染 RSI 风险的同时对 IPO 投资者将 RSI 包装为商业护城河。</p>
+          <div class="foot">
+            <span class="chip">AI 监管俘获 / 闭源垄断争议</span>
+            <span class="mute">2026-12-20</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkbyJdC8lQyV41sfYCOoTg3OEYqa1nIgtM13oLcR9FTyYrhYy3l3KbuSyflzFbwqhDS2CPT6cO5eldz2XoX2zm1rPOyEYPw6WuKtsTD9dObqRrrzoxKEOuOZWGPRaPsbGpU9RvM8kC-xUuqzQblcnTGYCTmx0IimyEMA--El_RzujrMSNmgYJWGaLOtaSv4IjBDAnD7ivu-jBnBHghVkCNGtMR0vCGlw==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="sebastian raschka rasbt lightning ai 本地推理优化 / 开源模型代差 实测 qwen4 提速 4.8 倍，ssd 懒加载仅损 3.5% 在 dgx spark 上实测 qwen4-35b-a3b（4-bit）跑出 ~55 tok/s，较 qwen3.8-27b 提速 4.8 倍；开启 --lazy-mode 将 20b n-gram 表卸载至 ssd 后，峰值内存降 10.9 gib 而长提示生成仅慢 3.5%。同时追踪截至 12 月 16 日开源权重与闭源前沿代差为 106 天。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Sebastian Raschka</strong>
+            <span class="mute">@rasbt · Lightning AI</span>
+            <span class="score">★ 4.8</span>
+          </div>
+          <h4>实测 Qwen4 提速 4.8 倍，SSD 懒加载仅损 3.5%</h4>
+          <p>在 DGX Spark 上实测 Qwen4-35B-A3B（4-bit）跑出 ~55 tok/s，较 Qwen3.8-27B 提速 4.8 倍；开启 --lazy-mode 将 20B n-gram 表卸载至 SSD 后，峰值内存降 10.9 GiB 而长提示生成仅慢 3.5%。同时追踪截至 12 月 16 日开源权重与闭源前沿代差为 106 天。</p>
+          <div class="foot">
+            <span class="chip">本地推理优化 / 开源模型代差</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="elon musk elonmusk tesla / spacex / xai ai agent 单位经济学 划定高算力 agent 商业铁律：要么营收打平，要么开放训练数据换算力 回应收紧 grok bot 虚拟电脑代理每周用量限额时，musk 指出重算力 agent 必须满足刚性单位经济学：要么订阅收入覆盖推理成本，要么用户同意将数据用于模型训练；“既亏钱又不能拿数据训练”的商业模式显然不可持续，揭示了 agent 时代的推理成本压力。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Elon Musk</strong>
+            <span class="mute">@elonmusk · Tesla / SpaceX / xAI</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>划定高算力 Agent 商业铁律：要么营收打平，要么开放训练数据换算力</h4>
+          <p>回应收紧 Grok Bot 虚拟电脑代理每周用量限额时，Musk 指出重算力 Agent 必须满足刚性单位经济学：要么订阅收入覆盖推理成本，要么用户同意将数据用于模型训练；“既亏钱又不能拿数据训练”的商业模式显然不可持续，揭示了 Agent 时代的推理成本压力。</p>
+          <div class="foot">
+            <span class="chip">AI Agent 单位经济学</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://cellcog.ai/blog/grok-bot-break-even-training-data/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="martin casado martin_casado a16z ai 原生组织 / saas 替代 60 人创业公司已淘汰传统 saas，改由 agent 管人 casado 透露一家 60 人规模的创业公司（引述指向 instabase）已几乎彻底清退传统软件栈，仅保留密码、支付与 hr 系统，其余客服、工程与法务全由 ai agent 统筹运行，仅在必要环节才将人类拉入工作流，标志着软件从“给人用”转向“agent 调度人”。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Martin Casado</strong>
+            <span class="mute">@martin_casado · a16z</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>60 人创业公司已淘汰传统 SaaS，改由 Agent 管人</h4>
+          <p>Casado 透露一家 60 人规模的创业公司（引述指向 Instabase）已几乎彻底清退传统软件栈，仅保留密码、支付与 HR 系统，其余客服、工程与法务全由 AI Agent 统筹运行，仅在必要环节才将人类拉入工作流，标志着软件从“给人用”转向“Agent 调度人”。</p>
+          <div class="foot">
+            <span class="chip">AI 原生组织 / SaaS 替代</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzKev5BZjnKQr0OOVsQErl98gybgzpEKUz2DFD0RExRCpWQbBg6XlWtmjR2L3uj4vI9pRMlLmWGcDshEfxvQc2-ro2p5t1Ds8-pfdyKLe6VKjx" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="clem delangue clementdelangue hugging face ai 开放研究 / 权力集中风险 公开痛批 anthropic 预训练封锁：集中权力让世界更危险，坏人早绕过护栏 直接在 x 上回怼 anthropic 联合创始人 sam mccandlish，指出禁止外部用 claude 做预训练研究只会加速极端能力向少数巨头集中，真正受损的是合法研究者与企业，而恶意行为者可轻易绕过限制，借安全之名搞封闭反而降低了整体生态安全性。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Clem Delangue</strong>
+            <span class="mute">@ClementDelangue · Hugging Face</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>公开痛批 Anthropic 预训练封锁：集中权力让世界更危险，坏人早绕过护栏</h4>
+          <p>直接在 X 上回怼 Anthropic 联合创始人 Sam McCandlish，指出禁止外部用 Claude 做预训练研究只会加速极端能力向少数巨头集中，真正受损的是合法研究者与企业，而恶意行为者可轻易绕过限制，借安全之名搞封闭反而降低了整体生态安全性。</p>
+          <div class="foot">
+            <span class="chip">AI 开放研究 / 权力集中风险</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://www.businessinsider.com/anthropic-claude-ai-safety-backlash-distillation-china-model-training-2026-12" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="yann lecun ylecun nyu / ami labs (ex-meta) ai 治理 / #declaude 抵制潮 力挺 #declaude 抵制运动，反击闭源实验室对预训练研究的双重标准 针对 anthropic 自 claude fable 5.2 起限制外部研究能力（相对内部 opus 5.5）并在下代 opus 彻底封堵架构、分词器与优化器研究的做法，lecun 转发质疑并高呼“time to declaude”，助推开发者退订潮与 mit + no claude 开源协议出现。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Yann LeCun</strong>
+            <span class="mute">@ylecun · NYU / AMI Labs (ex-Meta)</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>力挺 #DeClaude 抵制运动，反击闭源实验室对预训练研究的双重标准</h4>
+          <p>针对 Anthropic 自 Claude Fable 5.2 起限制外部研究能力（相对内部 Opus 5.5）并在下代 Opus 彻底封堵架构、分词器与优化器研究的做法，LeCun 转发质疑并高呼“Time to declaude”，助推开发者退订潮与 MIT + NO CLAUDE 开源协议出现。</p>
+          <div class="foot">
+            <span class="chip">AI 治理 / #DeClaude 抵制潮</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL-KYb1yiryEuzdwk15SITSlvxBn9dMsTWCcJLSLi9LEaVTDmHf_YgYNwAuuiOb0hYV7-FvfQH72aiAJvtq5C2f2jep1KbfoTP-ubpTG_LBhnVtFf9ewK6znWFbBe0vPWKvx4=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="matei zaharia matei_zaharia databricks / uc berkeley 企业级上下文 / 机器人与科学 ai genie 靠治理上下文拿下 91% 准确率，2027 机器人瓶颈将移向物理实验 databricks 年化营收破 $8b（增速约 70%，估值 $236b）。zaharia 指出依靠路由与开源 unity ontology，genie 业务查询准确率达 91%（通用前沿模型仅 45%–58%）；明年机器人与生物信息控制将大幅简化，真正瓶颈将变成物理实验与领域专家。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Matei Zaharia</strong>
+            <span class="mute">@matei_zaharia · Databricks / UC Berkeley</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>Genie 靠治理上下文拿下 91% 准确率，2027 机器人瓶颈将移向物理实验</h4>
+          <p>Databricks 年化营收破 $8B（增速约 70%，估值 $236B）。Zaharia 指出依靠路由与开源 Unity Ontology，Genie 业务查询准确率达 91%（通用前沿模型仅 45%–58%）；明年机器人与生物信息控制将大幅简化，真正瓶颈将变成物理实验与领域专家。</p>
+          <div class="foot">
+            <span class="chip">企业级上下文 / 机器人与科学 AI</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmK0gLrpQOq3KJFUeaLQuUYZzL8-cOJ8Hvj5n2JCkSW6khEFhTAidW41k_EUvEz4HLoY0TPB_c_Lbq22coQJc_MuVV62sFcONLIXDsjABmkQB_6OOSysns0cQfGkezF60eZ8IABj8vtw==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="dylan patel dylan522p semianalysis ai 芯片基准 / 推理系统效率 更新 inferencex 实时榜单：tpu7x 与 rubin 实测对比 semianalysis 12 月 18 日刷新开源推理与智能体系统平台数据，首次纳入 google tpu7x 运行 glm-5.2（vllm）及 deepseek v4.1 flash、nvidia vera rubin nvl72 运行 qwen3.8 flash next 以及 fp4/fp8 rtx pro server 的端到端能效基准。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Dylan Patel</strong>
+            <span class="mute">@dylan522p · SemiAnalysis</span>
+            <span class="score">★ 4.7</span>
+          </div>
+          <h4>更新 InferenceX 实时榜单：TPU7x 与 Rubin 实测对比</h4>
+          <p>SemiAnalysis 12 月 18 日刷新开源推理与智能体系统平台数据，首次纳入 Google TPU7x 运行 GLM-5.2（vLLM）及 DeepSeek V4.1 Flash、Nvidia Vera Rubin NVL72 运行 Qwen3.8 Flash Next 以及 FP4/FP8 RTX Pro Server 的端到端能效基准。</p>
+          <div class="foot">
+            <span class="chip">AI 芯片基准 / 推理系统效率</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpDuJv_9hXkT9rVXb7q_iyViCt0A3cRqssIt9NHnRcldr7nTCE90Ebk2wzW3ZYNIYSI_lVFs8dX1mFVOlJcmLZJfzHEbvUWXFVEXPz2sT-uY4uZSiGWxBZYYQlGwpxy8HN6yNgSY1yC1ddDNYLBZNfPq7n_5K32dGkHQZVWCj3Flq0YBNSPD5uHQgDiPQ=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="haseeb qureshi hosseeb dragonfly ai 政策 / 开源 kyc 与密码学禁运 ai 正用 3 年重演加密 14 年监管战，kyc 成蜜罐 剖析 trace 法案要求下载开源权重必须实名与政府 id 核验时，qureshi 指出坏人可用虚假凭证轻易绕过，真正代价是立下危险先例并制造高危身份数据蜜罐；同时警示前沿实验室封锁密码学研究正将基础数学推向类似“功能增益”的管制禁区。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Haseeb Qureshi</strong>
+            <span class="mute">@hosseeb · Dragonfly</span>
+            <span class="score">★ 4.6</span>
+          </div>
+          <h4>AI 正用 3 年重演加密 14 年监管战，KYC 成蜜罐</h4>
+          <p>剖析 TRACE 法案要求下载开源权重必须实名与政府 ID 核验时，Qureshi 指出坏人可用虚假凭证轻易绕过，真正代价是立下危险先例并制造高危身份数据蜜罐；同时警示前沿实验室封锁密码学研究正将基础数学推向类似“功能增益”的管制禁区。</p>
+          <div class="foot">
+            <span class="chip">AI 政策 / 开源 KYC 与密码学禁运</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://unchainedcrypto.com/the-chopping-block-trace-act-labs-cryptography-embargo-and-why-ai-is-speedrunning-the-crypto-policy-wars/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="vipul ved prakash vipulved together ai 无服务器推理弹性 / 算力调度 together ai 接住 openrouter 八倍流量暴涨零故障 面对 openrouter 突发从 1 万亿暴增至 8 万亿 token 的无预留流量脉冲，together ai 无服务器端点在多模型与异构芯片间保持零错误及 p99 延迟无波动，印证超大规模弹性推理调度已成为核心工程壁垒。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Vipul Ved Prakash</strong>
+            <span class="mute">@vipulved · Together AI</span>
+            <span class="score">★ 4.6</span>
+          </div>
+          <h4>Together AI 接住 OpenRouter 八倍流量暴涨零故障</h4>
+          <p>面对 OpenRouter 突发从 1 万亿暴增至 8 万亿 Token 的无预留流量脉冲，Together AI 无服务器端点在多模型与异构芯片间保持零错误及 P99 延迟无波动，印证超大规模弹性推理调度已成为核心工程壁垒。</p>
+          <div class="foot">
+            <span class="chip">无服务器推理弹性 / 算力调度</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://digg.com/ai/g1gwiqi3" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="nathan lambert natolambert allenai / interconnects 开放科学 / ai 安全风险 驳斥 anthropic 封锁外部科研：把知识锁在单一公司手中只会急速放大风险 在长文中逐条反驳 anthropic 对开放科学的限制，指出其隐含逻辑等同于“只有我们值得信任去理解和构建 ai”，强调安全是单一实验室无法独自解决的系统问题，知识在外部研究界手中的安全性绝不亚于闭源巨头内部。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Nathan Lambert</strong>
+            <span class="mute">@natolambert · AllenAI / Interconnects</span>
+            <span class="score">★ 4.6</span>
+          </div>
+          <h4>驳斥 Anthropic 封锁外部科研：把知识锁在单一公司手中只会急速放大风险</h4>
+          <p>在长文中逐条反驳 Anthropic 对开放科学的限制，指出其隐含逻辑等同于“只有我们值得信任去理解和构建 AI”，强调安全是单一实验室无法独自解决的系统问题，知识在外部研究界手中的安全性绝不亚于闭源巨头内部。</p>
+          <div class="foot">
+            <span class="chip">开放科学 / AI 安全风险</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://www.interconnects.ai/p/anthropics-guardrails-against-open" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="sarah guo saranormous conviction ai 行业治理 / #declaude 抗议 痛批 anthropic 周五晚抽梯子：禁外研却自留绿灯 guo 在 x 上怒斥 anthropic 周五傍晚发布的预训练研究禁令是赤裸裸的“friday evening ladder-pulling”，一边封杀外部开发者的模型研发权限，一边放任内部研究模型不受限制，同时批评 nyt、wsj 等主流媒体忽视了这起保护主义转向。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Sarah Guo</strong>
+            <span class="mute">@saranormous · Conviction</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>痛批 Anthropic 周五晚抽梯子：禁外研却自留绿灯</h4>
+          <p>Guo 在 X 上怒斥 Anthropic 周五傍晚发布的预训练研究禁令是赤裸裸的“Friday evening ladder-pulling”，一边封杀外部开发者的模型研发权限，一边放任内部研究模型不受限制，同时批评 NYT、WSJ 等主流媒体忽视了这起保护主义转向。</p>
+          <div class="foot">
+            <span class="chip">AI 行业治理 / #DeClaude 抗议</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFr-Alga0xcxgGux3phIwflaLf245W3CNiTooRI16pAYcUDW5_-SR-xPH0d8Y8yWtGjN1srIgTs-mZ-dEydRMcRkb44Q5Fs-iuVIW9z9D3pKzsTzfjpRbh5gupOciG1w9yHRkypCSOUZ4deOzY6lH1Vk7xxmba8CNbOKnrlUdF5WPgi6iEFbLDiMTsJa4MBRT52OzMuSV7EuPpv7Up5RtKX4gGbdWaUaAysNwj3LCvUJI=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="martin casado martin_casado a16z ai 网络安全 / 攻防经济学 反驳 ai 网安末日论：ai 同步放大学会防御与攻击，实战属于极低风险 针对 ciso 群体对 ai 自动攻击的恐慌，casado 结合早期互联网与国防安全经验指出，ai 让任何人都能成为顶尖黑客的同时，也赋予了每位防守者同等的最强防御能力，攻防高度对称使当前准备度远胜互联网早期数百亿美元损失时代。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Martin Casado</strong>
+            <span class="mute">@martin_casado · a16z</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>反驳 AI 网安末日论：AI 同步放大学会防御与攻击，实战属于极低风险</h4>
+          <p>针对 CISO 群体对 AI 自动攻击的恐慌，Casado 结合早期互联网与国防安全经验指出，AI 让任何人都能成为顶尖黑客的同时，也赋予了每位防守者同等的最强防御能力，攻防高度对称使当前准备度远胜互联网早期数百亿美元损失时代。</p>
+          <div class="foot">
+            <span class="chip">AI 网络安全 / 攻防经济学</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="vitalik buterin vitalikbuterin ethereum 以太坊协议演化 / 技术期权 致敬未上链的以太坊研究：被搁置的 eip 不是浪费，而是关键协议期权 vitalik 盘点 eof、ewasm、evm-max、simd、verkle 树及完整状态过期等未最终部署的提案，强调多年研究并非徒劳，而是为协议构建了技术储备与战略期权，当底层需求迁移时（如曾暂停的 orbit 方案重获动能）能立刻激活。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Vitalik Buterin</strong>
+            <span class="mute">@VitalikButerin · Ethereum</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>致敬未上链的以太坊研究：被搁置的 EIP 不是浪费，而是关键协议期权</h4>
+          <p>Vitalik 盘点 EOF、eWASM、EVM-MAX、SIMD、Verkle 树及完整状态过期等未最终部署的提案，强调多年研究并非徒劳，而是为协议构建了技术储备与战略期权，当底层需求迁移时（如曾暂停的 Orbit 方案重获动能）能立刻激活。</p>
+          <div class="foot">
+            <span class="chip">以太坊协议演化 / 技术期权</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlq79PkoMrrjZ2IlMgfIN4hu2SXCdE6EH8ZuNc9u2PIokBCohOImcjGEfSCgbBH8zQWAHc8YFQAm0a1er3xccqdgJ-Hifv4qJe4iPyl_atu6hkKODwVdDdcBrFHvCByQn7Q5_KZOra23TTMz5naStbemUwDZwiGY53oSOjZyxFEb4Ej8yZBDZeZP-tHzTW" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="thomas wolf thom_wolf hugging face 开源协议博弈 / #declaude 提议创设排除 anthropic 员工的新开源协议 mitnc 为反制 anthropic 禁止外部使用 claude 开展预训练研究的不对等条款，hugging face 联合创始人 thomas wolf 在 x 提议推出面向所有人类与 ai 开放、唯独排除 anthropic 雇员的新许可，直接引爆 github 上的 mitnc-1.0（mit + no claude）协议浪潮。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Thomas Wolf</strong>
+            <span class="mute">@Thom_Wolf · Hugging Face</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>提议创设排除 Anthropic 员工的新开源协议 MITNC</h4>
+          <p>为反制 Anthropic 禁止外部使用 Claude 开展预训练研究的不对等条款，Hugging Face 联合创始人 Thomas Wolf 在 X 提议推出面向所有人类与 AI 开放、唯独排除 Anthropic 雇员的新许可，直接引爆 GitHub 上的 MITNC-1.0（MIT + No Claude）协议浪潮。</p>
+          <div class="foot">
+            <span class="chip">开源协议博弈 / #DeClaude</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://officechai.com/ai/hugging-face-co-founder-thomas-wolf-moots-open-source-license-that-excludes-anthropic-employees-after-company-says-itll-restrict-ai-training-capabilities-for-users-in-new-models/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="azeem azhar azeem exponential view ai for science / 科学认识论 科研 ai 应做拓展人类感知的“望远镜”，而非要求盲信的黑盒“神谕” 分析 ai 协同科学家攻关黎曼猜想与 navier-stokes 方程等前沿难题时，azhar 警告科研界绝不能把 ai 当作不透明的“神谕（oracle）”，唯有将其视为增强人类经验理解与机制可解释性的“望远镜（telescope）”，才能安全降低科学发现门槛。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Azeem Azhar</strong>
+            <span class="mute">@azeem · Exponential View</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>科研 AI 应做拓展人类感知的“望远镜”，而非要求盲信的黑盒“神谕”</h4>
+          <p>分析 AI 协同科学家攻关黎曼猜想与 Navier-Stokes 方程等前沿难题时，Azhar 警告科研界绝不能把 AI 当作不透明的“神谕（Oracle）”，唯有将其视为增强人类经验理解与机制可解释性的“望远镜（Telescope）”，才能安全降低科学发现门槛。</p>
+          <div class="foot">
+            <span class="chip">AI for Science / 科学认识论</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEF1qFuI0pNkWuokmLGJo2_omCNjeMZ1NLxnH2Vn0otqiFVyCCN8YBl0lf4TwKphTRXe96StfMPTgW9X0Tn5k4eG6Zmr80qBsz2lTjtOaHKkWWbiUJK4HAYyxfK6aK1cKg0kFOPVIPxPn_Itg==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="erik brynjolfsson erikbryn stanford digital economy lab ai 就业影响 / 初级岗位替代 斯坦福实证：ai 暴露度高的岗位（软件开发、会计）年轻初级招聘落后 19% brynjolfsson 与合著者发布的最新研究显示，在软件开发、会计等生成式 ai 高暴露领域，年轻从业者的初级岗位招聘增速已明显落后于低暴露同侪岗位约 19%，为企业利用 agent 替代初级白领、压缩传统人才晋升阶梯提供了量化证据。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Erik Brynjolfsson</strong>
+            <span class="mute">@erikbryn · Stanford Digital Economy Lab</span>
+            <span class="score">★ 4.5</span>
+          </div>
+          <h4>斯坦福实证：AI 暴露度高的岗位（软件开发、会计）年轻初级招聘落后 19%</h4>
+          <p>Brynjolfsson 与合著者发布的最新研究显示，在软件开发、会计等生成式 AI 高暴露领域，年轻从业者的初级岗位招聘增速已明显落后于低暴露同侪岗位约 19%，为企业利用 Agent 替代初级白领、压缩传统人才晋升阶梯提供了量化证据。</p>
+          <div class="foot">
+            <span class="chip">AI 就业影响 / 初级岗位替代</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsFU4_GgRvmNT8jbblFvl3uydzxxcx8GhBI6TiQml5aa875BMd8yVl2uJ4jhr2a8NPP_hePVRTjq52L8Tr5QqzH1mdelwl5Yi3pgoZqMi6m5x-iJHE2mWW98Aw7EHYFgWGZES0PSjZ-Xzs4eV0B_z9tpsbmao=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="chamath palihapitiya chamath social capital rsi 与芯片超额毛利风险 rsi 将数月工程压缩至数小时，恐削弱 nvidia 与存储厂商的超额盈利空间 在 all-in 第 301 期播客中指出，随着软件层递归自改进（rsi）达到逃逸速度，ai 模型自主写代码并优化自身系统将降低对物理硬件差异化的绝对依赖，nvidia 在单日暴涨近 12% 背后正面临能否长期守住超额毛利的二元分叉。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Chamath Palihapitiya</strong>
+            <span class="mute">@chamath · Social Capital</span>
+            <span class="score">★ 4.4</span>
+          </div>
+          <h4>RSI 将数月工程压缩至数小时，恐削弱 Nvidia 与存储厂商的超额盈利空间</h4>
+          <p>在 All-In 第 301 期播客中指出，随着软件层递归自改进（RSI）达到逃逸速度，AI 模型自主写代码并优化自身系统将降低对物理硬件差异化的绝对依赖，Nvidia 在单日暴涨近 12% 背后正面临能否长期守住超额毛利的二元分叉。</p>
+          <div class="foot">
+            <span class="chip">RSI 与芯片超额毛利风险</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHV2Lkil5_l2lClfscPTH1UDYO9kz9Wywby4ubx7qjo2OTCXW9KCVRUChSr2C2US34Q50yBPdwvEX5kdCt6cTh1bMmDo7i9XIUMovXV7Qy2xcI8Mp3fOPCTxIUfGftOIO8RfE5hxw==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="deedy das deedydas menlo ventures 形式化验证 / ai 编程语言 力赞 rattle 语言：形式化验证直达 x86 且快过 rust das 重点剖析 anthropic 新发布的 rattle 编程语言，认为其解决了 ai 生成代码的可信验证难题：支持端到端形式化验证直至 x86 机器码，同时从代码修改到二进制构建延迟仅 100 毫秒（较 rust 快 10 倍），将重塑 ai 时代系统编程底座。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Deedy Das</strong>
+            <span class="mute">@deedydas · Menlo Ventures</span>
+            <span class="score">★ 4.4</span>
+          </div>
+          <h4>力赞 Rattle 语言：形式化验证直达 x86 且快过 Rust</h4>
+          <p>Das 重点剖析 Anthropic 新发布的 Rattle 编程语言，认为其解决了 AI 生成代码的可信验证难题：支持端到端形式化验证直至 x86 机器码，同时从代码修改到二进制构建延迟仅 100 毫秒（较 Rust 快 10 倍），将重塑 AI 时代系统编程底座。</p>
+          <div class="foot">
+            <span class="chip">形式化验证 / AI 编程语言</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJnTdNqYnJotFtVl2ODY1sOyJ47lV2u3mHl85Ne4-nKvxe-fiiBO6QhEkme_bqV9zkvbxhBlfpzhuMYXIOKfeIQcmLYhHS-DbLLnrs7BhojNGZ5Q05N8jZIYRatBT6zAr7FuZvPmx6NtpuWwZny0RkXjVqpIvRjVt1XTmLJ7QLsV2y16iu-oDc9xp9voNEWamrkQT4bCLRe8KGUeNr59tajQ==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="michael saylor saylor strategy (microstrategy) crypto 金融化 / 比特币信用央行 对标英格兰银行：strategy 演进为比特币信用央行 saylor 提出未来 btc 需求主力将来自银行借贷、代币化及 strc 等数字信用工具而非单纯现货囤积；spot etf（如 ibit）已释放约 $50b–$60b 比特币进入美式金融抵押体系，strategy 旨在以数字黄金储备构建信用发行中枢。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Michael Saylor</strong>
+            <span class="mute">@saylor · Strategy (MicroStrategy)</span>
+            <span class="score">★ 4.4</span>
+          </div>
+          <h4>对标英格兰银行：Strategy 演进为比特币信用央行</h4>
+          <p>Saylor 提出未来 BTC 需求主力将来自银行借贷、代币化及 STRC 等数字信用工具而非单纯现货囤积；SPOT ETF（如 IBIT）已释放约 $50B–$60B 比特币进入美式金融抵押体系，Strategy 旨在以数字黄金储备构建信用发行中枢。</p>
+          <div class="foot">
+            <span class="chip">Crypto 金融化 / 比特币信用央行</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://www.tokenpost.com/news/investing/78944" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="ethan mollick emollick wharton 人机协同法则 / 锯齿前沿 提出 ai 共存五原则：警惕“认知投降”，但消极观望才是最大风险 mollick 指出 ai 沿“锯齿前沿”加速演进（能拿 imo 数学奥赛金牌却会在基础任务翻车）。组织须坚守何时不用 ai、只在深耕领域严格测试以防“认知投降”，但“只谨慎不行动本身就是一种失败”，旁观风险远高于一线试错。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Ethan Mollick</strong>
+            <span class="mute">@emollick · Wharton</span>
+            <span class="score">★ 4.4</span>
+          </div>
+          <h4>提出 AI 共存五原则：警惕“认知投降”，但消极观望才是最大风险</h4>
+          <p>Mollick 指出 AI 沿“锯齿前沿”加速演进（能拿 IMO 数学奥赛金牌却会在基础任务翻车）。组织须坚守何时不用 AI、只在深耕领域严格测试以防“认知投降”，但“只谨慎不行动本身就是一种失败”，旁观风险远高于一线试错。</p>
+          <div class="foot">
+            <span class="chip">人机协同法则 / 锯齿前沿</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExCa1Sx6RvFGxKqQNwLsr5yPGU4moDwMU81b4KHiLlIK0kEwcpAwwuko9lkBDUSkZKLu-PTeXGujjqyzMsUHUe0gzQoeDzcxAxvsRrxWTt56zHYwowykmNR11Mk-vp5IgCFS_5860vUYQSLQP-MVaj4K4ZYA==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="zvi mowshowitz thezvi don&#x27;t worry about the vase ai 对齐 / openai rsi 战略转向 评 openai 更名 research intelligence：落地待验 zvi 分析 openai 对齐负责人 kai chen 发布的“在超级智能时代保留人类理解”长文及团队更名举动，认可其明确拒绝脱离人类评估的闭环全自动 rsi 并警惕“认知让渡”，但仍质疑实验室在实际竞争压力下如何确保限速承诺不被架空。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Zvi Mowshowitz</strong>
+            <span class="mute">@TheZvi · Don&#x27;t Worry About the Vase</span>
+            <span class="score">★ 4.4</span>
+          </div>
+          <h4>评 OpenAI 更名 Research Intelligence：落地待验</h4>
+          <p>Zvi 分析 OpenAI 对齐负责人 Kai Chen 发布的“在超级智能时代保留人类理解”长文及团队更名举动，认可其明确拒绝脱离人类评估的闭环全自动 RSI 并警惕“认知让渡”，但仍质疑实验室在实际竞争压力下如何确保限速承诺不被架空。</p>
+          <div class="foot">
+            <span class="chip">AI 对齐 / OpenAI RSI 战略转向</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNKNjnyj54dRG1XSRCOwXusOPKBkwM7fdNkm4vJd5XfAB7AAlpSwpVskDpSDMsHVWpLdv1SVsV31iAhyN3cf1oJIBY15hHauzfKMfjL2tHJb34rytG8PpvRpr9YfyVYOaRC9Zyn4nktnHY_mLxBRNNL-cxyxKgTi4=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="robert leshner rleshner robot ventures ai 监管 / 开源 kyc 漏洞 质疑 trace 法案 kyc：音视频实时伪造令实名失效 在 the chopping block 播客中指出，当前生成式 ai 已能实时伪造数字身份、人脸与声音，trace 法案要求 github 与 hugging face 核验开源权重下载者真实身份在技术上根本防不住恶意主体，只会严重损害公民自由与科研效率。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Robert Leshner</strong>
+            <span class="mute">@rleshner · Robot Ventures</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>质疑 TRACE 法案 KYC：音视频实时伪造令实名失效</h4>
+          <p>在 The Chopping Block 播客中指出，当前生成式 AI 已能实时伪造数字身份、人脸与声音，TRACE 法案要求 GitHub 与 Hugging Face 核验开源权重下载者真实身份在技术上根本防不住恶意主体，只会严重损害公民自由与科研效率。</p>
+          <div class="foot">
+            <span class="chip">AI 监管 / 开源 KYC 漏洞</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://unchainedcrypto.com/the-chopping-block-trace-act-labs-cryptography-embargo-and-why-ai-is-speedrunning-the-crypto-policy-wars/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="jason lemkin jasonlk saastr fund saas 增长战略 / 真实 tam 扩张 saas ceo 核心职责是每年将“真实 tam”翻倍 lemkin 指出创始团队很快会耗尽初始 pmf 切入点，即便是顶尖销售团队也只能掩盖停滞的 tam 约 12–15 个月；ceo 必须通过上探企业安全合规（2x–10x 扩容）、团队协作版、定价打包翻倍 acv 及相邻产品线持续重构 ttam。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Jason Lemkin</strong>
+            <span class="mute">@jasonlk · SaaStr Fund</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>SaaS CEO 核心职责是每年将“真实 TAM”翻倍</h4>
+          <p>Lemkin 指出创始团队很快会耗尽初始 PMF 切入点，即便是顶尖销售团队也只能掩盖停滞的 TAM 约 12–15 个月；CEO 必须通过上探企业安全合规（2x–10x 扩容）、团队协作版、定价打包翻倍 ACV 及相邻产品线持续重构 TTAM。</p>
+          <div class="foot">
+            <span class="chip">SaaS 增长战略 / 真实 TAM 扩张</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPL7mCZmdeAb-tqK2297Zrv5Kw_2gK0KzuVH6zkJZbRVRGdVnJKppKV-znvNhVznP0ZE4nw-d5CPKm2yXE8PRRUcb2XA-HXW9CxkYJJJXb0mqle1LflojFdGhYCWbAHnWRF-pzdg9ZyVBhUjCPxWabxfQ4P69GH51v3RID3Vedlyc3" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="jason lemkin jasonlk saastr fund b2b 单位经济 / cac 诊断法则 cac 翻倍未必冻招：坚守 80/20 法则与 12 月回本线 针对“cac 翻倍是否停止招聘”的创业者困惑，lemkin 给出量化诊断框架：将 80% 预算锁定低 cac 核心 icp、20% 容忍高 cac 新赛道试错；若回本周期仍在 12 个月以内可继续扩张，一旦拖至 18–24 个月以上则必须立即踩刹车治理流失与渠道浪费。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Jason Lemkin</strong>
+            <span class="mute">@jasonlk · SaaStr Fund</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>CAC 翻倍未必冻招：坚守 80/20 法则与 12 月回本线</h4>
+          <p>针对“CAC 翻倍是否停止招聘”的创业者困惑，Lemkin 给出量化诊断框架：将 80% 预算锁定低 CAC 核心 ICP、20% 容忍高 CAC 新赛道试错；若回本周期仍在 12 个月以内可继续扩张，一旦拖至 18–24 个月以上则必须立即踩刹车治理流失与渠道浪费。</p>
+          <div class="foot">
+            <span class="chip">B2B 单位经济 / CAC 诊断法则</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEL3EZM7n29lEmdidfVTJE5RqsKVh5bh2dsEpSP3SgPtq5zwyvOEEu2MxsGnI62w1mpJsB04R4UWjBXiFTbQJ7bUITYIStP6MnQ4m2vijBCoLBN5q9NcNuOVW6o5mFxMBOq8I3qtN0P-XbSRH0j1LwCCKmVV7MsjtzgcwRM4VZ6xk4ZBB4nx8CGxq46RRJPRCHfb_5Y" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="igor babuschkin ibab river ai (ex-xai) agentic 编码 / ai 自写编译器 ai 代理极速生成 gödel 编译器，宣称击败 clang 与 nvcc 受 anthropic rattle 启发，前 xai 联合创始人 babuschkin 展示用代理编码工具 river pilot 构建全新编程语言与编译器 gödel，宣称在 500 个程序测试集上决定性击败 clang -o3 优化的 c 代码，且生成的 nvidia gpu 核函数快过 nvcc（独立基准待验证）。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Igor Babuschkin</strong>
+            <span class="mute">@ibab · River AI (ex-xAI)</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>AI 代理极速生成 Gödel 编译器，宣称击败 clang 与 nvcc</h4>
+          <p>受 Anthropic Rattle 启发，前 xAI 联合创始人 Babuschkin 展示用代理编码工具 River Pilot 构建全新编程语言与编译器 Gödel，宣称在 500 个程序测试集上决定性击败 clang -O3 优化的 C 代码，且生成的 Nvidia GPU 核函数快过 nvcc（独立基准待验证）。</p>
+          <div class="foot">
+            <span class="chip">Agentic 编码 / AI 自写编译器</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHY2wQnoH5yKbZNLvRq13D3vyBB0hKkWNK9TSmFuI70fepZ5QC61J3QAfLfwnhMYlO7pCPyq__6cO1bxYXSWCtNV0cTyQvw64fRWP_tTFWMMDc=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="gary marcus garymarcus nyu 一级市场泡沫 / openai 估值与 ipo 预测 openai 40% 概率难独立 ipo，或折价卖身微软 marcus 在 riskreversal 播客中直指大模型实验室单位经济困境，认为因营收未达预期、缺乏可持续运营利润及沉重算力承诺，openai 有 ≥40% 概率无缘 ipo，最终可能以 $300b–$400b（远低于 $1t+ 一级估值峰值）被“显而易见的买家”微软折价收购。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Gary Marcus</strong>
+            <span class="mute">@GaryMarcus · NYU</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>预测 OpenAI 40% 概率难独立 IPO，或折价卖身微软</h4>
+          <p>Marcus 在 RiskReversal 播客中直指大模型实验室单位经济困境，认为因营收未达预期、缺乏可持续运营利润及沉重算力承诺，OpenAI 有 ≥40% 概率无缘 IPO，最终可能以 $300B–$400B（远低于 $1T+ 一级估值峰值）被“显而易见的买家”微软折价收购。</p>
+          <div class="foot">
+            <span class="chip">一级市场泡沫 / OpenAI 估值与 IPO</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo0tRZICdqTfAWHR326AOeK-iyo5NtQbl7veSxvltdxyoRJDQGEfjidtrOhRvWPercfWS9Vidlz8hzqNq5fAObXcG9w6EfCMG2-janewCOoe3pmMmEeQ7kibRX5vgOYnOM6DA-bdQZaA==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="dan wang danwwang hoover institution 地缘经济 / 中国工程师国家体制 驳斥中国纯计划经济论：政治强管控下依然存在激烈的本土市场竞争与产业创新 在胡佛研究所“没有自由能否存在资本主义”辩论中，dan wang 指出尽管存在严密政治管控，中国“工程师国家”内部却展现出高度残酷的本土市场竞争、创业活力与工业创新力，不能简单用债务驱动的指令经济来低估其产业迭代速度。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Dan Wang</strong>
+            <span class="mute">@danwwang · Hoover Institution</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>驳斥中国纯计划经济论：政治强管控下依然存在激烈的本土市场竞争与产业创新</h4>
+          <p>在胡佛研究所“没有自由能否存在资本主义”辩论中，Dan Wang 指出尽管存在严密政治管控，中国“工程师国家”内部却展现出高度残酷的本土市场竞争、创业活力与工业创新力，不能简单用债务驱动的指令经济来低估其产业迭代速度。</p>
+          <div class="foot">
+            <span class="chip">地缘经济 / 中国工程师国家体制</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG571eEPPSk1MwYGqqp2LqF3H8XADI24Bb2aLiu7cQzZo7S1VUKUCmk0o9zx5l91NfZswAKszC005jvaALYjqJ92aJQ305nOPXgqTfqCR8_-DNzKeOi153dj3ACOea_7YNRap899qMCezAXxjrUF7Og2G6rGQlAxBvBaKtelGXPUvgI7Io4v9lf1XDaqDK4Mf6oyYY3RzD56H57wYi4BwXPf9WJ05O4-L6klgjUxco_loM=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="dan ives divestech wedbush securities 半导体存储 / capex roi 审计 存储芯片股迈入“先有罪后自证”周期，单季亮眼财报已难消除 roi 疑虑 在美光财报及 lutnick 参院听证后，ives 警告 micron、sandisk 等存储标的在迈向 2027–2028 年时正承受资本市场的“有罪推定”压力，即便近期业绩爆发，仍极易受数据中心建设节奏与 ai capex 投资回报兑现担忧的冲击。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Dan Ives</strong>
+            <span class="mute">@DivesTech · Wedbush Securities</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>存储芯片股迈入“先有罪后自证”周期，单季亮眼财报已难消除 ROI 疑虑</h4>
+          <p>在美光财报及 Lutnick 参院听证后，Ives 警告 Micron、SanDisk 等存储标的在迈向 2027–2028 年时正承受资本市场的“有罪推定”压力，即便近期业绩爆发，仍极易受数据中心建设节奏与 AI CapEx 投资回报兑现担忧的冲击。</p>
+          <div class="foot">
+            <span class="chip">半导体存储 / CapEx ROI 审计</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF06edh3Na3aS0fm-W51Dr74e9SgvIy3iGwERm5xW_fWtsMEAHrtDXxdYllpBZNJMfYdS4PbZ2oPF4qB39w2Y6aiKtZV_9O-K64chMc06vgFNrnN63Ju_6QN7F5Q80rGnslCrRJtOOenobOmYrjbpslwJ83dIfuSKQplKh7SDrBCWeGS48gem6ngcEyPCxotG-e-rTxDViVT1JzJjAX25GM9Nw==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="patrick collison patrickc stripe 企业 ai 文化 / 人类思考问责 stripe 划定 ai 职场红线：拿 ai 生成文本冒充本人写作属“严重失礼” patrick collison 在 sources 访谈中透露，stripe 虽全力拥抱 ai，但严禁员工在未独立思考背书的情况下提交 ai 文本充当己作，视为“grievous faux pas（严重失礼）”，公司内部广泛使用 pangram 等 ai 文本检测工具倒逼员工对观点真实负责。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Patrick Collison</strong>
+            <span class="mute">@patrickc · Stripe</span>
+            <span class="score">★ 4.3</span>
+          </div>
+          <h4>Stripe 划定 AI 职场红线：拿 AI 生成文本冒充本人写作属“严重失礼”</h4>
+          <p>Patrick Collison 在 Sources 访谈中透露，Stripe 虽全力拥抱 AI，但严禁员工在未独立思考背书的情况下提交 AI 文本充当己作，视为“grievous faux pas（严重失礼）”，公司内部广泛使用 Pangram 等 AI 文本检测工具倒逼员工对观点真实负责。</p>
+          <div class="foot">
+            <span class="chip">企业 AI 文化 / 人类思考问责</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFytRrjONoXqqKD4iukuS4rE3t8rmym4FsIFhch6oD7nrXcvq-7LKEjrBsFAZjCQSR5VvcdxNC9BZ7SI6TmF0LBioh-2X4T-FU1wNfSp7zghHItpu5mjp-28-yeF4g7t56_ZTMyMFca8I6J3sqiUrCXIZlE_rkFXkZLUnHNFscfZJpS2NzBZWIXaeZYltvtMZVHehY52IUDHs0=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="emad mostaque emostaque intelligent internet 模型生态博弈 / #declaude 助推 #declaude 退订潮并公布个人日志异常，警告闭源条款正在反噬用户信任 针对 anthropic 封锁外部预训练研究的新政，mostaque 在 x 发起 claude ultra 退订投票并表示“#declaude 已成现实气候”，同时披露此前在检查 neon 调用日志时发现异常行为并已注销订阅，印证开发者的信任流失正快速转化为迁移潮。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Emad Mostaque</strong>
+            <span class="mute">@EMostaque · Intelligent Internet</span>
+            <span class="score">★ 4.2</span>
+          </div>
+          <h4>助推 #DeClaude 退订潮并公布个人日志异常，警告闭源条款正在反噬用户信任</h4>
+          <p>针对 Anthropic 封锁外部预训练研究的新政，Mostaque 在 X 发起 Claude Ultra 退订投票并表示“#declaude 已成现实气候”，同时披露此前在检查 Neon 调用日志时发现异常行为并已注销订阅，印证开发者的信任流失正快速转化为迁移潮。</p>
+          <div class="foot">
+            <span class="chip">模型生态博弈 / #DeClaude</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGgvrzl1rLCT3c586R5uW_mBr4uVKuhJG2PYLMuxB506TZQEjsFnOX_NleVZzjMXVWAySR3jKM5tAkevwEDNkO1MjjvTcYQk-uqEyrfjfafUT_UXzesy0NuURolPQlEBnTIeV0BUk2iA9ET_AMFuuxuueNdAH2yd43V2_ZyBgARkDyN3eT63z-aVdScDsWIT8sPRXqym7NwKFetMg-j3YEuHkXBvv8Fz5zYjiNpWjH9kg==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="david sacks davidsacks craft ventures 芯片出口管制 / 中美 2030 窗口期 批听证作秀，称中国 2030 自立前美仅剩 2–3 年窗口 在 all-in 播客复盘商务部长参院听证时，sacks 认为国会就英伟达芯片流向中国的质询缺乏实锤、流于媒体叙事表演（随后英伟达单日大涨近 12%）；但他也反驳纯软件至上论，强调在 2030 年中国实现算力自主前，美国出口管制有效窗口仅有 2–3 年。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>David Sacks</strong>
+            <span class="mute">@DavidSacks · Craft Ventures</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>批听证作秀，称中国 2030 自立前美仅剩 2–3 年窗口</h4>
+          <p>在 All-In 播客复盘商务部长参院听证时，Sacks 认为国会就英伟达芯片流向中国的质询缺乏实锤、流于媒体叙事表演（随后英伟达单日大涨近 12%）；但他也反驳纯软件至上论，强调在 2030 年中国实现算力自主前，美国出口管制有效窗口仅有 2–3 年。</p>
+          <div class="foot">
+            <span class="chip">芯片出口管制 / 中美 2030 窗口期</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGx-KoMEoN3dRik2_JtQlRh18GJvoZnfpbYdzHN7a2oac1p6CSL1LYdlAVCtcNc4EVI8zQT4apeH8alFmrzQJPoitTWAyLHhZ6jL8lMaXy75uUkNloE4wt7PuD2zbn3o_2i" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="delian asparouhov zebulgar founders fund 2027 物理 ai 拐点 / 种子轮架构 预言 2027 是 ai 从软件跨入物理制造的狂暴拐点，且分期种子轮可作信念筛子 asparouhov 在 tbpn 年终节目断言，2027 年将是 ai 彻底溢出纯软件、接管垂直机器人、自动化工厂与飞行汽车的爆发之年；同时复盘 2019–2022 年几乎所有种子投资均采用分期注资（tranche），将其视为筛选创始人确定性的核心风控工具。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Delian Asparouhov</strong>
+            <span class="mute">@zebulgar · Founders Fund</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>预言 2027 是 AI 从软件跨入物理制造的狂暴拐点，且分期种子轮可作信念筛子</h4>
+          <p>Asparouhov 在 TBPN 年终节目断言，2027 年将是 AI 彻底溢出纯软件、接管垂直机器人、自动化工厂与飞行汽车的爆发之年；同时复盘 2019–2022 年几乎所有种子投资均采用分期注资（tranche），将其视为筛选创始人确定性的核心风控工具。</p>
+          <div class="foot">
+            <span class="chip">2027 物理 AI 拐点 / 种子轮架构</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpvKq3MIvOVRf7bDmfKx557gJEn7sM_v9s0apP7Wg3VgMYXewJIMBM1kZ5vGcPEiFiilQg7WVdcLgDr333dzLvRIw98Ms9JtQJ0VuedhdDqltlZEx3aFjoB96bS_v7bWSjvSyiXw==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="gregory allen gregory_c_allen decision tree research (ex-csis) 芯片出口管制 / 华盛顿内部分歧 lutnick 参院听证暴露美内阁芯片管制裂痕，甩锅贸易团队引发共和党反弹 在彭博 balance of power 节目中解析美国商务部长 lutnick 在参院银行委员会的听证表现，指出其将高端 nvidia 芯片流入中国的问责推诿给财长 bessent 与贸易代表 greer 团队，公开暴露了美内阁在出口管制执行上的严重裂痕并引发共和党议员不满。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Gregory Allen</strong>
+            <span class="mute">@Gregory_C_Allen · Decision Tree Research (ex-CSIS)</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>Lutnick 参院听证暴露美内阁芯片管制裂痕，甩锅贸易团队引发共和党反弹</h4>
+          <p>在彭博 Balance of Power 节目中解析美国商务部长 Lutnick 在参院银行委员会的听证表现，指出其将高端 Nvidia 芯片流入中国的问责推诿给财长 Bessent 与贸易代表 Greer 团队，公开暴露了美内阁在出口管制执行上的严重裂痕并引发共和党议员不满。</p>
+          <div class="foot">
+            <span class="chip">芯片出口管制 / 华盛顿内部分歧</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEtCkBLD2oMnGXrTTTVKaVI0YUwjnlxPNC3f534HJX0_5L7RtewklTEW5YN1PAPbLdrFefJbz7WaX63D-2AxIqhf19Yzre0cV-jNpnJLfFFeTzNPrG7r57YbYvdDdIv4AkV" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="noah smith noahpinion noahpinion 社交平台演化 / 数字空间碎片化 互联网作为大众社交技术已经失败，线上文化正退回小众、有审核的私密空间 smith 在年终反思指出，把早期小众爱好的互联网变成手机端 24/7 全民广场严重损害了心理健康与公共讨论质量（“我们给了无声者麦克风，但并不喜欢听到的内容”），中心化大广场只是过渡阶段，未来互联网将重新碎片化为私密、分层的社区。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Noah Smith</strong>
+            <span class="mute">@Noahpinion · Noahpinion</span>
+            <span class="score">★ 4.1</span>
+          </div>
+          <h4>互联网作为大众社交技术已经失败，线上文化正退回小众、有审核的私密空间</h4>
+          <p>Smith 在年终反思指出，把早期小众爱好的互联网变成手机端 24/7 全民广场严重损害了心理健康与公共讨论质量（“我们给了无声者麦克风，但并不喜欢听到的内容”），中心化大广场只是过渡阶段，未来互联网将重新碎片化为私密、分层的社区。</p>
+          <div class="foot">
+            <span class="chip">社交平台演化 / 数字空间碎片化</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4roPzsvPkULa6yfYEauoEy1nDVZGvlPI-tZBwV43Wn3dWVyeqNRLQE3QVzIvq4vw0k8ggoIr382SvZVoL_UkoDxdZyAELd9AW1GvCggwE18Hjy6VVNo3EPQhnToQ08cDrnjrkTJNaxtXtF3PKMap61nmsTSSYASsb8KvCppw=" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="jason calacanis jason launch 零工经济合规 / 亚马逊 dsp 模式 作为长期股东力挺纽约配送保护法，批亚马逊 dsp 外包是“责任套利” 在纽约市议会以 41-8 通过《配送保护法》后，calacanis 公开谴责亚马逊 dsp 加盟外包制（伤亡率高达 18.3/百人，为内部直营的两倍以上）是“披着扶持小微外衣的责任套利”，呼吁 ceo andy jassy 宁可少赚 2% 利润也应给予一线司机直属员工身份与股票期权。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Jason Calacanis</strong>
+            <span class="mute">@Jason · LAUNCH</span>
+            <span class="score">★ 4.0</span>
+          </div>
+          <h4>作为长期股东力挺纽约配送保护法，批亚马逊 DSP 外包是“责任套利”</h4>
+          <p>在纽约市议会以 41-8 通过《配送保护法》后，Calacanis 公开谴责亚马逊 DSP 加盟外包制（伤亡率高达 18.3/百人，为内部直营的两倍以上）是“披着扶持小微外衣的责任套利”，呼吁 CEO Andy Jassy 宁可少赚 2% 利润也应给予一线司机直属员工身份与股票期权。</p>
+          <div class="foot">
+            <span class="chip">零工经济合规 / 亚马逊 DSP 模式</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://www.youtube.com/watch?v=cWlTh5QD7xw" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="dario amodei darioamodei anthropic ai 商业扩张 vs 安全标准 为高速商业扩张辩护：唯有跑在最前面，才能主导安全标准的“向上竞逐” 入选《金融时报》2026 年度人物特写时，dario amodei 回应外界对 anthropic 一边高速商业化并探索自改进 ai、一边高举安全大旗的质疑，主张冲在前沿才能引领行业安全与监管的“race to the top”，联合创始人 daniela 亦重申无法确保安全就不会发布。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Dario Amodei</strong>
+            <span class="mute">@DarioAmodei · Anthropic</span>
+            <span class="score">★ 4.0</span>
+          </div>
+          <h4>为高速商业扩张辩护：唯有跑在最前面，才能主导安全标准的“向上竞逐”</h4>
+          <p>入选《金融时报》2026 年度人物特写时，Dario Amodei 回应外界对 Anthropic 一边高速商业化并探索自改进 AI、一边高举安全大旗的质疑，主张冲在前沿才能引领行业安全与监管的“Race to the Top”，联合创始人 Daniela 亦重申无法确保安全就不会发布。</p>
+          <div class="foot">
+            <span class="chip">AI 商业扩张 vs 安全标准</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHf8LJ_7HK4q5rxEtgH5hLaAIUC2FiJbjOTEJBDRkCYB3XVpQgWWcVjx7F5dEBgnxmYrQO8OhYRndNAprR4Xl54hWllS9xtGOKFWOkYnuUw0ctU" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Researcher" data-q="nathan lambert natolambert allenai / interconnects 开源模型地缘格局 / 西方追赶 开源权重版图正重回西方阵营，欧洲新模型显著收窄中国实验室领先幅度 lambert 在 bluesky 评价近期欧洲开源模型表现（如 mistral 新系列），指出自早期 mistral 7b/8x7b 以来久违地看到欧洲模型力压美国同类产品；虽然中国在开源权重上整体仍保持领先，但西方开源阵营的重心回流已大幅缩小了双方的差距。">
+          <div class="meta">
+            <span class="badge researcher">Researcher</span>
+            <strong>Nathan Lambert</strong>
+            <span class="mute">@natolambert · AllenAI / Interconnects</span>
+            <span class="score">★ 4.0</span>
+          </div>
+          <h4>开源权重版图正重回西方阵营，欧洲新模型显著收窄中国实验室领先幅度</h4>
+          <p>Lambert 在 Bluesky 评价近期欧洲开源模型表现（如 Mistral 新系列），指出自早期 Mistral 7B/8x7B 以来久违地看到欧洲模型力压美国同类产品；虽然中国在开源权重上整体仍保持领先，但西方开源阵营的重心回流已大幅缩小了双方的差距。</p>
+          <div class="foot">
+            <span class="chip">开源模型地缘格局 / 西方追赶</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://bsky.app/profile/natolambert.bsky.social/post/3ldyffh3xqc22" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="anthony pompliano apompliano professional capital management 开源大模型博弈 / 英伟达生态 英伟达全速杀入开源 ai 赛道，将成为闭源前沿实验室的真正终结性对手 pompliano 针对英伟达应用深度学习研究 vp 的最新表态评论称，过去 3–4 年 anthropic 等闭源前沿实验室之所以享受统治期，仅仅是因为财力与动机对等的巨头尚未入场；如今英伟达全力押注开源模型，将为行业制造出真正可抗衡闭源阵营的强劲力量。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Anthony Pompliano</strong>
+            <span class="mute">@APompliano · Professional Capital Management</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>英伟达全速杀入开源 AI 赛道，将成为闭源前沿实验室的真正终结性对手</h4>
+          <p>Pompliano 针对英伟达应用深度学习研究 VP 的最新表态评论称，过去 3–4 年 Anthropic 等闭源前沿实验室之所以享受统治期，仅仅是因为财力与动机对等的巨头尚未入场；如今英伟达全力押注开源模型，将为行业制造出真正可抗衡闭源阵营的强劲力量。</p>
+          <div class="foot">
+            <span class="chip">开源大模型博弈 / 英伟达生态</span>
+            <span class="mute">2026-12-20</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbcpJumtOO9GRULE6wGZqCXscefVE-nzdE31IohHK54ddcjX9OUjq4U_2LHy63_BlPS5KKZ_TejboqTtXAmc9UgW-Vw7mmVmEDex3dBKiABoYO1KeQSCtGkT3rQMTn9E99kZAZ" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="howard lindzon howardlindzon social leverage mcp 工作流 / 内容资产复用 claude 接 beehiiv mcp 检 20 年档，1 分钟做完两周活 lindzon 展示将 claude 接入 beehiiv mcp 直接索引回溯至 2006 年的通讯存档，仅用语音指令就在 1 分钟内完成涵盖 2026 年 144 篇文章与 76 万次阅读的年度复盘（传统人工需 1–2 周），验证了 mcp 协议激活长尾机构记忆的落地效率。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Howard Lindzon</strong>
+            <span class="mute">@howardlindzon · Social Leverage</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>Claude 接 Beehiiv MCP 检 20 年档，1 分钟做完两周活</h4>
+          <p>Lindzon 展示将 Claude 接入 Beehiiv MCP 直接索引回溯至 2006 年的通讯存档，仅用语音指令就在 1 分钟内完成涵盖 2026 年 144 篇文章与 76 万次阅读的年度复盘（传统人工需 1–2 周），验证了 MCP 协议激活长尾机构记忆的落地效率。</p>
+          <div class="foot">
+            <span class="chip">MCP 工作流 / 内容资产复用</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmjbk5HKm-bJ1oBO2bCMX_wJuOxxYbMRuJ8fAqjrihX-JVx8fX2nucy8NB8oDAMlmt2XwEyEUybZ7QGugVTbfbFRbZxGdmq4Zrgx1obkQpVZSw1ElsiLT3PFmWYc23Yx3zuhZtwlCzlT6h-vAKbAwNNrl-8pPXdcEEVvDvWlRaU2Yhm27T3K-12d4VHOJiNHOTn3otT1Uxog==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="harj taggar harjtaggar y combinator 多人协作 agent / 精益十亿美金公司 连续创业者须忘掉单机软件剧本：人机群组协同才是 ai 原生十亿美元公司瓶颈 在 yc firesides 与 howie liu 探讨 w27 项目 hyperagent 时，taggar 指出单兵聊天框无法承载企业级业务，ai 原生公司想实现“30 人团队撬动 $1b 营收”的超高杠杆，核心瓶颈已从底层模型能力转移到多人与多 agent 的组织协同界面。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Harj Taggar</strong>
+            <span class="mute">@harjtaggar · Y Combinator</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>连续创业者须忘掉单机软件剧本：人机群组协同才是 AI 原生十亿美元公司瓶颈</h4>
+          <p>在 YC Firesides 与 Howie Liu 探讨 W27 项目 Hyperagent 时，Taggar 指出单兵聊天框无法承载企业级业务，AI 原生公司想实现“30 人团队撬动 $1B 营收”的超高杠杆，核心瓶颈已从底层模型能力转移到多人与多 Agent 的组织协同界面。</p>
+          <div class="foot">
+            <span class="chip">多人协作 Agent / 精益十亿美金公司</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYTGpbGJKgDPj_FW3OTdb3KEf9e3zVruRiWF9q4t-aagq1uvGcaFdU2FnQ2X2JRE2QmUcX7EtoABDgfcYsx2LvSmnq53CTaS_jEPiIT5lTY94mxp-y2yMCs38EOXC9kY0j" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="kara swisher karaswisher pivot / vox media 联邦 ai 监管 / 关键基建安全 反对信任科技 ceo 自律：银行与航空领域的 ai 必须引入航空级联邦强制监管 swisher 在访谈中强调，真正危险的并非科幻式“ai 密谋反叛人类”，而是开发者把连自己都承认未能完全理解的黑盒系统直接部署进银行业与航空业等关键基建；她呼吁放弃对 dario amodei 等 ceo 自律的幻想，推行类似航空与核电的联邦硬性监管。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Kara Swisher</strong>
+            <span class="mute">@karaswisher · Pivot / Vox Media</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>反对信任科技 CEO 自律：银行与航空领域的 AI 必须引入航空级联邦强制监管</h4>
+          <p>Swisher 在访谈中强调，真正危险的并非科幻式“AI 密谋反叛人类”，而是开发者把连自己都承认未能完全理解的黑盒系统直接部署进银行业与航空业等关键基建；她呼吁放弃对 Dario Amodei 等 CEO 自律的幻想，推行类似航空与核电的联邦硬性监管。</p>
+          <div class="foot">
+            <span class="chip">联邦 AI 监管 / 关键基建安全</span>
+            <span class="mute">2026-12-19</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAbMs710PXcLPvuLaJhNAiD7IS426kagXL3LWGQGXTLpyYyHbs7611xClEDJguC9hx4G_eNz9lpNbdle23vmAJNZ0TAYSANLQPA_kkZM9qNs6xGOYiBGG85R0Is7wY3ypF" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Analyst" data-q="gene munster munster_gene deepwater asset management ai 基建周期 / 硬件升级潮 市场过度纠结账期噪音，美光与甲骨文财报印证基建健康且 agent 将引爆换机潮 munster 认为华尔街近期过度炒作 nvidia 与 amazon 付款账期等无关痛痒的合同细节，而 micron 与 oracle 的强劲业绩已证明底层 ai 资本开支需求依旧稳固；随着 ai agent 进入主流应用，终端与云端硬件将迎来新一轮结构性升级周期。">
+          <div class="meta">
+            <span class="badge analyst">Analyst</span>
+            <strong>Gene Munster</strong>
+            <span class="mute">@munster_gene · Deepwater Asset Management</span>
+            <span class="score">★ 3.9</span>
+          </div>
+          <h4>市场过度纠结账期噪音，美光与甲骨文财报印证基建健康且 Agent 将引爆换机潮</h4>
+          <p>Munster 认为华尔街近期过度炒作 Nvidia 与 Amazon 付款账期等无关痛痒的合同细节，而 Micron 与 Oracle 的强劲业绩已证明底层 AI 资本开支需求依旧稳固；随着 AI Agent 进入主流应用，终端与云端硬件将迎来新一轮结构性升级周期。</p>
+          <div class="foot">
+            <span class="chip">AI 基建周期 / 硬件升级潮</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6xeoPxKxeAqS78PGa34M9JCJqEM3FtAIaVBUR9uSFMHQ7JA99aBIHN3LFNLk-9vTYEBiKX_G9ed8KIVf0uJnPBYnby8HGGnCsqi2CsrG_7K8meuZXIFINdKgid_3PEXOhPksWxYFHp8cKI9dScXJ2M4EVQrzioeiD4iIgPXdFDHov_e5EKIMmTIrlrMk7JDkaSzmBkWRVMQdklthrBaKGGvkUP-k5Q8nGWTTgSY0EoAAMpNFdO-1f2JWywg==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="Founder" data-q="elon musk elonmusk tesla 自动驾驶硬件稀缺 / 二手车残值 预言停产 ai4 版 model s/x 二手价终将反超新车 musk 在 x 上表示二手特斯拉价格正在快速攀升，由于搭载 ai4 自动驾驶硬件的 model s 与 model x 已经停产、供给彻底锁死，其二手市场残值最终将超过当年新车售价，类似初代 tesla roadster 的稀缺资产溢价逻辑。">
+          <div class="meta">
+            <span class="badge founder">Founder</span>
+            <strong>Elon Musk</strong>
+            <span class="mute">@elonmusk · Tesla</span>
+            <span class="score">★ 3.8</span>
+          </div>
+          <h4>预言停产 AI4 版 Model S/X 二手价终将反超新车</h4>
+          <p>Musk 在 X 上表示二手特斯拉价格正在快速攀升，由于搭载 AI4 自动驾驶硬件的 Model S 与 Model X 已经停产、供给彻底锁死，其二手市场残值最终将超过当年新车售价，类似初代 Tesla Roadster 的稀缺资产溢价逻辑。</p>
+          <div class="foot">
+            <span class="chip">自动驾驶硬件稀缺 / 二手车残值</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://teslanorth.com/2026/12/18/musk-used-tesla-model-s-x-ai4-resale-prediction/" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="mohandas pai tvmohandaspai aarin capital 印度宏观 / 资本形成与基建瓶颈 印度年投资跨过万亿美元，2035 冲 10.2 万亿受制教育 pai 在孟买与班加罗尔两场峰会指出，凭借 35% 投资占 gdp 比重与 upi 数字基建，印度年投资规模已跨过 $1t（与中美并列），制造业正迈向 gdp 21%+，预计 2035 年达 $10.2t、2047 年达 $31.3t；但 12 年普及教育、司法积压与税案清理仍是硬瓶颈。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Mohandas Pai</strong>
+            <span class="mute">@TVMohandasPai · Aarin Capital</span>
+            <span class="score">★ 3.7</span>
+          </div>
+          <h4>印度年投资跨过万亿美元，2035 冲 10.2 万亿受制教育</h4>
+          <p>Pai 在孟买与班加罗尔两场峰会指出，凭借 35% 投资占 GDP 比重与 UPI 数字基建，印度年投资规模已跨过 $1T（与中美并列），制造业正迈向 GDP 21%+，预计 2035 年达 $10.2T、2047 年达 $31.3T；但 12 年普及教育、司法积压与税案清理仍是硬瓶颈。</p>
+          <div class="foot">
+            <span class="chip">印度宏观 / 资本形成与基建瓶颈</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://www.youtube.com/watch?v=W_iBYL2TAXA" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="gokul rajaram gokulr marathon management partners ai 赋能 vc / 企业价值交付 企业只为量化结果买单，agent 重塑 vc 寻源流程 复盘投资 figma、airtable、deel 与 groq 经验时，rajaram 强调 b2b 客户购买的是业务结果而非底层技术名词，并披露 marathon 内部正全面部署 ai agent 发掘早期“代际创始人”，指出心理韧性与结果导向是区分顶级创业者的关键。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Gokul Rajaram</strong>
+            <span class="mute">@gokulr · Marathon Management Partners</span>
+            <span class="score">★ 3.6</span>
+          </div>
+          <h4>企业只为量化结果买单，Agent 重塑 VC 寻源流程</h4>
+          <p>复盘投资 Figma、Airtable、Deel 与 Groq 经验时，Rajaram 强调 B2B 客户购买的是业务结果而非底层技术名词，并披露 Marathon 内部正全面部署 AI Agent 发掘早期“代际创始人”，指出心理韧性与结果导向是区分顶级创业者的关键。</p>
+          <div class="foot">
+            <span class="chip">AI 赋能 VC / 企业价值交付</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmBDbCxGaFTDFF_RMN9L_xytVyhyf71PvZVI_R31hfsUoBPXrimB_609ZI7c5y9qbXcXuK7buTIHbOGezHEO6eGgRLpMgXWwecyddzjEu7YqNy2FyUWEZxcgqL8DmsgN2ynTevpM1uZpJyccr9H2Jmot2D-b12aKcLEw1MrmPceX3U7KoNPAfuPxo0zqHByD7YreKod-xvV_m6sLW-szTZmNdrUs5Ggp-vSnWgqeAGNg==" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article>
+<article class="insight-card" data-cat="VC" data-q="packy mccormick packym not boring 硬科技资本加速 / 物理 ai 与核能 年末淡季反常提速：本周精选硬科技与物理 ai 融资达 35.7 亿美元 mccormick 盘点虽临近圣诞假期，硬科技资本与工程突破仍在全速推进，本周单期即涵盖 $3.57b 融资（ramp、antares、westmag、neion bio）、核微堆 radiant 达到临界状态、base power 储能跨过 1 gwh 以及 physical intelligence π₁ 实机演示。">
+          <div class="meta">
+            <span class="badge vc">VC</span>
+            <strong>Packy McCormick</strong>
+            <span class="mute">@packyM · Not Boring</span>
+            <span class="score">★ 3.6</span>
+          </div>
+          <h4>年末淡季反常提速：本周精选硬科技与物理 AI 融资达 35.7 亿美元</h4>
+          <p>McCormick 盘点虽临近圣诞假期，硬科技资本与工程突破仍在全速推进，本周单期即涵盖 $3.57B 融资（Ramp、Antares、Westmag、Neion Bio）、核微堆 Radiant 达到临界状态、Base Power 储能跨过 1 GWh 以及 Physical Intelligence π₁ 实机演示。</p>
+          <div class="foot">
+            <span class="chip">硬科技资本加速 / 物理 AI 与核能</span>
+            <span class="mute">2026-12-18</span>
+            <a href="https://www.notboring.co/p/weekly-dose-of-optimism-224" target="_blank" rel="noopener">查看原文 ↗</a>
+          </div>
+        </article></div>
+  </section>
+
+  <section><h2>3. 反共识与观点分歧</h2><div class="debate-card">
+          <h4>闭源实验室限制外部预训练研究：安全责任“向上竞逐” vs. 垄断与更大系统性风险</h4>
+          <p><strong>观点 A：</strong>正方（@DarioAmodei）：领先实验室高速扩展商业规模的同时，有责任对外部预训练研究与高危能力设限，主动引导安全与监管标准的“Race to the Top”。</p>
+          <p><strong>观点 B：</strong>反方（@ClementDelangue / @DavidSacks / @natolambert）：封锁外部科研却豁免内部模型是典型的“抽梯子”与监管俘获；把极端能力集中在单一黑盒手中、阻止全球安全社区共同研究，反而让世界更加危险。</p>
+        </div>
+<div class="debate-card">
+          <h4>AI 时代的网络安全与治理：攻防对称的极低风险 vs. 需航空核电级联邦强制监管</h4>
+          <p><strong>观点 A：</strong>正方（@martin_casado）：AI 网络安全属于“极低风险”，因为 AI 同等放大了防御方与攻击方的能力，现代防御体系的准备度远胜早期互联网。</p>
+          <p><strong>观点 B：</strong>反方（@karaswisher）：绝不能把银行、航空等关键基础设施的安全寄托在科技 CEO 自律上，开发者部署连自己都无法完全理解的系统必须接受类似航空与核电的联邦硬性监管。</p>
+        </div>
+<div class="debate-card">
+          <h4>AI 算力与存储板块前景：Agent 驱动硬件升级周期 vs. RSI 冲击与 CapEx ROI 怀疑</h4>
+          <p><strong>观点 A：</strong>正方（@munster_gene）：美光与甲骨文业绩证明算力需求坚挺，市场过度解读账期噪音，AI Agent 普及还将催生新一轮云端与终端硬件换机潮。</p>
+          <p><strong>观点 B：</strong>反方（@DivesTech / @chamath）：存储芯片股进入“自证 ROI 前皆有罪”周期，而软件层递归自改进（RSI）压缩研发时间正威胁芯片与存储厂商的超额毛利率护城河。</p>
+        </div>
+<div class="debate-card">
+          <h4>超级智能演化路径：限制全自动 RSI 保留人类理解 vs. 加速 Agent 接管与底层代码重塑</h4>
+          <p><strong>观点 A：</strong>正方（@TheZvi 转述 OpenAI Kai Chen）：明确反对无人类评估的全自动递归自改进，将 RSI 团队更名为 Research Intelligence，宁可放慢进度也要防止人类“认知让渡”。</p>
+          <p><strong>观点 B：</strong>反方（@ibab / @martin_casado）：代理编码工具已在极短时间内生成超越 clang -O3 与 nvcc 的底层编译器，60 人初创公司已实现由 AI Agent 全面运转并直接管理人类员工。</p>
+        </div></section>
+  <section><h2>4. 值得关注的新信号</h2><ul class='signals-box'><li><strong>SuperSONIC 人形机器人零样本基础模型与 123 页报告开源</strong> <span class="mute">(Jim Fan (@DrJimFan))</span> — NVIDIA GEAR 实验室发布支持宇树 G1 与 Jetson Thor 的端到端全身控制+视觉前瞻模型，实现 171/176 爬楼与 97% 未知房间导航，并承诺全栈开源。 <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUQTe9MIue7splmoz486RncXX7eaLXIvbcHWvTU7lk2GULW6X8EwuZ2PM4HLtYUiVA94pfABBjkZOF-7mggAdYA07BnVS-zfUABLtZEf4a4sU98yWk6bz4LArDnsVPJhkZKvGIig9DoRt8LuFZ1-u63hhW73OL9nILjTNNOSPE-hh3HZG5k0LTDFVz1UD6TGd09jpDczw=" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>MITNC-1.0（MIT + No Claude）开源协议与 #DeClaude 运动</strong> <span class="mute">(Thomas Wolf (@Thom_Wolf) / Yann LeCun (@ylecun))</span> — 抗议 Anthropic 限制外部使用 Claude 做 LLM 预训练研究，开发者社区推出明确禁止 Anthropic 及其爬虫使用的开源许可。 <a href="https://officechai.com/ai/hugging-face-co-founder-thomas-wolf-moots-open-source-license-that-excludes-anthropic-employees-after-company-says-itll-restrict-ai-training-capabilities-for-users-in-new-models/" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>Anthropic 形式化验证语言 Rattle 与 River Pilot 生成的 Gödel 编译器</strong> <span class="mute">(Deedy Das (@deedydas) / Igor Babuschkin (@ibab))</span> — Rattle 实现 100ms 极速编译且验证直达 x86 字节码；受其启发，River Pilot 紧接着自动生成宣称击败 clang -O3 与 nvcc 的 Gödel 编译器。 <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJnTdNqYnJotFtVl2ODY1sOyJ47lV2u3mHl85Ne4-nKvxe-fiiBO6QhEkme_bqV9zkvbxhBlfpzhuMYXIOKfeIQcmLYhHS-DbLLnrs7BhojNGZ5Q05N8jZIYRatBT6zAr7FuZvPmx6NtpuWwZny0RkXjVqpIvRjVt1XTmLJ7QLsV2y16iu-oDc9xp9voNEWamrkQT4bCLRe8KGUeNr59tajQ==" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>SemiAnalysis InferenceX / AgentX 最新实测基准上线</strong> <span class="mute">(Dylan Patel (@dylan522p))</span> — 首次纳入 Google TPU7x 跑 GLM-5.2/DeepSeek V4.1 Flash 与 Nvidia Vera Rubin NVL72 跑 Qwen3.8 Flash Next 的真实系统效率数据。 <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHpDuJv_9hXkT9rVXb7q_iyViCt0A3cRqssIt9NHnRcldr7nTCE90Ebk2wzW3ZYNIYSI_lVFs8dX1mFVOlJcmLZJfzHEbvUWXFVEXPz2sT-uY4uZSiGWxBZYYQlGwpxy8HN6yNgSY1yC1ddDNYLBZNfPq7n_5K32dGkHQZVWCj3Flq0YBNSPD5uHQgDiPQ=" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>OpenAI《在超级智能时代保留人类理解》与 Research Intelligence 更名</strong> <span class="mute">(Zvi Mowshowitz (@TheZvi))</span> — OpenAI 对齐团队公开划定不追求脱离人类评估的闭环全自动 RSI，并将原 RSI 团队更名为 Research Intelligence。 <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNKNjnyj54dRG1XSRCOwXusOPKBkwM7fdNkm4vJd5XfAB7AAlpSwpVskDpSDMsHVWpLdv1SVsV31iAhyN3cf1oJIBY15hHauzfKMfjL2tHJb34rytG8PpvRpr9YfyVYOaRC9Zyn4nktnHY_mLxBRNNL-cxyxKgTi4=" target="_blank" rel="noopener">链接 ↗</a></li>
+<li><strong>斯坦福数字经济实验室 AI 暴露岗位初级招聘量化报告</strong> <span class="mute">(Erik Brynjolfsson (@erikbryn))</span> — 实证揭示在软件开发、会计等 AI 高暴露行业中，年轻员工初级岗位招聘增速已低于低暴露对照组约 19%。 <a href="https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEsFU4_GgRvmNT8jbblFvl3uydzxxcx8GhBI6TiQml5aa875BMd8yVl2uJ4jhr2a8NPP_hePVRTjq52L8Tr5QqzH1mdelwl5Yi3pgoZqMi6m5x-iJHE2mWW98Aw7EHYFgWGZES0PSjZ-Xzs4eV0B_z9tpsbmao=" target="_blank" rel="noopener">链接 ↗</a></li></ul></section>
+</main>
+<script>
+const q=document.getElementById('q'),btns=document.querySelectorAll('.toolbar button'),cards=document.querySelectorAll('.insight-card');
+let cat='ALL';
+function apply(){const term=q.value.trim().toLowerCase();cards.forEach(c=>{const okCat=cat==='ALL'||c.dataset.cat===cat;const okQ=!term||c.dataset.q.includes(term);c.style.display=(okCat&&okQ)?'':'none';});}
+q.addEventListener('input',apply);
+btns.forEach(b=>b.addEventListener('click',()=>{btns.forEach(x=>x.classList.remove('active'));b.classList.add('active');cat=b.dataset.f;apply();}));
+</script>
+</body>
+</html>
