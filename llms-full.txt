@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-21 | Dynamic Reports: 44 | Industry Baseline Volumes: 43
+Updated: 2026-12-21 | Dynamic Reports: 45 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### InvestCompass — InvestCompass 每日观点简报 · 2026-12-21
+- Date: 2026-12-21 | Type: 观点简报 | Chars: 11,745
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html
+- Summary: 核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…
+- Key Sections:
+  - 1. 今日核心议题聚类
+  - 数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级
+  - AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期
+  - 软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论
+  - 开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力
+  - 加密周期换挡与抗量子路线之争：告别代币投机，拥抱实用基建与渐进防护
+  - 2. 高价值独立观点精选
+  - 3. 反共识与观点分歧
 
 ### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-21
 - Date: 2026-12-21 | Type: Agent 雷达 | Chars: 30,757
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 周度价格走势折线图（以周为数据点）
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
-### InvestCompass — InvestCompass 每日观点简报 · 2026-12-20
-- Date: 2026-12-20 | Type: 观点简报 | Chars: 12,547
-- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html
-- Summary: 核心议题：#DeClaude 抵制潮与 AI 开源/开放科学之争；递归自改进（RSI）分化、AI 编译器与硬件周期审视；Agent 单位经济学、企业上下文护城河与初级就业冲击；物理 AI 零样本突破与加密金融基础设施演进。Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免）…
-- Key Sections:
-  - 1. 今日核心议题聚类
-  - #DeClaude 抵制潮与 AI 开源/开放科学之争
-  - 递归自改进（RSI）分化、AI 编译器与硬件周期审视
-  - Agent 单位经济学、企业上下文护城河与初级就业冲击
-  - 物理 AI 零样本突破与加密金融基础设施演进
-  - 2. 高价值独立观点精选
-  - 3. 反共识与观点分歧
-  - 4. 值得关注的新信号
-
 ### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-18
 - Date: 2026-12-18 | Type: 纳指归因 | Chars: 21,982
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 核心权重龙头近 1 月归因榜（按近似权重贡献排序）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-21] InvestCompass 每日观点简报 · 2026-12-21
+- Source: InvestCompass | Type: 观点简报 | Size: 79,971 B | Chars: 11,745
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html
+- Summary: 核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…
 
 ### [2026-12-21] AgentPulse 每日技术突破雷达 · 2026-12-21
 - Source: AgentPulse | Type: Agent 雷达 | Size: 232,388 B | Chars: 30,757

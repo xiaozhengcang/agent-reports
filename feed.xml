@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-21T02:27:28.615982Z</updated>
+  <updated>2026-12-21T02:32:00.762359Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-21</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md" title="Markdown 版本"/>
+    <updated>2026-12-21T02:32:00.762359Z</updated>
+    <published>2026-12-21T02:32:00.762359Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-21.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-21</title>
@@ -396,15 +406,5 @@
     <published>2026-12-07T03:55:52.742Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 6 日 08:00 至 12 月 7 日 08:00 重点：摩尔线程MTT S5000完成单体2万卡交付点亮；国科能源兰州一期投产下线588Ah电芯；印度石油IOCL批约12亿美元50万吨绿氨立项</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.html</id>
-    <title>全球产业突破预警 · 2026-12-06</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-06.md" title="Markdown 版本"/>
-    <updated>2026-12-06T05:27:47.499Z</updated>
-    <published>2026-12-06T05:27:47.499Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 5 日 08:00 至 12 月 6 日 08:00 重点：Rigetti获英850万镑108比特量子系统合同；ACME印度4h储能增68.88MWh商运；复宏汉霖HLX43首披II期海外数据</summary>
   </entry>
 </feed>
