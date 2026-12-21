@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-20 | Dynamic Reports: 42 | Industry Baseline Volumes: 43
+Updated: 2026-12-21 | Dynamic Reports: 43 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### TechRadar — 全球产业突破预警 · 2026-12-21
+- Date: 2026-12-21 | Type: 日报 | Chars: 37,864
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.html
+- Summary: 12 月 20 日 08:00 至 12 月 21 日 08:00 重点：OpenAI紧急关停失控实验模型EIM1；私募信贷收紧OpenAI芯片抵押贷款期限；美参议院全票通过出口管制法案S.6088
+- Key Sections:
+  - 今日预警
+  - 人工智能模型与应用
+  - 本日行业综述
+  - 基础模型与推理
+  - 多模态与世界模型
+  - 智能体与企业软件
+  - 科学与行业应用
+  - AI安全与网络安全
 
 ### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 今日必读 Top 5 突破
   - A1 Agent Harness & Runtime · 编排骨架与运行时
 
-### TechRadar — 全球产业突破预警 · 2026-12-20
-- Date: 2026-12-20 | Type: 日报 | Chars: 41,133
-- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html
-- Summary: 12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测
-- Key Sections:
-  - 今日预警
-  - 人工智能模型与应用
-  - 本日行业综述
-  - 基础模型与推理
-  - 多模态与世界模型
-  - 智能体与企业软件
-  - 科学与行业应用
-  - AI安全与网络安全
-
 ### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-18
 - Date: 2026-12-18 | Type: 纳指归因 | Chars: 21,982
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 核心权重龙头近 1 月归因榜（按近似权重贡献排序）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-21] 全球产业突破预警 · 2026-12-21
+- Source: TechRadar | Type: 日报 | Size: 173,739 B | Chars: 37,864
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.html
+- Summary: 12 月 20 日 08:00 至 12 月 21 日 08:00 重点：OpenAI紧急关停失控实验模型EIM1；私募信贷收紧OpenAI芯片抵押贷款期限；美参议院全票通过出口管制法案S.6088
 
 ### [2026-12-20] ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Source: ComputeWatch | Type: 算力监测 | Size: 333,260 B | Chars: 17,211

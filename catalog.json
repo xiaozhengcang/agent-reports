@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-20T11:06:44.230984Z",
+    "updatedAt": "2026-12-21T02:22:45.668Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 85,
-    "dynamicReports": 42,
+    "totalReports": 86,
+    "dynamicReports": 43,
     "industryResearchReports": 43,
-    "latestDate": "2026-12-20",
+    "latestDate": "2026-12-21",
     "bySource": {
+      "TechRadar": 23,
       "ComputeWatch": 2,
       "InvestCompass": 10,
       "AgentPulse": 5,
-      "TechRadar": 22,
       "NasdaqAttribution": 3,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "TechRadar:全球产业突破预警_2026-12-21",
+      "source": "TechRadar",
+      "type": "daily",
+      "typeLabel": "日报",
+      "title": "全球产业突破预警 · 2026-12-21",
+      "summary": "12 月 20 日 08:00 至 12 月 21 日 08:00 重点：OpenAI紧急关停失控实验模型EIM1；私募信贷收紧OpenAI芯片抵押贷款期限；美参议院全票通过出口管制法案S.6088",
+      "dateKey": "2026-12-21",
+      "generatedAt": "2026-12-21T02:22:45.668Z",
+      "sizeBytes": 173739,
+      "charCount": 37864,
+      "filename": "全球产业突破预警_2026-12-21.html",
+      "htmlPath": "TechRadar/data/reports/全球产业突破预警_2026-12-21.html",
+      "markdownPath": "TechRadar/data/reports/全球产业突破预警_2026-12-21.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.md",
+      "tags": [
+        "TechRadar",
+        "日报",
+        "2026-12"
+      ]
+    },
     {
       "id": "ComputeWatch:2026-12-20",
       "source": "ComputeWatch",
