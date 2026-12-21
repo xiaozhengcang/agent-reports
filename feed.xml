@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-21T02:32:00.762359Z</updated>
+  <updated>2026-12-21T23:16:11.039524Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-22</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.md" title="Markdown 版本"/>
+    <updated>2026-12-21T23:16:11.039524Z</updated>
+    <published>2026-12-21T23:16:11.039524Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理；AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解；算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考；跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒。Anthropic 发布 Opus/Sonnet 5.6…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html</id>
     <title>InvestCompass 每日观点简报 · 2026-12-21</title>
@@ -396,15 +406,5 @@
     <published>2026-12-07T04:50:54.072Z</published>
     <category term="TechRadar" label="周报"/>
     <summary type="text">11 月 30 日 08:00 至 12 月 7 日 08:00 重点：AWS开源万亿参数前沿推理模型Amazon Ergo；Marvell递交收购Lumentum 1150亿美元S-4文件；欧盟达成CBAM扩围临时协议新增417种下游产品</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.html</id>
-    <title>全球产业突破预警 · 2026-12-07</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-07.md" title="Markdown 版本"/>
-    <updated>2026-12-07T03:55:52.742Z</updated>
-    <published>2026-12-07T03:55:52.742Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 6 日 08:00 至 12 月 7 日 08:00 重点：摩尔线程MTT S5000完成单体2万卡交付点亮；国科能源兰州一期投产下线588Ah电芯；印度石油IOCL批约12亿美元50万吨绿氨立项</summary>
   </entry>
 </feed>

@@ -2,23 +2,23 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-21 | Dynamic Reports: 45 | Industry Baseline Volumes: 43
+Updated: 2026-12-22 | Dynamic Reports: 46 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
 
-### InvestCompass — InvestCompass 每日观点简报 · 2026-12-21
-- Date: 2026-12-21 | Type: 观点简报 | Chars: 11,745
-- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html
-- Summary: 核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…
+### InvestCompass — InvestCompass 每日观点简报 · 2026-12-22
+- Date: 2026-12-22 | Type: 观点简报 | Chars: 10,793
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html
+- Summary: 核心议题：前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理；AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解；算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考；跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒。Anthropic 发布 Opus/Sonnet 5.6…
 - Key Sections:
   - 1. 今日核心议题聚类
-  - 数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级
-  - AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期
-  - 软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论
-  - 开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力
-  - 加密周期换挡与抗量子路线之争：告别代币投机，拥抱实用基建与渐进防护
+  - 前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理
+  - AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解
+  - 算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考
+  - 跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒
+  - 普惠股权与可信基础设施：从投机退潮到零留存与抗量子基建
   - 2. 高价值独立观点精选
   - 3. 反共识与观点分歧
 
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 核心权重龙头近 1 月归因榜（按近似权重贡献排序）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-22] InvestCompass 每日观点简报 · 2026-12-22
+- Source: InvestCompass | Type: 观点简报 | Size: 83,969 B | Chars: 10,793
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html
+- Summary: 核心议题：前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理；AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解；算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考；跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒。Anthropic 发布 Opus/Sonnet 5.6…
 
 ### [2026-12-21] InvestCompass 每日观点简报 · 2026-12-21
 - Source: InvestCompass | Type: 观点简报 | Size: 79,971 B | Chars: 11,745

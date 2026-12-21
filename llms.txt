@@ -3,8 +3,8 @@
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
 - 站点主页：https://xiaozhengcang.github.io/agent-reports/
-- 最新报告日期：2026-12-21
-- 收录规模：共 88 份报告（动态追踪报告 45 份 + 全球产业深度基线研报 43 册）
+- 最新报告日期：2026-12-22
+- 收录规模：共 89 份报告（动态追踪报告 46 份 + 全球产业深度基线研报 43 册）
 - Agent 读取建议：每份报告均提供纯文本 **Markdown (`.md`)** 版本（体积更小、无 CSS/JS/SVG 噪声）与完整交互式 **HTML (`.html`)** 版本；程序化筛选请直接读取 `catalog.json`。
 
 ## Machine-Readable Interfaces
@@ -26,6 +26,7 @@
 
 ## Latest Dynamic Reports (Markdown Preferred for Agents)
 
+- [InvestCompass 每日观点简报 · 2026-12-22 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html): [InvestCompass / 观点简报 / 2026-12-22] 核心议题：前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理；AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解；算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考；跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒。Anthropic 发布 Opus/Sonnet 5.6…
 - [InvestCompass 每日观点简报 · 2026-12-21 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html): [InvestCompass / 观点简报 / 2026-12-21] 核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…
 - [AgentPulse 每日技术突破雷达 · 2026-12-21 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-21.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-21.html): [AgentPulse / Agent 雷达 / 2026-12-21] 今日背景导读：当 AI Agent 走向 7×24 小时托管，系统工程底座与确定性护栏正在接管舞台。核心脉络：运行时底座迈入硬核系统工程时代：毫秒级沙箱、生命周期休眠与零停顿 KV 恢复；把“裁决权”从大模型手里收回：确定性内核、权限解耦与代码图成高可靠标配；后训练与自演化双双升级：百万级环境规模化、Policy-Harness 博弈与…
 - [全球产业突破预警 · 2026-12-21 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-21.html): [TechRadar / 日报 / 2026-12-21] 12 月 20 日 08:00 至 12 月 21 日 08:00 重点：OpenAI紧急关停失控实验模型EIM1；私募信贷收紧OpenAI芯片抵押贷款期限；美参议院全票通过出口管制法案S.6088
@@ -50,7 +51,6 @@
 - [InvestCompass 每日观点简报 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.html): [InvestCompass / 观点简报 / 2026-12-16] 核心议题：AI 监管立法博弈：嵌入式独立审计（IVO）与联邦监管 vs 监管俘获；智能体工程拐点：实时桌面交互、多人协作架构与 Harness 护城河；推理经济学与软件估值重构：Token 暴跌 84% 下的 SaaS 生死辩；平台生态洗牌与加密协议防御升级：苹果“App 倒置”与 160-bit 抗量子基线。Anthropic 发布七…
 - [AgentPulse 每日技术突破雷达 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html): [AgentPulse / Agent 雷达 / 2026-12-16] 核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”
 - [全球产业突破预警 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.html): [TechRadar / 日报 / 2026-12-16] 12 月 15 日 08:00 至 12 月 16 日 08:00 重点：Cloudflare签86亿美元7年期AI与CPU算力协议；源杰科技斩获17.80亿元激光器芯片大单；美FCC批准Rocket Lab 80亿美元收购Iridium
-- [InvestCompass 每日观点简报 · 2026-12-15 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html): [InvestCompass / 观点简报 / 2026-12-15] 核心议题：Token 经济学与企业级 AI 商业模式重构；开源权重保卫战与 AI 安全“监管俘获”争议；算力债市承压与 AI“第二张资产负债表”；五强模型竞赛、评测冰山与后 iPhone 终端入口。从 P&L 利润表视角审视，AI 原生应用高达 20%–100%+ 的 COGS Token 成本与 R&D 编码 Agent 支出正重塑软…
 
 ## IndustryResearch Baseline Reports (15 Industries / 43 Volumes)
 
@@ -115,6 +115,7 @@
 
 ## Optional
 
+- [InvestCompass 每日观点简报 · 2026-12-15 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html): [InvestCompass / 2026-12-15] 核心议题：Token 经济学与企业级 AI 商业模式重构；开源权重保卫战与 AI 安全“监管俘获”争议；算力债市承压与 AI“第二张资产负债表”；五强模型竞赛、评测冰山与后 iPhone 终端入口。从 P&L 利润表视角审视，AI 原生应用高达 20%–100%+ 的 COGS Token 成本与 R&D 编码 Agent 支出正重塑软…
 - [全球产业突破预警 · 2026-12-15 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.html): [TechRadar / 2026-12-15] 12 月 14 日 08:00 至 12 月 15 日 08:00 重点：TeraWulf发52.5亿票据建AI园区；国行Apple智能上线接入阿里千问；羲禾科技科创板IPO定价88.7元募资28.87亿
 - [InvestCompass 每日观点简报 · 2026-12-14 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-14.html): [InvestCompass / 2026-12-14] 核心议题：AI 安全叙事与开源监管激辩：递归自改进隐忧 vs. “监管俘获”反击；Agentic 架构与软件范式跃迁：JIT 系统合成、无痛换模型与 NRR 压缩；中美欧大模型技术谱系互嵌与供应链管制暗战；资本市场大分化：超级 IPO 虹吸、鹰派加息与 AI 宏观阵痛期。Dario Amodei 在《60 Minutes》完整专访中披露…
 - [全球产业突破预警 · 2026-12-14 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html): [TechRadar / 2026-12-14] 12 月 13 日 08:00 至 12 月 14 日 08:00 重点：WhatsApp封禁第三方AI，英CMA介入；NemesIIS漏洞升级勒索爆发，CISA修补到期；韩国启动半导体集群申报最高供100%基建补贴
