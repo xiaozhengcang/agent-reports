@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-22T00:48:53.275051Z</updated>
+  <updated>2026-12-22T23:11:35.437629Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-23</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.md" title="Markdown 版本"/>
+    <updated>2026-12-22T23:11:35.437629Z</updated>
+    <published>2026-12-22T23:11:35.437629Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：软件奇点与 SaaS 采购重构：Agent 接管选型与安全摊销逆转；具身智能与空间世界模型爆发：400 台真机闭环与 3D 几何突破；前沿科研跃迁与安全双标风暴：自主发现算法、目标漂移与反垄断博弈；算力、电力与地缘“硅幕”：ARR 加速下的 TCO 重洗与稀土反制隐忧。Anthropic 研究员 Boris Cherny 宣布…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-22</title>
@@ -396,15 +406,5 @@
     <published>2026-12-11T03:47:13.160Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 10 日 08:00 至 12 月 11 日 08:00 重点：格芯获3亿CHIPS拨款扩PsiQuantum硅光合作；“能储一号”泰安350MW压气储能并网；欧议会环委会与成员国批准CBAM扩围至417种下游品</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.html</id>
-    <title>全球产业突破预警 · 2026-12-10</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-10.md" title="Markdown 版本"/>
-    <updated>2026-12-10T03:45:30.729Z</updated>
-    <published>2026-12-10T03:45:30.729Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 9 日 08:00 至 12 月 10 日 08:00 重点：博通FY26 Q4 AI芯片暴增245%至223亿美元；Broadwing获29亿美元融资并启动400MW碳捕集电厂；科伦博泰/默沙东芦康沙妥珠单抗一线TNBC登NEJM</summary>
   </entry>
 </feed>

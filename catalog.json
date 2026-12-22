@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-22T00:48:53.275051Z",
+    "updatedAt": "2026-12-22T23:11:35.437629Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 92,
-    "dynamicReports": 49,
+    "totalReports": 93,
+    "dynamicReports": 50,
     "industryResearchReports": 43,
-    "latestDate": "2026-12-22",
+    "latestDate": "2026-12-23",
     "bySource": {
+      "InvestCompass": 13,
       "AgentPulse": 7,
       "TechRadar": 24,
       "NasdaqAttribution": 4,
-      "InvestCompass": 12,
       "ComputeWatch": 2,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "InvestCompass:2026-12-23",
+      "source": "InvestCompass",
+      "type": "brief",
+      "typeLabel": "观点简报",
+      "title": "InvestCompass 每日观点简报 · 2026-12-23",
+      "summary": "核心议题：软件奇点与 SaaS 采购重构：Agent 接管选型与安全摊销逆转；具身智能与空间世界模型爆发：400 台真机闭环与 3D 几何突破；前沿科研跃迁与安全双标风暴：自主发现算法、目标漂移与反垄断博弈；算力、电力与地缘“硅幕”：ARR 加速下的 TCO 重洗与稀土反制隐忧。Anthropic 研究员 Boris Cherny 宣布…",
+      "dateKey": "2026-12-23",
+      "generatedAt": "2026-12-22T23:11:35.437629Z",
+      "sizeBytes": 108748,
+      "charCount": 14676,
+      "filename": "2026-12-23.html",
+      "htmlPath": "InvestCompass/reports/2026-12-23.html",
+      "markdownPath": "InvestCompass/reports/2026-12-23.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.md",
+      "tags": [
+        "InvestCompass",
+        "观点简报",
+        "2026-12"
+      ]
+    },
     {
       "id": "AgentPulse:2026-12-22",
       "source": "AgentPulse",
