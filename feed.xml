@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-22T00:13:56.601Z</updated>
+  <updated>2026-12-22T00:48:53.275051Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-22</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.md" title="Markdown 版本"/>
+    <updated>2026-12-22T00:48:53.275051Z</updated>
+    <published>2026-12-22T00:48:53.275051Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：当智能体从“会写代码”走向“多日自治、跨机群协同与自我演化”。核心脉络：前沿实验室进入“隐秘能力分化 + 严格契约 + 生态反扑”新周期；多智能体从“能并发”迈向“防依赖阻塞”与“防群体跑飞”；自演化与后训练摆脱“重型仿真依赖”：Harness 当老师、离线轨迹变 RL</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-22.html</id>
     <title>全球产业突破预警 · 2026-12-22</title>
@@ -396,15 +406,5 @@
     <published>2026-12-10T03:45:30.729Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 9 日 08:00 至 12 月 10 日 08:00 重点：博通FY26 Q4 AI芯片暴增245%至223亿美元；Broadwing获29亿美元融资并启动400MW碳捕集电厂；科伦博泰/默沙东芦康沙妥珠单抗一线TNBC登NEJM</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.html</id>
-    <title>全球产业突破预警 · 2026-12-09</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-09.md" title="Markdown 版本"/>
-    <updated>2026-12-09T03:51:51.699Z</updated>
-    <published>2026-12-09T03:51:51.699Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 8 日 08:00 至 12 月 9 日 08:00 重点：欧盟依DMA将AWS与Azure指定为云“守门人”；三星145亿美元全现金收购美AI液冷龙头Modexus；Oobli发酵法索马甜获FDA首张GRAS无异议函</summary>
   </entry>
 </feed>

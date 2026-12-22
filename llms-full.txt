@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-22 | Dynamic Reports: 48 | Industry Baseline Volumes: 43
+Updated: 2026-12-22 | Dynamic Reports: 49 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-22
+- Date: 2026-12-22 | Type: Agent 雷达 | Chars: 33,467
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.html
+- Summary: 今日背景导读：当智能体从“会写代码”走向“多日自治、跨机群协同与自我演化”。核心脉络：前沿实验室进入“隐秘能力分化 + 严格契约 + 生态反扑”新周期；多智能体从“能并发”迈向“防依赖阻塞”与“防群体跑飞”；自演化与后训练摆脱“重型仿真依赖”：Harness 当老师、离线轨迹变 RL
+- Key Sections:
+  - 今日背景导读：当智能体从“会写代码”走向“多日自治、跨机群协同与自我演化”
+  - 今日核心脉络 · Pulse Themes
+  - 前沿实验室进入“隐秘能力分化 + 严格契约 + 生态反扑”新周期
+  - 多智能体从“能并发”迈向“防依赖阻塞”与“防群体跑飞”
+  - 自演化与后训练摆脱“重型仿真依赖”：Harness 当老师、离线轨迹变 RL
+  - 真实生产检验戳破“温室幻觉”：记忆版本链与物理闭环防欺骗成为刚需
+  - 今日必读 Top 5 突破
+  - A1 Agent Harness & Runtime · 编排骨架与运行时
 
 ### TechRadar — 全球产业突破预警 · 2026-12-22
 - Date: 2026-12-22 | Type: 日报 | Chars: 45,752
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2. 高价值独立观点精选
   - 3. 反共识与观点分歧
 
-### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-21
-- Date: 2026-12-21 | Type: Agent 雷达 | Chars: 30,757
-- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-21.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-21.html
-- Summary: 今日背景导读：当 AI Agent 走向 7×24 小时托管，系统工程底座与确定性护栏正在接管舞台。核心脉络：运行时底座迈入硬核系统工程时代：毫秒级沙箱、生命周期休眠与零停顿 KV 恢复；把“裁决权”从大模型手里收回：确定性内核、权限解耦与代码图成高可靠标配；后训练与自演化双双升级：百万级环境规模化、Policy-Harness 博弈与…
-- Key Sections:
-  - 今日背景导读：当 AI Agent 走向 7×24 小时托管，系统工程底座与确定性护栏正在接管舞台
-  - 今日核心脉络 · Pulse Themes
-  - 运行时底座迈入硬核系统工程时代：毫秒级沙箱、生命周期休眠与零停顿 KV 恢复
-  - 把“裁决权”从大模型手里收回：确定性内核、权限解耦与代码图成高可靠标配
-  - 后训练与自演化双双升级：百万级环境规模化、Policy-Harness 博弈与自主后训练评测
-  - 长上下文与安全的反直觉真相：框架锁死胜过遗忘，衍生元数据成为新型泄露面
-  - 今日必读 Top 5 突破
-  - A1 Agent Harness & Runtime · 编排骨架与运行时
-
 ### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
 - Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-22] AgentPulse 每日技术突破雷达 · 2026-12-22
+- Source: AgentPulse | Type: Agent 雷达 | Size: 257,342 B | Chars: 33,467
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-22.html
+- Summary: 今日背景导读：当智能体从“会写代码”走向“多日自治、跨机群协同与自我演化”。核心脉络：前沿实验室进入“隐秘能力分化 + 严格契约 + 生态反扑”新周期；多智能体从“能并发”迈向“防依赖阻塞”与“防群体跑飞”；自演化与后训练摆脱“重型仿真依赖”：Harness 当老师、离线轨迹变 RL
 
 ### [2026-12-22] 全球产业突破预警 · 2026-12-22
 - Source: TechRadar | Type: 日报 | Size: 212,259 B | Chars: 45,752
