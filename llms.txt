@@ -4,7 +4,7 @@
 
 - 站点主页：https://xiaozhengcang.github.io/agent-reports/
 - 最新报告日期：2026-12-22
-- 收录规模：共 90 份报告（动态追踪报告 47 份 + 全球产业深度基线研报 43 册）
+- 收录规模：共 91 份报告（动态追踪报告 48 份 + 全球产业深度基线研报 43 册）
 - Agent 读取建议：每份报告均提供纯文本 **Markdown (`.md`)** 版本（体积更小、无 CSS/JS/SVG 噪声）与完整交互式 **HTML (`.html`)** 版本；程序化筛选请直接读取 `catalog.json`。
 
 ## Machine-Readable Interfaces
@@ -26,6 +26,7 @@
 
 ## Latest Dynamic Reports (Markdown Preferred for Agents)
 
+- [全球产业突破预警 · 2026-12-22 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-22.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-22.html): [TechRadar / 日报 / 2026-12-22] 12 月 21 日 08:00 至 12 月 22 日 08:00 重点：Corellia AI与Ipsen达成8.8亿ADC授权；Anthropic发Opus 5.6与Sonnet 5.6刷榜；星舰16飞成功发射并部署24颗V3卫星
 - [纳斯达克四层因子归因日报 · 2026-12-22 (Markdown)](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.html): [NasdaqAttribution / 纳指归因 / 2026-12-22] 截至 2026-12-21 ，纳斯达克综合指数收于 25,017.28 （2026 YTD +7.36 pp ），近期走势宽幅震荡（近 1 月 +4.66 pp ，近 1 周 +7.07 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.1% 分位）」…
 - [InvestCompass 每日观点简报 · 2026-12-22 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-22.html): [InvestCompass / 观点简报 / 2026-12-22] 核心议题：前沿实验室“收紧缰绳”：研究封锁、宪法 v2 与多智能体治理；AI 商业化深水区：结果分成、Agentic Harness 与 SaaS 护城河瓦解；算力金融化与物理约束：2.17 倍租赁账本下的折旧与电力大考；跨越“自主判断”拐点后的现实阻尼：长程工程与原子世界壁垒。Anthropic 发布 Opus/Sonnet 5.6…
 - [InvestCompass 每日观点简报 · 2026-12-21 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-21.html): [InvestCompass / 观点简报 / 2026-12-21] 核心议题：数学相变与前沿科研跃迁：AI 冲击千禧年难题与失控风险同步升级；AI 基建估值回调后的大分化：后峰值轮动 vs 算力复利长周期；软件商业模式大洗牌：Agent 取代品牌选型、自建吞噬 SaaS 与 Harness 消亡论；开源与主权 AI 保卫战：从 #DeClaude 伦理反噬到英国 10 亿英镑主权算力。OpenAI 公布…
@@ -50,7 +51,6 @@
 - [全球产业突破预警 · 2026-12-17 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html): [TechRadar / 日报 / 2026-12-17] 12 月 16 日 08:00 至 12 月 17 日 08:00 重点：Pi完成超15亿融资估值206亿并发π1；字节发Seed 2.2 Turbo并披露ARR超500亿；三星在美追加960亿美元建3座2nm以下厂
 - [纳斯达克四层因子归因日报 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html): [NasdaqAttribution / 纳指归因 / 2026-12-16] 截至 2026-12-14 ，纳斯达克综合指数收于 23,308.75 （2026 YTD +0.29 pp ），近期走势显著承压回撤（近 1 月 -8.46 pp ，近 1 周 -2.20 pp ）。宏观底色呈现 「高实际利率偏紧（99.3% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（9.1% 分位…
 - [InvestCompass 每日观点简报 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-16.html): [InvestCompass / 观点简报 / 2026-12-16] 核心议题：AI 监管立法博弈：嵌入式独立审计（IVO）与联邦监管 vs 监管俘获；智能体工程拐点：实时桌面交互、多人协作架构与 Harness 护城河；推理经济学与软件估值重构：Token 暴跌 84% 下的 SaaS 生死辩；平台生态洗牌与加密协议防御升级：苹果“App 倒置”与 160-bit 抗量子基线。Anthropic 发布七…
-- [AgentPulse 每日技术突破雷达 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html): [AgentPulse / Agent 雷达 / 2026-12-16] 核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”
 
 ## IndustryResearch Baseline Reports (15 Industries / 43 Volumes)
 
@@ -115,6 +115,7 @@
 
 ## Optional
 
+- [AgentPulse 每日技术突破雷达 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html): [AgentPulse / 2026-12-16] 核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”
 - [全球产业突破预警 · 2026-12-16 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-16.html): [TechRadar / 2026-12-16] 12 月 15 日 08:00 至 12 月 16 日 08:00 重点：Cloudflare签86亿美元7年期AI与CPU算力协议；源杰科技斩获17.80亿元激光器芯片大单；美FCC批准Rocket Lab 80亿美元收购Iridium
 - [InvestCompass 每日观点简报 · 2026-12-15 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-15.html): [InvestCompass / 2026-12-15] 核心议题：Token 经济学与企业级 AI 商业模式重构；开源权重保卫战与 AI 安全“监管俘获”争议；算力债市承压与 AI“第二张资产负债表”；五强模型竞赛、评测冰山与后 iPhone 终端入口。从 P&L 利润表视角审视，AI 原生应用高达 20%–100%+ 的 COGS Token 成本与 R&D 编码 Agent 支出正重塑软…
 - [全球产业突破预警 · 2026-12-15 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-15.html): [TechRadar / 2026-12-15] 12 月 14 日 08:00 至 12 月 15 日 08:00 重点：TeraWulf发52.5亿票据建AI园区；国行Apple智能上线接入阿里千问；羲禾科技科创板IPO定价88.7元募资28.87亿

@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-21T23:32:44.902381Z",
+    "updatedAt": "2026-12-22T00:13:56.601Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 90,
-    "dynamicReports": 47,
+    "totalReports": 91,
+    "dynamicReports": 48,
     "industryResearchReports": 43,
     "latestDate": "2026-12-22",
     "bySource": {
+      "TechRadar": 24,
       "NasdaqAttribution": 4,
       "InvestCompass": 12,
       "AgentPulse": 6,
-      "TechRadar": 23,
       "ComputeWatch": 2,
       "IndustryResearch": 43
     }
@@ -77,6 +77,28 @@
   ],
   "reports": [
     {
+      "id": "TechRadar:全球产业突破预警_2026-12-22",
+      "source": "TechRadar",
+      "type": "daily",
+      "typeLabel": "日报",
+      "title": "全球产业突破预警 · 2026-12-22",
+      "summary": "12 月 21 日 08:00 至 12 月 22 日 08:00 重点：Corellia AI与Ipsen达成8.8亿ADC授权；Anthropic发Opus 5.6与Sonnet 5.6刷榜；星舰16飞成功发射并部署24颗V3卫星",
+      "dateKey": "2026-12-22",
+      "generatedAt": "2026-12-22T00:13:56.601Z",
+      "sizeBytes": 212259,
+      "charCount": 45752,
+      "filename": "全球产业突破预警_2026-12-22.html",
+      "htmlPath": "TechRadar/data/reports/全球产业突破预警_2026-12-22.html",
+      "markdownPath": "TechRadar/data/reports/全球产业突破预警_2026-12-22.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-22.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-22.md",
+      "tags": [
+        "TechRadar",
+        "日报",
+        "2026-12"
+      ]
+    },
+    {
       "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-22",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
@@ -86,7 +108,7 @@
       "dateKey": "2026-12-22",
       "generatedAt": "2026-12-21T23:32:44.902381Z",
       "sizeBytes": 1919931,
-      "charCount": 21974,
+      "charCount": 21968,
       "filename": "纳斯达克因子归因_2026-12-22.html",
       "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-22.html",
       "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-22.md",
