@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-22T23:11:35.437629Z</updated>
+  <updated>2026-12-22T23:32:57.123079Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html</id>
+    <title>纳斯达克四层因子归因日报 · 2026-12-23</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.md" title="Markdown 版本"/>
+    <updated>2026-12-22T23:32:57.123079Z</updated>
+    <published>2026-12-22T23:32:57.123079Z</published>
+    <category term="NasdaqAttribution" label="纳指归因"/>
+    <summary type="text">截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（6.3% 分位）」…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.html</id>
     <title>InvestCompass 每日观点简报 · 2026-12-23</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T02:39:30.062126Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：AI 算力债务危机与“苦涩账单”：Scaling 经济学重构；Agent 经济下的 SaaS 重定价与 B2B 护城河转移；后量子密码危机（PQC）：Crypto 圈的“战时状态” vs 渐进派；Physical AI 与科学前沿：世界模型可解释性与隐性知识工程化。多位顶级投资人与创始人开始质疑单纯靠烧钱堆算力的 ROI：El…</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.html</id>
-    <title>全球产业突破预警 · 2026-12-11</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-11.md" title="Markdown 版本"/>
-    <updated>2026-12-11T03:47:13.160Z</updated>
-    <published>2026-12-11T03:47:13.160Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 10 日 08:00 至 12 月 11 日 08:00 重点：格芯获3亿CHIPS拨款扩PsiQuantum硅光合作；“能储一号”泰安350MW压气储能并网；欧议会环委会与成员国批准CBAM扩围至417种下游品</summary>
   </entry>
 </feed>
