@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-23T00:49:40.785399Z</updated>
+  <updated>2026-12-23T23:12:36.022329Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-24</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.md" title="Markdown 版本"/>
+    <updated>2026-12-23T23:12:36.022329Z</updated>
+    <published>2026-12-23T23:12:36.022329Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：美对华芯片出口管制升级与供应链反制隐忧；存储芯片结构性瓶颈、算力估值重估与底层架构演进；Agentic AI 经济重构：迈向 ROI Maxing 与执行数据壁垒；前沿安全临界焦虑、系统卡风险与联邦监管转向。美国国会仓促通过史上最严芯片管制法案 S. 6088（含 MATCH Act 对中国 343 台 DUVi 设备下达 1…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-23.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-23</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T02:39:30.062534Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：AI Capex 分化、企业吸收率与“真实 ARR”验证；Agentic 工程基础设施深化：沙盒评测、无头浏览器与分发独立；抗量子密码竞速与 AI 安全监管的路线博弈；一级市场范式重构：万亿 IPO 时代与跨界壁垒。云巨头 AI Capex 占营收比重已攀升至约 50% 并溢出至信贷市场融资，但企业端中位支出仍偏浅层、大企业…</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.html</id>
-    <title>全球产业突破预警 · 2026-12-12</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-12.md" title="Markdown 版本"/>
-    <updated>2026-12-12T03:44:49.177Z</updated>
-    <published>2026-12-12T03:44:49.177Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 11 日 08:00 至 12 月 12 日 08:00 重点：Soluna联手Applied签10.5亿算力租约；美国商务部对进口电池、储能系统及逆变器启动232调查；蒂森克虏伯获Repsol 150MW电解槽合同</summary>
   </entry>
 </feed>

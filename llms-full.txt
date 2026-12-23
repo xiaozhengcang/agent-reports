@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-23 | Dynamic Reports: 53 | Industry Baseline Volumes: 43
+Updated: 2026-12-24 | Dynamic Reports: 54 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### InvestCompass — InvestCompass 每日观点简报 · 2026-12-24
+- Date: 2026-12-24 | Type: 观点简报 | Chars: 14,826
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.html
+- Summary: 核心议题：美对华芯片出口管制升级与供应链反制隐忧；存储芯片结构性瓶颈、算力估值重估与底层架构演进；Agentic AI 经济重构：迈向 ROI Maxing 与执行数据壁垒；前沿安全临界焦虑、系统卡风险与联邦监管转向。美国国会仓促通过史上最严芯片管制法案 S. 6088（含 MATCH Act 对中国 343 台 DUVi 设备下达 1…
+- Key Sections:
+  - 1. 今日核心议题聚类
+  - 美对华芯片出口管制升级与供应链反制隐忧
+  - 存储芯片结构性瓶颈、算力估值重估与底层架构演进
+  - Agentic AI 经济重构：迈向 ROI Maxing 与执行数据壁垒
+  - 前沿安全临界焦虑、系统卡风险与联邦监管转向
+  - 物理硬科技突破与 Web 2.5 隐私合规金融基建
+  - 2. 高价值独立观点精选
+  - 3. 反共识与观点分歧
 
 ### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-23
 - Date: 2026-12-23 | Type: Agent 雷达 | Chars: 34,560
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 宏观与市场因子历史水位快照（无未来函数扩展分位）
   - 核心权重龙头近 1 月归因榜（按近似权重贡献排序）
 
-### InvestCompass — InvestCompass 每日观点简报 · 2026-12-23
-- Date: 2026-12-23 | Type: 观点简报 | Chars: 14,676
-- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-23.html
-- Summary: 核心议题：软件奇点与 SaaS 采购重构：Agent 接管选型与安全摊销逆转；具身智能与空间世界模型爆发：400 台真机闭环与 3D 几何突破；前沿科研跃迁与安全双标风暴：自主发现算法、目标漂移与反垄断博弈；算力、电力与地缘“硅幕”：ARR 加速下的 TCO 重洗与稀土反制隐忧。Anthropic 研究员 Boris Cherny 宣布…
-- Key Sections:
-  - 1. 今日核心议题聚类
-  - 软件奇点与 SaaS 采购重构：Agent 接管选型与安全摊销逆转
-  - 具身智能与空间世界模型爆发：400 台真机闭环与 3D 几何突破
-  - 前沿科研跃迁与安全双标风暴：自主发现算法、目标漂移与反垄断博弈
-  - 算力、电力与地缘“硅幕”：ARR 加速下的 TCO 重洗与稀土反制隐忧
-  - 社交图谱 Agent 与加密基建收敛：隐私账户抽象、链上过户与抗量子抢救
-  - 2. 高价值独立观点精选
-  - 3. 反共识与观点分歧
-
 ### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
 - Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-24] InvestCompass 每日观点简报 · 2026-12-24
+- Source: InvestCompass | Type: 观点简报 | Size: 104,395 B | Chars: 14,826
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.html
+- Summary: 核心议题：美对华芯片出口管制升级与供应链反制隐忧；存储芯片结构性瓶颈、算力估值重估与底层架构演进；Agentic AI 经济重构：迈向 ROI Maxing 与执行数据壁垒；前沿安全临界焦虑、系统卡风险与联邦监管转向。美国国会仓促通过史上最严芯片管制法案 S. 6088（含 MATCH Act 对中国 343 台 DUVi 设备下达 1…
 
 ### [2026-12-23] AgentPulse 每日技术突破雷达 · 2026-12-23
 - Source: AgentPulse | Type: Agent 雷达 | Size: 270,766 B | Chars: 34,560
