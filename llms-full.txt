@@ -38,12 +38,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - AI安全与网络安全
 
 ### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-24
-- Date: 2026-12-24 | Type: 纳指归因 | Chars: 20,598
+- Date: 2026-12-24 | Type: 纳指归因 | Chars: 20,590
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
 - Summary: 【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…
 - Key Sections:
-  - 纳斯达克因子归因自动解读报告（截至 2026-12-22）
+  - 美股多维结构与行业轮动归因日报（截至 2026-12-22）
   - 一、核心行情概览
   - 二、宏观环境历史水位诊断
   - 三、近 1 月驱动主线拆解（外部宏观 vs 内部结构）
@@ -97,7 +97,7 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
 - Summary: 12 月 23 日 08:00 至 12 月 24 日 08:00 重点：成都先导与辉瑞达成多靶点诱导邻近疗法合作；PANW拟5.5亿购Terra Security；商务部对两日资企非法出口镓罚款逾5.18亿
 
 ### [2026-12-24] 纳斯达克四层因子归因日报 · 2026-12-24
-- Source: NasdaqAttribution | Type: 纳指归因 | Size: 2,153,003 B | Chars: 20,598
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 2,153,042 B | Chars: 20,590
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
 - Summary: 【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…
