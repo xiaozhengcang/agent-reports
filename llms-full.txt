@@ -38,7 +38,7 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - AI安全与网络安全
 
 ### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-24
-- Date: 2026-12-24 | Type: 纳指归因 | Chars: 21,359
+- Date: 2026-12-24 | Type: 纳指归因 | Chars: 21,931
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
 - Summary: 截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.6% 分位）」…
@@ -97,7 +97,7 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
 - Summary: 12 月 23 日 08:00 至 12 月 24 日 08:00 重点：成都先导与辉瑞达成多靶点诱导邻近疗法合作；PANW拟5.5亿购Terra Security；商务部对两日资企非法出口镓罚款逾5.18亿
 
 ### [2026-12-24] 纳斯达克四层因子归因日报 · 2026-12-24
-- Source: NasdaqAttribution | Type: 纳指归因 | Size: 1,913,790 B | Chars: 21,359
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 1,916,303 B | Chars: 21,931
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
 - Summary: 截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.6% 分位）」…
