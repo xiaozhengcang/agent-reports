@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-24T23:17:29.844739Z",
+    "updatedAt": "2026-12-24T23:34:16.160688Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 101,
-    "dynamicReports": 58,
+    "totalReports": 102,
+    "dynamicReports": 59,
     "industryResearchReports": 43,
     "latestDate": "2026-12-25",
     "bySource": {
+      "NasdaqAttribution": 7,
       "InvestCompass": 15,
       "AgentPulse": 9,
       "TechRadar": 26,
-      "NasdaqAttribution": 6,
       "ComputeWatch": 2,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-25",
+      "source": "NasdaqAttribution",
+      "type": "nasdaq",
+      "typeLabel": "纳指归因",
+      "title": "纳斯达克四层因子归因日报 · 2026-12-25",
+      "summary": "【整体与因子归因格局（截点 2026-12-24 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 AI算力/半导体(SMH) 与 巨头集中度(QQQ-QQEW) ；龙头分化剧烈（ NVDA…",
+      "dateKey": "2026-12-25",
+      "generatedAt": "2026-12-24T23:34:16.160688Z",
+      "sizeBytes": 2200046,
+      "charCount": 30667,
+      "filename": "纳斯达克因子归因_2026-12-25.html",
+      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-25.html",
+      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-25.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.md",
+      "tags": [
+        "NasdaqAttribution",
+        "纳指归因",
+        "2026-12"
+      ]
+    },
     {
       "id": "InvestCompass:2026-12-25",
       "source": "InvestCompass",
