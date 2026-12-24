@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://xiaozhengcang.github.io/agent-reports/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -11,6 +11,12 @@
     <lastmod>2026-12-13</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html</loc>
@@ -51,7 +57,7 @@
   <url>
     <loc>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html</loc>
     <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
+    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
@@ -130,7 +136,7 @@
     <loc>https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html</loc>

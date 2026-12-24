@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-24T00:44:50.054843Z</updated>
+  <updated>2026-12-24T23:17:29.844739Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html</id>
+    <title>InvestCompass 每日观点简报 · 2026-12-25</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.md" title="Markdown 版本"/>
+    <updated>2026-12-24T23:17:29.844739Z</updated>
+    <published>2026-12-24T23:17:29.844739Z</published>
+    <category term="InvestCompass" label="观点简报"/>
+    <summary type="text">核心议题：Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核；AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”；算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力；2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣。随着代码生成成本趋近于零，工程重心全面转向自动化审查验…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-24</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T02:39:30.063846Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：AI 安全叙事与开源监管激辩：递归自改进隐忧 vs. “监管俘获”反击；Agentic 架构与软件范式跃迁：JIT 系统合成、无痛换模型与 NRR 压缩；中美欧大模型技术谱系互嵌与供应链管制暗战；资本市场大分化：超级 IPO 虹吸、鹰派加息与 AI 宏观阵痛期。Dario Amodei 在《60 Minutes》完整专访中披露…</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html</id>
-    <title>全球产业突破预警 · 2026-12-14</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-14.md" title="Markdown 版本"/>
-    <updated>2026-12-14T03:45:10.734Z</updated>
-    <published>2026-12-14T03:45:10.734Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 13 日 08:00 至 12 月 14 日 08:00 重点：WhatsApp封禁第三方AI，英CMA介入；NemesIIS漏洞升级勒索爆发，CISA修补到期；韩国启动半导体集群申报最高供100%基建补贴</summary>
   </entry>
 </feed>

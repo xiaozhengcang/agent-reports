@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-24T00:44:50.054843Z",
+    "updatedAt": "2026-12-24T23:17:29.844739Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 100,
-    "dynamicReports": 57,
+    "totalReports": 101,
+    "dynamicReports": 58,
     "industryResearchReports": 43,
-    "latestDate": "2026-12-24",
+    "latestDate": "2026-12-25",
     "bySource": {
+      "InvestCompass": 15,
       "AgentPulse": 9,
       "TechRadar": 26,
       "NasdaqAttribution": 6,
-      "InvestCompass": 14,
       "ComputeWatch": 2,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "InvestCompass:2026-12-25",
+      "source": "InvestCompass",
+      "type": "brief",
+      "typeLabel": "观点简报",
+      "title": "InvestCompass 每日观点简报 · 2026-12-25",
+      "summary": "核心议题：Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核；AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”；算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力；2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣。随着代码生成成本趋近于零，工程重心全面转向自动化审查验…",
+      "dateKey": "2026-12-25",
+      "generatedAt": "2026-12-24T23:17:29.844739Z",
+      "sizeBytes": 78410,
+      "charCount": 11251,
+      "filename": "2026-12-25.html",
+      "htmlPath": "InvestCompass/reports/2026-12-25.html",
+      "markdownPath": "InvestCompass/reports/2026-12-25.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.md",
+      "tags": [
+        "InvestCompass",
+        "观点简报",
+        "2026-12"
+      ]
+    },
     {
       "id": "AgentPulse:2026-12-24",
       "source": "AgentPulse",
@@ -130,7 +152,7 @@
       "dateKey": "2026-12-24",
       "generatedAt": "2026-12-23T23:33:40.208268Z",
       "sizeBytes": 2153042,
-      "charCount": 20590,
+      "charCount": 20595,
       "filename": "纳斯达克因子归因_2026-12-24.html",
       "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-24.html",
       "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-24.md",
