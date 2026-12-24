@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-24T00:15:39.686Z</updated>
+  <updated>2026-12-24T00:44:50.054843Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-24</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.md" title="Markdown 版本"/>
+    <updated>2026-12-24T00:44:50.054843Z</updated>
+    <published>2026-12-24T00:44:50.054843Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：当 Agent 集群开始“自组官僚”，安全熔断、低延迟全双工与结构化演化成为新主线。核心脉络：安全护栏从纸面口号走向“失控熔断”与外部红队独立审计；自演化与后训练进入精细化深水区：用结构化对照替代盲目堆长 CoT；全双工实时交互与端边协同破壁，打破回合制冻结与算力内存墙</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-24.html</id>
     <title>全球产业突破预警 · 2026-12-24</title>
@@ -396,15 +406,5 @@
     <published>2026-12-14T03:45:10.734Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 13 日 08:00 至 12 月 14 日 08:00 重点：WhatsApp封禁第三方AI，英CMA介入；NemesIIS漏洞升级勒索爆发，CISA修补到期；韩国启动半导体集群申报最高供100%基建补贴</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.html</id>
-    <title>InvestCompass 每日观点简报 · 2026-12-13</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-13.md" title="Markdown 版本"/>
-    <updated>2026-12-17T02:39:30.063174Z</updated>
-    <published>2026-12-17T02:39:30.063174Z</published>
-    <category term="InvestCompass" label="观点简报"/>
-    <summary type="text">核心议题：前沿模型经济学重塑：3–6 个月商业寿命、单任务效率与动态路由降本；AI 算力基础设施大分化：电力与电工瓶颈、Neocloud 信贷收紧与芯片估值重构；开源 AI 监管拉锯战：TRACE 法案、闭源安全外溢与“评估感知”风险；Agent 范式外溢：App 倒置、超越 Vibe Coding 与企业级实盘落地。随着 GPT-6…</summary>
   </entry>
 </feed>

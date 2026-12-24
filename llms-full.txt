@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-24 | Dynamic Reports: 56 | Industry Baseline Volumes: 43
+Updated: 2026-12-24 | Dynamic Reports: 57 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-24
+- Date: 2026-12-24 | Type: Agent 雷达 | Chars: 31,795
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html
+- Summary: 今日背景导读：当 Agent 集群开始“自组官僚”，安全熔断、低延迟全双工与结构化演化成为新主线。核心脉络：安全护栏从纸面口号走向“失控熔断”与外部红队独立审计；自演化与后训练进入精细化深水区：用结构化对照替代盲目堆长 CoT；全双工实时交互与端边协同破壁，打破回合制冻结与算力内存墙
+- Key Sections:
+  - 今日背景导读：当 Agent 集群开始“自组官僚”，安全熔断、低延迟全双工与结构化演化成为新主线
+  - 今日核心脉络 · Pulse Themes
+  - 安全护栏从纸面口号走向“失控熔断”与外部红队独立审计
+  - 自演化与后训练进入精细化深水区：用结构化对照替代盲目堆长 CoT
+  - 全双工实时交互与端边协同破壁，打破回合制冻结与算力内存墙
+  - 真实世界物理约束与低精度量化评测，正在戳破“温室高分”泡沫
+  - 今日必读 Top 5 突破
+  - A1 Agent Harness & Runtime · 编排骨架与运行时
 
 ### TechRadar — 全球产业突破预警 · 2026-12-24
 - Date: 2026-12-24 | Type: 日报 | Chars: 48,005
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2. 高价值独立观点精选
   - 3. 反共识与观点分歧
 
-### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-23
-- Date: 2026-12-23 | Type: Agent 雷达 | Chars: 34,560
-- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-23.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-23.html
-- Summary: 今日背景导读：AI 研发自动化过半之后，行业正同时迈入“自演化深水区”与“供应链防御战”。核心脉络：前沿研发迈过“AI 主导执行”拐点，实验室开启主动“限速”与内生安全边界隔离；编排与群体架构走出“单线串行与中心保姆”，走向异步推测执行与去中心化自组织；Agent 安全防线全面前移：从防提示词本身转向拦截技能供应链、IDE 分支滞后与运…
-- Key Sections:
-  - 今日背景导读：AI 研发自动化过半之后，行业正同时迈入“自演化深水区”与“供应链防御战”
-  - 今日核心脉络 · Pulse Themes
-  - 前沿研发迈过“AI 主导执行”拐点，实验室开启主动“限速”与内生安全边界隔离
-  - 编排与群体架构走出“单线串行与中心保姆”，走向异步推测执行与去中心化自组织
-  - Agent 安全防线全面前移：从防提示词本身转向拦截技能供应链、IDE 分支滞后与运行时工具边界
-  - 真实物理时钟与严格负样本审计，正在戳破“温室测试”与“虚假多样”的指标泡沫
-  - 今日必读 Top 5 突破
-  - A1 Agent Harness & Runtime · 编排骨架与运行时
-
 ### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
 - Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-24] AgentPulse 每日技术突破雷达 · 2026-12-24
+- Source: AgentPulse | Type: Agent 雷达 | Size: 262,695 B | Chars: 31,795
+- Markdown: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html
+- Summary: 今日背景导读：当 Agent 集群开始“自组官僚”，安全熔断、低延迟全双工与结构化演化成为新主线。核心脉络：安全护栏从纸面口号走向“失控熔断”与外部红队独立审计；自演化与后训练进入精细化深水区：用结构化对照替代盲目堆长 CoT；全双工实时交互与端边协同破壁，打破回合制冻结与算力内存墙
 
 ### [2026-12-24] 全球产业突破预警 · 2026-12-24
 - Source: TechRadar | Type: 日报 | Size: 217,907 B | Chars: 48,005
