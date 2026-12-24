@@ -38,10 +38,10 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - AI安全与网络安全
 
 ### NasdaqAttribution — 纳斯达克四层因子归因日报 · 2026-12-24
-- Date: 2026-12-24 | Type: 纳指归因 | Chars: 27,467
+- Date: 2026-12-24 | Type: 纳指归因 | Chars: 20,598
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
-- Summary: 截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.6% 分位）」…
+- Summary: 【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…
 - Key Sections:
   - 纳斯达克因子归因自动解读报告（截至 2026-12-22）
   - 一、核心行情概览
@@ -50,7 +50,7 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 四、核心权重龙头下钻（Layer 3）
   - 五、极端异动日与模型健康度
   - 宏观与市场因子历史水位快照（无未来函数扩展分位）
-  - 标普 500 × 纳斯达克多维结构三周期量化快照（7 大维度）
+  - 标普 500 × 纳斯达克多维结构视觉面板（图表看数据 · 文字看结论）
 
 ### InvestCompass — InvestCompass 每日观点简报 · 2026-12-24
 - Date: 2026-12-24 | Type: 观点简报 | Chars: 14,826
@@ -97,10 +97,10 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
 - Summary: 12 月 23 日 08:00 至 12 月 24 日 08:00 重点：成都先导与辉瑞达成多靶点诱导邻近疗法合作；PANW拟5.5亿购Terra Security；商务部对两日资企非法出口镓罚款逾5.18亿
 
 ### [2026-12-24] 纳斯达克四层因子归因日报 · 2026-12-24
-- Source: NasdaqAttribution | Type: 纳指归因 | Size: 2,003,271 B | Chars: 27,467
+- Source: NasdaqAttribution | Type: 纳指归因 | Size: 2,153,003 B | Chars: 20,598
 - Markdown: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md
 - HTML: https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html
-- Summary: 截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.6% 分位）」…
+- Summary: 【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…
 
 ### [2026-12-24] InvestCompass 每日观点简报 · 2026-12-24
 - Source: InvestCompass | Type: 观点简报 | Size: 104,395 B | Chars: 14,826
