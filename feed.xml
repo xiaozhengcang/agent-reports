@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="zh-CN">
   <id>https://xiaozhengcang.github.io/agent-reports/</id>
   <title>Agents 研究报告目录</title>
-  <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
+  <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
   <updated>2026-12-25T00:50:06.474068Z</updated>
@@ -28,13 +28,13 @@
     <summary type="text">12 月 24 日 08:00 至 12 月 25 日 08:00 重点：腾讯开源220B模型Hy4.1 Flash；自变量开源具身框架XR-Harness；特朗普表态将签S.6088且中美延休战</summary>
   </entry>
   <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-25</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.md" title="Markdown 版本"/>
-    <updated>2026-12-24T23:34:16.160688Z</updated>
-    <published>2026-12-24T23:34:16.160688Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-25.html</id>
+    <title>美股日报 · 2026-12-25</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-25.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-25.md" title="Markdown 版本"/>
+    <updated>2026-12-24T23:34:20.015797Z</updated>
+    <published>2026-12-24T23:34:20.015797Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
     <summary type="text">【整体与因子归因格局（截点 2026-12-24 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 AI算力/半导体(SMH) 与 巨头集中度(QQQ-QQEW) ；龙头分化剧烈（ NVDA…</summary>
   </entry>
   <entry>
@@ -46,6 +46,16 @@
     <published>2026-12-24T23:17:29.844739Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核；AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”；算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力；2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣。随着代码生成成本趋近于零，工程重心全面转向自动化审查验…</summary>
+  </entry>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-24.html</id>
+    <title>美股日报 · 2026-12-24</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-24.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-24.md" title="Markdown 版本"/>
+    <updated>2026-12-24T12:46:19.098934Z</updated>
+    <published>2026-12-24T12:46:19.098934Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
+    <summary type="text">【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…</summary>
   </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html</id>
@@ -66,16 +76,6 @@
     <published>2026-12-24T00:15:39.686Z</published>
     <category term="TechRadar" label="日报"/>
     <summary type="text">12 月 23 日 08:00 至 12 月 24 日 08:00 重点：成都先导与辉瑞达成多靶点诱导邻近疗法合作；PANW拟5.5亿购Terra Security；商务部对两日资企非法出口镓罚款逾5.18亿</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-24</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md" title="Markdown 版本"/>
-    <updated>2026-12-23T23:33:40.208268Z</updated>
-    <published>2026-12-23T23:33:40.208268Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
-    <summary type="text">【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…</summary>
   </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-24.html</id>
@@ -108,13 +108,13 @@
     <summary type="text">12 月 22 日 08:00 至 12 月 23 日 08:00 重点：月之暗面发布Kimi K3.2 Flash并适配国产芯片；METR驻点Anthropic实测：85%攻击首轮绕过监控；源杰科技再获24.6亿元光芯片大单三单合计近60亿</summary>
   </entry>
   <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-23</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.md" title="Markdown 版本"/>
-    <updated>2026-12-22T23:32:57.123079Z</updated>
-    <published>2026-12-22T23:32:57.123079Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-23.html</id>
+    <title>美股日报 · 2026-12-23</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-23.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-23.md" title="Markdown 版本"/>
+    <updated>2026-12-22T23:33:06.726354Z</updated>
+    <published>2026-12-22T23:33:06.726354Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
     <summary type="text">截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（6.3% 分位）」…</summary>
   </entry>
   <entry>
@@ -148,13 +148,13 @@
     <summary type="text">12 月 21 日 08:00 至 12 月 22 日 08:00 重点：Corellia AI与Ipsen达成8.8亿ADC授权；Anthropic发Opus 5.6与Sonnet 5.6刷榜；星舰16飞成功发射并部署24颗V3卫星</summary>
   </entry>
   <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-22</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.md" title="Markdown 版本"/>
-    <updated>2026-12-21T23:32:44.902381Z</updated>
-    <published>2026-12-21T23:32:44.902381Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-22.html</id>
+    <title>美股日报 · 2026-12-22</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-22.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-22.md" title="Markdown 版本"/>
+    <updated>2026-12-21T23:32:54.844674Z</updated>
+    <published>2026-12-21T23:32:54.844674Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
     <summary type="text">截至 2026-12-21 ，纳斯达克综合指数收于 25,017.28 （2026 YTD +7.36 pp ），近期走势宽幅震荡（近 1 月 +4.66 pp ，近 1 周 +7.07 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.1% 分位）」…</summary>
   </entry>
   <entry>
@@ -288,6 +288,16 @@
     <summary type="text">核心议题：任务级算力经济学与 SaaS 资本大轮动；多模型软件工厂 vs. 上下文图谱协作者；Nvidia“产业银行”化、算力租赁与 2028 存储隐忧；开源权重保卫战、反垄断封堵与州级训练禁令。名义 Token 单价正掩盖高达 11 倍的“单任务成本”剪刀差，企业选型重心已从 API 牌价转向任务完成效率；资本市场则上演剧烈分化，应用…</summary>
   </entry>
   <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-18.html</id>
+    <title>美股日报 · 2026-12-18</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-18.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-18.md" title="Markdown 版本"/>
+    <updated>2026-12-20T08:47:12.867579Z</updated>
+    <published>2026-12-20T08:47:12.867579Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
+    <summary type="text">截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
+  </entry>
+  <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-18</title>
     <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html"/>
@@ -308,16 +318,6 @@
     <summary type="text">12 月 17 日 08:00 至 12 月 18 日 08:00 重点：Mistral开源Mistral 5双模型；美光Q1营收636亿美元毛利率87%；Wolfspeed与美光签6亿SiC合作</summary>
   </entry>
   <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-18</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md" title="Markdown 版本"/>
-    <updated>2026-12-17T23:34:10.393249Z</updated>
-    <published>2026-12-17T23:34:10.393249Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
-    <summary type="text">截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
-  </entry>
-  <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.html</id>
     <title>InvestCompass 每日观点简报 · 2026-12-18</title>
     <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-18.html"/>
@@ -328,6 +328,16 @@
     <summary type="text">核心议题：智能体平台保卫战与非人类中心软件架构；评测体系失真、Trajectory 审计与工程基建成熟；电网瓶颈、芯片下行周期与硬科技逆向布局；公链抗量子时间表与密码学架构路线之争。随着企业内部 Agent 数量远超人类员工，平台巨头正收紧第三方访问通道（如 Meta 封杀 WhatsApp 上的 Instinct、Google 限制外…</summary>
   </entry>
   <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-17.html</id>
+    <title>美股日报 · 2026-12-17</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-17.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-17.md" title="Markdown 版本"/>
+    <updated>2026-12-20T08:47:12.944438Z</updated>
+    <published>2026-12-20T08:47:12.944438Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
+    <summary type="text">截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
+  </entry>
+  <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-17</title>
     <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-17.html"/>
@@ -336,16 +346,6 @@
     <published>2026-12-17T04:19:08.091779Z</published>
     <category term="AgentPulse" label="Agent 雷达"/>
     <summary type="text">今日背景导读：当 AI 智能体从“单兵聊天”迈向“万人协作与自主进化”。核心脉络：单前向“决策模型”崛起：用零输出概率分布取代慢速且易受注入的自回归审批；多 Agent 规模化迈入深水区：团队加速定律与“审批官僚摩擦”同时浮出水面；Coding Agent 竞合重构：独立插件承压并购，能力边界向安全红队与黑盒 QA 拓展</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-17</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.md" title="Markdown 版本"/>
-    <updated>2026-12-17T02:39:30.071796Z</updated>
-    <published>2026-12-17T02:39:30.071796Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
-    <summary type="text">截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…</summary>
   </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html</id>
@@ -368,13 +368,13 @@
     <summary type="text">12 月 16 日 08:00 至 12 月 17 日 08:00 重点：Pi完成超15亿融资估值206亿并发π1；字节发Seed 2.2 Turbo并披露ARR超500亿；三星在美追加960亿美元建3座2nm以下厂</summary>
   </entry>
   <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html</id>
-    <title>纳斯达克四层因子归因日报 · 2026-12-16</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.md" title="Markdown 版本"/>
-    <updated>2026-12-17T02:39:30.069612Z</updated>
-    <published>2026-12-17T02:39:30.069612Z</published>
-    <category term="NasdaqAttribution" label="纳指归因"/>
+    <id>https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-16.html</id>
+    <title>美股日报 · 2026-12-16</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-16.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-16.md" title="Markdown 版本"/>
+    <updated>2026-12-20T08:47:13.022314Z</updated>
+    <published>2026-12-20T08:47:13.022314Z</published>
+    <category term="NasdaqAttribution" label="美股日报"/>
     <summary type="text">截至 2026-12-14 ，纳斯达克综合指数收于 23,308.75 （2026 YTD +0.29 pp ），近期走势显著承压回撤（近 1 月 -8.46 pp ，近 1 周 -2.20 pp ）。宏观底色呈现 「高实际利率偏紧（99.3% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（9.1% 分位…</summary>
   </entry>
   <entry>

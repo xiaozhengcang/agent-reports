@@ -3,7 +3,7 @@
   "site": {
     "name": "Agents 研究报告目录",
     "title": "Agents · 研究报告统一目录 | 全球产业、AI Agent 与算力研究情报",
-    "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 纳斯达克四层因子归因日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
+    "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
     "updatedAt": "2026-12-25T00:50:06.474068Z",
@@ -69,9 +69,9 @@
     },
     {
       "id": "NasdaqAttribution",
-      "name": "NasdaqAttribution · 纳斯达克四层因子归因日报",
+      "name": "NasdaqAttribution · 美股日报",
       "cadence": "交易日更新",
-      "description": "融合 FRED 宏观流动性与美股结构/龙头数据，构建「宏观水位 × 外部归因 × 内部赛道 × 核心龙头」四层纳斯达克因子归因诊断。",
+      "description": "融合标普 500 与纳斯达克多维结构、GICS 行业与核心主题轮动、FRED 宏观流动性水位及核心权重龙头数据的美股每日深度报告。",
       "dir": "NasdaqAttribution/reports"
     }
   ],
@@ -121,24 +121,24 @@
       ]
     },
     {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-25",
+      "id": "NasdaqAttribution:美股日报_2026-12-25",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-25",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-25",
       "summary": "【整体与因子归因格局（截点 2026-12-24 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 AI算力/半导体(SMH) 与 巨头集中度(QQQ-QQEW) ；龙头分化剧烈（ NVDA…",
       "dateKey": "2026-12-25",
-      "generatedAt": "2026-12-24T23:34:16.160688Z",
-      "sizeBytes": 2200046,
-      "charCount": 30672,
-      "filename": "纳斯达克因子归因_2026-12-25.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-25.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-25.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.md",
+      "generatedAt": "2026-12-24T23:34:20.015797Z",
+      "sizeBytes": 2199611,
+      "charCount": 30651,
+      "filename": "美股日报_2026-12-25.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-25.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-25.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-25.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-25.md",
       "tags": [
         "NasdaqAttribution",
-        "纳指归因",
+        "美股日报",
         "2026-12"
       ]
     },
@@ -161,6 +161,28 @@
       "tags": [
         "InvestCompass",
         "观点简报",
+        "2026-12"
+      ]
+    },
+    {
+      "id": "NasdaqAttribution:美股日报_2026-12-24",
+      "source": "NasdaqAttribution",
+      "type": "nasdaq",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-24",
+      "summary": "【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…",
+      "dateKey": "2026-12-24",
+      "generatedAt": "2026-12-24T12:46:19.098934Z",
+      "sizeBytes": 2152607,
+      "charCount": 20574,
+      "filename": "美股日报_2026-12-24.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-24.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-24.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-24.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-24.md",
+      "tags": [
+        "NasdaqAttribution",
+        "美股日报",
         "2026-12"
       ]
     },
@@ -205,28 +227,6 @@
       "tags": [
         "TechRadar",
         "日报",
-        "2026-12"
-      ]
-    },
-    {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-24",
-      "source": "NasdaqAttribution",
-      "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-24",
-      "summary": "【整体与因子归因格局（截点 2026-12-22 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 巨头集中度(QQQ-QQEW) 与 AI算力/半导体(SMH) ；龙头分化剧烈（ MSFT…",
-      "dateKey": "2026-12-24",
-      "generatedAt": "2026-12-23T23:33:40.208268Z",
-      "sizeBytes": 2153042,
-      "charCount": 20595,
-      "filename": "纳斯达克因子归因_2026-12-24.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-24.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-24.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-24.md",
-      "tags": [
-        "NasdaqAttribution",
-        "纳指归因",
         "2026-12"
       ]
     },
@@ -297,24 +297,24 @@
       ]
     },
     {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-23",
+      "id": "NasdaqAttribution:美股日报_2026-12-23",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-23",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-23",
       "summary": "截至 2026-12-22 ，纳斯达克综合指数收于 24,745.98 （2026 YTD +6.27 pp ），近期走势强势上行（近 1 月 +8.99 pp ，近 1 周 +6.86 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（6.3% 分位）」…",
       "dateKey": "2026-12-23",
-      "generatedAt": "2026-12-22T23:32:57.123079Z",
-      "sizeBytes": 1917023,
-      "charCount": 21309,
-      "filename": "纳斯达克因子归因_2026-12-23.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-23.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-23.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-23.md",
+      "generatedAt": "2026-12-22T23:33:06.726354Z",
+      "sizeBytes": 1916590,
+      "charCount": 21288,
+      "filename": "美股日报_2026-12-23.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-23.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-23.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-23.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-23.md",
       "tags": [
         "NasdaqAttribution",
-        "纳指归因",
+        "美股日报",
         "2026-12"
       ]
     },
@@ -385,24 +385,24 @@
       ]
     },
     {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-22",
+      "id": "NasdaqAttribution:美股日报_2026-12-22",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-22",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-22",
       "summary": "截至 2026-12-21 ，纳斯达克综合指数收于 25,017.28 （2026 YTD +7.36 pp ），近期走势宽幅震荡（近 1 月 +4.66 pp ，近 1 周 +7.07 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.1% 分位）+ 全市场信用利差仍松（7.1% 分位）」…",
       "dateKey": "2026-12-22",
-      "generatedAt": "2026-12-21T23:32:44.902381Z",
-      "sizeBytes": 1919931,
-      "charCount": 21968,
-      "filename": "纳斯达克因子归因_2026-12-22.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-22.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-22.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-22.md",
+      "generatedAt": "2026-12-21T23:32:54.844674Z",
+      "sizeBytes": 1919498,
+      "charCount": 21947,
+      "filename": "美股日报_2026-12-22.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-22.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-22.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-22.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-22.md",
       "tags": [
         "NasdaqAttribution",
-        "纳指归因",
+        "美股日报",
         "2026-12"
       ]
     },
@@ -693,6 +693,28 @@
       ]
     },
     {
+      "id": "NasdaqAttribution:美股日报_2026-12-18",
+      "source": "NasdaqAttribution",
+      "type": "nasdaq",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-18",
+      "summary": "截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…",
+      "dateKey": "2026-12-18",
+      "generatedAt": "2026-12-20T08:47:12.867579Z",
+      "sizeBytes": 1919103,
+      "charCount": 21961,
+      "filename": "美股日报_2026-12-18.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-18.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-18.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-18.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-18.md",
+      "tags": [
+        "NasdaqAttribution",
+        "美股日报",
+        "2026-12"
+      ]
+    },
+    {
       "id": "AgentPulse:2026-12-18",
       "source": "AgentPulse",
       "type": "pulse",
@@ -737,28 +759,6 @@
       ]
     },
     {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-18",
-      "source": "NasdaqAttribution",
-      "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-18",
-      "summary": "截至 2026-12-17 ，纳斯达克综合指数收于 24,420.18 （2026 YTD +4.94 pp ），近期走势宽幅震荡（近 1 月 +0.38 pp ，近 1 周 +4.55 pp ）。宏观底色呈现 「高实际利率偏紧（99.6% 历史分位）+ 实体经济韧性（WEI 64.0% 分位）+ 全市场信用利差仍松（10.6% 分位）…",
-      "dateKey": "2026-12-18",
-      "generatedAt": "2026-12-17T23:34:10.393249Z",
-      "sizeBytes": 1919536,
-      "charCount": 21982,
-      "filename": "纳斯达克因子归因_2026-12-18.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-18.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-18.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-18.md",
-      "tags": [
-        "NasdaqAttribution",
-        "纳指归因",
-        "2026-12"
-      ]
-    },
-    {
       "id": "InvestCompass:2026-12-18",
       "source": "InvestCompass",
       "type": "brief",
@@ -781,6 +781,28 @@
       ]
     },
     {
+      "id": "NasdaqAttribution:美股日报_2026-12-17",
+      "source": "NasdaqAttribution",
+      "type": "nasdaq",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-17",
+      "summary": "截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…",
+      "dateKey": "2026-12-17",
+      "generatedAt": "2026-12-20T08:47:12.944438Z",
+      "sizeBytes": 1976825,
+      "charCount": 21326,
+      "filename": "美股日报_2026-12-17.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-17.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-17.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-17.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-17.md",
+      "tags": [
+        "NasdaqAttribution",
+        "美股日报",
+        "2026-12"
+      ]
+    },
+    {
       "id": "AgentPulse:2026-12-17",
       "source": "AgentPulse",
       "type": "pulse",
@@ -799,28 +821,6 @@
       "tags": [
         "AgentPulse",
         "Agent 雷达",
-        "2026-12"
-      ]
-    },
-    {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-17",
-      "source": "NasdaqAttribution",
-      "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-17",
-      "summary": "截至 2026-12-16 ，纳斯达克综合指数收于 23,448.50 （2026 YTD +0.88 pp ），近期走势宽幅震荡（近 1 月 -4.43 pp ，近 1 周 -2.59 pp ）。宏观底色呈现 「高实际利率偏紧（99.5% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（10.6% 分位）…",
-      "dateKey": "2026-12-17",
-      "generatedAt": "2026-12-17T02:39:30.071796Z",
-      "sizeBytes": 1977258,
-      "charCount": 21347,
-      "filename": "纳斯达克因子归因_2026-12-17.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-17.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-17.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-17.md",
-      "tags": [
-        "NasdaqAttribution",
-        "纳指归因",
         "2026-12"
       ]
     },
@@ -869,24 +869,24 @@
       ]
     },
     {
-      "id": "NasdaqAttribution:纳斯达克因子归因_2026-12-16",
+      "id": "NasdaqAttribution:美股日报_2026-12-16",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
-      "typeLabel": "纳指归因",
-      "title": "纳斯达克四层因子归因日报 · 2026-12-16",
+      "typeLabel": "美股日报",
+      "title": "美股日报 · 2026-12-16",
       "summary": "截至 2026-12-14 ，纳斯达克综合指数收于 23,308.75 （2026 YTD +0.29 pp ），近期走势显著承压回撤（近 1 月 -8.46 pp ，近 1 周 -2.20 pp ）。宏观底色呈现 「高实际利率偏紧（99.3% 历史分位）+ 实体经济韧性（WEI 85.1% 分位）+ 全市场信用利差仍松（9.1% 分位…",
       "dateKey": "2026-12-16",
-      "generatedAt": "2026-12-17T02:39:30.069612Z",
-      "sizeBytes": 1975983,
-      "charCount": 21368,
-      "filename": "纳斯达克因子归因_2026-12-16.html",
-      "htmlPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-16.html",
-      "markdownPath": "NasdaqAttribution/reports/纳斯达克因子归因_2026-12-16.md",
-      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.html",
-      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-16.md",
+      "generatedAt": "2026-12-20T08:47:13.022314Z",
+      "sizeBytes": 1975550,
+      "charCount": 21347,
+      "filename": "美股日报_2026-12-16.html",
+      "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-16.html",
+      "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-16.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-16.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-16.md",
       "tags": [
         "NasdaqAttribution",
-        "纳指归因",
+        "美股日报",
         "2026-12"
       ]
     },
