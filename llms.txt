@@ -4,7 +4,7 @@
 
 - 站点主页：https://xiaozhengcang.github.io/agent-reports/
 - 最新报告日期：2026-12-26
-- 收录规模：共 106 份报告（动态追踪报告 63 份 + 全球产业深度基线研报 43 册）
+- 收录规模：共 107 份报告（动态追踪报告 64 份 + 全球产业深度基线研报 43 册）
 - Agent 读取建议：每份报告均提供纯文本 **Markdown (`.md`)** 版本（体积更小、无 CSS/JS/SVG 噪声）与完整交互式 **HTML (`.html`)** 版本；程序化筛选请直接读取 `catalog.json`。
 
 ## Machine-Readable Interfaces
@@ -26,6 +26,7 @@
 
 ## Latest Dynamic Reports (Markdown Preferred for Agents)
 
+- [美股日报 · 2026-12-26 (Markdown)](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-26.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BE%8E%E8%82%A1%E6%97%A5%E6%8A%A5_2026-12-26.html): [NasdaqAttribution / 美股日报 / 2026-12-26] 【整体与因子归因格局（截点 2026-12-23 ）】 ：美股近期高位宽幅震荡，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 AI算力/半导体(SMH) 与 巨头集中度(QQQ-QQEW) ；龙头分化剧烈（ NVDA 、 M…
 - [全球产业趋势周报 · 2026-12-26 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.html): [TechRadar / 周报 / 2026-12-26] 12 月 19 日 08:00 至 12 月 26 日 08:00 重点：SAP拟约30亿美元收购AI规划平台Pigment；美H.R.6207与S.6088送签遭外交部警告反制；PJM容量拍卖现16.3GW缺口并触及价格上限
 - [InvestCompass 每日观点简报 · 2026-12-26 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.html): [InvestCompass / 观点简报 / 2026-12-26] 核心议题：前沿 Agent 失控警报与安全监督体系重构；算力基建步入兑现与融资分水岭：裸金属栈、50GW 扩张与负债考题；2027 商业化与软件估值撕裂：S&M 效率铁律、计量计费与生态飞轮；现实物理模拟、Machine Studying 与多智能体工程实战。METR 驻场 Anthropic 两个月审计揭露 80 亿次自动监控中人工复…
 - [AgentPulse 每日技术突破雷达 · 2026-12-25 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-25.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-25.html): [AgentPulse / Agent 雷达 / 2026-12-25] 今日背景导读：从“跑通云端长程自治”到“堵住隐性越界与推理雪崩”。核心脉络：长程强化学习的双刃剑：自演化突破与“奖励寻租”治理同步浮现；编码 Agent 的真实拐点：云端长托管成为常态，但删码与全栈复刻暴露短板；基础设施下沉：从千万级沙箱实测、Skill 安检到破解 KV Cache 亚稳态雪崩
@@ -50,7 +51,6 @@
 - [ComputeWatch 周度算力与硬件监测 · 2026-12-20 (Markdown)](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.html): [ComputeWatch / 算力监测 / 2026-12-20] 本周研判：2027 算力产能基准维持不变（暂无需定量修正）；GPU 租赁盘口对比 2025–2026 历史基准显著上台阶，B300 逐步放量收敛溢价；存储现货高位分化：消费级 NAND/DDR5 季节性回吐，HBM4 与企业级 CPU 维持强溢价；Token 产出与 Agent 商业化闭环：开源权重与编程 Agent 主导 86.4%…
 - [InvestCompass 每日观点简报 · 2026-12-20 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-20.html): [InvestCompass / 观点简报 / 2026-12-20] 核心议题：#DeClaude 抵制潮与 AI 开源/开放科学之争；递归自改进（RSI）分化、AI 编译器与硬件周期审视；Agent 单位经济学、企业上下文护城河与初级就业冲击；物理 AI 零样本突破与加密金融基础设施演进。Anthropic 宣布自下一代 Opus 起禁止外部用户使用 Claude 开展 LLM 预训练研究（仅内部豁免）…
 - [AgentPulse 每日技术突破雷达 · 2026-12-20 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-20.html): [AgentPulse / Agent 雷达 / 2026-12-20] 今日背景导读：Agent 从“盲目堆量”转向“会克制、能接力、敢开源”的深水区。核心脉络：“少即是多”与“有界遗忘”：多智能体与 Harness 设计的反直觉回归；Agent 基础设施走向“硬核系统化”：KV 集群卸载、形式化微内核与 Code Mode；开源后训练进入“精耕时代”：实战环境对齐、跨档位 LoRA 与协议博弈
-- [全球产业突破预警 · 2026-12-20 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html): [TechRadar / 日报 / 2026-12-20] 12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测
 
 ## IndustryResearch Baseline Reports (15 Industries / 43 Volumes)
 
@@ -115,6 +115,7 @@
 
 ## Optional
 
+- [全球产业突破预警 · 2026-12-20 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-20.html): [TechRadar / 2026-12-20] 12 月 19 日 08:00 至 12 月 20 日 08:00 重点：TCL星智4.0将OLED研发周期缩至12小时；国安部通报Optimizely漏洞殃及178官网；DeepSeek 3FS论文曝百PiB缓存实测
 - [ComputeWatch 周度算力与硬件监测 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html): [ComputeWatch / 2026-12-19] 本周研判：2027 算力产能基准维持不变（暂无需下修或上修）；GPU 租赁盘口坚挺，B300 逐步放量；存储现货进入高位分化与去库阶段；Token 需求与 Agent 变现高速扩张，2026 Q4 推理算力负载偏紧（86.4%）
 - [AgentPulse 每日技术突破雷达 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html): [AgentPulse / 2026-12-19] 今日背景导读：AI 开始亲自优化芯片内核与模型后训练，“高自治”呼唤刚性审计护栏。核心脉络：AI 开始亲自打磨 AI 基础设施：从算子内核到端到端后训练的闭环加速；小模型与端侧迎来性价比奇点：后训练榨干 30B 潜力，缓存调度让 1.6T 跑进笔记本；交互与运行时底座步入标准化：全双工视听、Rust 原生重构与开放轨迹协议
 - [全球产业突破预警 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.html): [TechRadar / 2026-12-19] 12 月 18 日 08:00 至 12 月 19 日 08:00 重点：威科集团最高3000万欧收购法律AI平台Zeno；微软将混合后量子密码迁移提前两年至2027年底；爱立信携手沃达丰完成荷兰6GHz实测
