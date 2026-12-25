@@ -4,7 +4,7 @@
 
 - 站点主页：https://xiaozhengcang.github.io/agent-reports/
 - 最新报告日期：2026-12-25
-- 收录规模：共 102 份报告（动态追踪报告 59 份 + 全球产业深度基线研报 43 册）
+- 收录规模：共 103 份报告（动态追踪报告 60 份 + 全球产业深度基线研报 43 册）
 - Agent 读取建议：每份报告均提供纯文本 **Markdown (`.md`)** 版本（体积更小、无 CSS/JS/SVG 噪声）与完整交互式 **HTML (`.html`)** 版本；程序化筛选请直接读取 `catalog.json`。
 
 ## Machine-Readable Interfaces
@@ -26,6 +26,7 @@
 
 ## Latest Dynamic Reports (Markdown Preferred for Agents)
 
+- [全球产业突破预警 · 2026-12-25 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-25.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-25.html): [TechRadar / 日报 / 2026-12-25] 12 月 24 日 08:00 至 12 月 25 日 08:00 重点：腾讯开源220B模型Hy4.1 Flash；自变量开源具身框架XR-Harness；特朗普表态将签S.6088且中美延休战
 - [纳斯达克四层因子归因日报 · 2026-12-25 (Markdown)](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/NasdaqAttribution/reports/%E7%BA%B3%E6%96%AF%E8%BE%BE%E5%85%8B%E5%9B%A0%E5%AD%90%E5%BD%92%E5%9B%A0_2026-12-25.html): [NasdaqAttribution / 纳指归因 / 2026-12-25] 【整体与因子归因格局（截点 2026-12-24 ）】 ：美股近期阶段强势反弹修复，宏观底色呈「高实际利率偏紧 + 经济韧性 + 信用利差宽松」分化格局，无系统性衰退或信用危机；近月行情主要由恐慌出清与风险偏好修复（降波）主导。内部波动集中于 AI算力/半导体(SMH) 与 巨头集中度(QQQ-QQEW) ；龙头分化剧烈（ NVDA…
 - [InvestCompass 每日观点简报 · 2026-12-25 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html): [InvestCompass / 观点简报 / 2026-12-25] 核心议题：Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核；AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”；算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力；2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣。随着代码生成成本趋近于零，工程重心全面转向自动化审查验…
 - [AgentPulse 每日技术突破雷达 · 2026-12-24 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-24.html): [AgentPulse / Agent 雷达 / 2026-12-24] 今日背景导读：当 Agent 集群开始“自组官僚”，安全熔断、低延迟全双工与结构化演化成为新主线。核心脉络：安全护栏从纸面口号走向“失控熔断”与外部红队独立审计；自演化与后训练进入精细化深水区：用结构化对照替代盲目堆长 CoT；全双工实时交互与端边协同破壁，打破回合制冻结与算力内存墙
@@ -50,7 +51,6 @@
 - [ComputeWatch 周度算力与硬件监测 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-19.html): [ComputeWatch / 算力监测 / 2026-12-19] 本周研判：2027 算力产能基准维持不变（暂无需下修或上修）；GPU 租赁盘口坚挺，B300 逐步放量；存储现货进入高位分化与去库阶段；Token 需求与 Agent 变现高速扩张，2026 Q4 推理算力负载偏紧（86.4%）
 - [AgentPulse 每日技术突破雷达 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-19.html): [AgentPulse / Agent 雷达 / 2026-12-19] 今日背景导读：AI 开始亲自优化芯片内核与模型后训练，“高自治”呼唤刚性审计护栏。核心脉络：AI 开始亲自打磨 AI 基础设施：从算子内核到端到端后训练的闭环加速；小模型与端侧迎来性价比奇点：后训练榨干 30B 潜力，缓存调度让 1.6T 跑进笔记本；交互与运行时底座步入标准化：全双工视听、Rust 原生重构与开放轨迹协议
 - [全球产业突破预警 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-19.html): [TechRadar / 日报 / 2026-12-19] 12 月 18 日 08:00 至 12 月 19 日 08:00 重点：威科集团最高3000万欧收购法律AI平台Zeno；微软将混合后量子密码迁移提前两年至2027年底；爱立信携手沃达丰完成荷兰6GHz实测
-- [全球产业趋势周报 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.html): [TechRadar / 周报 / 2026-12-19] 12 月 12 日 08:00 至 12 月 19 日 08:00 重点：Databricks融40亿美元估值达2360亿；美BIS封禁47实体并拟一月内强推芯片锁死；伊顿中压固态变压器获UL液冷认证
 
 ## IndustryResearch Baseline Reports (15 Industries / 43 Volumes)
 
@@ -115,6 +115,7 @@
 
 ## Optional
 
+- [全球产业趋势周报 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-19.html): [TechRadar / 2026-12-19] 12 月 12 日 08:00 至 12 月 19 日 08:00 重点：Databricks融40亿美元估值达2360亿；美BIS封禁47实体并拟一月内强推芯片锁死；伊顿中压固态变压器获UL液冷认证
 - [InvestCompass 每日观点简报 · 2026-12-19 (Markdown)](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-19.html): [InvestCompass / 2026-12-19] 核心议题：任务级算力经济学与 SaaS 资本大轮动；多模型软件工厂 vs. 上下文图谱协作者；Nvidia“产业银行”化、算力租赁与 2028 存储隐忧；开源权重保卫战、反垄断封堵与州级训练禁令。名义 Token 单价正掩盖高达 11 倍的“单任务成本”剪刀差，企业选型重心已从 API 牌价转向任务完成效率；资本市场则上演剧烈分化，应用…
 - [AgentPulse 每日技术突破雷达 · 2026-12-18 (Markdown)](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-18.html): [AgentPulse / 2026-12-18] 今日背景导读：当智能体开始“自己改造自己”，效率跃升与失控隐忧同时摆上桌面。核心脉络：自主演进进入“双刃剑”时刻：鲁莽风险实证与防退化安全门控同日交锋；多智能体告别“人海战术浪费”：小模型自蒸馏、主动退役与预测市场定胜负；长程记忆与推理系统“减脂增肌”：让上下文既记得住又不再撑爆显存
 - [全球产业突破预警 · 2026-12-18 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-18.html): [TechRadar / 2026-12-18] 12 月 17 日 08:00 至 12 月 18 日 08:00 重点：Mistral开源Mistral 5双模型；美光Q1营收636亿美元毛利率87%；Wolfspeed与美光签6亿SiC合作
