@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-26 | Dynamic Reports: 62 | Industry Baseline Volumes: 43
+Updated: 2026-12-26 | Dynamic Reports: 63 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### TechRadar — 全球产业趋势周报 · 2026-12-26
+- Date: 2026-12-26 | Type: 周报 | Chars: 144,880
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.html
+- Summary: 12 月 19 日 08:00 至 12 月 26 日 08:00 重点：SAP拟约30亿美元收购AI规划平台Pigment；美H.R.6207与S.6088送签遭外交部警告反制；PJM容量拍卖现16.3GW缺口并触及价格上限
+- Key Sections:
+  - 本周判断变化
+  - 人工智能模型与应用
+  - 本周行业综述
+  - 基础模型与推理
+  - 多模态与世界模型
+  - 智能体与企业软件
+  - 科学与行业应用
+  - AI安全与网络安全
 
 ### InvestCompass — InvestCompass 每日观点简报 · 2026-12-26
 - Date: 2026-12-26 | Type: 观点简报 | Chars: 8,795
@@ -36,21 +51,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 记忆与持续学习告别“黑盒硬塞”，走向程序化编译、专用写入与无回放防遗忘
   - 今日必读 Top 5 突破
   - A1 Agent Harness & Runtime · 编排骨架与运行时
-
-### TechRadar — 全球产业突破预警 · 2026-12-25
-- Date: 2026-12-25 | Type: 日报 | Chars: 42,875
-- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-25.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-25.html
-- Summary: 12 月 24 日 08:00 至 12 月 25 日 08:00 重点：腾讯开源220B模型Hy4.1 Flash；自变量开源具身框架XR-Harness；特朗普表态将签S.6088且中美延休战
-- Key Sections:
-  - 今日预警
-  - 人工智能模型与应用
-  - 本日行业综述
-  - 基础模型与推理
-  - 多模态与世界模型
-  - 智能体与企业软件
-  - 科学与行业应用
-  - AI安全与网络安全
 
 ### NasdaqAttribution — 美股日报 · 2026-12-25
 - Date: 2026-12-25 | Type: 美股日报 | Chars: 30,651
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-26] 全球产业趋势周报 · 2026-12-26
+- Source: TechRadar | Type: 周报 | Size: 643,136 B | Chars: 144,880
+- Markdown: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.html
+- Summary: 12 月 19 日 08:00 至 12 月 26 日 08:00 重点：SAP拟约30亿美元收购AI规划平台Pigment；美H.R.6207与S.6088送签遭外交部警告反制；PJM容量拍卖现16.3GW缺口并触及价格上限
 
 ### [2026-12-26] InvestCompass 每日观点简报 · 2026-12-26
 - Source: InvestCompass | Type: 观点简报 | Size: 63,027 B | Chars: 8,795

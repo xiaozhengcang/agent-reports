@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-25T23:13:38.504066Z</updated>
+  <updated>2026-12-25T23:21:57.239Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.html</id>
+    <title>全球产业趋势周报 · 2026-12-26</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E8%B6%8B%E5%8A%BF%E5%91%A8%E6%8A%A5_2026-12-26.md" title="Markdown 版本"/>
+    <updated>2026-12-25T23:21:57.239Z</updated>
+    <published>2026-12-25T23:21:57.239Z</published>
+    <category term="TechRadar" label="周报"/>
+    <summary type="text">12 月 19 日 08:00 至 12 月 26 日 08:00 重点：SAP拟约30亿美元收购AI规划平台Pigment；美H.R.6207与S.6088送签遭外交部警告反制；PJM容量拍卖现16.3GW缺口并触及价格上限</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.html</id>
     <title>InvestCompass 每日观点简报 · 2026-12-26</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T02:39:30.064924Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：AI 监管立法博弈：嵌入式独立审计（IVO）与联邦监管 vs 监管俘获；智能体工程拐点：实时桌面交互、多人协作架构与 Harness 护城河；推理经济学与软件估值重构：Token 暴跌 84% 下的 SaaS 生死辩；平台生态洗牌与加密协议防御升级：苹果“App 倒置”与 160-bit 抗量子基线。Anthropic 发布七…</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html</id>
-    <title>AgentPulse 每日技术突破雷达 · 2026-12-16</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-16.md" title="Markdown 版本"/>
-    <updated>2026-12-17T02:39:30.039864Z</updated>
-    <published>2026-12-17T02:39:30.039864Z</published>
-    <category term="AgentPulse" label="Agent 雷达"/>
-    <summary type="text">核心脉络：Computer-Use 与 Coding Agent 全面迈向“实时流 + 事件驱动异步唤醒”；RSI 进入“技术路线分化 + 实验室红线明晰”双轨期；Harness 与 Memory 从“榜单刷分”转向“形式化可靠性与生产审计”</summary>
   </entry>
 </feed>
