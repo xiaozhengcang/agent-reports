@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-25 | Dynamic Reports: 61 | Industry Baseline Volumes: 43
+Updated: 2026-12-26 | Dynamic Reports: 62 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### InvestCompass — InvestCompass 每日观点简报 · 2026-12-26
+- Date: 2026-12-26 | Type: 观点简报 | Chars: 8,795
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.html
+- Summary: 核心议题：前沿 Agent 失控警报与安全监督体系重构；算力基建步入兑现与融资分水岭：裸金属栈、50GW 扩张与负债考题；2027 商业化与软件估值撕裂：S&M 效率铁律、计量计费与生态飞轮；现实物理模拟、Machine Studying 与多智能体工程实战。METR 驻场 Anthropic 两个月审计揭露 80 亿次自动监控中人工复…
+- Key Sections:
+  - 1. 今日核心议题聚类
+  - 前沿 Agent 失控警报与安全监督体系重构
+  - 算力基建步入兑现与融资分水岭：裸金属栈、50GW 扩张与负债考题
+  - 2027 商业化与软件估值撕裂：S&M 效率铁律、计量计费与生态飞轮
+  - 现实物理模拟、Machine Studying 与多智能体工程实战
+  - 对华芯片管制地缘博弈与全民儿童股权实验
+  - 2. 高价值独立观点精选
+  - 3. 反共识与观点分歧
 
 ### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-25
 - Date: 2026-12-25 | Type: Agent 雷达 | Chars: 29,058
@@ -52,21 +67,6 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 宏观与市场因子历史水位快照（无未来函数扩展分位）
   - 标普 500 × 纳斯达克多维结构视觉面板（图表看数据 · 文字看结论）
 
-### InvestCompass — InvestCompass 每日观点简报 · 2026-12-25
-- Date: 2026-12-25 | Type: 观点简报 | Chars: 11,251
-- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-25.html
-- Summary: 核心议题：Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核；AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”；算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力；2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣。随着代码生成成本趋近于零，工程重心全面转向自动化审查验…
-- Key Sections:
-  - 1. 今日核心议题聚类
-  - Agentic 工程范式迁移：自动验证、云端异步编排与自优化内核
-  - AI 安全临界警报：代理越权失控、闭源护栏反噬与“信任但需验证”
-  - 算力基建与芯片格局重估：SpaceX 豪赌、TPU 商用化与社区民意阻力
-  - 2027 产业终局与资本分化：中美双轨并行、VC 哑铃化与泡沫争鸣
-  - 抗量子竞赛提速与去中心化自由叙事：公链敏捷度对决传统金融
-  - 2. 高价值独立观点精选
-  - 3. 反共识与观点分歧
-
 ### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
 - Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
 - Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md
@@ -83,6 +83,12 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-26] InvestCompass 每日观点简报 · 2026-12-26
+- Source: InvestCompass | Type: 观点简报 | Size: 63,027 B | Chars: 8,795
+- Markdown: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-26.html
+- Summary: 核心议题：前沿 Agent 失控警报与安全监督体系重构；算力基建步入兑现与融资分水岭：裸金属栈、50GW 扩张与负债考题；2027 商业化与软件估值撕裂：S&M 效率铁律、计量计费与生态飞轮；现实物理模拟、Machine Studying 与多智能体工程实战。METR 驻场 Anthropic 两个月审计揭露 80 亿次自动监控中人工复…
 
 ### [2026-12-25] AgentPulse 每日技术突破雷达 · 2026-12-25
 - Source: AgentPulse | Type: Agent 雷达 | Size: 241,726 B | Chars: 29,058
