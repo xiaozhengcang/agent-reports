@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-26T00:13:58.916Z",
+  "updatedAt": "2026-12-26T09:09:18.678Z",
   "byDirection": {
     "s0::基础模型与推理": [
+      {
+        "id": "E629d175ed6b7",
+        "title": "Anthropic占Q3全球LLM营收45.6%",
+        "summary": "据媒体援引Counterpoint Research《Q3 2026 Global LLM Adoption and Revenue Snapshot》报告，Anthropic在2026年Q3拿下全球LLM市场45.6%的营收份额（Q1为29.3%），反超OpenAI的26.8%。Anthropic月活为3.12亿，不足OpenAI（13亿）的四分之一。（据媒体报道，尚待机构报告原件核实）",
+        "details": "Anthropic单月活月均变现（ARPU）达18.16美元，约为OpenAI的7倍，由企业级与API付费拉动；按份额推算Anthropic单季营收约170亿美元（接近报道的168亿美元），隐含全球LLM单季总营收约370亿美元。",
+        "impact": "印证基线判断中「单位经济性与企业变现效率」取代单纯C端用户规模成为核心分水岭；但OpenAI仍握有逾4倍流量入口，后续关注企业级定价战对毛利率的挤压。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://memeburn.com/anthropic-llm-revenue-share/",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "基础模型与推理",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "Ecca3d02e00b1",
+        "title": "软银搁置SB Energy上市且CDS创17年新高",
+        "summary": "据彭博社报道，受美国AI基础设施进一步融资前景遭质疑影响，软银集团（9984.T）已暂停旗下AI数据中心业务SB Energy的IPO计划，该公司股价周五下跌2.5%。该项目关联软银与OpenAI总额5000亿美元级的美国AI基建计划。（据媒体报道，尚待公司公告核实）",
+        "details": "此前彭博12月6日报道指出，因担忧OpenAI年化收入增速放缓至约500亿美元且新一轮200亿美元融资推进受阻，软银5年期信用违约互换（CDS）升至约585 bps，创2009年8月以来新高。",
+        "impact": "与基线「私募信贷收紧芯片抵押贷期限」形成共振，直接触发「资本开支与融资环境预警」信号：算力重资产扩建正从权益驱动转向信用利差定价约束，波及Stargate供应链。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "基础模型与推理",
+        "signalTag": "falsifier_risk"
+      },
+      {
+        "id": "E6c91276d6e25",
+        "title": "字节跳动前AI模型负责人吴永辉离职返美",
+        "summary": "据The Information、南华早报及澎湃新闻等多家媒体报道，字节跳动前AI模型负责人吴永辉已离开公司并回到美国。距CEO梁汝波亲自接管其原领导的Seed基础研究团队仅两周余，字节跳动尚未对此正式置评。（据媒体报道，尚待公司官方回应）",
+        "details": "吴永辉曾在Google任职近17年、担任Google DeepMind研究副总裁并参与Gemini研发，2025年2月加入字节跳动主导Seed基础模型研究；此次据称因个人及家庭原因离职返美。",
+        "impact": "基线外高层人事变动：Seed正承载字节多模态、世界模型及ARR超500亿元的商业化主航道，核心研究掌门人更迭及CEO直管标志着中国前沿实验室从探索期加速转向产品与商业化压实期。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://thenextweb.com/news/wu-yonghui-leaves-bytedance-seed-ai-google-deepmind",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "基础模型与推理",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "E93e670b262b3",
+        "title": "我国1245款生成式AI备案，渗透率破80%",
+        "summary": "据IT之家转引CNNIC发布的第58次《中国互联网络发展状况统计报告》显示，截至2026年10月，我国累计已有1245款生成式人工智能服务完成备案、955款生成式人工智能应用或功能完成登记；重点行业AI整体渗透率已突破80%。",
+        "details": "报告同时指出截至2026年9月我国生成式AI用户达7.11亿人（普及率50.6%）；供给侧超两千款备案及登记服务的落地表明国内监管框架已由试点审核转入常态化规模扩容阶段。",
+        "impact": "为国产大模型私有化与行业商用提供合规供给侧量化标尺；在渗透率跨过80%后，下一步核验重点不再是备案数量，而是政企与垂直行业的复购率、客单价及毛利水平。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.sina.com.cn/tech/digi/2026-12-23/doc-inkfcpni6655765.shtml",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "基础模型与推理",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "Edb2bc039aa93",
         "title": "Frontier Model Forum扩容至8家成准监管核心",
@@ -242,6 +298,20 @@
     ],
     "s0::多模态与世界模型": [
       {
+        "id": "E42ee90451089",
+        "title": "arXiv披露两项具身世界模型新架构",
+        "summary": "arXiv同日发布两篇具身世界模型预印本：Motion World Models（MWMs）面向语言条件机器人控制，联合预测未来RGB帧、稠密像素运动与相对深度；SplatWorlds（arXiv:2612.40948）则利用3D高斯溅射世界模型扩展视觉环境多样性以提升VLA泛化。",
+        "details": "两项研究分别从显式运动与几何表征、3D高斯可控仿真环境切入，针对纯视频扩散模型在机器人控制中易出现的因果漂移及未见场景泛化瓶颈提供新路径（注：预印本尚未同行评审）。",
+        "impact": "呼应基线中「世界动作模型（WAM）与物理闭环」探索趋势，体现学术界正将预测目标从纯像素视频收敛至运动场与3D几何表征；但距离真机规模部署与商业收入仍隔多层验证。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://arxiv.org/abs/2612.41448v1",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "多模态与世界模型",
+        "signalTag": "out_of_baseline"
+      },
+      {
         "id": "Ea1e78fde34e1",
         "title": "莫刻机器人融数亿元建千卡集群具身基座模型",
         "summary": "2026 年 12 月 25 日，据 Investing.com 与搜狐科技报道，聚焦具身智能基座模型的初创企业莫刻机器人（Muka Robotics）正式官宣完成数亿元人民币天使+及 Pre-A 轮融资，成立仅 8 个月便连续完成 3 轮融资，投资方涵盖德联资本、国开金融、中关村科学城基金、前海母基金、蓝驰创投及老股东砺思资本等 8 家机构。",
@@ -437,6 +507,20 @@
     ],
     "s0::智能体与企业软件": [
       {
+        "id": "Ef216bd2585cd",
+        "title": "百度搭子落地7000家企业并推小搭助理",
+        "summary": "据TechNode报道，百度在推出主动式AI助理「小搭」的同时披露，旗下企业智能体平台「百度搭子」已累计触达7,000家企业客户，强调无须反复下达指令即可主动推进办公及业务流程。",
+        "details": "7,000家企业覆盖量为国内头部云厂近期罕见披露的企业智能体落地数量口径，但目前尚未拆分付费转化率、客单价与独立ARR贡献，实际商业化深度尚待后续财报核对。",
+        "impact": "反映中国企业级Agent市场正从概念发布转入批量渠道拓展阶段；对比北美Salesforce与ServiceNow披露的十亿美元级指标，国产厂商下一阶段需补齐付费留存与ROI审计口径。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://technode.com/2026/12/25/baidu-unveils-proactive-ai-assistant-as-its-enterprise-agent-platform-reaches-7000-companies/",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "智能体与企业软件",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E578246b72d3b",
         "title": "Claude Opus 5.6登顶DualEntry会计基准",
         "summary": "美东时间 2026 年 12 月 24 日，Business Wire 发布实测通报，Anthropic 于 12 月 21 日推出的 Claude Opus 5.6 在确定性企业财务评测 DualEntry Accounting AI Benchmark 中从 39 个主流模型中脱颖而出并夺得第一，同时 DualEntry 推出基于角色权限的 MCP 服务器以推动企业安全记账自动化。",
@@ -603,6 +687,48 @@
     ],
     "s0::科学与行业应用": [
       {
+        "id": "Ea36847b3c92a",
+        "title": "东亚ST加入礼来AI制药平台TuneLab",
+        "summary": "据首尔经济日报报道，韩国制药企业Dong-A ST正式加入礼来（LLY）推出的AI药物发现平台TuneLab，借助多方药企联合训练提升药物研发模型表现。",
+        "details": "TuneLab采用联邦学习（Federated Learning）架构，使参与药企及生物科技公司无需直接共享原始专有实验数据即可共同迭代AI模型，降低知识产权与数据外泄顾虑。",
+        "impact": "展示跨国大药企（MNC）自建平台生态化新范式：礼来通过隐私保护联邦学习吸纳亚太药企数据飞轮，进一步挤压缺乏独家湿实验数据与大药企绑定渠道的中小AI制药平台估值空间。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://en.sedaily.com/market/2026/12/24/dong-a-st-joins-eli-lillys-ai-drug-discovery-platform",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "科学与行业应用",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "E10146a827ed3",
+        "title": "Spectral AI获FDA获批后首笔商用订单",
+        "summary": "Spectral AI发布2026年度业务进展公告披露，其DeepView AI™系统在2026年5月取得FDA De Novo批准后，已于2026年12月完成首笔商业采购订单签署，迈出商业化放量第一步。",
+        "details": "公司同期继续依托既有BARDA政府合同获得额外研发及采购资金支持，并扩充CFO等高管团队以推进医院端商业化执行；公告未披露首笔商业订单具体金额。",
+        "impact": "印证医疗AI赛道从「获批叙事」走向「院端采购兑现」的关键拐点：由政府国防/应急资金过渡至医院真实付费订单仍是检验AI医疗影像与诊断设备商业闭环的核心标尺。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://markets.businessinsider.com/news-release/2026/12/23/3426741/0/en/spectral-ai-marks-transformational-2026-highlighted-by-achieving-fda-de-novo-clearance-securing-first-commercial-sale-expanding-leadership-team-and-advancing-commercial-execution-fwdldv",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "科学与行业应用",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E158bae03f5e4",
+        "title": "arXiv推KVM科研仪器智能体及生物基准",
+        "summary": "arXiv于12月24日同日发布两项AI4S前沿预印本：其一首次系统探索基于KVM电脑操控智能体，将不具备开放API的既有科研仪器改造为自驱动实验设备；其二DogmaBench（arXiv:2612.40388）评估智能体跨DNA-RNA-蛋白中心法则的跨模态研究能力。",
+        "details": "KVM方案尝试绕开老旧实验室硬件改造高昂门槛，降低机器人湿实验闭环部署成本；DogmaBench则暴露跨模态分子生物学推理评测缺口（注：均为未同行评审预印本）。",
+        "impact": "直接指向基线「科研仪器原语与湿实验重资产瓶颈」痛点：若软件层KVM操控能低成本盘活存量科研设备，或显著压低AI4S平台的初期自动化改造成本，仍需真机可靠性数据验证。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://arxiv.org/abs/2612.40874v1",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "科学与行业应用",
+        "signalTag": "out_of_baseline"
+      },
+      {
         "id": "E819858f92c14",
         "title": "智源开源跨物种脑编码器BrainToken压缩115倍",
         "summary": "2026 年 12 月 25 日，北京智源人工智能研究院正式发布并全面开源“悟界·Brainμ”脑科学基础模型核心底座 BrainToken，同步开放跨物种数据平台 BrainRosetta 及智能体工具链 Brainμ-MCP。这是全球首个将人类、猕猴、小鼠三大模式生物的 8 类神经活动与生理信号映射至同一离散词表的统一编码器。",
@@ -757,6 +883,20 @@
       }
     ],
     "s1::异构计算与芯片架构": [
+      {
+        "id": "E34c03a5ad3be",
+        "title": "欧盟启动英伟达129亿收购HF并购审查",
+        "summary": "欧盟委员会12月21日确认，将对英伟达拟以约129亿美元（报道亦称130亿美元）收购开源AI平台Hugging Face的交易启动正式并购审查。在布鲁塞尔给出批准裁决前，英伟达不得完成交割。该交易由英伟达主动申请审查，且无欧盟成员国提出异议。",
+        "details": "尽管欧盟法院12月16日曾撤销对英伟达收购Run:ai的审查，但此次针对全球最大开源模型与数据集托管社区的并购规模与生态外溢性更高，美国参议员Warren此前亦公开敦促监管审视；Hugging Face CEO已出面呼吁放下反对。",
+        "impact": "反映欧美反垄断焦点已从单纯算力硬件/软件调度转向“芯片巨头控制开源模型分发入口”的纵向生态封锁风险；若附带严格互操作承诺或审查拉长，将影响英伟达从CUDA延伸至模型层的全栈壁垒构建节奏。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.msn.com/en-us/money/technology/eu-officials-set-to-review-nvidia-s-13-billion-hugging-face-deal/ar-AA2k3f4a",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "异构计算与芯片架构",
+        "signalTag": "falsifier_risk"
+      },
       {
         "id": "Ee1ec6b89f179",
         "title": "SpaceX 22万块GB300集群20天训3.6T模型",
@@ -980,6 +1120,20 @@
     ],
     "s1::下一代通信": [
       {
+        "id": "E2297645789e8",
+        "title": "烽火长江计算中标中移动31.8亿超节点",
+        "summary": "中国移动2026—2027年新一代人工智能超节点设备（第二批）集中采购中标结果公布，烽火通信旗下长江计算成功中标，含税金额约31.78亿元，中标产品为AccelerPoD 530G液冷超节点。",
+        "details": "该超节点采用先进高速互连架构与液冷设计，面向大模型预训练、强化学习后训练及高并发推理场景，服务运营商、政务、金融及互联网客户。同批集采中大华股份子公司亦披露中标36.94亿元，彰显运营商智算采购高强度。",
+        "impact": "印证国内三大运营商“压缩传统无线建网、算力投资占比飙升至35%—37%+”的结构性转向正落地为数十亿级实体订单，直接增厚通信设备商2027年智算收入底座，但需跟踪液冷超节点毛利率与上游国产算力卡交付匹配度。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960039162.html",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "下一代通信",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E61f5391e7e50",
         "title": "中国电信定调深化Token经营并验证现网空芯共纤",
         "summary": "2026 年 12 月 25 日，中国电信（601728.SH / 00728.HK）2027 年度工作会议在京闭幕（工信部副部长余晓晖出席），会上明确电信运营商经营范式将全面转向“智改”与深化“Token 经营”，同时披露联合华为等在运营商现网成功完成大容量 DWDM“空芯共纤”工程验证。",
@@ -1188,6 +1342,33 @@
     ],
     "s1::存算融合与先进存储": [
       {
+        "id": "Ec28b92e241b9",
+        "title": "铠侠获JAXA资助研发太空自愈SSD",
+        "summary": "铠侠官方宣布入选日本宇宙航空研究开发机构（JAXA）“宇宙战略基金”资助项目，正式启动“利用热效应应对宇宙射线与温度波动的自愈合SSD研发”，旨在突破商用NAND闪存在低轨太空环境下的可靠性瓶颈。",
+        "details": "传统太空存储高度依赖昂贵且容量受限的抗辐射器件；该项目结合铠侠SSD主控固件与热退火自修复机制，尝试让高密度商用闪存适配轨道剧烈温差与高能粒子辐射损伤，为太空AI计算与遥感存储提供技术底座。",
+        "impact": "开拓存储芯片在“轨道数据中心与太空算力”的全新长期增量场景，代表AI存储边界由地面云端向低轨星座延伸的早期技术信号（亦与s5在轨算力主线交叉共振），短期对营收贡献极小但卡位意义突出。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.kioxia.com/en-jp/about/news/2026/20261221-1.html",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "存算融合与先进存储",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "Eac2f58f215a3",
+        "title": "佰维存储被科创50ETF华夏举牌至5%",
+        "summary": "A股存储模组与封测龙头佰维存储公告，科创50ETF华夏于12月18日通过集中竞价增持56.04万股，持股比例由4.88%升至5.00%触发举牌线；公司总市值约672.8亿元，公告强调系被动指数基金投资运作，不谋求控股权。",
+        "details": "近两个月内已有沪硅产业、安集科技、芯源微、中科飞测等8家科创板半导体公司相继被ETF举牌；根据2026年10月《公募基金运作管理办法》修订征求意见稿，完全复制型被动基金未来有望获举牌及短线交易豁免。",
+        "impact": "反映A股资金通过被动ETF向国产存储与半导体设备龙头高度集中的结构性特征；在存储股经历前期大涨后估值回落阶段，被动资金占比突破5%既形成筹码锁定托底，也提示指数调仓可能带来的短期流动性放大效应。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960398331.html",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "存算融合与先进存储"
+      },
+      {
         "id": "E5c0d8d0f1202",
         "title": "长鑫科技首次耗资5亿元回购落地25至50亿计划",
         "summary": "2026 年 12 月 25 日晚间，上交所科创板国产 DRAM 龙头长鑫科技（688825.SH）发布股份回购进展公告，披露当日已通过集中竞价交易首次耗资约 5 亿元人民币实施股份回购，标志着公司此前抛出的 25 亿至 50 亿元巨额回购计划正式进入真金白银落地执行阶段。",
@@ -1368,6 +1549,20 @@
       }
     ],
     "s1::光互连与先进封装": [
+      {
+        "id": "E2c8544e46a92",
+        "title": "光迅科技换帅并推进102亿光模块扩产",
+        "summary": "光迅科技披露董事会决议，原董事长黄宣泽因年龄原因辞任（仍任职），选举博士、现任总经理胡强高接任董事长并兼任总经理。同时公司总投资102亿元的高端光电子及硅光芯片器件产业化项目一期已开工，达产后年新增高速光模块产能1200万只。",
+        "details": "胡强高系武汉邮科院体系核心技术带头人，曾获国家科技进步二等奖；该102亿元项目预计达产年产值可达200亿元，财务总监向明同步辞去董秘由何宗涛接任。公司2026年前三季度营收达116.83亿元。",
+        "impact": "标志着“国家队”光模块与硅光芯片龙头在技术掌舵人平滑接棒下加速向百亿级AI高速光互连产能跃迁；结合源杰科技近60亿激光器订单与云南锗业扩建磷化铟，国产“光芯片—模块—硅光”全链CapEx正处于高斜率扩张期。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.thepaper.cn/newsDetail_forward_34768291",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "光互连与先进封装",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "E2467da3fbbbf",
         "title": "汇绿生态武汉钧恒1亿投建年产百万支光模块基地",
@@ -1578,6 +1773,48 @@
       }
     ],
     "s2::工业与物流具身机器人": [
+      {
+        "id": "Ea0f594163e6e",
+        "title": "川崎重工与鸿海系拟台设AI机器人合资",
+        "summary": "路透社报道，川崎重工与鸿海集团旗下广宇科技及创投基金达成基本协议，拟在台湾成立AI机器人合资公司（川崎出资49%、鸿海系51%），面向工厂、医院、数据中心及半导体行业研发半人形物理AI机器人，目标2030年实现100亿日元营收。",
+        "details": "合资企业拟融合川崎重工的工业/人形本体技术与鸿海全球电子制造网络，除硬件出售与租赁外，还将探索维保与AI Agent软件订阅制，并将现场收集的工厂与医院运行数据转化为AI训练素材与付费服务。",
+        "impact": "标志日系传统工业机器人龙头放弃单打独斗，借力台湾电子代工供应链加速具身机器人降本与商业闭环；其“硬件租赁+数据资产+AI Agent订阅”模式折射工业机器人价值池正从本体销售向软件数据迁徙。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.reuters.com/jp/business/QAQFPW6PNZJDZLW5MV3AOYMBB4-2026-12-22/",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "工业与物流具身机器人",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E1f363b3bf70b",
+        "title": "川崎与米思米获NEDO机器人软件平台项目",
+        "summary": "川崎重工、工业品电商巨头米思米（MISUMI）与机器人创企ugo联合申报的“机器人软件流通平台”入选日本NEDO后5G项目，计划搭建支持开发者注册、用户检索采购及授权许可管理的统一软件生态，2027年9月启动实证、2028年3月面向公众开放。",
+        "details": "该项目拟打通协同开发与商用分发链路，降低中小制造企业部署工业机器人的定制化系统集成与现场调优门槛；米思米将复用其面向中小制造企业的电商与对接平台经验，川崎则联合集成商推进实景测试。",
+        "impact": "直击行业“系统集成商非标毛利陷阱与换线成本高企”的核心痛点；类似博世ctrlX OS与西门子工业生态，日本正以国家级资金推动机器人软硬件解耦及应用商店化，长远看利好标准化本体与独立算法厂商。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://jp.ibtimes.com/kawasaki-heavys-robot-software-project-selected-japans-nedo-105577",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "工业与物流具身机器人",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "E8f016fe21f05",
+        "title": "极智嘉H1营收增25%亏扩破发超60%",
+        "summary": "新浪财经复盘港股物流机器人龙头极智嘉财务表现：2026H1营收12.84亿元（+25.3%，仓储履约占>93%），新签订单23.85亿元（+35.5%），但经营利润亏损扩大至1.76亿元（去年同期亏8216万元）。截至12月股价较16.8港元发行价破发超60%。",
+        "details": "极智嘉于2025年7月港股IPO募资29.92亿港元，2026年6月宣布24个月内最高回购20亿港元，12月11日回购15万股（耗资85.01万港元）；报道质疑公司在经营现金流仍弱、尚未持续盈利背景下能否兼顾大额回购与业务扩投。",
+        "impact": "形成与Gino 1人形新品高热宣传的鲜明财务对冲——警示全球仓储机器人赛道即便手握高增速订单，仍面临交付垫资、价格竞争与持续亏损考验，资本市场已严格用自由现金流与实际盈利拐点而非订单口径重新定价。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfkfyn0808190.shtml",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "工业与物流具身机器人",
+        "signalTag": "falsifier_risk"
+      },
       {
         "id": "E382f3b4daac6",
         "title": "广州花都印发具身智能十条措施支持关键件与采购",
@@ -1881,6 +2118,75 @@
     ],
     "s2::通用人形与服务机器人": [
       {
+        "id": "E5b9e934d5593",
+        "title": "三星Rainbow人形过美审查重返美国",
+        "summary": "据12月24—25日韩国产业界披露，三星电子旗下机器人子公司Rainbow Robotics的旗舰RB-Y1人形机器人平台已获美国国防部有条件批准，并正式退出FCC受限清单（Covered List），自2026年7月受阻以来重新在CES 2027前打开美国市场销售通道。",
+        "details": "RB-Y1系面向工业及研究场景的轮式双臂移动人形平台；此次通过美国家安全审查恰好避开了美国国会近期针对敏感供应链机器人的法案风波，为三星系在北美半导体、汽车及物流客户端推广物理AI扫除合规障碍。",
+        "impact": "在全球具身智能出海面临地缘安全审查升温（如美“无特洛伊木马机器人法案”与中国腿式机器人出口管制）之际，韩系“三星+Rainbow”率先通关形成显著区域合规红利，强化非中国供应链人形平台在美竞标优势。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://thetechnews.com/story/samsung-rainbow-robotics-rb-y1-clears-us-security-review",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "通用人形与服务机器人",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E54f14d72cac5",
+        "title": "石头科技前三季营收157亿但行业减速",
+        "summary": "石头科技董事长昌敬在12月23日业绩会上表示，清洁电器全球渗透空间仍大，将坚持全球化与多元供应应对成本及贸易环境变化。公司2026年前三季度营收156.99亿元（+30.10%）、归母净利14.66亿元（+41.23%，含IEEPA关税退税），拿全球扫地机量额双第一。",
+        "details": "但IDC数据显示，2026Q3全球家用清洁机器人出货979.3万台、同比增速骤降至2.9%；竞争格局剧烈演变，追觅前三季出货大增82.8%远超石头的34.4%，且京东近期宣布注资追觅，昌敬业绩会上未正面回应与追觅竞争问题。",
+        "impact": "清晰呈现家庭服务机器人从“高增长蓝海”切入“存量份额惨烈肉搏”的分水岭：尽管石头借洗地机第二曲线与退税保持利润高增，但在大盘增速骤降至个位数与头部强援入场下，2027年海外毛利率与费用率承压风险显著抬升。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.cls.cn/detail/2570039",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "通用人形与服务机器人",
+        "signalTag": "falsifier_risk"
+      },
+      {
+        "id": "Efd8b1508f05b",
+        "title": "北特科技27.5亿投建昆山泰国双丝杠基地",
+        "summary": "据中国经营报报道，汽车底盘件企业北特科技过去两年在江苏昆山及泰国布局两大行星滚柱丝杠研发生产基地，总投资约27.5亿元，相当于其2014年上市以来累计净利润的4.4倍。受人形机器人转型预期热捧，公司12月股价5度涨停，截至25日报收79.30元。",
+        "details": "北特科技深耕乘用车转向齿条与减振器活塞杆20余年，试图迁移精密加工工艺切入人形线性执行器核心丝杠环节；12月股价多次触发异动公告并在17日涨停次日跌停，资金博弈剧烈，证券部提示具体进展以公告为准。",
+        "impact": "折射A股传统汽配供应链“超配CapEx押注人形第二曲线”的极致缩影：虽然泰国内建厂顺应全球头部人形厂商去风险需求，但投资额达历史累计利润4.4倍意味着一旦头部整机量产爬坡或定点不及预期，折旧与现金流风险极大。",
+        "date": "2026-12-26",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://news.qq.com/rain/a/20261226A0B9GM00",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "通用人形与服务机器人",
+        "signalTag": "falsifier_risk"
+      },
+      {
+        "id": "E51d8f68a5fef",
+        "title": "中大力德拟定增5.3亿扩产具身关节模组",
+        "summary": "精密减速器厂商中大力德披露定增预案修订稿，拟募资不超5.3亿元（总投资6.91亿元），重点投向具身智能关节模组（总投3.35亿/拟募2.50亿）及分布式智能执行单元（总投1.95亿/拟募1.50亿），设备购置占比达79.90%。",
+        "details": "公告同时暴露产能消化隐患：公司2021年发行2.7亿元可转债后变更43.58%募资用途，截至2026年6月末新增的佛山项目累计产能利用率仅34.52%、累计亏损896.68万元；本次两大新项目环评批复仍在办理中，公司面临营收增、利润降、经营现金流转负局面。",
+        "impact": "为人形机器人执行器扩产潮提供宝贵的反证样本——在订单兑现尚未完全规模化之际，A股零部件商密集通过再融资大额购买设备，易引发行业性“低利用率+折旧侵蚀利润+股权摊薄”三重压制，需严选具备真实海外及头部定点厂商。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://wap.eastmoney.com/a/202612253964596166.html",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "通用人形与服务机器人",
+        "signalTag": "falsifier_risk"
+      },
+      {
+        "id": "E4d795829abac",
+        "title": "卧龙电驱升级斯凯孚合作聚焦具身智能",
+        "summary": "卧龙电驱与全球轴承巨头斯凯孚（SKF）在浙江绍兴签署升级版战略合作伙伴关系协议，双方在2014年以来协作基础上明确五个推进方向，重点聚焦具身智能、AI算力中心及磁悬浮高速电机、电动航空等前沿应用。",
+        "details": "技术层面将把斯凯孚精密轴承与智能状态监测技术，与卧龙电机研发制造及系统集成能力深度耦合，共同开发数字化电机与全生命周期运维方案，同时协同建设全球化客户拓展与供应链韧性体系。",
+        "impact": "显示全球传统电机与轴承工业巨头正联手切入人形/具身关节高功率密度电机及AIDC高效驱动部件生态，较中小单一部件厂具备更强全球车企/工业客户渠道与工程可靠性背书，但仍需后续具体量产定点验证。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://m.gasgoo.com/news/70481869.html",
+        "status": "baseline",
+        "sectorId": "s2",
+        "directionName": "通用人形与服务机器人"
+      },
+      {
         "id": "Ec78b2bd00b48",
         "title": "日本内阁定2040年千万台AI机器人战略与巨额注资",
         "summary": "2026 年 12 月 25 日，日本内阁正式阁议通过《日本成长战略执行计划》，在 17 个战略领域中将“Physical AI（物理 AI）与机器人”确立为支柱级核心战略，首次明确未来 15 年日本全产业规模化部署 AI 机器人的量化路线图与亿兆日元级公共资金配套。",
@@ -2171,6 +2477,20 @@
       }
     ],
     "s0::AI安全与网络安全": [
+      {
+        "id": "E3b4b8b655ed5",
+        "title": "Quest医疗检测遭入侵泄245万患者数据",
+        "summary": "据媒体报道，美国大型医疗检测公司Quest Diagnostics向监管披露遭受黑客入侵，导致约245万名患者的敏感医疗记录、检测结果及社会安全号等数据外泄。（据媒体报道，尚待核对SEC 8-K原件确认入侵路径及潜在赔付影响）",
+        "details": "事件发生在2026年底AI辅助网络攻击频发背景下，进一步暴露医疗实验室门户与第三方系统接口在高敏感个人健康信息（PHI）防护上的薄弱环节。",
+        "impact": "呼应基线IBM数据泄露均损升至600万美元的背景，高敏行业巨额泄露事件频发持续抬高医疗与关键基础设施在数据安全（DSPM）、零信任及应急响应领域的刚性预算。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.yahoo.com/news/us/articles/quest-diagnostics-breach-exposes-2-130012184.html",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "AI安全与网络安全",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "Ea5ebb4f6dfe9",
         "title": "美多州失业系统遭AI攻击致SSA切断数据接口",
@@ -2546,6 +2866,34 @@
     ],
     "s1::先进半导体制造与设备": [
       {
+        "id": "E38c24066cb71",
+        "title": "华虹宏力75亿募资增资华力微及上海",
+        "summary": "华虹宏力12月23日晚公告，拟使用75.01亿元募集资金向两家全资子公司增资，其中38.56亿元注入华力微（投向技术升级改造及特色工艺研发产业化），36.45亿元注入华虹宏力上海（满足日常经营需要）。",
+        "details": "2026年Q3华力微正式并表后，华虹宏力毛利率升至24.6%，12英寸业务收入占比突破70.7%（机构估算并表拉动毛利率约3—4个百分点）；当前公司整体产能利用率已超102%，AI服务器电源管理、MCU及独立式闪存订单紧俏。",
+        "impact": "清晰展现国内特色工艺代工“产能满载+并表提质+募资加码12英寸65/55/40nm平台”的正循环逻辑；在台积电/三星产能向先进逻辑集中背景下，华虹有望持续承接AI基础设施外围功率与存储控制芯片外溢需求。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.chnfund.com/article/ARc162ca5f-c063-7cf6-dfee-3a25b4f0c5a0",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "先进半导体制造与设备",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E6811257e4afb",
+        "title": "东京电子与KEK签FEL半导体制造MOU",
+        "summary": "半导体设备巨头东京电子（TEL）与日本高能加速器研究机构（KEK）于12月下旬签署谅解备忘录（MOU），就自由电子激光（FEL）相关基础研究及其在未来半导体制造工艺中的应用建立联合研究框架。",
+        "details": "KEK位于茨城县筑波市，具备全球领先粒子加速器与强光源研发能力；双方拟探索将高功率、可调波长的自由电子激光技术引入下一代光刻光源或先进制造检测环节，为High-NA EUV之后的埃米级工艺提前卡位。",
+        "impact": "虽属中长期前沿储备合作而非短期订单，但折射日系设备龙头在面对美MATCH法案域外管辖压力及ASML绝对垄断之际，正借助国家级科研设施布局次世代光源与制造工艺颠覆路线，具有长期技术期权价值。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.interactions.org/press-release/KEK-and-Tokyo-Electron-Sign-MOU-on-Framework",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "先进半导体制造与设备",
+        "signalTag": "out_of_baseline"
+      },
+      {
         "id": "E6e60c2d60424",
         "title": "西安奕材157亿扩建双基地12英寸硅片产线",
         "summary": "2026 年 12 月 25 日盘后，科创板大硅片龙头西安奕材（688783.SH）发布重磅扩产公告，宣布合计投资约 157 亿元在合肥新建基地及武汉追加二期扩产，全面抢占存储、逻辑与 CIS 所需的 12 英寸硅单晶抛光片及外延片产能高地。",
@@ -2809,6 +3157,19 @@
     ],
     "s1::量子计算": [
       {
+        "id": "E0bf6d976beae",
+        "title": "国富量子公告开展超导量子与AI融合合作",
+        "summary": "港股上市公司国富量子12月22日发布自愿公告，旗下间接全资附属公司比特量子有限公司与医图生科（苏州）订立两年期框架合作协议，共同推进专用超导量子计算机部署与AI融合计算中心接入共建平台。",
+        "details": "双方合作核心涵盖联合推动专用超导量子计算上线运行、AI融合算力中心平台接入、联合发表学术成果及生命科学场景联合科研；公告属框架性合作，未披露具体合同金额与收入贡献承诺。",
+        "impact": "体现“量子+AI+生命科学”混合算力云端落地正从国家队向港股上市民企与生物科技企业扩散，但鉴于无约束性金额披露，投资者需严防概念炒作，重点跟踪专用设备实际交付与算力调用收入。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://m.21jingji.com/article/20261222/herald/13009e358a41cdbef438ff98a3d5c69f.html",
+        "status": "baseline",
+        "sectorId": "s1",
+        "directionName": "量子计算"
+      },
+      {
         "id": "E05d354b07ce8",
         "title": "早稻田大学实现超百原子光纤耦合破局互连",
         "summary": "2026 年 12 月 23 日，日本早稻田大学发布官方研究新闻稿，宣布在光学纳米纤维界面上实现超过 100 个可独立寻址中性原子的稳定量子耦合与操控，攻克分布式量子处理器的核心光互连瓶颈。",
@@ -2877,6 +3238,19 @@
       }
     ],
     "s3::电网现代化与AIDC供配电散热": [
+      {
+        "id": "Edaf8c7ccff67",
+        "title": "中超控股中标国网等项目合计10.31亿元",
+        "summary": "中超控股于12月22日发布关于中标的提示性公告，披露旗下全资及控股子公司在国家电网及其他单位招标中合计中标103,053.46万元（约10.31亿元）项目，反映中国“十五五”电网招标周期启动前夕线缆与电力设备景气持续兑现。",
+        "details": "公告原文刊登于巨潮资讯网（12月23日披露），据证券日报核实中标总金额精确为103,053.46万元，覆盖国家电网及其他电力客户。具体标段分布、毛利率水平及交货确收节奏需视后续正式合同签署及履约进度而定。",
+        "impact": "在基线“十五五”全国电网5万亿元级投资与国网4万亿元计划框架下，提供年末A股电网供应链订单落地一手样本。但中低端电力线缆竞争依然激烈，营收体量增厚能否转化为利润率修复仍取决于铜价波动与特高压/高附加值产品占比。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://static.cninfo.com.cn/finalpage/2026-12-23/1225738462.PDF",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "电网现代化与AIDC供配电散热"
+      },
       {
         "id": "E684f58839a0d",
         "title": "PJM容量拍卖现16.3GW缺口并触及价格上限",
@@ -2948,6 +3322,33 @@
     ],
     "s3::长时储能": [
       {
+        "id": "E171c5f5ee115",
+        "title": "Eos售45X税收抵免回笼至多1.485亿美元现金",
+        "summary": "美国锌基长时储能厂商Eos Energy于12月22日公告，一家财富500强上市公司承诺购买其2026年及部分2027年Section 45X先进制造生产税抵免，为公司带来非稀释性现金流以充实营运资金与本土扩产流动性。",
+        "details": "交易标的税抵免总额最低1.5亿美元、最高1.65亿美元，预计为Eos产生1.35亿至1.485亿美元净现金所得，按分期方式自2026年12月起开始付款。该买卖协议直接将其美国本土制造产生的政策补贴货币化。",
+        "impact": "验证非锂长时储能厂商已能通过45X抵免市场化转让缓解烧钱压力，阶段性缓解基线担心的流动性断点。但该交易同时凸显其高度依赖IRA政策红利，若未来美国税抵政策修订或DOE放款收紧，单位经济性与融资能力仍面临反证考验。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.yahoo.com/energy/articles/eos-energy-receive-148-5-133000017.html",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "长时储能",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Ed201b49dac1e",
+        "title": "Genex澳2GWh抽蓄获追1亿澳元融资",
+        "summary": "日本电源开发（J-Power）旗下Genex Power的昆士兰北部Kidston抽水蓄能项目于12月21日获澳大利亚联邦北澳基础设施基金（NAIF）追加1亿澳元（约6470万美元）融资，确保这一澳洲标志性长时储能工程按期于2027年中竣工商运。",
+        "details": "Kidston电站规模为250 MW/2 GWh（8小时长时放电），自2021年融资交割开工以来，加上本次1亿澳元，联邦政府累计资助规模升至7.1亿澳元。项目已与EnergyAustralia签署具备约束力的储能服务协议锁定调度权。",
+        "impact": "继澳洲联邦注资Snowy 2.0之后，再次印证8小时以上新建抽水蓄能高度依赖政策性低息资金兜底造价超支。对日本J-Power等跨境公用事业股东而言，能否如期于2027年中投产并严控后续土建成本是关键盈利验证点。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.pv-magazine.com/2026/12/21/genex-secures-extra-funding-for-250-mw-australian-pumped-hydro-project/",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "长时储能"
+      },
+      {
         "id": "E487a789b66b1",
         "title": "四川公示5.02GW/12GWh独立储能涵盖多路线",
         "summary": "2026 年 12 月 23 日，四川省能源局公示 2026 年拟纳入《电网侧独立新型储能项目清单》名单，一次性释放逾 5 GW 级大容量储能建设计划，且多技术路线并举特征显著。",
@@ -3016,6 +3417,76 @@
       }
     ],
     "s3::先进核能": [
+      {
+        "id": "E4143599b3bb0",
+        "title": "Vistra携亚马逊推960MW微堆及PPA",
+        "summary": "Vistra、X-energy与亚马逊于12月21日确认在宾州Beaver Valley核电厂址达成一揽子商业安排：亚马逊签署覆盖现有1,872 MW双机组全部容量的20年购电协议（PPA），同时Vistra与X-energy签联合开发协议（JDA）推进新建960 MW先进SMR电站。",
+        "details": "拟新建项目包含12台Xe-100高温气冷微堆，亚马逊依据无碳能源融资与开发协议共同承担前期厂址设计与环评开发费用，并承诺不向当地电力用户转嫁成本。该工程是亚马逊与X-energy“2039年前部署逾5 GW新核电”计划的第三个商业项目。",
+        "impact": "堪称北美“存量核电延寿溢价+科技巨头共担FOAK前期风险”的标杆模板，为Vistra锁定20年确定性现金流的同时推动Xe-100走向建设许可申请阶段。但项目仍处可行性与许可准备期，最终投资决定（FID）与首堆造价尚待验证。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.powermag.com/vistra-x-energy-confirm-amazon-backed-960-mw-nuclear-smr-plans-at-beaver-valley/",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "先进核能",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E99f925451446",
+        "title": "EDF与Orano签超100亿欧核燃料循环长协",
+        "summary": "法国电力（EDF）与法国核燃料巨头欧安诺（Orano）于12月23日宣布签署总金额超过100亿欧元的一系列多年期合同，全面覆盖核燃料循环前端供应与后端乏燃料再循环，旨在保障法国核电机组2040年以后的燃料主权与工业连续性。",
+        "details": "前端包含长期铀转化与铀浓缩合同，覆盖EDF 2040年后相当大比例燃料需求；后端保障既有后处理与MOX再循环工厂连续运行，并为未来新一代工业设施更新换代提供投资能见度。该系列合同完全独立于EDF 12月21日所签EPR2土建合同。",
+        "impact": "验证欧洲在去俄化背景下正以百亿欧元级主权订单锁定铀转化、浓缩与后处理全链路产能，强化基线中上游核燃料高壁垒与高确定性判断。由于金额横跨十余年且为非上市国有体系内部协作，具体分年度结算与扩产进度仍需跟踪。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.yahoo.com/energy/articles/orano-edf-secure-nuclear-fuel-185100950.html",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "先进核能",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Ed14941d81193",
+        "title": "BWXT宣布林奇堡TRISO燃料产能扩近四倍",
+        "summary": "BWX Technologies于12月22日宣布在其弗吉尼亚州林奇堡核运营基地大幅扩建TRISO先进核燃料制造能力，以响应北美及海外新一代先进反应堆与微堆客户持续增长的燃料订单需求，巩固其商用高丰度燃料领军地位。",
+        "details": "扩建项目涵盖新增包覆炉、配套工艺设备及厂房设施改造，完工后TRISO燃料产能将“接近翻四倍”。公司拥有逾二十年TRISO生产经验，但公告未披露具体资本开支金额、HALEU原料配套来源及新产能精确达产年份。",
+        "impact": "直接缓解四代高温气冷堆与微堆商业化链条中最稀缺的TRISO燃料制造卡点，形成无论哪家先进堆型胜出均受益的“卖水人”护城河。然其上游仍受制于美国商业HALEU离心浓缩产能爬坡节奏，下游兑现依赖各SMR首堆按期动工。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.bwxt.com/bwxt-announces-expansion-of-triso-fuel-manufacturing-capability-in-lynchburg-2/",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "先进核能",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E77b7fb659a66",
+        "title": "Kairos锁定Omterra汽轮发电机组产能",
+        "summary": "美国先进核能开发商Kairos Power于12月23日宣布与Omterra（原西门子能源）签署槽位预订协议，为其位于田纳西州橡树岭的Hermes 2先进核能示范电站提前锁定汽轮发电机组（STG）工程设计与制造产能。",
+        "details": "在双方推进最终正式供应协议谈判期间，Omterra将保留相应蒸汽轮机发电机组制造槽位。Hermes 2系Kairos首个具备发电功能的氟盐冷却高温堆示范项目，本次合作授权提前启动部分长周期配套工程。",
+        "impact": "凸显AI缺电背景下不仅是燃气轮机紧缺，先进核能常规岛汽轮机同样进入“提前锁槽”时代，也间接利好Omterra在非化石电力设备端的订单扩容。但槽位预订不等同于最终采购合同，且Hermes 2自身工程成本与并网工期仍在校验中。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.world-nuclear-news.org/articles/kairos-reserves-omterra-turbine-production-capacity",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "先进核能",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E77978dcebcc7",
+        "title": "中国首个华龙一号2.0示范机组开挖核岛基坑",
+        "summary": "据世界核新闻12月23日报道，中核集团宣布浙江金七门核电厂3号机组核岛基坑开挖工程启动，标志着中国首个“华龙一号2.0”升级版三代半示范工程正式进入土建准备新阶段，延续中国每年约10台级核电机组稳健落地节奏。",
+        "details": "2026年7月31日国务院核准了金七门3/4号、太平岭5/6号、庄河等共6台华龙一号及莱阳2台国和一号机组；其中金七门二期3/4号与太平岭三期5/6号被指定为华龙一号2.0示范项目。目前国内外已有10台华龙一号商运。",
+        "impact": "体现中国在自主三代核电工程化标准化迭代上的领跑优势，为核岛主设备与核级锻件产业链带来高确定性排产。需注意金七门3号当前处基坑开挖阶段（早于浇筑首罐混凝土FCD），且投资主体报道指向中核集团母体而非直接公告上市公司。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.world-nuclear-news.org/articles/work-on-first-hualong-one-20-demonstration-unit-progresses",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "先进核能",
+        "signalTag": "breakthrough"
+      },
       {
         "id": "E6c37da6b01a4",
         "title": "法国EDF签约120亿欧元6台EPR2主土建合同",
@@ -3086,6 +3557,48 @@
     ],
     "s3::下一代风光发电": [
       {
+        "id": "E24c8767a71fd",
+        "title": "电气风电25MW级海上风电机组在汕头下线",
+        "summary": "上海电气风电（电气风电）在广东汕头制造基地下线首台25 MW级海上风电机组（Windtech于12月25日报道），额定功率可调区间达22至25 MW，刷新国内乃至全球超大型海风整机功率层级，面向粤东与闽南台风海域。",
+        "details": "该机组专门针对广东东部与福建南部高风速及台风工况设计，完成制造下线后尚需移步广东海上风电测试基地接受全面性能实测与认证验证，随后才进入批量生产与商业交付环节。报道未披露具体叶轮直径与首台配套订单。",
+        "impact": "将中国海风整机功率门槛从基线锚定的20 MW一举推升至25 MW级，进一步压缩深远海单位兆瓦基础、海缆与施工成本。但鉴于海外15 MW级机组已出现叶片可靠性警示，国内25 MW新机型在台风区实测可利用率（≥96%基准）尤为关键。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.windtech-international.com/product-news/shanghai-electric-completes-first-25-mw-offshore-wind-turbine-in-guangdong",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "下一代风光发电",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "Eee392b228198",
+        "title": "Nordex斩获550MW美国风机订单创北美纪录",
+        "summary": "德国风电整机商Nordex集团于12月22日公告斩获总计约550 MW美国新订单，其中包括其迄今在北美市场中标的最大单一风电项目（407 MW），显著提升其在美国陆上风电市场的订单厚度与本地制造利用率。",
+        "details": "订单来自多家美国客户（均未披露名称），配套多项长期运维服务协议（最长20年）；全部风机将在Nordex位于美国爱荷华州的工厂本土化生产，计划2027至2028年安装交付。此前公司刚于12月17日在德国拿下60.8 MW订单。",
+        "impact": "在北美部分海风租约受阻的背景下，验证美国本土制造陆风整机仍受电力缺口驱动维持高需求，叠加20年长周期运维绑定有助于平滑整机毛利波动。但客户集中度未披露，且2027–2028年交付仍受美国补贴政策与并网排队制约。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.nordex-online.com/en/2026/12/nordex-group-secures-550-mw-in-new-u-s-orders-including-its-largest-project-in-north-america/",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "下一代风光发电",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E9922bef59e97",
+        "title": "Ares拟11美元/股全现金收购XPLR清洁能源",
+        "summary": "另类资管巨头Ares与上市新能源资产平台XPLR Infrastructure于12月24日宣布达成全现金收购协议，Ares以每股普通份额11.00美元将其私有化并注入大规模股权与新担保债，加速重组后者复杂的资本结构。",
+        "details": "收购价较XPLR 12月23日收盘价5.51美元溢价约100%（较30日成交量加权均价溢价约79%）。Ares旗下基金将额外注资约15亿美元股权，运营合伙企业新募约19亿美元担保债；预计2027年Q2交割后Ares持股约70%、NextEra子公司留存约30%。",
+        "impact": "直观揭示美国公开股票市场对风光运营资产的深度折价，与私募基础设施基金“溢价一倍抄底现金流资产”之间的强烈估值错配。该交易有望修复北美可再生能源资产并购估值锚，但高杠杆重组能否跑赢美国利率环境仍需交割后验证。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "下一代风光发电",
+        "signalTag": "out_of_baseline"
+      },
+      {
         "id": "Ec0eff541ed75",
         "title": "通威5MW钙钛矿叠层线效率33.23%降本60%",
         "summary": "2026 年 12 月 24 日，在苏州举办的全球钙钛矿产业年会上，通威股份光伏技术中心首次系统披露其 5 MW 全自动钙钛矿/异质结（HJT）叠层中试试验线的最新量产级实测战绩。",
@@ -3153,6 +3666,62 @@
       }
     ],
     "s4::自动驾驶": [
+      {
+        "id": "Eb3c433fa6c88",
+        "title": "Uber与文远知行将Robotaxi扩至伦敦",
+        "summary": "Uber于12月22日宣布深化与中国自动驾驶企业文远知行的多城合作，正式将Robotaxi测试版图拓展至英国伦敦。文远知行预计在未来数周内将GXR无人驾驶车辆运抵伦敦，启动道路建图与实车测试，该试点纳入英国政府自动驾驶车辆试运行框架之下。",
+        "details": "本次合作标志着继中东及欧洲大陆项目后，双方进一步切入左侧通行右舵核心大都市。报道指出伦敦目前尚未开放商业化Robotaxi收费运营，Uber同时在伦敦布局多家自动驾驶伙伴，GXR具体车队投入规模与商用上线时间表暂未公布。",
+        "impact": "中国L4企业依托国际出行平台龙头低获客成本切入伦敦高客单价市场，叠加基线中12月18日首款量产右舵车下线，出海硬件与运营链路完成衔接。但当前仍停留在建图测试阶段，英国商用牌照审批及保险责任划界尚未兑现。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "自动驾驶",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E97e7d0ee08a1",
+        "title": "Lucid双线量产Uber定制Robotaxi",
+        "summary": "TechCrunch于12月23日独家探访Lucid位于亚利桑那州卡萨格兰德的390万平方英尺整车工厂，证实该公司正将面向Uber未来Robotaxi服务的定制版Lucid Gravity与普通零售版EV共线生产，从铝卷激光落料、冲压、涂装至总装环节实现高度共享。",
+        "details": "两款车型仅在冲压工序开始出现物理差异——Robotaxi前翼子板预留摄像头安装孔位，其余车身与底盘制造流程几乎一致。该批车辆用于Uber与自动驾驶伙伴联合筹建的商业车队；报道未披露具体年度排产数量、单车代工售价及毛利率水平。",
+        "impact": "共线前装制造显著摊薄专用Robotaxi的模具与资本开支，代表主机厂正从零散后装改装转向工业化规模交付，与基线所述20万元级成本拐点逻辑呼应。但豪华纯电SUV平台单车物料基数仍偏高，终端UE盈利与实际交付爬坡节奏尚待验证。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "自动驾驶",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E6a583a5b667a",
+        "title": "Wayve借Azure与英伟达扩世界模型",
+        "summary": "微软于12月24日发布官方客户案例，披露英国自动驾驶AI企业Wayve正依托Microsoft Azure与英伟达GPU算力底座，大规模训练并运行其具身智能驾驶基础模型，包括用于云端高保真仿真的GAIA世界模型，加速其端到端AI驾驶系统向车企量产导入。",
+        "details": "依托云端大规模训练与仿真集群，Wayve得以扩展十亿级参数量模型并针对极端长尾路况完成闭环验证，再将其泛化部署至车端运行。微软与Wayve未披露本案对应的具体GPU采购数量、年度云账单金额及主机厂前装SOP交付日期。",
+        "impact": "印证欧美主流自动驾驶技术路线正加速与国内基线趋势对齐，全面转向“世界模型+云端仿真+具身端到端”范式，并巩固微软云与英伟达在智驾训练算力层的收费地位。但高昂云端训练成本如何转化为前装量产软件授权收入仍有待披露。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.microsoft.com/en/customers/story/27891-wayve-technologies-azure",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "自动驾驶",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E34da4e677dd1",
+        "title": "Einride获1872万欧合同挂钩债务融资",
+        "summary": "瑞典电动与自动驾驶货运科技公司Einride于12月22日至23日披露获得逾1,872万欧元（约2,000万美元）非稀释性债务融资，该笔资金直接由一份新签署的商业客户合同现金流提供担保，凸显欧洲自动驾驶干线及区域货运正尝试以资产化债权工具扩张。",
+        "details": "公司未披露融资提供方名称、债务利率及对应新客户的物流路线与车辆规模；此前Einride曾于2021年末融资850万欧元拓展无人电动货运。CEO表示将依托客户规模增长提升资本效率，在不稀释股东权益前提下支持运力扩张。",
+        "impact": "合同挂钩的非稀释债权融资表明金融机构对部分封闭或干线电动货运商业合约的可预测现金流开始定价，呼应基线中“无补贴正现金流”跟踪方向。但单笔约2,000万美元体量尚难扭转整个重卡无人驾驶行业重资产扩充车队的融资压力。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.eu-startups.com/2026/12/swedens-einride-secures-over-e18-72-million-in-non-dilutive-financing-backed-by-a-new-customer-contract/",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "自动驾驶",
+        "signalTag": "out_of_baseline"
+      },
       {
         "id": "Ee8a897198306",
         "title": "Waymo周单达92.5万次且加州拟罚250万",
@@ -3224,6 +3793,34 @@
     ],
     "s4::下一代航空与低空经济": [
       {
+        "id": "Eb5580e2b7065",
+        "title": "巴航旗下Eve完成eVTOL全过渡试飞",
+        "summary": "巴西航空工业公司旗下Eve Air Mobility于12月22日宣布，其全尺寸四座工程原型机在圣保罗州加维昂佩绍托试飞基地成功完成从垂起到固定翼平飞的全过渡飞行，距该机2025年12月19日首飞刚满一周年，标志着复合翼技术路线迈过关键气动门槛。",
+        "details": "在此次全过渡翼载飞行中，原型机巡航速度达到85节，略低于90节的阶段性目标值，但验证了升力与推进系统协同切换的核心包线。公司正同步推进构型符合性验证与后续取证试飞计划，尚未公布具体适航取证及商业首航的更新日期。",
+        "impact": "Eve成为继Joby与Archer之后又一跨过全尺寸全过渡试飞门槛的美股上市整机厂，依托母公司巴航工业数十年适航与制造积淀，南美与全球eVTOL第一梯队竞争趋于白热化。但工程原型机过渡成功距量产构型机TC取证与现金流转正仍相距甚远。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.ainonline.com/aviation-news/futureflight/2026-12-22/eve-achieves-full-evtol-wing-borne-transition-flight",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "下一代航空与低空经济",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "Eb0495e4b2c92",
+        "title": "峰飞昆山大型eVTOL基地开工年产两千架",
+        "summary": "获宁德时代战略持股30.40%的峰飞航空于12月21日在江苏昆山淀山湖镇正式开工建设绿色航空产业园，聚焦大型eVTOL研发制造、适航取证与规模化总装。宁德时代董事长曾毓群现身仪式并强调，双方合作已从动力电池延伸至航空级安全可靠性管理体系。",
+        "details": "据昆山融媒体及国内报道披露，产业园占地约154亩、建筑面积10.4万平方米，分两期规划，其中一期投资约7亿元；全部建成后具备年产2,000架航空器产能。就在4天前的12月17日，宁德时代公告峰飞拟拆红筹并将30.40%权益镜像落至境内主体。",
+        "impact": "“拆红筹回迁+昆山智造基地开工”形成资本架构理顺与制造产能落地的闭环组合拳，强化峰飞冲击国内吨级载人/货运eVTOL取证与境内IPO的硬件底盘。但年产2,000架为远期设计产能，最终利用率完全受制于TC/OC审定节奏与商业订单兑现。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://cnevpost.com/2026/12/22/autoflight-breaks-ground-evtol-production-base/",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "下一代航空与低空经济",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "Edff865d9ea41",
         "title": "美英欧eVTOL客运窗口集体延至2027年",
         "summary": "2026 年 12 月 21 日至 24 日多家航空与财经媒体年终审定复盘确认，受制于 FAA 型号检查核准（TIA）试飞规则及跨区认证程序，欧美头部 eVTOL 厂商商业载客运营时间表集体后移至 2027 年。",
@@ -3278,6 +3875,20 @@
       }
     ],
     "s5::可复用发射": [
+      {
+        "id": "Ec9932362a88a",
+        "title": "Vega-C受Ariane 6延期牵连推迟",
+        "summary": "路透社12月22日报道，受Ariane 6地面故障顺延发射引发的法属圭亚那库鲁航天中心档期挤压影响，由意大利上市公司Avio主导的欧洲Vega-C中型运载火箭发射任务被迫同步推迟。这暴露出欧洲单一发射枢纽在高密度任务协调上的脆弱瓶颈。",
+        "details": "报道未披露Vega-C重排后的确切发射窗口及由此引发的违约或延期成本金额。此前Ariane 6 VA272已因地面系统异常将极轨气象卫星任务顺延至2027年，直接导致库鲁基地发射工位与测控保障资源无法按原计划切换至Vega-C。",
+        "impact": "基线已指出“周转天数与发射设施瓶颈”是制约运力吞吐的核心矛盾，本次连锁延期进一步凸显欧洲航天运力相较中美双极的排期弹性短板，短期将压制Avio四季度与2027年初的发射确认收入节奏。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.reuters.com/science/europes-vega-c-rocket-launch-postponed-after-ariane-6-delay-2026-12-22/",
+        "status": "baseline",
+        "sectorId": "s5",
+        "directionName": "可复用发射",
+        "signalTag": "falsifier_risk"
+      },
       {
         "id": "E7dbc73db2c1d",
         "title": "SpaceX星舰16飞首次单任务实现一二级全塔架捕获",
@@ -3417,6 +4028,20 @@
     ],
     "s5::国防科技与自主无人系统": [
       {
+        "id": "Ea370437175df",
+        "title": "莱茵金属获瑞士Skyranger 35单",
+        "summary": "德国防务巨头莱茵金属于12月22日公告，已获瑞士军备采购局armasuisse正式授予合同，向瑞士武装部队供应Skyranger 35卡车机动式近程防空反无人机系统。合同总额达数亿欧元中等区间（mid-three-digit million-euro range），涵盖装备、后勤及首批弹药。",
+        "details": "合同已于12月16日在伯尔尼正式签署，包含制造与交付共8个火力单元，每个火力单元配置4门Skyranger 35高射炮及1套指挥所。莱茵金属未披露具体单价、交付起止年份及后续追加采购选择权规模。",
+        "impact": "面对欧洲低空蜂群威胁与传统导弹拦截成本倒挂困局，具备高射速炮弹效费比优势的Skyranger系列持续斩获中立国与北约订单，印证反无人机地面末端硬杀伤赛道高景气。但高额积压订单下瑞士与德国本土弹药及底盘扩产瓶颈仍需持续监测。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.rheinmetall.com/en/media/news-watch/news/2026/12/2026-12-22-rheinmetall-receives-contract-to-supply-skyranger-35s-to-the-swiss-army",
+        "status": "baseline",
+        "sectorId": "s5",
+        "directionName": "国防科技与自主无人系统",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E1199e7184ed5",
         "title": "Shield AI Hivemind指挥Fury实弹击落靶机",
         "summary": "2026 年 12 月 23 日，防务自主软件独角兽 Shield AI 宣布在“翡翠旗”实战化演习期间成功完成协同作战无人机（CCA）跨厂商软硬解耦实弹猎杀闭环测试，验证了空战自主 OS 的商业可行性。",
@@ -3487,6 +4112,62 @@
     ],
     "s6::创新药与生物治疗": [
       {
+        "id": "E1f87713b7dc1",
+        "title": "艾伯维最高22亿美元引进众生睿创RAY1225",
+        "summary": "12月21日，众生药业公告控股子公司众生睿创与艾伯维达成独家许可协议，向后者授予自研GLP-1/GIP双受体激动剂RAY1225在大中华区以外的全球开发、生产和商业化权利。此前众生睿创已于2026年1月将中国区商业化权益授予齐鲁制药，至此形成国内外双合伙人开发格局，也是众生睿创首笔创新药出海交易。",
+        "details": "交易含1.5亿美元首付款、最高20.5亿美元开发/注册/商业化里程碑付款（合计最高22亿美元）及海外净销售额分级特许权使用费（最高双位数百分比）。RAY1225半衰期约10天支持每两周给药，III期REBUILDING-2研究显示9mg剂量52周平均减重22.24%（安慰剂1.79%），无胃肠道不良反应停药。",
+        "impact": "跨国巨头以相对并购更低的现金首付切入中国长效双靶点减重管线，压制Viking等欧美独立标的并购预期；同时缓解众生药业2026年前三季度营收下滑22.28%的业绩压力。后续需验证海外全球III期头对头表现及与礼来/诺和诺德周制剂、口服制剂和复方制剂的差异化商业空间。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.chnfund.com/article/AR6c6de6e5-27f4-47b2-80c0-3a25ab399b2d",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "创新药与生物治疗",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E2ecbe860dda7",
+        "title": "信达生物拟15亿元现金全资收购浦合医药",
+        "summary": "12月21日，信达生物公告拟全资收购苏州浦合医药科技有限公司，将其纳为全资附属公司。此举标志着中国头部生物制药企业从单点对外授权转向通过本土并购补强早期小分子与合成致死创新能力，构建肿瘤、自免与代谢领域的大小分子协同研发平台。",
+        "details": "交易对价包括15亿元人民币现金付款，以及与未来对外授权收入挂钩的潜在有条件付款，交割仍待常规条件达成。收购完成后，信达生物将获得覆盖RAS资产组合、合成致死核心靶点PRMT5和MAT2A、STAT6等前沿靶点的早期管线及小分子药物化学研发团队。",
+        "impact": "15亿元级纯现金并购体现头部国产Biopharma现金储备与管线整合意愿升温，为一级市场小分子Biotech提供并购退出样本，亦强化信达面对ADC/双抗同质化竞争时的多模态护城河。但浦合核心资产尚处早期阶段，临床概念验证、对外BD兑现与整合留才仍存周期不确定性。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213959968289.html",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "创新药与生物治疗",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "Ee1324ca4c09f",
+        "title": "FDA批准Viatris非阿片急性止痛药",
+        "summary": "12月22日，Viatris宣布FDA批准KLADGLO（速释口服美洛昔康15mg每日两次新制剂）用于成人中重度急性疼痛（含术后疼痛）治疗。该药针对美国术后镇痛阿片类药物依赖痛点，成为标签明确体现降低阿片用量的非阿片急性镇痛新选择，强化Viatris向创新/改良型新药转型。",
+        "details": "两项随机双盲III期试验（拇囊炎切除术N=410、疝修补术N=579）评估48小时疼痛强度差时间加权和（SPID0-48），KLADGLO较安慰剂分别改善82.7分和50.1分（均p<0.001），同期曲马多活性对照较安慰剂差值分别为58分和29.5分。",
+        "impact": "在Vertex非阿片止痛药打开赛道后，改良型NSAID凭口服便利性与成熟安全性切入围手术期镇痛替代池，压低非阿片赛道溢价壁垒。但美洛昔康本属成熟分子，专利生命周期、院内药事准入及与低价仿制药和Nav1.8抑制剂的差异化定价仍是商业兑现考验。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "创新药与生物治疗",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "Ed3049e2ebf0b",
+        "title": "阿斯利康终止双抗volrustomig全部临床",
+        "summary": "12月22日，阿斯利康宣布终止PD-1/CTLA-4双特异性抗体volrustomig在多项III期及早期实体瘤研究中的全部临床开发，并重新配置研发资源。该决定基于包括Evolve-hnscc无效性评估在内的累计证据，反映免疫双抗单药或联用在全球头颈癌、宫颈癌等主流瘤种面临疗效与安全性双重门槛。",
+        "details": "volrustomig采用单价双抗设计试图在同一T细胞协同阻断PD-1与CTLA-4，但前期队列已显现较高≥3级治疗相关不良事件及突出肝毒性（肾癌扩增队列停药主因）。同时默沙东K药联合放化疗获批高危宫颈癌显著抬高了对照标准线。",
+        "impact": "为火热的PD-1系双抗研发敲响现实警钟：仅靠协同阻断机制难以在强阳性对照（K药基准）下跑赢获益风险比，间接利好数据更具优势的PD-1/VEGF等下一代双抗管线竞争格局。阿斯利康是否因此计提研发减值及转投ADC/体内CAR-T资本配置值得在年报核验。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.pharmexec.com/view/astrazeneca-discontinues-volrustomig-program",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "创新药与生物治疗",
+        "signalTag": "falsifier_risk"
+      },
+      {
         "id": "Ed0929d55e5c8",
         "title": "FDA加速批准Gilead新一代BCMA CAR-T疗法",
         "summary": "2026 年 12 月 21 日，美国 FDA 正式宣布加速批准 Gilead/Kite 旗下采用新型合成结合域的 BCMA CAR-T 细胞疗法 Zenddmya（anito-cel），用于多线复发难治性多发性骨髓瘤（RRMM）成人患者。",
@@ -3555,6 +4236,34 @@
       }
     ],
     "s6::再生医学": [
+      {
+        "id": "E7923fb558a28",
+        "title": "士泽生物发低免疫iPSC灵长类移植突破",
+        "summary": "12月24日，士泽生物在顶级期刊《Cell Stem Cell》发表下一代低免疫原性通用型iPSC多巴胺能前体细胞（XSG06DKO）临床前概念验证。研究针对异体细胞治疗必须长期使用免疫抑制剂的行业核心痛点，在免疫健全帕金森病非人灵长类模型中验证了免免疫抑制长期存活能力。",
+        "details": "团队通过敲除B2M与CIITA基因并表达嵌合CD24-CD47融合蛋白XSG06，构建XSG06DKO编辑iPSC，保持与野生型相当的分化能力。在人源化小鼠及未损伤、PD模型非人灵长类体内，异体移植物在停用或无持续免疫抑制条件下均维持长期稳定存活与较低免疫细胞浸润。",
+        "impact": "与12月7日一代XS411获RMAT形成代际接力，直击异体iPSC需终身免疫抑制导致的安全性与依从性壁垒，对标BlueRock/Century免免疫编辑路线。但PD模型灵长类属探索性小队列，脱靶安全、长期成瘤监测及人体可重复性仍待IND后临床验证。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://doi.org/10.1016/j.stem.2026.11.015",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "再生医学",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E053ee3aa5c08",
+        "title": "韩国Pharmicell获批肾病干细胞临床",
+        "summary": "12月22日，韩国上市公司Pharmicell公告称，韩国保健福祉部旗下先进再生医疗与先进生物医药审议委员会已批准其干细胞疗法Cellgram-CKD的临床研究计划，用于延缓慢性肾病（CKD）患者肾功能衰退。此举展示日韩在再生医学分层临床准入框架下的持续管线推进。",
+        "details": "根据获批计划，Cellgram-CKD将在韩国3家医院招募30名慢性肾病患者开展研究，探索干细胞疗法对延缓进展至终末期肾衰（需透析或移植）的潜在作用，具体临床终点达标数据及给药后随访结果尚未披露。",
+        "impact": "与美国ProKidney募资1.05亿美元推进肾病细胞疗法形成呼应，反映全球细胞治疗正从心衰/GVHD等适应症向外扩至慢性肾病大市场。但30例小样本研究者/再生医疗审议研究距正式商业注册批准及医保支付仍遥远，且MSC类疗法疗效稳定性长期受市场审视。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://biz.chosun.com/en/en-science/2026/12/22/GIKJQ7OBQFFRJIRZ4BVNVXKL5U/",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "再生医学",
+        "signalTag": "out_of_baseline"
+      },
       {
         "id": "E33f85a77f6ae",
         "title": "西湖×达摩院AI筛选iPSC细胞药获FDA IND",
@@ -3625,6 +4334,48 @@
     ],
     "s6::脑机接口与高端医疗器械": [
       {
+        "id": "Ed206fbca4175",
+        "title": "脑虎科技BCI超万小时实现脑控行走",
+        "summary": "12月24日，脑虎科技披露其“三全”运动脑机接口临床研究最新里程碑：首位植入该系统的高位截瘫患者成功实现左右腿独立脑控，借助外骨骼机器人完成连续行走。患者此前已能操控数字设备、机械臂与轮椅，此次从上肢交互跃升至双下肢步态控制，验证全植入系统的长周期可靠性。",
+        "details": "该设备于2025年10月植入，截至披露时累计在体运行时长已超过1万小时。单次校准后，在连续4周的应用周期内，患者腿部运动意图平均解码准确率达90%，单次解码耗时低于50毫秒，展现出较高日常稳定性。",
+        "impact": "侵入式BCI商业化关键门槛之一是“长期免频繁校准的稳定性”，超1万小时连续在体与4周免重校90%准确率提供了难得的中文实证数据，推动BCI与康复外骨骼机器人形成跨品类协同。但当前仍属单病例临床研究读出，尚待大样本注册试验与医保付费定价落地。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.jiemian.com/article/15482789.html",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "脑机接口与高端医疗器械",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Edde004867cd9",
+        "title": "美通过突破性器械医保快速覆盖法案",
+        "summary": "12月23日，据MedTech Dive报道，美国国会本周通过两党年终医疗法案《Health Care Extenders and Improvement Act》，正式将突破性医疗器械Medicare快速覆盖机制予以立法固化（待总统签署）。AdvaMed与MDMA等器械游说组织高度肯定该政策，视其为美国高端器械支付墙松动的关键一步。",
+        "details": "该法案建立在CMS今年4月提出的RAPID机制之上（最早在FDA批准后2个月内即启动Medicare覆盖），进一步明确将突破性诊断产品纳入资格范围，允许已越过预提交阶段的厂商申请，并在未来5年向CMS相关中心拨款2500万美元用于执行。",
+        "impact": "过去FDA批准AI器械、BCI与创新介入器械后，往往面临数年Medicare覆盖空窗期（NTAP外难以规模放量）。若总统最终签署生效，诊断与植入式器械现金流回收期有望大幅缩短，直接改善Neuralink、Paradromics、Grail等美企商业化rNPV；但最终细则与循证要求仍待CMS落地。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.yahoo.com/news/politics/articles/breakthrough-device-policy-passes-congress-153020935.html",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "脑机接口与高端医疗器械",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E75a5222e3773",
+        "title": "波科145亿收购Penumbra获欧盟附条件批",
+        "summary": "12月21日，欧盟委员会依据《欧盟并购条例》附条件批准波士顿科学（Boston Scientific）以145亿美元收购血管介入与血栓切除巨头Penumbra的交易。该裁决扫除了这一年度超百亿美元高端器械巨型并购在欧洲反垄断审查中的关键障碍，推动行业集中度进一步向平台巨头倾斜。",
+        "details": "欧盟委员会初步担忧双方在欧洲经济区（EEA）可解脱外周血管栓塞弹簧圈市场高度重叠将削弱竞争。为获得批准，波士顿科学承诺剥离其全球外周血管栓塞弹簧圈业务；最终放行以全面履行剥离承诺为前提。",
+        "impact": "获批后波科将补强高增长外周与神经血管血栓清除核心管线，正面加剧与美敦力（近期刚3.8亿美元收购Contego）、史赛克、强生等巨头在心脑血管介入生态的全套打包博弈。交易仍需关注剥离业务买家落实、其余法域审批及交割后整合协同节奏。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://europeansting.com/2026/12/21/commission-approves-boston-scientifics-acquisition-of-penumbra-subject-to-conditions/",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "脑机接口与高端医疗器械",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E032e26de6ba4",
         "title": "Neuralink启动美首个BCI关键临床LINK并植入首例",
         "summary": "2026 年 12 月 23 日，马斯克旗下 Neuralink 宣布由迈阿密大学神经外科团队完成美国首个面向商业上市注册的植入式脑机接口关键性临床试验（LINK，NCT07990801）首例患者手术。",
@@ -3694,6 +4445,34 @@
       }
     ],
     "s7::基因编辑": [
+      {
+        "id": "E02f25ee1f3fd",
+        "title": "尧唐生物借Serapha登纳指募2.3亿美元",
+        "summary": "12月22日，由上海尧唐生物核心体内碱基编辑资产YOLT-202（海外代号SERP-01）支撑的Serapha Bio完成与纳斯达克上市公司Boundless Bio（原代码BOLD）的反向合并，以股票代码AATD正式在纳斯达克挂牌交易并完成私募融资。该交易跑通了中国原创体内基因编辑“NewCo授权+海外A轮+半年借壳上市”的资本化快车道。",
+        "details": "反向合并同步完成约2.3亿美元私募融资；此前2026年6月授权协议已付尧唐生物8500万美元不可退还首付款，经合并调整后尧唐行使权证可持完全稀释股本约19.53%（10月15日已部分行权），另享最高约1.67亿美元开发/注册里程碑及约18.8亿美元销售里程碑与提成。",
+        "impact": "在欧美体内基因编辑龙头普遍承压背景下，国产AATD体内碱基编辑仅用半年完成从1.38亿美元A轮到纳斯达克上市融资，大幅拓宽中国原创基因编辑工具的美元融资与全球III期开发弹药库。后续需盯紧SERP-01早期人体蛋白校正水平、LNP肝毒性及与Beam/Wave同靶点竞争进展。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.vbdata.cn/1519110846",
+        "status": "baseline",
+        "sectorId": "s7",
+        "directionName": "基因编辑",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "Efc136e0b319c",
+        "title": "Sangamo破产重组设竞标截止日",
+        "summary": "12月24日，已进入破产重组程序的基因编辑先驱Sangamo Therapeutics（OTC代码SGMOQ）向特拉华破产法院申请延长重组计划排他提交期，并设定最终重组赞助方竞标截止日为2027年1月6日。该事件折射出老牌基因编辑公司在缺乏核心商业造血与高昂临床烧钱压力下的残酷行业出清。",
+        "details": "根据法院文件（Dkt. 699），Sangamo请求将排他提出重组计划期限由2026年12月23日延长至2027年2月22日，将排他征求投票期限由2027年2月24日延长至2027年4月26日；依据特拉华地方规则9006-2，在法院裁定前已自动顺延。",
+        "impact": "与Casgevy放量、尧唐借壳募资2.3亿美元及Epicrispr拟SPAC形成强烈冰火两重天对比：老一代锌指核酸酶（ZFN）及资金耗尽型中小基因治疗公司正加速通过破产出售或专利变现（如Editas售专利）退场，行业资产加速向具备临床差异化与自主LNP递送平台的头部集中。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://elevenflo.com/cases/sangamo-therapeutics-inc-16585/analysis",
+        "status": "baseline",
+        "sectorId": "s7",
+        "directionName": "基因编辑",
+        "signalTag": "falsifier_risk"
+      },
       {
         "id": "Ed95bb1d8015f",
         "title": "微型Cas12f编辑技术首次赋能细胞药获FDA IND",
@@ -3781,6 +4560,34 @@
     ],
     "s8::新型功能材料": [
       {
+        "id": "Ed99ce8533975",
+        "title": "英飞凌签Resonac锁定8寸碳化硅外延",
+        "summary": "英飞凌与日本材料巨头Resonac（原昭和电工）于2026年12月下旬签署新的多年期200mm（8英寸）碳化硅外延材料供货协议，强化英飞凌向200mm SiC大规模制造切换的供应链韧性与产能弹性。",
+        "details": "协议覆盖200mm SiC外延片长期交付，未披露具体合同金额与锁定量；双方明确指出下游需求除电动汽车外，正加速向新兴AI数据中心电力电子等高能效场景扩张，该长协是对英飞凌既有多元衬底/外延布局的补充。",
+        "impact": "头部IDM持续通过跨国长协锁定高品质8英寸外延供给，表明全球高端车规与AI电源用200mm SiC产能消化正在提速，供应链从扩产盲投转向品质认证与长单绑定阶段；不过中小厂仍面临价格低谷后的良率与成本淘汰压力。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.electronicsweekly.com/news/business/infineon-secures-200mm-sic-supply-2026-12/",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "新型功能材料",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E876a708808bd",
+        "title": "英飞凌推五代100V氮化镓瞄准AI电源",
+        "summary": "英飞凌宣布推出第五代中压氮化镓功率半导体产品CoolGaN Transistor 100 V G5，专门面向AI数据中心高功率密度电源转换等场景，旨在降低高频开关损耗与整机发热，并明确300mm GaN晶圆切换节点。",
+        "details": "与上一代产品相比，CoolGaN 100 V G5将单位面积比导通电阻降低40%，显著压低导通损耗与温升；同时英飞凌披露计划在2027年底前将相关GaN制造工艺迁移至300mm（12英寸）晶圆产线以放大成本优势。",
+        "impact": "中压100V GaN性能大幅跃升直接巩固了第三代半导体在AI服务器电源（含48V/800V架构演进）中对传统硅基MOSFET的替代斜率；但300mm GaN大规模良率爬坡要到2027年底后才能对晶圆成本结构形成实质性重塑。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.thelec.net/news/articleView.html?idxno=16665",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "新型功能材料",
+        "signalTag": "breakthrough"
+      },
+      {
         "id": "Ebe6f052ae738",
         "title": "国际复材50亿定增获受理投向AI高速Q布",
         "summary": "2026 年 12 月 22 日，重庆国际复合材料股份有限公司（301526.SZ）向特定对象发行股票申请正式获深交所受理，拟重金扩建 AI 高端算力底层高速电子基材产能。",
@@ -3838,6 +4645,76 @@
     ],
     "s8::先进复合材料": [
       {
+        "id": "Ef864805da324",
+        "title": "中复神鹰定增问询曝38.93亿募投及延期",
+        "summary": "中复神鹰于2026年12月21日披露致同会计师事务所就上交所再融资审核问询函财务事项的专项说明，详列本次向特定对象发行A股拟募资规模及核心扩产项目效益指标，首次公开量化了国产高性能碳纤维重资产扩张的真实回报率与工期拉长现实。",
+        "details": "公司拟定增募资不超过389,346.14万元（约38.93亿元），投向年产3万吨高性能碳纤维建设项目、超高模量研发平台及补流；申报测算3万吨项目税后内部收益率（IRR）为9.63%、税后投资回收期11.81年（含建设期），前次超募资金投入同一项目建设计划由2026年8月延至2029年12月，截至2026年6月30日在建工程余额19.17亿元，另前次航空项目节余3,675.63万元永久补流。",
+        "impact": "在行业中低端碳纤维产能过剩与价格筑底背景下，龙头扩产项目税后IRR低于10%且工期后延逾三年，揭示出全行业资本开支进入回报率严考期；此举虽缓解自身资金压力，但后续监管问询对产能消化与新增折旧的核查仍将压制估值弹性。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.cfi.net.cn/p20261221002547.html",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "先进复合材料",
+        "signalTag": "falsifier_risk"
+      },
+      {
+        "id": "Eb96d3580fdf6",
+        "title": "亚瑟士携东丽开发减重45%跑鞋碳板",
+        "summary": "据日经商业独家报道，日本运动品牌亚瑟士（ASICS）与材料巨头东丽工业联合开发出用于竞速跑鞋的新型碳纤维中底板材料，重量较传统碳板大幅减轻，计划于2027年春季搭载高端量产鞋款正式推向全球市场。",
+        "details": "该新型碳板材料较传统碳纤维板减重45%，针对全球顶级厚底竞速跑鞋白热化的轻量化与高回弹性能竞赛设计；报道将其类比为东丽与迅销联手打造“HEATTECH”式的战略级联合研发消费材料，具体供货金额与产量未予披露。",
+        "impact": "在工业级碳纤维利润承压周期内，东丽借助日本头部终端品牌共创切入高频迭代、高毛利的消费体育用品市场，验证了高端碳纤维“材料+下游联合定义”的溢价变现路径；但单双鞋碳板用量有限，短期对东丽整体复材营收体量拉动相对渐进。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://business.nikkei.com/atcl/seminar/19/00030/122300836/",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "先进复合材料",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "E1e11f981538c",
+        "title": "隆华科技旗下兆恒碳基吸波复材二期开工",
+        "summary": "2026年12月26日，隆华科技全资子公司、工信部专精特新“小巨人”企业兆恒科技的碳基吸波材料及功能复材产业化二期项目在长沙望城经开区正式开工，重点面向航空航天、商业航天及低空经济扩建国产结构功能一体化夹层芯材产能。",
+        "details": "项目规划用地50亩，预计2027年上半年建成投产，围绕结构芯材、电磁波吸收屏蔽材料和功能型复合材料三大板块扩张PMI泡沫产能；兆恒科技于2025年被隆华科技全资收购，其自研EPMI吸波泡沫获评“国际先进”并已应用于多个重点装备项目。",
+        "impact": "随着国产大飞机放量、商业航天与低空飞行器起势，兼顾减重与透波/隐身的高性能PMI及吸波夹层芯材国产替代空间加速打开，有助于缓解公司2025年以来产能不足瓶颈；但军工装备定型周期及2027H1投产后的良率与订单转化仍需跟踪。",
+        "date": "2026-12-26",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://m.sohu.com/a/1120206382_392415?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "先进复合材料",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E34505d6560dd",
+        "title": "HS孝星斥93亿韩元增持先进材料至31%",
+        "summary": "韩国控股集团HS孝星在满足控股公司30%法定最低持股比例后继续在二级市场增持核心子公司HS孝星先进材料（HS Hyosung Advanced Materials），截至2026年12月18日结算已完成原定增持计划半数数量，强化对碳纤维及新材料平台的长期控制。",
+        "details": "12月4日至18日结算期间，HS孝星通过场内买入51,802股（折合买额约93.3亿韩元，占12月4日至30日拟买104,530股/约150亿韩元计划量的49.6%、金额的62.2%），直接持股比例升至31.20%（全部完成可达32.37%）；实际均价约18.01万韩元，较基准日收盘价高25.5%，前期部分增持动用了约131亿韩元银行借款。",
+        "impact": "控股股东在股价高于基准价25.5%的背景下仍举债加仓，释放其看好子公司在轮胎帘子布、碳纤维基础之上向硅碳负极等新材料延伸的信心信号；但外部借款加杠杆亦增加了控股层面的财务费用与利率敏感性。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.sisajournal-e.com/news/articleView.html?idxno=425913",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "先进复合材料",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E3e0cf45f7bed",
+        "title": "韩国DYETEC再生碳纤维ISO标准获批立项",
+        "summary": "韩国DYETEC研究院主导开发的“再生碳纤维（rCF）电导率测量方法”正式获国际标准化组织（ISO）批准为新工作项目提案（NP），标志着长期制约废碳纤维循环商用的国际统一性能评价标准进入实质制定阶段。",
+        "details": "该提案编号ISO/NP 27053，在ISO/TC 61/WG 5工作组经2026年11月中国杭州会议技术审查与成员国投票后获批立项；韩国、中国、捷克、德国、泰国及乌干达共6国确认参与后续标准开发，重点验证回收及再加工rCF在导电性物性偏差测试上的准确性与可重复性。",
+        "impact": "再生碳纤维应用于航空、汽车及电子电磁屏蔽领域时一直缺乏统一的国际电性能检测标尺，ISO/NP 27053立项有助于破除下游OEM采购的“质量不可比”门槛、推动rCF市场规范定价；但距离正式发布国际标准通常仍需两至三年验证表决周期。",
+        "date": "2026-12-25",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.etnews.com/20261225000015",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "先进复合材料",
+        "signalTag": "breakthrough"
+      },
+      {
         "id": "Eb0cadc280555",
         "title": "中复神鹰4号线投产且高模碳纤M系验证卫星",
         "summary": "2026 年 12 月 23 日至 25 日，碳纤维龙头中复神鹰（688295.SH）接连发布调研披露与投产公告，呈现“高端宇航提价放量、连云港基地全面投产”的双重景气验证。",
@@ -3892,6 +4769,48 @@
       }
     ],
     "s8::增材制造": [
+      {
+        "id": "E6b4f94cc80c8",
+        "title": "Materialise携空客量产A320打印件",
+        "summary": "比利时上市增材制造企业Materialise与空客大西洋（Airbus Atlantic）合作开发的3D打印一体成型排水系统已正式转入空客A320系列客机量产阶段，标志着工业级聚合物增材制造在民航干线客机装机件上的商业化兑现再进一步。",
+        "details": "该聚合物3D打印部件利用增材制造的一体化结构自由度，将原本需要组装的5个独立零件合并为单一一体打印件，在满足民航严苛适航标准的前提下实现减装配、简化供应链与结构优化；具体单机价值量与年度交付量未予披露。",
+        "impact": "零件“5合1”进入A320主力单通道客机批产，再次印证增材制造通过减少装配工时与备件管理成本在民航算通单位经济性账本；但受限于单一机身部件规模，短期内对Materialise整体盈利增速仍需更多系列化装机料号叠加拉动。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://3dadept.com/3d-printed-drainage-system-airbus-a320/",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "增材制造",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E280748ed4f5d",
+        "title": "AML3D签约DMS获美第五家防务商采用",
+        "summary": "澳大利亚电弧增材制造（WAAM）上市公司AML3D宣布与Defense Maritime Solutions（DMS）达成合作协议，持续加码美国海军及防务本土供应链渗透，同期报道显示公司年度营收同比高增并再获顶级军工巨头认可。",
+        "details": "AML3D主力销售配备局部气体保护的集装箱式WAAM金属打印单元；报道披露其年度营收达890万美元、同比增长70%，今年3月曾报告在手订单超1,100万美元（但交付周期有所拉长），近期诺斯罗普·格鲁曼已采用其WAAM工艺，成为第5家采纳该技术的美国防务主承包商。",
+        "impact": "大尺寸电弧增材在舰船铸锻件交期漫长的美国海防工业底座中确立了替代窗口，收入同比+70%证实防务需求已进入财务兑现期；但公司基数仍小且明确提示部分订单落地周期偏长，现金流与交付爬坡仍须按季核验。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://3dprint.com/339303/aml3d-signs-deal-with-defense-maritime-solutions/",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "增材制造",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E7564027d5d47",
+        "title": "ASTRO获美陆军大型金属增材分包合同",
+        "summary": "美国应用科学与技术研究组织（ASTRO America）获授美陆军航空大型增材制造关键分包合同，将建立区域创新中心，为美陆军大型金属增材制造航空部件的适航认证、运行验证与持续保障搭建底层技术基础。",
+        "details": "该项目系国家国防制造与加工中心（NCDMM）代表美陆军作战能力发展司令部航空与导弹中心（DEVCOM AvMC）管理的IDIQ（不确定交付/不确定数量）合同项下分包任务，将在美国Quad Cities地区建设航空增材生产与保障创新枢纽，未披露具体合同金额上限。",
+        "impact": "该举措旨在大幅压缩军机大型金属结构件交付前置时间、摆脱传统锻铸件供应链瓶颈，从军方标准端加速大型金属增材迈过从演示验证到实质列装的门槛；长期利好合规非华系大尺寸金属增材设备与服务商切入国防采购池。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.tctmagazine.com/astro-america-awarded-contract-to-support-us-army-adoption-of-large-scale-additive-manufacturing/",
+        "status": "baseline",
+        "sectorId": "s8",
+        "directionName": "增材制造",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "E79062811774e",
         "title": "美防部依NDAA 849条禁采中国3D打印机",
@@ -3963,6 +4882,20 @@
     ],
     "s9::电化学制造与绿氢": [
       {
+        "id": "E5d1fb16b84e7",
+        "title": "新疆沙湾40台碱槽绿氢绿氨项目招标",
+        "summary": "新疆氢基能源科技有限公司发布沙湾市年产10万吨绿氢制60万吨绿氨生产线项目第一标段（PC）公开招标公告，单一标段打包40台大型碱性电解槽及全厂公辅设施，释放年末国内大型绿氢装备采购重要信号。",
+        "details": "项目含税总投资35.89亿元；第一标段聚焦1号制氢厂房PC总承包，包含40台2,000Nm³/h碱性电解槽（合计80,000Nm³/h，约400MW规模）以及气液分离、氢气纯化、整流电源、氢气管线、循环水及土建安装调试全流程交付。",
+        "impact": "将40台大标方碱槽与厂房BOP纳入同一PC总包标段，直接抬高了投标方资金实力、工程集成及全生命周期质保门槛，有利于头部上市及央企系电解槽企业份额集中，加速对低价中小作坊的淘汰。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://mh2.solarbe.com/news/20261223/50041618.html",
+        "status": "baseline",
+        "sectorId": "s9",
+        "directionName": "电化学制造与绿氢",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "Ef04281cc7c2a",
         "title": "迪诺拉接单西班牙150MW电解槽核心组件",
         "summary": "2026 年 12 月 23 日，意大利电化学巨头 Industrie De Nora 公告正式收到 thyssenkrupp nucera 下达的首批核心电极与电芯组件采购订单，标志欧洲百兆瓦级工业绿氢项目实质进入排产。",
@@ -4030,6 +4963,34 @@
       }
     ],
     "s9::低碳化工与可持续燃料": [
+      {
+        "id": "Eca7695b2b6ab",
+        "title": "中国天楹千吨电制绿醇交付出口欧洲",
+        "summary": "据新华财经报道，2026年12月26日，中国天楹吉林辽源风光储氢基产品一体化项目生产的首批1,000吨绿色电制甲醇正式开启交付，产品将出口欧洲市场，标志国产纯“绿氢+二氧化碳”电制甲醇实现实质性跨洋商业履约。",
+        "details": "该辽源项目一期总投资90亿元、设计年产10万吨电制甲醇，已于2026年11月30日建成投产并下线首批产品；采用自建风电直供制氢叠加秸秆直燃捕集二氧化碳路线，贯通风电、输变电、储能、制氢到绿色甲醇合成全链条。",
+        "impact": "在生物质气化绿醇国内港口加注之外，中国天楹率先打通纯电制绿醇（e-methanol）面向欧洲的千吨级实单出口；但受限于风光直供成本与碳捕集能耗（基线测算电制绿醇成本处1,400–2,200美元/吨），后续百万吨放量仍考验欧洲长协溢价持续性。",
+        "date": "2026-12-26",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612263965109719.html",
+        "status": "baseline",
+        "sectorId": "s9",
+        "directionName": "低碳化工与可持续燃料",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E722f40d88c19",
+        "title": "霍尼韦尔获选英Humber生物质SAF工艺",
+        "summary": "Abundia Global Impact Group选定霍尼韦尔科技为其在英国Humber地区拟建的商业级生物质制可持续航空燃料（SAF）工厂提供工艺许可与工程设计服务，推动农林废弃物热解制SAF摆脱废弃油脂（HEFA）原料天花板。",
+        "details": "项目先通过热解工艺将农林残余物转化为生物原油（biocrude），再采用霍尼韦尔UOP Biocrude Upgrading模块化工艺提质生产可即插即用的SAF及船用、道路可再生燃料；霍尼韦尔称模块化设计有助于缩短工期并降低建造成本与碳强度。",
+        "impact": "随着欧美SAF强制掺混推进，传统HEFA油脂原料瓶颈日益凸显，热解生物原油加氢路线有望拓宽合规碳氢原料池；但模块化商业放大后的实际转换收率、运行稳定性及项目最终投资决策（FID）仍待后续核验。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.bioenergy-news.com/news/abundia-picks-honeywell-technology-for-uk-biomass-to-saf-plant-in-humber/",
+        "status": "baseline",
+        "sectorId": "s9",
+        "directionName": "低碳化工与可持续燃料",
+        "signalTag": "out_of_baseline"
+      },
       {
         "id": "Ebea0d58b314b",
         "title": "五项绿氨与绿醇CCER方法学发布增厚碳收益",
@@ -4099,6 +5060,48 @@
       }
     ],
     "s10::关键矿物提取": [
+      {
+        "id": "Ea3385d33ee28",
+        "title": "紫金矿业巨龙矿区新增铜资源量580万吨",
+        "summary": "2026年12月24日，紫金矿业发布临2026-070号公告称，控股子公司西藏巨龙铜业收到西藏自治区自然资源厅出具的矿产资源储量评审备案复函，巨龙矿区铜矿资源储量核实报告正式通过官方评审备案。此次大幅增储显著夯实了紫金矿业在国内大型铜矿资源领域的储备底座，也为后续深部扩建与长期稳产提供了官方确认的资源依据。",
+        "details": "以2026年8月31日为基准日、边际品位0.17%，备案完成后巨龙累计查明铜金属资源量达3,168.36万吨（平均品位0.27%）、储量2,084.34万吨（平均品位0.30%），较2024年分别新增580.32万吨与548.62万吨；伴生钼新增资源量28.39万吨（总195.66万吨），伴生银新增6,092吨（总21,237吨）。",
+        "impact": "在全球铜预计2030年代中期面临约25%结构性缺口的基线背景下，单矿一次性新增逾580万吨铜资源量与548万吨储量极具稀缺性，并同步抬升伴生钼银综合收益。不过本次储量包含采矿权深部估算部分，深部矿业权证仍在推进办理，转化为实际新增产能仍需跟踪审批与资本开支落地。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.sina.com.cn/stock/aigc/tzxm/2026-12-23/doc-inkfcpny7766268.shtml",
+        "status": "baseline",
+        "sectorId": "s10",
+        "directionName": "关键矿物提取",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E1a8f11404875",
+        "title": "住友金属矿山全资收购菲THPAL镍子企",
+        "summary": "2026年12月22日，日本住友金属矿山宣布将收购菲律宾镍冶炼子公司Taganito HPAL Nickel Corp（THPAL）剩余25%股权，将其纳入全资子公司。THPAL主要生产电池及工业关键中间品镍钴混合硫化物（MS），此次收购意在强化日本企业对非中国来源镍钴关键矿物供应链的绝对控制权。",
+        "details": "住友金属矿山将从三井物产全资子公司Mitsui & Co. Mineral Resources Development (Asia)收购15%股权，并从菲律宾Nickel Asia Corp收购10%股权，交易对价未披露，预计2027年1月底前完成交割；另据日刊铁钢新闻12月22日报道，其另一菲律宾镍冶炼子公司CBNC将于2028年4月末结束生产。",
+        "impact": "面对印尼镍产能扩张及格林美等中资MHP项目竞争，日企正通过收缩老旧低效资产（CBNC）并全资掌控核心HPAL节点（THPAL）进行供应链提质聚焦。交易未披露具体估值，且对冲大宗镍价低位周期的能力与THPAL后续单吨现金成本及矿源续航仍需季报验证。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.mining.com/web/sumitomo-metal-mining-to-take-full-ownership-of-philippine-nickel-unit/",
+        "status": "baseline",
+        "sectorId": "s10",
+        "directionName": "关键矿物提取",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E84f40ee51b05",
+        "title": "力拓2.28亿美元增持McEwen铜业",
+        "summary": "2026年12月21日，McEwen Inc.披露力拓关联方已从Stellantis旗下子公司购入McEwen Copper全部持股，成为该阿根廷Los Azules铜矿开发商的第二大股东。力拓最早于2022年通过旗下原生硫化铜浸出业务Nuton投资McEwen Copper，此次翻倍加仓凸显矿业巨头逆周期抢占长寿大型铜矿的战略决心。",
+        "details": "力拓关联方以每股38美元购入600万股（占比18.2%），总对价2.28亿美元，持股升至35.4%，隐含McEwen Copper估值约12.5亿美元，较2024年10月融资溢价27%；Stellantis董事退出并释放Los Azules未来包销灵活度，该矿预计开采年限22年（可延至33年），目前仍待最终投资决定（FID）。",
+        "impact": "该交易继力拓12月中旬释放资本扩铜后进一步加码美洲铜储备，也为Nuton生物/催化浸出技术商业化复制（基线核心跟踪信号）锁定潜在大型棕地与绿地应用载体。但项目尚处FID前阶段，叠加阿根廷宏观及审批周期风险，短期内难以贡献阴极铜产量。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.mining.com/rio-tinto-doubles-mcewen-copper-stake-in-228-million-deal/",
+        "status": "baseline",
+        "sectorId": "s10",
+        "directionName": "关键矿物提取",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "E6a768bf5f169",
         "title": "华友钴业拟3.22亿收购获欧盟CRMA认证矿企",
@@ -4170,6 +5173,20 @@
     ],
     "s10::资源循环利用": [
       {
+        "id": "E5a368530b7d9",
+        "title": "HyProMag美稀土磁材签包销与精加工MOU",
+        "summary": "2026年12月23日，Mkango Magnetic Materials与CoTec Holdings公告称，旗下合资企业HyProMag USA就德州Northlake稀土磁材回收与制造枢纽签署多项备忘录（MOU），推进下游商业化包销与磁体精加工环节，并同步扩大美国本土废旧稀土原料回收归集布局。",
+        "details": "公告显示，HyProMag USA共签署1份潜在产品包销协议MOU及2份推进Northlake基地精加工能力的MOU，并将在Northlake启动美国国内原料采购、回收与仓储扩容。此前该基地于12月7日已获美国进出口银行（EXIM）更新后的最高1.44亿美元融资意向函。",
+        "impact": "在基线刚收录美国EXIM融资意向函后，仅两周余便补齐包销与精加工MOU及原料网络节点，推动稀土磁材短流程再生从“融资意向”迈向下游商业闭环验证。然而MOU仍属非约束性意向文件，需后续转化为具备照付不议条款的约束性长协与正式FID放款。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.yahoo.com/energy/articles/mkango-magnetic-materials-limited-announces-120000421.html",
+        "status": "baseline",
+        "sectorId": "s10",
+        "directionName": "资源循环利用",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E63927433565d",
         "title": "美BIS将锂电黑粉出口限制扩至整包并100%留美",
         "summary": "2026 年 12 月 22 日，美国商务部工业与安全局（BIS）在《联邦公报》正式发布锂电池回收出口管制补漏修订规则（2027 年 1 月 5 日生效），彻底封死通过整包出口绕道海外精炼的套利途径。",
@@ -4212,6 +5229,20 @@
       }
     ],
     "s11::新型水处理": [
+      {
+        "id": "Ea73b389f1e2b",
+        "title": "东丽韩国发锂电回收与高压ZLD纳滤膜",
+        "summary": "2026年12月23日，日本东丽工业旗下东丽先进材料韩国（Toray Advanced Materials Korea）正式发布三款面向工业资源回收与高盐废水零排放（ZLD）的新一代高性能纳滤（NF）膜产品，直击动力电池湿法回收提锂与工业高浓缩回用两大高壁垒耗材场景。",
+        "details": "新品矩阵包括：可在强酸环境中选择性透过锂离子并截留镍、钴、锰、镁离子的LXM膜（用于动力电池回收）；可耐受约80 bar高压并抑制压实通量衰减的HP3复合膜（适配ZLD/MLD高浓度运行）；以及用于高效脱除硫酸根离子的SRM2膜。具体售价与首批客户订单规模暂未披露。",
+        "impact": "继基线12月14日收录日东电工海德能发布ZLD用LSRRO膜后，日系膜巨头东丽迅速跟进并横跨“锂电回收湿法分盐+80 bar高压ZLD”双赛道，凸显工业特种分离膜正从纯脱盐向“水资源+关键金属双回收”进化。但酸耐受膜在真实黑粉浸出液中的长期寿命与结垢清洗周期仍需产线实证。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10978758",
+        "status": "baseline",
+        "sectorId": "s11",
+        "directionName": "新型水处理",
+        "signalTag": "breakthrough"
+      },
       {
         "id": "E0def17084b93",
         "title": "埃及签20亿美元绿电海淡与Veolia提盐协议",
@@ -4324,6 +5355,34 @@
     ],
     "s12::生物育种": [
       {
+        "id": "E9022c75a3bdb",
+        "title": "国投丰乐剥离丰乐农化51%股权落地",
+        "summary": "国投丰乐公告称，公司二次挂牌转让安徽丰乐农化51%股权迎来结果，上海联交所于12月23日出具通知，确认湖南海利高新技术产业集团成为受让方。此举标志着公司剥离非核心农化资产、全面聚焦种子“育繁推”核心业务的战略收缩进入签约前最后阶段。",
+        "details": "该项目11月16日首次挂牌底价为28,259.78万元，流拍后于12月15日下调约2,825.78万元至25,434.00万元二次挂牌，最终海利集团以2.54亿元报价胜出（不构成关联交易，尚未签署正式协议）。丰乐农化2026年前8个月营收6.10亿元、净利润769.85万元；国投丰乐前三季度营收16.21亿元（+6.3%），归母亏损扩大至9,962万元。",
+        "impact": "在转基因玉米商业化扩面期，国企背景种企通过剥离低毛利农化包袱回笼现金、集中研发资源投向性状与种质攻关，行业资源正加速向高毛利纯种业龙头集中；但正式协议签署与后续减亏拐点仍待2027年春播兑现。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612233962393691.html",
+        "status": "baseline",
+        "sectorId": "s12",
+        "directionName": "生物育种",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Ef66b099a2d62",
+        "title": "FMC暂停季度股息年省5000万美元保流动性",
+        "summary": "全球农化与植保巨头FMC宣布董事会决定立即暂停派发季度现金股息，以强化资产负债表流动性，同时撤回2026财年全年自由现金流指引，但重申2026年第四季度调整后EBITDA展望不变。公告发布后市场对全球农资周期底部的流动性担忧升温。",
+        "details": "据披露，暂停季度现金股息预计每年可为FMC节省约5,000万美元现金流出。公司指出，撤回全年自由现金流指引主要受预付款规模等营运资本不确定性影响，短期仍需依赖债务管理与回款修复现金流。",
+        "impact": "作为全球生物育种与植保投入品生态的关键参照系，FMC断臂保现金折射出2026年末海外传统农化与大宗农资渠道仍处去库存承压周期，压制种植端对高溢价新农资与种子套餐的支付意愿，也凸显转基因/生物育种性状公司较纯农化更强的抗周期韧性。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/fmc-corporation-suspends-quarterly-dividend-230000144.html",
+        "status": "baseline",
+        "sectorId": "s12",
+        "directionName": "生物育种",
+        "signalTag": "falsifier_risk"
+      },
+      {
         "id": "E6fdc1814f17c",
         "title": "美DOJ介入拜耳转基因性状反垄断案驳豁免抗辩",
         "summary": "2026 年 12 月 23 日至 24 日联邦法庭文件披露，美国司法部（DOJ）正式介入针对农业巨头 Bayer（拜耳）的转基因玉米性状反垄断诉讼，收紧跨国种企专利捆绑边界。",
@@ -4365,6 +5424,20 @@
       }
     ],
     "s12::精准农业": [
+      {
+        "id": "E0452d91e62ab",
+        "title": "美2026农业法案生效纳入精准农业",
+        "summary": "美国总统于12月23日正式签署《2026年农业、食品与国家安全法案》（H.R. 11270，自2018年以来首部完整五年期农业法案），此前众议院以376比43、参议院以88比9高票通过。法案将精准农业技术、农村宽带、设备维修权及永久全年E15乙醇汽油销售写入联邦法律，为美国农机与农场未来五年政策环境锚定预期。",
+        "details": "保育条款方面，法案将精准农业纳入EQIP项目最高90%成本分担范围（五年支付上限提至24万美元），并在CSP项目中增设精准农业技术150%附加支付（最低4,000美元），同时要求联邦与私营部门制定自愿性互联互通与网络安全标准；此外提高USDA农场贷款上限，但担忧声指出EQIP与CSP三年期合计资金削减约13.6亿美元。",
+        "impact": "法案落地为基线中北美农场采买See & Spray变量施药、激光除草及农村连接设备提供长期制度背书，Deere与AGCO均发声欢迎；但由于保育拨款总额三年缩减13.6亿美元且多数金额需年度拨款落实，补贴资源恐向高资本农场主倾斜，能否有效对冲当前大宗粮价下行与农机需求疲软，仍取决于2027年USDA具体实施细则。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.agri-pulse.com/articles/25694-farm-bill-signed-into-law",
+        "status": "baseline",
+        "sectorId": "s12",
+        "directionName": "精准农业",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "Ec3d762a4d724",
         "title": "美FCC颁DA 26-1374禁极飞及9家大疆贴牌在美售",
@@ -4421,6 +5494,34 @@
     ],
     "s12::精准发酵与未来食品": [
       {
+        "id": "E4bb3d17ed43c",
+        "title": "Solar Foods签美企3年Solein单",
+        "summary": "芬兰气体发酵蛋白企业Solar Foods公告，已与一家拥有全美分销网络的领先健康与营养补剂企业签署三年期主供应协议（MSA），将在美国市场商业化开发基于空气蛋白Solein的健康与运动表现营养产品。",
+        "details": "协议周期覆盖2026至2028年，包含采购“可观数量”Solein的承诺；公司副CEO兼CFO表示该订单将占据现有商业工厂Factory 01三年期产能的较大份额，但双方未披露具体采购吨位与合同总金额。",
+        "impact": "继12月中旬因欧美英审批延误将Factory 02推迟至2029年后，本次美国B2B高附加值补剂长单为其现有Factory 01锁定了关键开工率与现金流验证，符合“先借高毛利营养补剂而非大宗素肉兑现”的产业路径；但仍需核验后续实际出货与客户新品上市表现。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.finanznachrichten.de/nachrichten-2026-12/70457858-solar-foods-oyj-solar-foods-signs-three-year-master-supply-agreement-with-a-leading-nutritional-supplement-company-in-the-united-states-399.htm",
+        "status": "baseline",
+        "sectorId": "s12",
+        "directionName": "精准发酵与未来食品",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "E8c8c8ebdb17c",
+        "title": "MycoTech甜蛋白获FDA GRAS函",
+        "summary": "真菌发酵配料公司MycoTechnology宣布，其通过精准发酵生产的匈牙利蜂蜜松露甜蛋白Zukora正式收到美国FDA出具的GRAS（一般认为安全）无异议函，取得进入美国大型食品饮料巨头采购清单的关键监管准入。",
+        "details": "此前该公司已于2026年3月完成自认GRAS（Self-Affirmed GRAS）并启动商业上市，本次官方无异议函确认Zukora作为通用型甜味剂在预期使用条件下满足FDA安全审查标准。公司称发酵路线较传统提取更具可扩展性与成本优势。",
+        "impact": "在FDA推进强制GRAS改革、大厂普遍拒用仅“自认GRAS”配料的窗口期，拿到官方无异议函成为高倍甜蛋白放量的核心分水岭，印证了精准发酵赛道向“高价值功能小分子先遣变现”集中；后续仍需观察可口可乐、雀巢等一线客户配方导入订单。",
+        "date": "2026-12-24",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.preparedfoods.com/articles/132137-mycotechnologys-zukora-sweet-protein-clears-fda-gras-review",
+        "status": "baseline",
+        "sectorId": "s12",
+        "directionName": "精准发酵与未来食品",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E4937ba7f0d77",
         "title": "科研实证“fake meat”标签大幅拉低植物基接受度",
         "summary": "2026 年 12 月 21 日权威食品产业媒体报道发表于《Frontiers in Sustainable Food》的消费者实证研究，揭示语言命名与标签框架对植物基食品商业渗透的显著心理阻力。",
@@ -4435,6 +5536,48 @@
       }
     ],
     "s13::新型建筑材料": [
+      {
+        "id": "E690a8cc186cc",
+        "title": "Elliott建仓Amrize 3.26%",
+        "summary": "据瑞士交易所公告，知名激进投资者Elliott Investment Management已建仓北美最大水泥商Amrize（2025年由豪瑞Holcim分拆独立上市），持有相当于3.26%表决权的头寸，并公开表示股价低估、存在“强化业务聚焦”空间。",
+        "details": "Elliott头寸按12月22日股价估值约8亿美元，其中直接持股约占0.6个百分点，其余通过至2030年到期的股价挂钩衍生合约持有。消息刺激Amrize美股一度涨4.3%至45.22美元，市场热议其是否会进一步分拆屋面材料（Roofing）与水泥资产。",
+        "impact": "欧美传统建材巨头正进入“分拆—估值重塑—资产瘦身”高频周期（与同期圣戈班剥离北欧分销相呼应），资本市场更青睐现金流清晰、具低碳与区域定价权的纯骨料/水泥或特种材料平台，倒逼管理层压减低ROIC业务并加快资本回报。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.vcpost.com/articles/131416/20261223/elliott-reveals-326-position-cement-maker-amrize-calls-sharper-focus-lift-shares.htm",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "新型建筑材料",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "E1c55d8ce7a5a",
+        "title": "华新建材收购巴西CSN水泥获电力行政审批",
+        "summary": "华新建材发布收购巴西国家钢铁水泥公司（CSN Cimentos）99.99%股权的进展公告，确认截至公告披露日，交易不仅完成经营者集中审查，且电力能源审批亦已获巴西相关行政主管机构批准，并购交割障碍进一步扫清。",
+        "details": "该交易预估对价约90.337亿巴西雷亚尔（前次公告折合约16.42亿美元），属董事会审批权限内、无需提交股东会审议。巴西国内电力审批对高耗能水泥窑炉及自备电/绿电配套运营至关重要，此次过审为2027年并表铺平道路。",
+        "impact": "国内水泥熟料利用率逼近48%警戒线背景下，华新建材借巨额海外并购率先打通拉美产能增长极，领先同行完成出海重资产替代；但超16亿美元跨境现金支出对资产负债率及巴西高利率环境下的财务费用管控构成实质考验。",
+        "date": "2026-12-23",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612233962562115.html",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "新型建筑材料",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Ea77ab2bf1edf",
+        "title": "日本制铁光5CC新连铸机投产切入脱碳用钢",
+        "summary": "日本制铁宣布位于山口制铁所（光）的新型垂直板坯连续铸造设备“光 5CC”正式竣工并投入商业运行。该设备自2023年开建，是日本制铁面向基建长寿命化及LNG、核电、氢能与氨能脱碳能源结构用钢的核心产线升级。",
+        "details": "据日本经济新闻与日媒公开报道，项目投资额约380亿日元，替换原有老旧连铸设备，可在维持现有总产能前提下生产日本制铁连铸史上最大厚度达150mm的不锈钢厚板，并大幅扩充双相不锈钢与高合金钢等高附加值抗腐蚀耐热产品线。",
+        "impact": "日系钢铁巨头在推进电炉脱碳转型同时，借高端不锈钢及特种结构钢替代传统大宗普碳建材，应对中国钢企价格竞争与国内高炉收缩，提升单位吨钢毛利；实际盈利贡献仍取决于2027年氢氨/核电等大型工程订单落地节奏。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.nikkei.com/article/DGXZRSP716959_R21C26A2000000/",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "新型建筑材料",
+        "signalTag": "breakthrough"
+      },
       {
         "id": "E454334cbc957",
         "title": "Saint-Gobain签4亿欧剥离彻底退北欧分销资产",
@@ -4490,6 +5633,48 @@
     ],
     "s13::建筑工业化": [
       {
+        "id": "Ef2b1ef1843a4",
+        "title": "Claude5.6发3D能力冲击CAD估值",
+        "summary": "Anthropic于12月21日将旗下Claude Sonnet与Opus模型双双升级至5.6版本（距5.5版本仅约3个月），展示出在3D建模、空间感知与物理仿真领域的跨越式提升，引发美股工程设计与建筑BIM软件龙头Autodesk及Synopsys当日股价承压下跌。",
+        "details": "据Yahoo Finance及TechCrunch报道，资本市场担忧通用多模态前沿大模型加速吞噬传统参数化CAD/BIM与工程仿真软件的工作流溢价。此前Autodesk于11月24日公布的Q3 FY27财报虽超预期且上调指引、AEC板块高增，但股价至12月下旬已回落超一成。",
+        "impact": "建筑工业化数字底座正迎来底层范式冲击：云端生成式AI从“辅助渲染/出图插件”跃迁至“空间理解+物理约束生成”，威胁传统按席位收费的BIM软件商定价权；但复杂规范合规校验、工程安全签章与施工图深化仍构筑传统AEC平台的短期护城河。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "建筑工业化",
+        "signalTag": "out_of_baseline"
+      },
+      {
+        "id": "E236fd290f2b1",
+        "title": "软银与大和ハウス启动施工物理AI联合验证",
+        "summary": "软银株式会社与日本装配式住宅及建筑巨头大和ハウス工业（Daiwa House）宣布启动面向建筑行业的物理AI（Physical AI）社会化落地合作，并自12月22日起率先开展针对施工现场自动化作业的共同验证。",
+        "details": "双方将软银的AI大模型、GPU算力与通信网络底座，与大和ハウス的施工工艺数据相结合；首期试点聚焦室内装修中“地板支撑柱涂胶与安装”工序，采用日本国产人形机器人，在3D建筑虚拟仿真空间与遥操作实景测试场同步采集动作数据并评估成功率。",
+        "impact": "在日美中建筑劳务高龄化与断崖短缺倒逼下，继清水建设投资Noble Machines后，日本又一头部住宅工业化巨头联手电信算力巨头切入“建筑人形+物理AI”闭环；但本阶段仍属虚拟与测试场概念验证，距真实混杂工地量产部署尚需多轮节拍与安全性过关。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://www.nikkei.com/article/DGXZRSP717018_S6A221C2000000/",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "建筑工业化",
+        "signalTag": "breakthrough"
+      },
+      {
+        "id": "Ea1b3be4b8e2d",
+        "title": "中国建筑前11月新签4.01万亿境外大增61%",
+        "summary": "中国建筑公布2026年1–11月经营简报，累计新签合同总额达40,095亿元，其中境内房建企稳微增、基础设施降幅收窄，境外业务爆发式增长61%，同时新型储能等绿色基建EPC重大项目加速落地。",
+        "details": "具体看，1–11月建筑业务新签37,217亿元（+0.1%），其中房屋建筑24,859亿元（+1.0%），基础设施12,251亿元（降幅较1–10月收窄3.1个百分点），境外新签2,993亿元（+61%）。此外11月27日公告获4项重大项目合计145.6亿元，含3项新型储能EPC共87.6亿元及厦门城市更新58.0亿元；12月22日董事会通过“十五五”战略规划。",
+        "impact": "国内传统地产开发承压之际（1–11月合约销售2,878亿元），建筑央企正依托海外总包高增长、城市更新及新型储能等模块化/EPC工业化工程稳住订单大盘；但中建旗下MiC模块化数据中心订单在集团总盘中的独立营收占比仍待年报进一步拆解。",
+        "date": "2026-12-21",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612213960185196.html",
+        "status": "baseline",
+        "sectorId": "s13",
+        "directionName": "建筑工业化",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "Eeef59a559ae6",
         "title": "全国住建工作会定调2027推装配式与原拆原建",
         "summary": "2026 年 12 月 23 日至 24 日，全国住房城乡建设工作会议在京召开并全面部署 2027 年建筑产业升级任务，将模块化城市更新与全生命周期智能建造确立为核心政策抓手。",
@@ -4535,6 +5720,20 @@
       }
     ],
     "s14::老龄化服务创新": [
+      {
+        "id": "Ed287b8de8da3",
+        "title": "新华保险发首期50亿医康养基金扩建床位",
+        "summary": "新华保险在厦门正式发布新华医康养产业投资基金（首期规模50亿元），并同步升级“新华安”居家养老服务品牌，标志险资长钱继续围绕“保单+机构床位+居家医护”加码银发基础设施。",
+        "details": "基金依托中信兴业（旗下中信养老已投逾30亿元、布局11个项目约7,000张床位）及中信金石合作资源，按“十五五”规划拟投向10–15个重资产项目、形成6,000–8,000张养老床位；截至12月中旬“新华悦”已覆盖50城69家社区。升级后的“新华安”由安全监测与适老化改造扩展至医疗健康、康复护理及家政社交。",
+        "impact": "继中国人寿设立千亿级健康养老及银发基金并同日连开厦门南京社区后，新华保险以50亿元基金加速追赶，推动中国头部险企从单一卖床位/资格函转向“重资产运营+居家康复轻服务”双闭环；但单床位回报率与长期护理服务支付衔接仍待验证。",
+        "date": "2026-12-22",
+        "capturedAt": "2026-12-26T09:09:18.678Z",
+        "sourceUrl": "https://insurance.eastmoney.com/a/202612233962451467.html",
+        "status": "baseline",
+        "sectorId": "s14",
+        "directionName": "老龄化服务创新",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "Ed881db0c17ba",
         "title": "日本2027介护报酬改定+6.08%扩围科技加算",
