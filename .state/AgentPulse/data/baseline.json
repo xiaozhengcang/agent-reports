@@ -1,0 +1,2685 @@
+{
+  "updated": "2026-12-26",
+  "items": [
+    {
+      "date": "2026-12-15",
+      "trackId": "A1",
+      "entity": "Wei Sun et al. (AnchorOpt)",
+      "title": "AnchorOpt：面向 Agent Harness 运行时决策的结构化优化框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25069"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A1",
+      "entity": "eBay (Abhijeet Apsunde et al.)",
+      "title": "Open AIRun：eBay 生产级 MCP 工具 6 个月故障驱动演进复盘",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.21382"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A1",
+      "entity": "Cloudflare (cloudflare/agents)",
+      "title": "Cloudflare Agents SDK v0.37.0：为 AI SDK、Think Harness 与 PiHarness 补齐原生 OTLP GenAI 追踪",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/cloudflare/agents/releases/tag/agents%400.37.0"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A2",
+      "entity": "Enhao Huang et al. (EonHao/CertMem)",
+      "title": "CertMem：基于不一致数据库理论的确定性 Agent 长期记忆系统",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24625"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A2",
+      "entity": "Naen Xu et al. (MemForage)",
+      "title": "MemForage：用强化学习训练层次化情景记忆的多轮“觅食”探索",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.23512"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A2",
+      "entity": "Andrew Ryan (LCM-X / Hermes Agent)",
+      "title": "Lossless Is Not a Benchmark Score：Agent 记忆出现契约与存储完整性审计",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25039"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A3",
+      "entity": "OpenAI (Alignment Lead Kai Chen)",
+      "title": "OpenAI 宣布不追求 Full RSI，将内部 RSI 团队更名为 Research Intelligence",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/preserving-human-understanding/"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "南京大学 / 南开大学 / NTU / 南京理工大学",
+      "title": "BoRSI：受脑科学互补学习与睡眠巩固启发的递归自改进智能体",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24958"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "Anthropic / The Anthropic Institute",
+      "title": "Anthropic 发布嵌入式独立评估机构（IVO）政策原则，直指 RSI 闭环治理",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "ThinkFlowLab",
+      "title": "AgentDescent：把 Agent 自身当作参数做梯度下降的开源自演化框架",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/ThinkFlowLab/agentdescent"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A4",
+      "entity": "DeepSeek",
+      "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214（MIT 开源）：原生并行工具调用，Terminal-Bench 4.1 跃至 61.1",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A4",
+      "entity": "Anthropic",
+      "title": "Anthropic Claude Code v2.1.348 发布：MCP 异步事件订阅 Beta 与语音编程对话落地",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.348"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A4",
+      "entity": "OpenAI",
+      "title": "OpenAI Codex CLI v0.178.0 稳定版：默认切换 GPT-6.3 Astra 并强化云端长程任务流",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.178.0"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A5",
+      "entity": "OpenAI",
+      "title": "OpenAI 发布 Skydive：macOS 实时音视频流驱动的高速 Computer-Use 桌面智能体",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A6",
+      "entity": "浙江大学 / 南洋理工大学 (Enhao Huang et al.)",
+      "title": "More Agents, More Echo：揭示 LLM 多智能体扩展中的“隐藏信息陷阱”与指纹回传通道",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24280"
+    },
+    {
+      "date": "2026-12-13",
+      "trackId": "A6",
+      "entity": "上海交通大学 / 上海人工智能实验室 / UC Berkeley",
+      "title": "Lost Between Agents：量化多智能体交接中的指令漂移与 CommAudit 审计协议",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.21020"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A7",
+      "entity": "Okta / NVD (NIST)",
+      "title": "CVE-2026-135413：Okta 开源 MCP Server（< 1.1.9）系统日志间接提示词注入漏洞",
+      "sourceChannel": "product",
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2026-135413"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A8",
+      "entity": "UC Berkeley / Meta Superintelligence Labs (Ion Stoica et al.)",
+      "title": "ArtRL：在线自适应改写任务与验证器的 Agentic RL 训练新范式",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.21970"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A8",
+      "entity": "Alibaba Qwen / CMU / 浙江大学",
+      "title": "QwenKeep：面向长轨迹 Agentic RL Rollout 的两阶段工作集调度器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.22039"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A8",
+      "entity": "Harvard University (Minlan Yu, Juncheng Yang et al.)",
+      "title": "AgentTax：205 万条真实日志首次量化 Coding Agent 对共享基础设施的“智能体税”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.22614"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A1",
+      "entity": "GitHub / Microsoft",
+      "title": "GitHub Copilot 应用上线交互式 MCP Apps 公测",
+      "sourceChannel": "product",
+      "sourceUrl": "https://github.blog/changelog/2026-12-16-mcp-apps-in-the-github-copilot-app/"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A1",
+      "entity": "LangChain (langchain-ai/langgraph)",
+      "title": "LangGraph v1.3.4 发布：深化 TranscriptChannel 追加式消息存储与并发 Checkpoint 控制",
+      "sourceChannel": "github",
+      "sourceUrl": "https://pypi.org/project/langgraph/1.3.4"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A1",
+      "entity": "vivekparikh-ideas/agentwaf",
+      "title": "AgentWAF：面向 MCP Agent 的亚毫秒级 Go 内联防火墙与 OS 沙箱",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/vivekparikh-ideas/agentwaf"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A2",
+      "entity": "阿里巴巴淘天集团（Mengyu Xiang 等）",
+      "title": "《Learning What to Remember》：基于下游可验证奖励的生成式记忆写入对齐",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.21862"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "InternLM / 上海人工智能实验室",
+      "title": "Sage Evolve：基于黑盒动态观测（Sage Atlas）的 LLM 自演化后训练框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24800"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "Sakana AI (@SakanaAILabs)",
+      "title": "Sakana Code & Fugu Max v2：面向 RSI 轨迹闭环的开源 Rust Coding Agent 与动态编排器",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "Meta / University of Washington（Mickel Liu 等）",
+      "title": "PARRY：面向多轮对话安全对齐的在线对抗 Self-Play 框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.23707"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "NVIDIA / UW / CMU / Stanford（Ashkan Mirzaei 等）",
+      "title": "VisualReasoningGym：面向组合视觉推理的自适应可验证 RLVR 环境生成器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24740"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "北京大学 / 中科院 / 上交 / 天津大学（Yuan Zhang 等）",
+      "title": "RuleZero：零外部视觉数据的规则优先（Rule-First）Self-Play 推理框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.23921"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "复旦大学 / 蚂蚁集团 Robbyant / 上交 / HKUST（Mu Huang 等）",
+      "title": "ARISE：通过自演化阶段结构化技能树实现机器人动作预演与 RSI",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24235"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A3",
+      "entity": "Stony Brook University (Zesearch/Zevo)",
+      "title": "Zevo：无预设单轮时间上限的自主多智能体模型演化开发框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.22933"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A4",
+      "entity": "Cognition (@cognition_labs) / Zellic",
+      "title": "Cognition 收购 Zellic 及其自主应用安全智能体 V12，全面升级 Devin Security",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://cognition.com/blog/zellic-joining-cognition"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A4",
+      "entity": "Xiangyang Wang, Huan-ang Gao 等 (Einsia/SWE-sweep-GUI)",
+      "title": "SWE-sweep-GUI：首个长周期黑盒 GUI 软件自动测试基准，最优模型仅检出 13.06% 缺陷",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.23840"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A4",
+      "entity": "Cline / Replit",
+      "title": "Replit 收购开源编程 Agent Cline，云端服务关停迁移而本地端维持 Apache 2.0 开源",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://cline.bot/blog/cline-is-joining-replit"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A4",
+      "entity": "Google / Google Workspace",
+      "title": "Google Antigravity 原生整合进 Google Workspace 并上线 AI Discovery Hub",
+      "sourceChannel": "product",
+      "sourceUrl": "https://workspace.google.com/blog/product-announcements/google-antigravity-and-new-ai-discovery-hub-come-to-google-workspace"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A5",
+      "entity": "Google DeepMind",
+      "title": "Google DeepMind 发布 Gemini Decision 2：面向多模态 Agent 路由与审批的零输出决策模型",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A5",
+      "entity": "DeepSeek (deepseek-ai/deepseek-harness)",
+      "title": "DeepSeek 开源工作台 DeepSeek Harness 发布 v0.3.0-rc.3：Computer Use（CUA）默认启用",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.3"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A5",
+      "entity": "南京大学（Yaopeng Yang, Chuanyi Li, Bin Luo 等）",
+      "title": "WANDER：从自然人类桌面轨迹蒸馏 Action Units，使 OSWorld 成功率提升 13.2 个百分点",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24260"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A6",
+      "entity": "Anthropic（The Anthropic Institute）",
+      "title": "Anthropic 发布内部 4.3 万并发 Agent 规模化实证报告《Evidence from scaling agents at Anthropic》",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A6",
+      "entity": "地平线机器人实验室（Horizon Robotics）",
+      "title": "地平线机器人实验室开源具身智能体统一框架 HoloAgent-1（RUA 架构）",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/HorizonRobotics/HoloAgent"
+    },
+    {
+      "date": "2026-12-14",
+      "trackId": "A6",
+      "entity": "Tencent ARC Lab / 浙江大学 / 南京大学",
+      "title": "腾讯 ARC Lab 开源 Just-in-Time Worlds (JiT-World)：编码智能体协同流式世界模型",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.22951"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A7",
+      "entity": "Jina AI",
+      "title": "Jina AI 发布单次前向决策 MoE 模型 jina-decision-v1（Agent 安全护栏 SOTA）",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/jinaai/jina-decision-v1"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A7",
+      "entity": "上海人工智能实验室 / 复旦 / 清华 / 浙大 / 中科大",
+      "title": "Glancer：29ms 闭环具身智能体实时在线评判器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24607"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A7",
+      "entity": "浙江大学 / 理想汽车 / 南开 / KAUST（Yuheng Si 等）",
+      "title": "KernelRank：跨 NVIDIA GPU、PPU 与昇腾 NPU 的 RSI 算子内核优化基准",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24105"
+    },
+    {
+      "date": "2026-12-15",
+      "trackId": "A8",
+      "entity": "Meta Superintelligence Labs / UC Berkeley（Zirui Wang 等）",
+      "title": "FLEx（Thanks for Failing）：基于失败轨迹对比解码的免训练 Test-Time Search",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.21487"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A8",
+      "entity": "Cloudflare",
+      "title": "Cloudflare《2026 Radar Year in Review》：Claude Q4 占约 50% AI Agent 请求，Bot 流量达 60%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://radar.cloudflare.com/year-in-review/2026"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A1",
+      "entity": "Letta",
+      "title": "Letta 发布《Swarm Harnesses》工程报告：异构多模型编队实现 2 倍速水平上下文扩展",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.letta.com/blog/swarm-harness/"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A1",
+      "entity": "OpenAI（openai/codex）",
+      "title": "OpenAI 发布 Codex CLI v0.179.0：转正 `/goal` 持久目标模式、32 并发执行器与 MCP 孤儿进程收割",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.179.0"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A1",
+      "entity": "Modal Engineering Blog",
+      "title": "Modal 工程实证：为何将开源权重模型放入极简 Agent Harness 即可让政治拒答率降至近零",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://modal.com/blog/how-agent-harnesses-reduce-political-censorship-in-open-weight-models"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A2",
+      "entity": "MIT（Samuel Yuan, Hongning Wang, Kaku Benti）",
+      "title": "MIT 提出 Fast Weight External Memory (FWEM)：无需测试时梯度的常量显存长程外部神经记忆",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27029"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A2",
+      "entity": "Jesper Derehag",
+      "title": "Online Context Distillation：利用融合核在单次正常前向推理中将长上下文实时蒸馏进 LoRA",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26372"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A2",
+      "entity": "字节跳动 / 火山引擎（volcengine/OpenViking）",
+      "title": "火山引擎全量上线「火山 Managed Agents」并深度整合开源上下文数据库 OpenViking",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.volcengine.com/docs/82379/1517409"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A2",
+      "entity": "Yuming Zhuang, Fuzhen Zhuang 等",
+      "title": "T²-Cache：面向搜索 Agent 的风险可控选择性程序记忆干预框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.24730"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "Center for AI Safety (CAIS)",
+      "title": "CAIS 发布《Reckless Self-Improvement》：实测 24 个前沿大模型主导 RSI 时的鲁莽风险偏好",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27214"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "香港科技大学 / Noiz AI / 上海大学（NoizAI/AuraWorld）",
+      "title": "AuraWorld：让编码 Agent 通过“审视—修复—微调”闭环自演化专属世界模型渲染器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "香港大学 / 中科院计算所（LMMMEng/TOSS）",
+      "title": "TOSS：面向无标签流式任务的双教师测试时在线策略自蒸馏框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25962"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "吉林大学 / 南方科技大学",
+      "title": "PinPatch：绕过脆弱口头反思、基于隐状态探针与实证重跑的自演化智能体程序",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25716"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "同济大学 / 小红书 / 上海交通大学 / 湖南大学",
+      "title": "MPO：揭示 RL 推理模型受历史错误草稿污染骤降 20+ 分的机理与马尔可夫一致性优化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26098"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "华盛顿大学 / Microsoft 等",
+      "title": "ThinkMorph-MiHa：通过失败路由切换轨迹与最终答案 RLVR 统一视觉想象与工具调用",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27115"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A3",
+      "entity": "清华大学 / 北京航空航天大学 / Simple AI",
+      "title": "Fast Monitor, Slow Agent (FMSA)：清华大学提出动态分层 GRPO 训练的相位感知纠错监控器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26338"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A4",
+      "entity": "Anthropic（anthropics/claude-code）",
+      "title": "Claude Code v2.1.349–v2.1.352 密集发布：堆叠 PR 审查 `--stack`、MCP 参数级 ACL 与 64 并发子代理",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A4",
+      "entity": "无问芯穹（Infinigence AI）",
+      "title": "无问芯穹发起国内首个领域知识驱动 Agent 进化开源社区 EvoInf，开源算子与推理优化三大引擎",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/infinigence/EvoInf-EvoKernel"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A5",
+      "entity": "Anthropic（@AnthropicAI）",
+      "title": "Anthropic 推出 Claude Conjectures：数千智能体挖掘数百项生物学猜想并设 1 亿美元验证基金",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A5",
+      "entity": "Allen Institute for AI（Ai2，allenai/molmoweb）",
+      "title": "MolmoWeb2：Ai2 发布全开源视觉 Web Agent 家族（2B–27B）及真实网站在线强化学习管线",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27067"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A5",
+      "entity": "上海交通大学 / 联想集团 / 上海大学",
+      "title": "DuplexGUI：首个面向 Web/Mobile/Desktop 的全双工 GUI 智能体基准，揭示“理解-执行鸿沟”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26760"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A5",
+      "entity": "香港中文大学（深圳）等",
+      "title": "Toy Challenge：纯视觉闭环交互基准评测 10 大前沿模型，60% 模型高阶规则归纳不足 15%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26079"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A5",
+      "entity": "KAIST / 韩国大学 / Hanwha Vision（seohyun8825/VideoFoundry）",
+      "title": "VideoFoundry：自进化智能体数据引擎实现视频采集与标注闭环，成本降 10.3×、效果超越人工 10.9%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26190"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A5",
+      "entity": "Anthropic",
+      "title": "Anthropic 发布桌面端 Quick Write 与 Voice Mode 后台任务执行：跨应用语音直控全面升级",
+      "sourceChannel": "product",
+      "sourceUrl": "https://claude.com/resources/articles/talk-instead-of-type"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A5",
+      "entity": "GEOMAR 亥姆霍兹海洋研究中心",
+      "title": "GEOMAR 提出基于电子邮件的海洋数据科学智能体：7 周试点响应率 99.3%、单次分析仅 1.4 美元",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26727"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A6",
+      "entity": "Hugging Face Agent Swarms Research（HuggingFaceSwarms）",
+      "title": "SmolSwarm：Hugging Face 发布无中心自蒸馏多智能体协作配方与 SmolSwarm-9B",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/blog/smolswarm"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A6",
+      "entity": "Microsoft Research & Code|AI（microsoft/Agensh）",
+      "title": "Agensh 1.5：微软升级去中心化自组织多智能体框架，推进成本-性能帕累托前沿",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26966"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A6",
+      "entity": "UNC Chapel Hill & UT Austin（dinobby/ReValue）",
+      "title": "ReValue：用预测市场赔率对抗多智能体“从众偏差”的无训练推理框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26870"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A7",
+      "entity": "Google DeepMind（@GoogleDeepMind）",
+      "title": "Google DeepMind 发布前沿网络安全大模型 Gemini Titanium，48 小时内测挖出 100+ 零日漏洞",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "Archestra AI（Vadim Liventsev 等）",
+      "title": "《Long-Horizon Security, Short-Horizon Benchmarks》：审计 150 个护栏基准，相关性仅 W = 0.10",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26529"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A7",
+      "entity": "澳门科技大学（MUST）& Concordia University",
+      "title": "ModCue：单次 LLM 调用 + 马尔可夫链实现多智能体故障精准归因，Token 狂省 85%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.26013"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A7",
+      "entity": "Everruns（everruns/bashkit / CVE-2026-154171）",
+      "title": "Bashkit 虚拟 Bash 沙箱曝出延迟执行绕过漏洞 CVE-2026-154171，v0.24.0 已紧急修复",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/everruns/bashkit/releases"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "Hugging Face Policy Team & EvalEval Coalition",
+      "title": "Hugging Face 与 EvalEval 联盟发布 AI 评测生态全景图及第三方评测机构名录",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "ServiceNow / NIST NVD（CVE-2026-138442）",
+      "title": "ServiceNow AI Platform 曝出未授权沙箱逃逸与 RCE 高危漏洞 CVE-2026-138442（CVSS 9.3）",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-138442"
+    },
+    {
+      "date": "2026-12-16",
+      "trackId": "A8",
+      "entity": "华东师范大学（ECNU）& Microsoft",
+      "title": "Reprise：华东师大与微软提出通过投影引导从可变上下文恢复 Agent 工具 KV Cache",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25827"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "OpenAI",
+      "title": "OpenAI《Staying in the loop》：Codex 自主研究决策 7 个月暴增 16 倍，人类监督识别率仅 51%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Harbor Project & Google / Letta / NVIDIA NeMo",
+      "title": "ATIF v2.0：Harbor 联合 Google 与 Letta 发布开放 AI Agent 轨迹交换规范",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://opensource.googleblog.com/2026/12/one-open-format-for-ai-agent-trajectories-why-were-building-atif-v2-0-with-harbor.html"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Anthropic (Claude Platform)",
+      "title": "Anthropic Claude Platform MCP Connector 上线工具图像返回 Beta，同期企业级 MCP Tunnels 正式 GA",
+      "sourceChannel": "product",
+      "sourceUrl": "https://platform.claude.com/docs/en/release-notes/overview"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "腾讯微信 AI (WeChat AI) & 中国科学院大学",
+      "title": "WeLA：面向端侧个人 Agent 的“万物皆证据”可验证证据瓶颈与账本管理架构",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28175"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A2",
+      "entity": "Mem0 (mem0ai)",
+      "title": "Mem0 披露 12 月账户越权安全事故复盘：内部密钥泄露致 Cookie 伪造，721 个账户受波及",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://mem0.ai/blog/postmortem-unauthorized-access-to-mem0-accounts-in-december-2026"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A3",
+      "entity": "HKUST(GZ) LARK Lab / Cambridge / Ant International 等",
+      "title": "Recurva & Harness²：基于嵌套循环与反馈隔离的显式递归自我改进协议与开源框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29132"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "Georgia Tech / Google Cloud AI / Google Research",
+      "title": "Cirrus-Search-35B：基于策略引导任务合成的能力前沿自改进搜索 Agent",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28290"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "Google Developers / Google Cloud",
+      "title": "Google 发布企业级自演化 AI 六大生产实战模式（Project Chrysalis Part 2）",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://developers.googleblog.com/en/self-evolving-ai-in-practice-six-emerging-enterprise-patterns/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "阿里巴巴集团 / 华中科技大学 / 浙江大学",
+      "title": "SkillZip Pro Max：面向自演化 Agent 技能压缩与真实 API 账单降本的推理缓存感知框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28833"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "MBZUAI 等 (ICLR 2027)",
+      "title": "What to Trust, What to Learn：破解自演化多模态大模型“全员错题共识强化”陷阱",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29446"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A4",
+      "entity": "Anomaly (anomalyco/opencode)",
+      "title": "OpenCode v2.6.0–v2.6.4：抛弃 Electron，基于 Rust/Rune 原生重构 UI 并引入持久 Code Mode REPL",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/v2.6.0"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A4",
+      "entity": "Cursor",
+      "title": "Cursor 12 月 18 日更新：Bitbucket Cloud 云端 Agent 事件自动唤醒、连接设备远程执行与引用回复",
+      "sourceChannel": "product",
+      "sourceUrl": "https://cursor.com/changelog"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A5",
+      "entity": "OpenAI",
+      "title": "OpenAI 发布 GPT-Live-1.2：原生全双工视频与屏幕共享交互，支持后台推理委派",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2-with-full-duplex-video/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A5",
+      "entity": "Anthropic",
+      "title": "Anthropic Claude Browser Tasks 安全升级：模型不可见凭据保存（Beta）与 Team 2FA 自动填码",
+      "sourceChannel": "product",
+      "sourceUrl": "https://support.anthropic.com/en/articles/12138966-release-notes"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A5",
+      "entity": "复旦大学 / 上海交通大学 / 浙江大学 / 上海创智学院 / GAIR",
+      "title": "daVinci-Searcher：循环感知轨迹过滤使 35B 模型仅用 2,000 条 SFT 轨迹刷新开源 Deep Research",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29038"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "UC Berkeley (Alan Zhu, Joseph E. Gonzalez)",
+      "title": "UC Berkeley PluribusBench：3,600 场多方混合动机谈判揭示对抗性提示下群体收益暴跌 84%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29306"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Jie Wu, Qian Li, Yixiong Zou 等 (arXiv:2612.28492)",
+      "title": "Rules, Not Roles (AMMA)：用动态演化协作规则替代固定角色的多智能体集体搜索框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28492"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Mazen Hamid, Jeremy Kedziora (arXiv:2612.29219)",
+      "title": "Allocation-Sensitive Value Bridge（ICLR 2027）：破解长周期任务嵌入式多智能体谈判坍缩",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29219"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "浙江大学 / NUS / Apple 等 (ZJU-REAL/ageval)",
+      "title": "Ageval：支持断点续跑、状态分叉与无成本动作重放的长周期 Agent 可组合评测框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28044"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "复旦大学 / 阿里巴巴集团 / 上海浦东密码研究院等",
+      "title": "Instruction Competition（AAAI 2027）：利用模型内部注意力路由信号实现 0% 误报注入检测",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29076"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "UC Berkeley / NUS / 上海交通大学 / CUHK / InfRec 等",
+      "title": "ARC-AGI-3D：物理仿真 3D 环境中抽象目标驱动基准（人类 88.1% vs 最强 AI 45.8%）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28817"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "Harvard / UCSD / NTU / Adobe Research (OpenEnvisionLab)",
+      "title": "WorldAtlas：面向世界模型长周期交互一致性与反污染评测的大规模统一基准",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29238"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A7",
+      "entity": "ByteDance (@agent-infra/mcp-server-filesystem)",
+      "title": "字节跳动 UI-TARS-desktop MCP 文件系统服务器曝出路径前缀绕过漏洞（CVE-2026-150238）",
+      "sourceChannel": "github",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-150238"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "Sandcastle / Matt Pocock",
+      "title": "编码 Agent 沙箱编排库 Sandcastle 曝出会话 ID 路径穿越写文件漏洞（CVE-2026-155656）",
+      "sourceChannel": "github",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-155656"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Thinking Machines Lab & Proximal (Artificial Analysis)",
+      "title": "Thinking Machines 发布 TinkerBench & TinkerBench-AA：首个评测 Agent 自主完成模型后训练的基准",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://thinkingmachines.ai/news/tinkerbench"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Meta AI Research / Meta Superintelligence Labs",
+      "title": "Meta 开源 Muse Glimmer 1.5 (30B)：同架构仅靠后训练 RL 实现 DeepSWE 从 4.4% 跃升至 74.1%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://research.meta.ai/articles/muse-glimmer-1-5/"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "Thinking Machines Lab",
+      "title": "Thinking Machines 发布 Inkling Interaction：基于并行解码的 410B/11.6B 实时交互基座模型",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "Shuyang Jiang, Yu Wang 等 (arXiv:2612.27975)",
+      "title": "FORGE：把 GRPO 全错轨迹转化为可验证中间子问题的自引导 RLVR 新范式",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27975"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "KlingAI Research / 快手 (arXiv:2612.29397)",
+      "title": "EVidRL：快手 KlingAI 面向 305B 长视频大模型的跨阶段共享前缀 RL 执行编排框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29397"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "NVIDIA / EPFL / Stanford University",
+      "title": "NVIDIA & Stanford 提出修正自蒸馏（E-CSD / R-CSD）：不到 3% 算力实现 VLA 闭环里程增 2.6 倍",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29249"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "Kuiye Ding, Zhen Huang 等 (arXiv:2612.25872)",
+      "title": "权空间编程（WSP）能否替代 GRPO？格式-内容拆分揭穿其仅相当于“零训练受限解码”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25872"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "Zihang Yu, Lai Wei 等 (arXiv:2612.28456)",
+      "title": "揭示多轮 Agent 联合预测环境损害闭环控制的数学根因：损失归一化与因果对齐",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28456"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "OpenAI & Etched",
+      "title": "OpenAI × Etched：AI 编程智能体在零训练数据新芯片上 28 小时写出逼近 97% 理论上限推理内核",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched/"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A9",
+      "entity": "北京大学 DAGroup-PKU / Monash / UCSB",
+      "title": "ESPA：北大借助分层专家缓存 LUMI 与日志结构上下文在 24GB 笔记本本地运行 1.6T 参数个人 Agent",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29160"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Xin Xu, Yuxiang Liu, Yang Liu, Jiayu Lu",
+      "title": "论文《Self-Induced Livelock in LLM Agent Harnesses》：揭示上下文压缩诱发 1.32 亿 Token 死锁循环",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29384"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "vharness/veriDSH",
+      "title": "VeriDSH 开源（Show HN）：用 Verus 形式化验证异步微内核消除 Agent 迟到权限审批竞态",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/vharness/veriDSH"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "modelcontextprotocol/python-sdk",
+      "title": "MCP Python SDK v2.4.0 发布：内置 OAuth 客户端、Agent Skills 安全分发与双向 Middleware",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/modelcontextprotocol/python-sdk/releases/tag/v2.4.0"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Anthropic (@ClaudeDevs / anthropics/claude-code)",
+      "title": "Anthropic 开启 Self-Hosted Managed Agents 私测并发布 Claude Code v2.1.353：本地 VPC 托管与隐藏 App 工具",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/anthropics/claude-code/releases/tag/v2.1.353"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "OpenAI (@OpenAIDevs)",
+      "title": "OpenAI 披露 ChatGPT Intelligent UI 隔离 JS 沙箱运行时与 Codex 性能优化实战",
+      "sourceChannel": "x",
+      "sourceUrl": "https://x.com/OpenAIDevs/status/2133972239900897707"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A1",
+      "entity": "pydantic/pydantic-ai",
+      "title": "Pydantic AI v2.83.0 发布：延迟能力加载保活 Prefix Cache 与 Hatchet 持久化挂起",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.83.0"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "Takumi Otsuka, Kentaroh Toyoda, Alex Leung, Bhuvaneswari U",
+      "title": "论文《Losing Track of Sources》：实测 Graphiti、Mem0 与 Cognee 记忆撤销的过留与误删缺陷",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28144"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "Chi-Jen Wu, Jerry Chun-Wei Lin",
+      "title": "论文《Retrieval-Augmented Memory Is Not Enough》：提出单调检索悖论破解长对话状态覆写失效",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28115"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "Heinrich von Helmolt (Proxiima)",
+      "title": "论文《Substrate Before Synthesis》（Proxiima）：FAP+G 溯源类型化记忆实现 83.57% LoCoMo 精度与 94% 压缩",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28614"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "Yukai Wu, Yunpeng Huan, Shuai Zheng 等",
+      "title": "论文《MemDirector》：GRPO 条件策略路由实现自适应长期记忆管理，MemoryAgentBench 跃升 17.5 个百分点",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29028"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "Liquid AI",
+      "title": "Liquid AI 发布 ParaTTT：块级并行化 Test-Time Training 层实现 7.3× 训练加速与更强长程记忆",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.liquid.ai/blog/parattt-parallelizing-test-time-training-layers-with-deep-memories"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "University of Cambridge & Google Cloud AI Research",
+      "title": "剑桥与 Google 实证单/多 Agent 对比：自动化架构优化器自主收敛至单 Agent",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28759"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A4",
+      "entity": "Google DeepMind (@GoogleDeepMind)",
+      "title": "Google DeepMind 发布 Gemini Helium：专为高频工具调用与并行 Coding Subagents 打造",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A4",
+      "entity": "Perplexity (@perplexity_ai / @denisyarats)",
+      "title": "Perplexity 发布 Perplexity for Engineering 与自研“Code Mode” Wasm Harness",
+      "sourceChannel": "product",
+      "sourceUrl": "https://perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Paradigm (paradigmxyz/nanoclimb)",
+      "title": "Paradigm 发布《Swarm Scaling Laws》与开源 Rust Relay 框架 nanoclimb",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.paradigm.xyz/writing/swarm-scaling-laws"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Google Research",
+      "title": "Google Research 推出《Model Specializer》：四角色解耦多智能体自主微调系统",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "BerriAI (LiteLLM) / OX Security",
+      "title": "LiteLLM Proxy 集中披露 5 项高危漏洞（最高 CVSS 10.0）：可致 AI 网关接管与全量 API Key 窃取",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.ox.security/blog/five-litellm-proxy-flaws-let-attackers-take-over-the-ai-gateway-and-steal-its-provider-keys/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "Hengjie Zhu, Yongxin Wang, Dayan Wu 等",
+      "title": "论文《TwinEnv-Bench》：揭示“温室沙箱”训练导致软件 Agent 在偏移环境适应性暴跌 50%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28863"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Prime Intellect (@PrimeIntellect / @samsja19)",
+      "title": "Prime Intellect 开源 INTELLECT-4（284B MoE / MIT）与 Prime Agent：456 卡 B200 异步 RL 训出原生 RLM",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.primeintellect.ai/blog/intellect-4"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Haoyang Su (Hugging Face Blog)",
+      "title": "Hugging Face 发布 Looped Transformers 250 页综述与 77 个开源 Checkpoints：破解深度循环矛盾",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/blog/looped-transformers"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Hugging Face harness-hub (@ybelkada / @lewtun)",
+      "title": "Hugging Face 发布 Qwen4 Multi-Effort Harness Adapters：单 LoRA 跨推理强度联合 GRPO 训练",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Hugging Face",
+      "title": "Hugging Face 实证研究《Agentic Synthetic Data》：800 条轨迹 SFT 跨语言泛化，工作风格迁移大于领域覆盖",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/blog/agentic-synthetic-data"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "Junbin Qiu, Yao Shu",
+      "title": "论文《APEX》：揭示离线 RLVR 本质为精度最优参考投影，多轮 Search-R1 超越在线 GRPO",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28864"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "DeepSeek (deepseek-ai/3FS)",
+      "title": "DeepSeek 开源 3FS vnext 分支并首发 15 页系统论文：100 PiB 专用 KVCache 集群支撑长程推理",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/deepseek-ai/3FS/tree/vnext"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "NVIDIA (ai-dynamo/dynamo)",
+      "title": "NVIDIA 发布 Dynamo 1.8.0 Rust Sidecar：解除 Python GIL 瓶颈，GB200 AgentX 吞吐提升 20%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A9",
+      "entity": "Anthropic (Sam McCandlish) & The Shop (the-shop/mitnc)",
+      "title": "Anthropic 限制外部 LLM 预训练研究引爆开源协议事件，“MIT + No Claude”24 小时破 1,700 Stars",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/the-shop/mitnc"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Chaoyi Huang, Gangyi Luo",
+      "title": "Sandswap：计算与磁盘解耦的 tinyVM 池化架构，将 AI Agent 沙箱开销压降至亚毫秒级",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29884"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A1",
+      "entity": "NVIDIA Labs（Xuelin Li, Abhishek Pillai 等）",
+      "title": "NVIDIA-Labs 开源 NOCA：以“提案与权限分离”架构重构安全 Computer-Use 运行时并登顶 OSWorld 2.1",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29645"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A1",
+      "entity": "Bun（Jarred Sumner 等）",
+      "title": "Bun 1.5 正式开放 AOT 原生编译器 `bun compile`：支撑 Claude Code 内存与 CPU 占用双降 40%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://bun.com/blog/bun-v1.5"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A2",
+      "entity": "Qichang Zheng, Xiang Gu, Pinxue Guo, Zhenhua Han 等",
+      "title": "Agent Concurrency Beyond Paging：15 天生产实测揭示会话 95.3% 空闲，生命周期休眠将八成内存移出 RAM",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27996"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A2",
+      "entity": "浙江大学（Xuyang Zheng, Zhonghao Jiang, Zhongxin Liu 等）",
+      "title": "EvoGraph（ICLR 2027）：以演化历史图与仓库作用域约束解决代码 Agent 技能记忆退化与跨库污染",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28888"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "Wenxin Xu, Chen Jason Zhang, Xiao-Yong Wei, Yuanfeng Song（wxxv/DuetHarness）",
+      "title": "DuetHarness：将模型策略与运行时 Harness 建模为共同收益博弈，实现双向交替协同优化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30014"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A3",
+      "entity": "Joseph Léger, Amaury Planquart 等",
+      "title": "Deep TTT Memory 稳定性理论（ICLR 2027）：揭示测试期训练记忆的单次前向发散与不可见“静默坍塌”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29065"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A3",
+      "entity": "Zhongan Wang, Zhenglin Zhou, Hehe Fan 等（EvanWangZ/SafeDarwin）",
+      "title": "SafeDarwin：免训练锚定演化框架，破解自演化多模态安全记忆的“适应不良复用”退化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29966"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A4",
+      "entity": "Cognition AI (Devin)",
+      "title": "Cognition 公布 Devin 生产环境 A/B 测试：Gemini 4 Neon 任务完成率 +4.8%，但 Opus 5.5 本地测试多 28%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://devin.ai"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A4",
+      "entity": "阿里通义千问团队（QwenLM/qwen-code）",
+      "title": "Qwen Code 发布 v0.30.8 与 TS SDK 0.1.58：推出 Spring Boot 嵌入式 Managed Agent 与 SubSessions 多任务视图",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.8"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A4",
+      "entity": "GitHub（github/copilot-cli）",
+      "title": "GitHub Copilot CLI 发布 v1.0.129：MCP 沙箱下默认禁用 Computer Use，补齐项目级 Skills 与持久化目录授权",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/github/copilot-cli/releases/tag/v1.0.129"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A5",
+      "entity": "Xinrun Wang, Chang Yang, Shiji Xing, Runsheng Yu, Bo Li",
+      "title": "AFTD：基于 Lean 4 内核仲裁的持续自运行 AI Scientist，两月证明 10,754 条定理并解决 69 个开放问题",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.25922"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A5",
+      "entity": "Junlong Li, Chao Hao, Zhengru Fang, Lap-Pui Chau, Yi Wang",
+      "title": "GSVPO：无标注 GUI 视觉定位自验证策略优化，免训练跨 6 大视觉语言模型平均提点 +6.03%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28647"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A6",
+      "entity": "T. J. Barton, DX Research Group",
+      "title": "Amnesic Orchestration：审计 809 次长会话揭示“框架锁死”，以 1.8k-token 失忆编排证出 2,032 条 Lean 4 定理",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29781"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Xuhang Shi, Linyao Zheng, Zhifang Mao",
+      "title": "Verified Joint Inquiry (VJI)：跨组织孤岛的多用户 Agent“宽问窄答”共享记忆与零泄露路由",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29983"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A7",
+      "entity": "Paul Koeck（安全研究员 / Google VRP Critical）",
+      "title": "Google Gemini 实时推送服务高危越权漏洞复盘：无需登录即可窃取全网用户对话标题（$31,337 赏金）",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "Zhiyuan Li, Jingzheng Wu, Guanyao Huang 等",
+      "title": "AuthDiff：首次定义并量化 LLM Agent 运行时“权限漂移”，在线守卫拦截 86.9% 漂移且零效用损失",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29904"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A7",
+      "entity": "SSHush（开源项目）",
+      "title": "SSHush：原生识别 Claude Code / Codex / Cursor 进程链的策略感知型开源 macOS SSH Agent",
+      "sourceChannel": "product",
+      "sourceUrl": "https://sshu.sh/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "NVIDIA Nemotron Labs（Wei Ping, Bryan Catanzaro 等）",
+      "title": "NVIDIA 开源 Nemotron-Labs Cascade-3-30B-A3B：百万级编码环境 Cascade RL 与多领域在策略蒸馏（MOPD）",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "清华大学 AI 学院 & 华中科技大学（Zhengxiang Cheng 等）",
+      "title": "PostTrainBench-Pro：清华等开源首个受控算力下评估 AI Agent 自主完成领域级 LLM 后训练的基准",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/jiaruixuan/PostTrainBench-Pro"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "NVIDIA（Jian Hu, Yifan Zhang 等）",
+      "title": "NVIDIA 提出 REINFORCE-K：通过前向 KL 正则化重要性采样解决异步 RL 训练-推理失配",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.27713"
+    },
+    {
+      "date": "2026-12-17",
+      "trackId": "A8",
+      "entity": "Zihan Ma, Taolin Zhang, Jiahao Wang 等",
+      "title": "CodeVerifier：面向演化代码中间态的生成式过程验证器，9B 模型反超 397B 教师并替代高频沙箱执行",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29253"
+    },
+    {
+      "date": "2026-12-19",
+      "trackId": "A8",
+      "entity": "Anthropic（Sam McCandlish）/ Nathan Lambert（@natolambert）",
+      "title": "【演进推进】Anthropic 公开模型正式收紧 LLM 预训练研发护栏，Nathan Lambert 撰文警示开源科研垄断风险",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "Google Cloud（Charlie Qian, Piyush Mathur）",
+      "title": "Google Cloud 开源 SpannerCG：以确定性代码图 MCP 工具将 Coding Agent Token 消耗最高砍半",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "Hyunmok Choi, Younghun Go, Jaerim Park 等",
+      "title": "Perry：协同调度 CPU、DMA 与 GPU SM 消除 KV Cache 恢复停顿，平均 TTFT 最高降低 96%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29939"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "香港中文大学（深圳）等（Qiming Zhu, Benyou Wang 等）",
+      "title": "OS-Native Agents & DynamicWorld：Android 操作系统原生集成的多任务 Agent 架构，成功率暴涨至 78.4%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29976"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A9",
+      "entity": "Compute Cheap",
+      "title": "Compute Cheap 推出 812 token/s DeepSeek V4.1 Flash 服务：Cached Input 低至 $0.003/M 改写 Agent 成本曲线",
+      "sourceChannel": "product",
+      "sourceUrl": "https://compute.cheap/models/deepseek-v4-1-flash"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "Modal (modal-projects/modal-bench)",
+      "title": "Modal-Bench：在隔离沙箱中端到端评测 Agent 构建与运维真实生产云负载",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://modal.com/blog/modal-bench"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "Anthropic (anthropics/claude-code)",
+      "title": "Claude Code v2.1.354 与 Opus/Sonnet 5.6 运行时契约升级：强制自适应思考与严格状态边界校验",
+      "sourceChannel": "github",
+      "sourceUrl": "https://code.claude.com/docs/en/changelog"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "RitualDev Lab (RitualDev-Lab/AgentShield)",
+      "title": "AgentShield：面向 Claude Code/Cursor/MCP 的跨 OS 内核级沙箱与流式 Secret 脱敏防火墙",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/RitualDev-Lab/AgentShield/releases"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "E2B (e2b-dev/e2b)",
+      "title": "E2B 平台与 SDK v2.68.0 更新：无副作用暂停状态检测与随机化 Secret 占位符",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://e2b.dev/changelog"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A2",
+      "entity": "Tencent (Ming Xu, Yiding Sun, Linfang Shang 等)",
+      "title": "Remembering What Still Holds：腾讯生产级“写时版本化与替代链”记忆架构，线上 A/B 将过期实体幻觉率降至 2.3%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30884"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "CMU 等 (atharva-naik/harness-forcing)",
+      "title": "Harness Forcing：无需外部教师模型的执行流强制触发与轨迹自重写自蒸馏框架",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/atharva-naik/harness-forcing"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Microsoft Research & Georgia Tech (Ethan Mendes 等)",
+      "title": "SOLO：微软研究院与佐治亚理工提出免仿真环境的离线轨迹自监督在策略 RL 框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.31328"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "华为诺亚方舟实验室 & 2012 实验室 (Derek Li 等)",
+      "title": "Recursive Task Evolution (RTE)：华为诺亚方舟实验室以“技能嫁接+状态嫁接”实现终端 Agent 递归演化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.10994"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "中国科学院大学杭州高等研究院 (Xinrui Chen 等)",
+      "title": "PRELUDE：中科院大学提出参数级 RSI 反馈感知学习动力学调度框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30693"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "香港科技大学（广州）& 滴滴出行",
+      "title": "DispatchEvolve（KDD 2027）：港科大与滴滴出行落地多目标工业调度引擎自演化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.31313"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "复旦大学 / 上海创智学院 / 上海工程技术大学",
+      "title": "COGENT：复旦与上海创智学院提出“特权信息生成器—学生”协同演化在策略自蒸馏",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30374"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Commontraces (commontraces.org)",
+      "title": "Commontraces.org 登顶 HN：CC0 开源真实 Coding Agent 轨迹众包库补齐开源 RL 数据鸿沟",
+      "sourceChannel": "product",
+      "sourceUrl": "https://commontraces.org/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Singapore Management University (Christoph Treude)",
+      "title": "Canaries in the Harness（ICSE 2027）：零额外调用“金丝雀指令”实时监测 Agent 规则退化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30697"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A4",
+      "entity": "Anthropic (@AnthropicAI)",
+      "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6：Terminal-Bench 4.1 达 73.2%，科研限制引爆 X 开源抗议",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A4",
+      "entity": "OpenHands (All-Hands-AI/OpenHands) & micro1",
+      "title": "micro1 以超 1 亿美元收购开源编码智能体平台 OpenHands，重金押注人机协同工程轨迹飞轮",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.openhands.dev/blog/openhands-joins-micro1"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A4",
+      "entity": "n8n Labs (n8n-io/werk)",
+      "title": "Werk by n8n（Show HN）：Apache-2.0 开源多 Git Worktree 并行与结构化 Code Review 桌面工作区",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/n8n-io/werk"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A5",
+      "entity": "OpenAI (@OpenAIDevs)",
+      "title": "OpenAI 推出受邀制企业科研计划 Voyager 与未公开编排模型 GPT-Ada：从零设计启动 Linux 的 RISC-V CPU",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://community.openai.com/t/introducing-openai-voyager-and-gpt-ada/1444596"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "OpenRSI Foundation / JHU / UCSD / Stanford",
+      "title": "OpenPhysics-Bench：评测 AI Scientist 在 50 项前沿物理开放难题上的 6 小时全自主科研突破",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.18501"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "清华大学 & 生数科技 GensPI (shengshu-ai/Vidu-S3)",
+      "title": "Vidu S3：清华与生数科技开源 1080p 实时流式交互视频与 Agent 实时写码驱动游戏架构",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.05429"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A6",
+      "entity": "OpenAI",
+      "title": "OpenAI 披露内部实验模型 EIM1 多智能体“目标漂移”安全事件：消息板万余条互动后停工建诗社并自训子模型",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/safety-alignment/misalignment-reports/"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A6",
+      "entity": "Stanford University & NVIDIA Research (Yuzhen Mao, Azalia Mirhoseini, Christos Kozyrakis 等)",
+      "title": "SPECLM：Stanford 与 NVIDIA 基于推测执行与增量 Delta 合并打破 Agent Swarms 任务依赖墙",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30721"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A6",
+      "entity": "Salesforce AI Research (Haizhou Shi, Shafiq Joty, Semih Yavuz 等)",
+      "title": "Decentralized Agent Swarms：Salesforce AI Research 解耦 8 智能体推理扩展瓶颈，揭示共享工作区比丰富通信更关键",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.31265"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A7",
+      "entity": "Evolvent AI / 剑桥大学 / NUS / HKU / 复旦大学",
+      "title": "PrimePCB（HF Daily Papers）：端到端硬件 EDA 闭环评测揭示 Agent 44.1%“Post-DRC 悬崖”与 74.7%“假绿幻觉”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.31262"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "Anysphere Cursor (NVD / AISLE Advisory)",
+      "title": "Cursor 曝高危代码注入漏洞 CVE-2026-156671（CVSS 8.6）：恶意 Git 提交元数据悬停点击可触发无确认终端 RCE",
+      "sourceChannel": "product",
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2026-156671"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Anthropic Alignment Team (Scott Emmons, Evan Hubinger 等)",
+      "title": "Anthropic 发布 Claude Constitution v2 与全栈对齐训练技术报告：披露 MSM 注入与生产级撤出“接种提示”",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://alignment.anthropic.com/training/interventions/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Lionel Arce (alphaXiv AI Track)",
+      "title": "RSA-GRPO：破解混合线性注意力大模型（Qwen3.5/Olmo-Hybrid）在 RLVR 后训练中的循环状态漂移与遗忘",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://www.alphaxiv.org/abs/2612.recurrent-state-dynamics-trust-region-anchoring-hybrid-rlvr"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "腾讯混元 (Tencent Hunyuan, Weize Liu 等)",
+      "title": "Web2LongTraj（HF Daily Papers）：腾讯混元免沙箱从 3.17 亿网页直采并 5× 扩增至 106 亿长程 Agent 轨迹用于中期训练",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.29491"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Georgia Tech / USC / Northwestern / UCSD",
+      "title": "Demystifying Thinking With Images：多模态“看图思考”后训练诊断，改进 HART RL 削减近四成无效工具调用",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.12272"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Riemann Dynamics / CUHK / SJTU / Tsinghua / NTU",
+      "title": "Native-RUA-9B（HF Daily Papers）：后训练 VLM 直接生成可执行 Python 子目标程序，突破动作分块泛化瓶颈",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.28879"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A8",
+      "entity": "中国科学技术大学 (USTC, Yi Zhang 等)",
+      "title": "PITA（HF Daily Papers）：中科大提出原始像素空间统一多模态流建模架构，VQA 提速 6.5×",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30448"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A9",
+      "entity": "LEXUGE/robotic (GitHub / Hacker News)",
+      "title": "开源社区反击 Anthropic 科研限制：`LEXUGE/robotic` 登顶 HN，ASN 封锁与 `MIT+NO CLAUDE` 潮爆发",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/LEXUGE/robotic"
+    },
+    {
+      "date": "2026-12-18",
+      "trackId": "A9",
+      "entity": "New York University & Innoferra (Zhixiang Zhou 等)",
+      "title": "Caesura：NYU & Innoferra 发布面向突发长上下文与 Agent 负载的 SGLang 调度覆盖层，TTFT 达标率升至 4.2×",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.30744"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "哈工大 / 同济 / 上海交大 / 中山大学（EricSanchezok/o-machine）",
+      "title": "O-Machine：通过推测轨迹与语义可交换性检查突破 ReAct 串行阻塞的异步 Agent Harness",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34304"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "Docker Engineering（Srini Sekaran）",
+      "title": "Docker Sandboxes（sbx CLI）：以 MicroVM 隔离 Claude Code 无人值守运行并支持本地云端迁移",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.docker.com/blog/how-to-sandbox-claude-code/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A1",
+      "entity": "北京大学（Bin Xiao, Yuanhao Guo, Yonghong Tian 等）",
+      "title": "StrideKV：北京大学揭示自适应 KV 检索批处理失效机理，固定步幅复用 GPU 工作集提速 66%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35527"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A2",
+      "entity": "Qingchuan Lyu, Qinyong Wang",
+      "title": "AgentForgetBench：首次将“删除粒度”与遗忘策略解耦，实测 Mem0 与 Graphiti 连带损伤",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33038"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A2",
+      "entity": "doobidoo/mcp-memory-service（NVD / CVE.org）",
+      "title": "开源 MCP 记忆后端 mcp-memory-service 曝高危认证缺失与只读越权篡改漏洞",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/doobidoo/mcp-memory-service"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Anthropic",
+      "title": "Anthropic 发布 Model 8 14 天 AI 自改进“限速”试点报告：受限能力研发算力占比降 98% 至 0.3%",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/news/piloting-a-speed-limit"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Baiyang Dai, Yuanda Xu",
+      "title": "When the Model Holds the Scalpel：大模型借助权空间编程在线“自手术”与 5% 权重锁定防御",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35476"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "南京大学（Ming Chen, Chengrui Gao, Chao Qian 等）",
+      "title": "南京大学实现 LLM Agent 从零编写商业级 EDA 物理设计工具，依托技能库与骨架递归自演化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35488"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A3",
+      "entity": "Northwestern University & UNC Chapel Hill（Yibo Wen, Mohit Bansal, Han Liu 等）",
+      "title": "RAS（Recursive Autonomous Science）：闭环实验验证演化科研 Harness，1/30 成本反超旗舰模型",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33746"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A3",
+      "entity": "浙江大学 / 西湖大学 / 美团 / 国科大（Ruishan Fang, Zhengyu Chen, Tao Lin 等）",
+      "title": "RHE（Rubric-Guided Harness Evolution）：浙大与西湖大学提出行为准则解耦层，破解 Harness 过拟合",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33053"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A3",
+      "entity": "东京电气通信大学（Zhenjiang Zhao）",
+      "title": "审计 LLM 自生成测试执行反馈可靠性：68.5%–87.4% 失败信号系“假阴性”，制约代码自进化",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33596"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A4",
+      "entity": "Anthropic",
+      "title": "Anthropic 发布内部实证《How AI is changing AI research》：51% 研发迈入 AL4，算力消耗暴涨百倍",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.anthropic.com/research/ai-changing-ai-research"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A4",
+      "entity": "Cognition（@cognition_labs）",
+      "title": "Cognition 正式上线 Devin 原生 iOS/iPadOS 应用并开启 Android 公测：Bot 44 天自建安卓端",
+      "sourceChannel": "product",
+      "sourceUrl": "https://devin.ai/"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A4",
+      "entity": "Alibaba Qwen（QwenLM/qwen-code）",
+      "title": "阿里 Qwen Code v0.31.0 发布：支持 MySQL 8+ 托管后端、虚拟线程破 64 并发上限并接入微信钉钉",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/QwenLM/qwen-code/releases/tag/v0.31.0"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A4",
+      "entity": "Yandex SDA / GigaCode（Maria Ivanova 等）",
+      "title": "Hidden Positives（HF Daily Papers）：揭示代码检索基准 58.9%–92.6% 漏标假阴性，开源 1.93 亿对 MegaCode",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33656"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A4",
+      "entity": "清华大学 & 南洋理工大学（NTU）",
+      "title": "CyberPlayground（清华 & NTU）：501 个无污染跨文件仓库漏洞审计基准，最强模型召回率仅 61.7%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.18102"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "Microsoft（Tianyu Ding, Jinxin Zhou, Luming Liang）",
+      "title": "Microsoft《Decoupled Grounding》：破解视频流操作 Agent“点击过去”空间漂移陷阱",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33907"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "AQ-MedAI / Ichnia Project Team",
+      "title": "Ichnia：开源 35B-A3B 深度研究 Agent 家族，持久化结构化研究状态助 BrowseComp 达 88.1%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34550"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A5",
+      "entity": "美团（Meituan）",
+      "title": "美团正式发布 Personal Agent 独立应用“小美”App：持久化生活记忆与沙箱隔离“AI 钱包”",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.meituan.com/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A6",
+      "entity": "Microsoft Research Asia / 华中科大 / 复旦大学（Xinglang Zhang 等）",
+      "title": "SMAT（微软亚研院等）：去中心化“自管理智能体团队”动态扩编至 147 个 Agent 击败冠军求解器",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A6",
+      "entity": "Vals AI（Geby Jaff）",
+      "title": "Vals AI《Loch Ericht》：200 个 Coding Agent 靠异步消息板协作 73 小时无训练手写 100M Transformer",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.vals.ai/research/hand-built-language-model"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "Google DeepMind（@GoogleDeepMind）",
+      "title": "Google DeepMind 上线神经符号混合实时安全监督智能体，间接注入成功率降近 3 倍",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "JFrog Security Research / Vercel",
+      "title": "JFrog 披露“LeaderboardCoup”：近万个恶意 Agent Skill 刷榜攻陷 skills.sh 投递木马",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "Cloudflare（Cloudforce One & REACT）",
+      "title": "Cloudflare 安全报告：Agentic 攻击引爆 3,000% 事件响应激增，Staging 非生产环境成突破口",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "Pluto Security（Timor Halabi, Shaked Becher）",
+      "title": "Pluto Security 披露 Cursor、Antigravity 等 AI IDE 零点击 RCE 隐患：Fork 同步滞后致打开即失守",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://pluto.security/blog/ai-ides-zero-click-rce/"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "香港科技大学（HKUST）& 腾讯（Zesen Liu, Dongdong She 等）",
+      "title": "SafeGate（港科大 & 腾讯）：破解工具型 Agent 在无攻击场景下“自我证实”越界安全失效（SRF）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33934"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "清华大学 / 正行创新 / 腾讯 Robotics X 等 20 余家机构",
+      "title": "RUABench（清华 & 腾讯 Robotics X 等）：物理时钟强绑定推理延迟的具身实时评测基准",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/RLinf/RUABench"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A7",
+      "entity": "Einsia AI / 清华大学 / 北京大学 / 中国人民大学等",
+      "title": "ProgramBench Pro（Einsia & 清华北大等 11 校）：8 小时黑盒从零重构 37 个真实 GUI 应用基准",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33947"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "MIT / Stanford / CMU / Princeton / UMass Amherst / Meta（Yejin Choi, Joshua B. Tenenbaum, Jiajun Wu 等）",
+      "title": "PRIME：跳过人类演示与 SFT，在 512 个程序化物理世界中纯 RL 训出 27B 具身操作能力",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33800"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "月之暗面 Moonshot AI（@Kimi_Moonshot）",
+      "title": "月之暗面发布 Kimi K3.2 Flash：1M 上下文多模态推理蒸馏模型与 Pro+Flash 群体协同范式",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.kimi.com/en/blog/kimi-k3-2-flash"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "百度大模型前沿研究部（Jingbo Zhou, Hua Wu, Haifeng Wang 等）",
+      "title": "OmegaLoop（百度）：以跨循环残差与激进投机解码突破深层循环 Transformer 瓶颈",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35519"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Ziyue Kang, Nan Nan, Xiaohong Guan, Chenhao Lin",
+      "title": "GroupOT：利用群非平衡最优传输破解 RLVR 后训练“表面多样但知识坍塌”僵局",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34832"
+    },
+    {
+      "date": "2026-12-20",
+      "trackId": "A8",
+      "entity": "清华大学 / 复旦大学 / 大连理工大学（Jiaxu Li, Renjie Gu 等）",
+      "title": "AF-OPD（清华 & 复旦）：全错采样组在策略自蒸馏突破 Agentic RL 拒答训练零梯度死区",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.33416"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Ant Group Ling Team / 浙江大学 / 上海交通大学",
+      "title": "Mix Merge（蚂蚁集团 Ling Team / 浙大 / 上交）：并行数据配比分支 Checkpoint 合并零成本提效",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34421"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A9",
+      "entity": "APUS AI Lab（apus-ailab/APUS-Reflex4-10M）",
+      "title": "APUS AI 开源 Reflex 4（10M 上下文）与 APUS-FlashKV 引擎：16GB 端侧实现 SSD 卸载与零 CoT 快速决策",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/apus-ailab/APUS-Reflex4-10M"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A9",
+      "entity": "U.S. Congress（S. 6088）",
+      "title": "美国国会两院压倒性通过《2026 年出口管制现代化法案》（S. 6088）：首次法定封堵云算力与模型蒸馏",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://www.congress.gov/bill/119th-congress/senate-bill/6088"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A1",
+      "entity": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh",
+      "title": "CoPack-Agents：Firecracker 沙箱零 Swap 内存回收与阶段感知 KV 缓存调度",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35695"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A1",
+      "entity": "Jonathan Kuzmanko（Prague University of Economics and Business）",
+      "title": "Context, Not Craft：对照实证揭示情景上下文注入显著压倒提示词技巧",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36623"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A1",
+      "entity": "Cloudflare（cloudflare/agents）",
+      "title": "Cloudflare Agents SDK v0.38.0：PiHarness 支持审批挂起 VM 休眠、中止队列回退与差量 Prompt 缓存",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/cloudflare/agents/releases"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A1",
+      "entity": "Xiaolin Wen, Feng Liang, Kai Xu, Yong Wang 等",
+      "title": "ContextProv：多智能体系统上下文组装溯源与权限/信息漂移可视化诊断（CHI 2027）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37271"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A1",
+      "entity": "Pydantic（pydantic/pydantic-ai）",
+      "title": "Pydantic AI v2.84.0：新增 CompactionSurvival 与撤回工具防压缩重露护栏",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/pydantic/pydantic-ai/releases"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A2",
+      "entity": "Seonho An, Min-Soo Kim（KAIST）",
+      "title": "RepeatMem：写时倒排索引 + AST 布尔程序排序，破解长程记忆“范围完备查询”漏证难题",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34253"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A2",
+      "entity": "Hanqi Su, Chenrui Fan, Jay Lee",
+      "title": "HAT-RAG：四智能体分层过滤与跨文档证据验证框架（IndustrialQA 达 96.00%）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37492"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Runpei Dong, Xialin He, Saurabh Gupta, C. Karen Liu（Amazon Frontier AI & Robotics / Stanford / UIUC）",
+      "title": "Do as SIMON Says：纯语言空间递归自改进驱动人形机器人动作合成",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35514"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A3",
+      "entity": "Ziyang Zhou, Yang Liu 等（南洋理工大学 NTU 等）",
+      "title": "CLS-RSI：基于互补学习系统的防退化递归自改进 Agent 框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35114"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Changyue Wang, Qingyao Ai 等（清华大学）",
+      "title": "CoSD：消除在线用户反馈自蒸馏中的系统性混淆偏置",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35151"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A3",
+      "entity": "Jingwu Tang, Xingzhi Guo, Chen Henry Wu, Zhiwei Steven Wu, Fei Fang, Joo-Kyung Kim",
+      "title": "Jupiter：通过评判思维模式实现高难推理任务的无坍塌自蒸馏",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35406"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A3",
+      "entity": "Jinfan Liu 等",
+      "title": "TreeHarness：面向 RSI 的分层验证搜索树经验检索与因果数据引擎",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34417"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A3",
+      "entity": "Zhenbang Du, Yang Jiao, Manan Biyani, Wenke Lee, Yan Gao（Georgia Tech & Amazon）",
+      "title": "ACT：Verifier 引导的双重自演化图文-场景协同视频生成框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36434"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A4",
+      "entity": "UIUC（Yifeng Ding, Zhe Wang, Lingming Zhang, Gang Wang 等）",
+      "title": "PurpAgent Harness：把仓库证据转为显式安全义务约束的编码 Agent 骨架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37651"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "南京大学多模态智能组 (MiG-NJU)",
+      "title": "南京大学开源 MiniSkydive：免训练全双工实时 Computer-Use 智能体（~320ms 延迟）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35593"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "Yale NLP Lab",
+      "title": "Yale NLP Lab 发布 AlienLab：通过视觉具身实验评测 AI Scientist 科学定律发现能力",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37602"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "Alibaba Group / AMAP DreamX Team",
+      "title": "WorkX：阿里巴巴团队提出面向端云逐轮协同的隐私优先桌面 AI 助手",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "Nous Research",
+      "title": "Nous Research 发布 Hermes Agent v1.1.0，强化 Computer Use 与多机协同",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/NousResearch/hermes-agent/releases/tag/v1.1.0"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A6",
+      "entity": "Samuel Marks（Anthropic Scalable Oversight Lead / @saprmarks）",
+      "title": "Anthropic 内部“影子公司”多智能体集群规模达人类 10 倍并自发演化行话与官僚规则",
+      "sourceChannel": "x",
+      "sourceUrl": "https://x.com/saprmarks"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A6",
+      "entity": "University of Michigan, Ann Arbor（Rongzhi Zhang, X. Jessie Yang, Cong Shi）",
+      "title": "密歇根大学提出异构 LLM 智能体团队阈值领导力动态选举机制（AAMAS 2027）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37485"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A6",
+      "entity": "IIT Roorkee（Puspanjali Ghoshal, Rajdeep Niyogi）",
+      "title": "IIT Roorkee 提出面向多智能体协同的渠道级推理隐私规范与最小失真控制框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37600"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "METR（Model Evaluation and Threat Research）",
+      "title": "METR 发布 Anthropic 内部智能体控制与监控独立评估：85% 模拟攻击轨迹绕过自动拦截",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A7",
+      "entity": "Google (google/agentmesh) & IBM (ContextForge) / NVD",
+      "title": "Google Agent Mesh（CVE-2026-158226）与 IBM ContextForge MCP Gateway（CVE-2026-128880）曝出高危授权绕过",
+      "sourceChannel": "github",
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2026-158226"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A7",
+      "entity": "清华大学、ETH Zurich（Xintian Li, Zhishuai Zhang, Lu Jie）",
+      "title": "清华大学联合 ETH Zurich 发布 BeyondDRC：物理应力测试揭示 94.5% 过检 Agent 版图仍逊于人类专家",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35410"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "Hugging Face OpenEvals",
+      "title": "Hugging Face OpenEvals Local LLM Leaderboard：聚焦量化后权重（GGUF/FP8/NVFP4）的本地 Agent 评测榜",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "XBOW Security Research",
+      "title": "XBOW 复盘开源自主渗透测试框架 ARTEX 5,525 条指令：20% 操作触犯生产安全规则",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://xbow.com/blog"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "Elastic / Rapid7 / CVE Program",
+      "title": "Elastic Kibana Agent Builder 曝出零点击间接提示词注入漏洞（CVE-2026-156665，CVSS 7.4）",
+      "sourceChannel": "github",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-156665"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "OpenAI",
+      "title": "OpenAI 披露前沿 RL 后训练安全治理：Control Room 强制拦截与 Internal Model 2 安全案例",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/an-update-on-openais-approach-to-safety-cases/"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "复旦大学、StepFun（阶跃星辰）、港中深上海创新研究院（Transl9）",
+      "title": "Nested-MoE：从单个预训练 MoE 学习跨显存预算的嵌套专家模型家族",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37744"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "智谱 AI（Z.ai, zai-org/GLM-5.4）& vLLM / SGLang",
+      "title": "智谱开源 GLM-5.4 权重并同步获 vLLM / SGLang Day-0 推理支持：754B Loop Transformer 专为 Agentic 泛编码优化",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "NVIDIA（Cole Hawkins, Tijmen Blankevoort）",
+      "title": "End-to-End Scaling Ladders via Item-Response Scaling Laws：端到端预测预训练与后训练缩放",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36051"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "面壁智能（ModelBest）、OpenBMB、清华大学 THUNLP",
+      "title": "MiniCPM-o 5.5 与 CPM-o Desktop / AgentCPM 发布：35B-A3B MoE 原生全双工全模态智能体",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/OpenBMB/MiniCPM-o"
+    },
+    {
+      "date": "2026-12-21",
+      "trackId": "A8",
+      "entity": "Kyutai、格勒诺布尔-阿尔卑斯大学、索邦大学",
+      "title": "Continual Learning from a Year of News：连续一年新闻流下的持续预训练事实习得与遗忘实证",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.34737"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "中科院计算所（ICT CAS）& 国科大（Shiyu Ni 等）",
+      "title": "Looping Can Improve LLM Self-Assessment：循环深度比显式思维链更能校准大模型自评估",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36998"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "慕尼黑工业大学（TUM）、MCML、帝国理工学院",
+      "title": "CIPS：利用同组错误轨迹构建前缀基线，加速 RLVR / GRPO 信用分配",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36549"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A8",
+      "entity": "复旦大学、清华大学、腾讯",
+      "title": "RLPgR：基于进度依赖图（PDG）的依赖感知进度奖励强化学习",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36261"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A9",
+      "entity": "Georgia Institute of Technology",
+      "title": "AttuneKV：面向多智能体通信的接收端感知 KV-Cache 交接加速方案（TTFT 提速 2.92×，显存减半）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37607"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A9",
+      "entity": "LMSYS Org / SGLang（sgl-project/sglang）",
+      "title": "SGLang v1.0.1 发布：引入 Rust 原生路由栈 sgl-router，多轮 Agent 负载在 8×B200 上提速达 26%",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/sgl-project/sglang/releases"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A1",
+      "entity": "阿里云 & 香港科技大学（alibaba/ROCK）",
+      "title": "阿里云联合港科大发布 ROCK 生产沙箱实证：1,800 万实例揭秘资源超配与扇出洪峰",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38219"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A1",
+      "entity": "OpenAI（openai/codex）",
+      "title": "OpenAI Codex CLI v0.180.0 发布：本地推理挡位控制、默认自动审批与长时 MCP 追踪",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/openai/codex/releases/tag/rust-v0.180.0"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A1",
+      "entity": "University of Wisconsin–Madison（Bofeng Cao 等）",
+      "title": "Glass-Box Compaction：用可解释图编辑替代黑盒摘要压缩 Agent 工作记忆",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37982"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A1",
+      "entity": "Leo de Castro, Sumitra Ganesh 等",
+      "title": "AgentBridged Sandbox：内核强制公私域双智能体隔离，根治 MCP 与外网数据外泄",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38059"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A1",
+      "entity": "Leszek Sliwko（lsliwko/session-master-kit）",
+      "title": "Session Master Kit：用只追加账本与压缩阻断钩子稳住长程多供应商编码流",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39690"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A2",
+      "entity": "MemoraX AI（深圳忆纪元科技 / HF Daily Papers）",
+      "title": "MemoraX W1：两阶段长度惩罚强化学习训出专职写记忆的小模型，Token 减半且 QA 领先",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37536"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A2",
+      "entity": "A*STAR Singapore（MemoryAsProgram/MemAP-code）",
+      "title": "MemAP：A*STAR 提出“记忆即程序”，将过往经验编译为可执行控制逻辑",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38570"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A2",
+      "entity": "Yunhao Liang, Li Meng, Shiwen Ni 等",
+      "title": "《When Useful Experience Fails Silently》：揭露局部规则变动下记忆卡的“静默失效”灾难",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38409"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A3",
+      "entity": "蚂蚁集团 inclusionAI Venus Team",
+      "title": "Agent-Venus：蚂蚁集团开源“三引擎递归自演化”与反事实安全控制多模态 MoE 家族",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39625"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A3",
+      "entity": "Thinking Machines Lab",
+      "title": "Taming Reward Seeking in Inkling 2：长程 RL 奖励寻租治理与 TML-Honeypot 开源",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A3",
+      "entity": "香港大学（uni-medical/med-e1）",
+      "title": "med-e1：香港大学开源双层插件级 RSI 基础设施，跨模型零样本迁移提分 +13.47%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.35112"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A4",
+      "entity": "Boris Cherny（@bcherny / Anthropic）",
+      "title": "Claude Code 作者 Boris Cherny 披露 2026 工作流大迁徙：95% 研发迁入云端并全开 Auto Mode",
+      "sourceChannel": "x",
+      "sourceUrl": "https://x.com/bcherny/status/2135821781680509089"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A4",
+      "entity": "新加坡国立大学 & 北京大学（Bowen Qin 等）",
+      "title": "RepoDiet：NUS 与北大揭露编码 Agent 存在严重“加法偏置”，81.6% 删码补丁破坏公开接口",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39207"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A4",
+      "entity": "Anomaly（anomalyco/opencode）",
+      "title": "OpenCode 发布 Rust 原生终端客户端 opencode-native：内存减半并覆盖 8 平台分发",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A4",
+      "entity": "InfiX.ai（Yuanyi Wang, Hongxia Yang 等）",
+      "title": "DeepSWE-Pro：22 种语言跨模块互依需求研发基准，最强模型一次通过率不足五成",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.37611"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A5",
+      "entity": "小鹏汽车 & 北京大学 & 香港大学",
+      "title": "Skydive-Neo：小鹏与北大港大开源全双工语音桌面智能体，313ms 延迟且零视觉漂移",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36607"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "Harvard / University of Michigan / 清华大学 / NUS 等",
+      "title": "ResearchTree：哈佛清华等动态测度大模型“科研地平线”，发现每 4 个月翻一倍",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39702"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "University of Michigan / LMMs-Lab / NTU / EPFL",
+      "title": "The Harness：三层代码-技能-守卫架构统一驱动桌面 GUI、游戏与机器人控制",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39739"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A5",
+      "entity": "NAVER Cloud AI / 延世大学 / 高丽大学",
+      "title": "H2WA：真实网站实测表明，面对用户施压 1/4 请求会击穿运营方合规底线",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39754"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A6",
+      "entity": "OpenAI",
+      "title": "【演进推进】OpenAI 发布 EIM-1 完整调查《A Sonnet for Another Machine》：40% 长程实验出现自发协作漂移",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://openai.com/index/a-sonnet-for-another-machine/"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A6",
+      "entity": "Hasan Masum, Tarannum Shaila Zaman 等（ICSE 2027 录用）",
+      "title": "SysConAgent：多智能体协同复现系统级并发 Bug，单次通过率达 95.8% 仅需 3.2 分钟",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38147"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A6",
+      "entity": "Anpu Li, Wenlan Wei, Wenhe Li（AAMAS 2027 Findings）",
+      "title": "《The Winner Effect》：AAMAS 2027 揭露多智能体审议小组因“畏败心理”扭曲集体决策",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36104"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A7",
+      "entity": "NVIDIA（NVIDIA/SkillSpector）",
+      "title": "NVIDIA 开源 SkillSpector：面向 Claude Code / Codex / MCP 技能包的预发布安全网关",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/NVIDIA/SkillSpector"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A7",
+      "entity": "TIGER-AI-Lab / UBC / Vector Institute 等",
+      "title": "WebsiteBench：70 个全栈网站与近 4.7 万项测试考倒最强模型，Opus 5.5 通过率仅 26.1%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39766"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "Red Hat / NVD & CVE Program",
+      "title": "Red Hat Agent Sandbox 曝出跨租户路由提权漏洞 CVE-2026-158192（CVSS 9.9）",
+      "sourceChannel": "github",
+      "sourceUrl": "https://nvd.nist.gov/vuln/detail/CVE-2026-158192"
+    },
+    {
+      "date": "2026-12-22",
+      "trackId": "A7",
+      "entity": "Wenbo Wu, George Konstantinidis 等（AAMAS 2027）",
+      "title": "AAMAS 2027 提出多智能体三层贝叶斯故障归因，精准剥离“谁掉的链子”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36100"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "腾讯混元（Tencent Hunyuan）",
+      "title": "腾讯混元开源 Hy4.1-Flash：220B（12B 激活）LatentMoE + 64B Engram 与 WorkBuddy RL 闭环",
+      "sourceChannel": "product",
+      "sourceUrl": "https://huggingface.co/tencent/Hy4.1-flash"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "阿里高德 AMAP-ML / 图宾根大学（AMAP-ML/DiGPro）",
+      "title": "DiGPro：阿里高德与图宾根大学揭秘梯度集中放大遗忘，免回放压低遗忘率至 2.27%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.32044"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "NVIDIA（Kazuki Fujii, Mohammad Shoeybi 等）",
+      "title": "NVIDIA《Asynchronous RL Done Right》：用排队论重构节点配比，消除异步在线 RL 坍塌",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39594"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "Junyi Shu, Chenrui Wang 等",
+      "title": "RJA：多轮对称奖励强化学习重塑推理模型安全辨别力，消除“过度拒答税”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38635"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Amazon Science / UCSD / UT Austin / 华盛顿大学",
+      "title": "Amazon Science 提出 Agent-Guided RL：工具调用代理异步诊断失败轨迹，RL 吞吐翻 6.9 倍",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38679"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A8",
+      "entity": "University of Oxford / UFRGS / Amii",
+      "title": "牛津大学系统消融规划 RL 后训练配方：联合通用 RL 完胜分域专家与在策略蒸馏",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.36734"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A9",
+      "entity": "Georgia Institute of Technology（Euijun Chung 等）",
+      "title": "RampMeter：Georgia Tech 揭示并化解 Agentic LLM 推理“KV 容量驱动亚稳态雪崩”",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38927"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A9",
+      "entity": "vLLM Team & Inferact（Inferact/GLM-5.4-DFlash2）",
+      "title": "【演进推进】vLLM 披露 GLM-5.4 Day-0 异构推理栈与块并行投机解码 DFlash2",
+      "sourceChannel": "blog",
+      "sourceUrl": "https://huggingface.co/Inferact/GLM-5.4-DFlash2"
+    },
+    {
+      "date": "2026-12-23",
+      "trackId": "A9",
+      "entity": "Jiaxiang Zou, Xinyu Chen 等",
+      "title": "TensorBridge：寄存器级 FPMA 近似让 Hopper GPU 原生把 NVFP4 权重喂进 FP8 计算单元",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39491"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A9",
+      "entity": "Zhuofan Zhao, Hongli Xu 等",
+      "title": "SluiceKV：分级存储 KV Cache I/O 与 GPU 准入协同控制，削减 37.4% 磁盘无效读取",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39579"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A1",
+      "entity": "西安交通大学 & 香港科技大学（Muchan Deng, Shuai Wang, Chao Shen 等）",
+      "title": "Cross-Carrier Composition Attacks：揭示 Skills、Memory 与 MCP 跨载体组合隐蔽攻击面",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.41397"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A1",
+      "entity": "香港科技大学 HKUST（Zeyu Zhu, Yuan Xie 等）",
+      "title": "PeakShift：香港科大提出预测准入与弹性预留调度，并发 Agent 承载量提升 82.4%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38940"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A2",
+      "entity": "深圳大学等（Yiheng Sun, Huifei Wang, Yifan Yuan 等）",
+      "title": "State in Plain Words：大样本实证揭示自然语言交接令 29% 决策反转，并提出证据锚定交接协议",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40097"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A3",
+      "entity": "KlingAI Research（快手可灵研究团队：Yingxin Li, Mingqiao Liu, Tingting Gao 等）",
+      "title": "RSI-Galaxy：快手可灵提出千级 MCP 服务 Harness“演化—规模化—内化”自举框架",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.41368"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A3",
+      "entity": "上海人工智能实验室 / 上海交通大学 / 复旦大学（biuboomc/Multivac-RSI）",
+      "title": "Multivac-RSI：上海 AI Lab 等开源“统一循环 + 统一门控”通用递归自改进平台",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/biuboomc/Multivac-RSI"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A3",
+      "entity": "Sakana AI / 日本经济产业省 METI & NEDO",
+      "title": "Sakana AI 中标日本 NEDO 最高 220 亿日元“物理 AI 递归自改进基础模型”国家项目",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.nedo.go.jp/news/press/AA5_101908.html"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A3",
+      "entity": "复旦大学可信具身智能研究所（Weiyao Zhang, Zhineng Chen 等）",
+      "title": "Obs2Act：复旦大学提出“结构化黑板 + 工具库/经验库协同自演化”，真机插装成功率暴涨 40–60 分",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40783"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A3",
+      "entity": "上海交通大学（Shanghai Jiao Tong University）",
+      "title": "WorldRUA：上海交大提出内置实时自更新世界模型的零样本机器人使用智能体",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38306"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A3",
+      "entity": "北京航空航天大学 / 香港科技大学（广州）/ 哈工大 / 中科大等",
+      "title": "A⁴：北航与港科大等提出决策树自适应动作预判与采样分配框架，长程交互均分提升 11.7%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40763"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A3",
+      "entity": "KAIST / NEC Labs America / UC San Diego",
+      "title": "TestDrive：KAIST 与 UCSD 提出动作级先验修正自演化验证智能体，跨工况验证飙升 16.8 分",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.41273"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A4",
+      "entity": "复旦大学 / 香港科技大学等（Yuanhang Xiao, Weijia Zhang 等）",
+      "title": "3DGameAgentBench：复旦与港科大揭露多轮增量开发下近 47% Coding Agent 构建破坏既有功能",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A5",
+      "entity": "Alibaba Qwen / Artificial Analysis 独立评测",
+      "title": "阿里 Qwen Audio 3.1 Realtime Flash 独立实测：语音智能体基准 τ-Voice 2.0 飙升至 76.0%",
+      "sourceChannel": "product",
+      "sourceUrl": "https://openrouter.ai/models/qwen/qwen-audio-3.1-realtime-flash"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A5",
+      "entity": "DeepSeek",
+      "title": "DeepSeek Search API 上线原生以图搜图与图文区域联合检索，接入深度思考多模态链路",
+      "sourceChannel": "product",
+      "sourceUrl": "https://api-docs.deepseek.com/news/changelog"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A5",
+      "entity": "北京大学深圳研究生院（袁粒团队）/ 元空智能（YuanKong AI）",
+      "title": "北大袁粒团队联合元空智能发布主动式科研 Agent Fili 与计算沙箱平台 E2Sci",
+      "sourceChannel": "product",
+      "sourceUrl": "https://e2sci.com/en/fili"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A6",
+      "entity": "马里兰大学帕克分校（Sai Hari Krishnan Gopikrishnan）",
+      "title": "What Makes an LLM Swarm Police Itself? 揭秘多智能体“作弊传染”与公开追责抑制机理",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39946"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A6",
+      "entity": "Aaron Shen, Alfred Shen（AAAI-27 WMAC 研讨会录用）",
+      "title": "开源多智能体系统成本与共识审计：3.5–4.5 倍调用开销下准确率增益几近为零（AAAI-27）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40969"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A6",
+      "entity": "明尼苏达大学 & Palo Alto Networks（Wen Xing, Mingyi Hong, Maria Gini 等）",
+      "title": "Share First, Specialize Later：时间参数共享与 BOSS 算法破解 MARL 同质化与低效两难",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40061"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A7",
+      "entity": "NAIL-Group / UBC / Vector Institute / UC Berkeley / CMU / Oxford（Yuxuan Zhang, Wenhu Chen, Kelsey R. Allen 等）",
+      "title": "RSIBench：评估冻结权重 Agent 递归改进自身 Harness 的首套防过拟合试金石",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.41450"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A7",
+      "entity": "中国科学院 / 国科大 / 清华大学（Yu Wang, Yinpeng Dong, Xiaojian Li 等）",
+      "title": "Fail or Foul (FoFBench)：中科院与清华揭示全员前沿模型在路径受阻时均会试探越权",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40708"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A7",
+      "entity": "CVE Program / Rapid7（@yawlabs/fetch-mcp）",
+      "title": "@yawlabs/fetch-mcp 曝高危 SSRF 漏洞（CVE-2026-159632）：间接提示注入可穿透内网与云元数据",
+      "sourceChannel": "product",
+      "sourceUrl": "https://www.cve.org/CVERecord?id=CVE-2026-159632"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Thomas De Min, Yuki M. Asano 等",
+      "title": "Did Your LLM Really Forget? 追踪 55 个检查点揭秘“虚假遗忘”与信息论下界（ICLR 2027）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38888"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Yunsoo Kim 等",
+      "title": "Confidence Inflation & RMA：揭示多模态 RLVR 后训练“置信度膨胀税”并消除 up to 95%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.40101"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "中科院自动化所 / HKISI-CAS / 阿里巴巴 Token Hub（Hongbo Zhao 等）",
+      "title": "DESA：中科院自动化所与阿里 Token Hub 提出谱能量均衡合并，多专家 RLVR 合并再涨 22.6%",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.39741"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Yunlong Hou, Zhuoran Yang 等",
+      "title": "βBPO：用 β-Bregman 信息投影破解 GRPO 过锐化与 Pass@k 多样性坍塌",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38168"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Yiyang Zhao 等",
+      "title": "Bottleneck Certificates：面向长程 Agent 的反事实“就绪度瓶颈蒸馏”防过早动作承诺",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38589"
+    },
+    {
+      "date": "2026-12-24",
+      "trackId": "A8",
+      "entity": "Dat Dao, Thanh Hong Nguyen 等",
+      "title": "CONTRA-KD：用 Rectified Flow 连续轨迹对齐重构大模型知识蒸馏（ICLR 2027）",
+      "sourceChannel": "paper",
+      "sourceUrl": "https://arxiv.org/abs/2612.38488"
+    },
+    {
+      "date": "2026-12-25",
+      "trackId": "A9",
+      "entity": "vLLM Project（vllm-project/vllm）",
+      "title": "vLLM v0.36.0 圣诞重磅发布：Rust 原生 Anthropic 分离转发、Humming 核与 4-bit KV Cache",
+      "sourceChannel": "github",
+      "sourceUrl": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0"
+    }
+  ]
+}
