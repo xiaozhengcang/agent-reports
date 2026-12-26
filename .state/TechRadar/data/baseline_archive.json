@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-26T00:13:58.916Z",
+  "updatedAt": "2026-12-26T08:59:39.930Z",
   "byDirection": {
     "s0::基础模型与推理": [
+      {
+        "id": "E42017eedbbcd",
+        "title": "Prime开源284B原生RLM模型",
+        "summary": "Prime Intellect 发布并基于 MIT 协议开源 INTELLECT-4（284B 总参/13B 激活 MoE，1M 上下文），基于 DeepSeek-V4-Flash-Base 完成全链路自研后训练。模型原生面向递归语言模型（RLM）与长程智能体任务，协同 Prime Agent 在持久化 Python 内核中调用工具并动态压缩上下文。",
+        "details": "团队同步开源 prime-rl、verifiers 与 Prime Agent 全栈；MXFP8 权重已于 12 月 19 日上线 OpenRouter，定价输入 $0.10/M、输出 $0.40/M。评测中 DeepSWE 1.1 达 58.0（基座 54.4），SWE-sweep 达 2.35（基座 0.47），ProgramBench 达 16.5（基座 6.5），Terminal-Bench 2.1 为 81.0。",
+        "impact": "在基线强调“跨框架 Harness 分差达 14.5 分”的基础上，进一步演进为“模型+Harness 协同后训练”原生 RLM 范式，并印证中国开源基座正成为全球二次强化学习研发的底层公共品；后续仍需观察其在真实企业复杂代码仓中的长程稳定性。",
+        "date": "2026-12-19",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://www.primeintellect.ai/blog/intellect-4",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "基础模型与推理",
+        "signalTag": "out_of_baseline"
+      },
       {
         "id": "E466bac566548",
         "title": "私募信贷收紧OpenAI芯片抵押贷款期限",
@@ -1419,6 +1433,20 @@
       }
     ],
     "s0::智能体与企业软件": [
+      {
+        "id": "Ec89bb96ad3fd",
+        "title": "谷歌云开源SpannerCG降半数开销",
+        "summary": "谷歌云于 12 月 19 日开源代码图谱索引与 MCP 工具 Spanner code graph（SpannerCG），针对大型微服务代码库中编程智能体反复检索文件的低效开销，将源代码图元数据私有化存储于 Spanner 并提供确定性图遍历导航。",
+        "details": "官方指出传统 grep/find 与全文件读取往往耗费智能体 40%–60% 轮次与 Token 预算；基准测试显示 SpannerCG 最高可削减 50% Token 消耗及最高 65% 工具调用，原生通过 MCP 协议适配 Claude Code、Google Antigravity 与 OpenAI Codex。",
+        "impact": "直接切中基线所示企业部署智能体的“推理成本悖论”与毛利率痛点，证实“确定性图数据库索引+MCP 协议”是压降单成功任务有效成本的高杠杆工程组件；但其在超大规模多语言遗留单仓中的图更新延迟与维护成本仍需实测。",
+        "date": "2026-12-19",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+        "status": "baseline",
+        "sectorId": "s0",
+        "directionName": "智能体与企业软件",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "E7661ad3e8f1d",
         "title": "Anthropic开放MCP图像返回并升级加密",
@@ -8641,6 +8669,20 @@
     ],
     "s7::基因编辑": [
       {
+        "id": "Ed3500203b179",
+        "title": "FDA启TrialBlazer 40年首修临床法规",
+        "summary": "美东 12 月 18 日（北京时间 19 日）FDA 宣布推进 HHS 旗下 Operation TrialBlazer 计划，提出自 1987 年以来首次重大临床试验法规体系重构，并从超 100 份申请中遴选 9 对申办方与合规研究机构试点快速 IND。",
+        "details": "试点覆盖小分子及细胞基因治疗（CGT）模态；监管评论 12 月 21 日指出，新拟议规则将基因编辑 IND 的质量评价细化为在靶效率、脱靶频率与染色体重排风险三项位点级量化指标。",
+        "impact": "一方面以快速 IND 提升美国首次人体试验效率以对标中国临床速度，另一方面将基因编辑脱靶及染色体重排标准大幅硬化，显著抬高临床前 CMC 分析质控壁垒。",
+        "date": "2026-12-19",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://www.fda.gov/news-events/press-announcements/fda-proposes-first-major-clinical-trial-regulatory-overhaul-40-years-advances-operation-trialblazer",
+        "status": "baseline",
+        "sectorId": "s7",
+        "directionName": "基因编辑",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E18b4ee176c21",
         "title": "尧唐生物体内编辑YOLT-203获土耳其确证性临床",
         "summary": "2026年12月18日，中国体内基因编辑领跑企业尧唐生物宣布其自主研发的 LNP 递送体内 CRISPR 药物 YOLT-203 注射液获得土耳其药监部门批准，正式进入原发性高草酸尿症 1 型（PH1）确证性临床研究。",
@@ -9449,6 +9491,20 @@
       }
     ],
     "s6::创新药与生物治疗": [
+      {
+        "id": "E6244aa711846",
+        "title": "信达生物15亿元收购浦合医药",
+        "summary": "12 月 20 日信达生物（01801.HK）公告全资收购苏州浦合医药 100% 股权，战略性补强精准肿瘤小分子研发能力与早期管线储备。",
+        "details": "交易现金对价 15 亿元人民币（约 2.24 亿美元），另附带与未来对外授权收入挂钩的或有对价；由此获得 RAS 组合及 PRMT5、MAT2A 等合成致死关键靶点资产。",
+        "impact": "凸显中国头部 Biopharma 向“大分子+精准小分子+ADC”多模态整合升级且境内并购退出趋活；早期合成致死靶点临床成药率与团队整合仍待检验。",
+        "date": "2026-12-20",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://finance.yahoo.com/healthcare/articles/innovent-announces-strategic-acquisition-puhe-000000806.html",
+        "status": "baseline",
+        "sectorId": "s6",
+        "directionName": "创新药与生物治疗",
+        "signalTag": "out_of_baseline"
+      },
       {
         "id": "E8bb666f49449",
         "title": "诺和诺德Glemway获FDA批准成首款GLP-1复方",
@@ -13244,6 +13300,20 @@
     ],
     "s4::自动驾驶": [
       {
+        "id": "E5cb269d08321",
+        "title": "韩国启3S战略拟实证3000辆智驾车",
+        "summary": "12 月 20 日，韩国国土交通部联合 14 家机构、企业及出租车劳资方签署共生协议，发布“3S”国家级自动驾驶战略，目标 2027 年完成无人自动驾驶技术攻关并自 2028 年分批转为 Robotaxi 商用。",
+        "details": "规划在光州部署 1,000 辆、其他实证城市追加 2,000 辆合计 3,000 辆自动驾驶车，目标 2029 年累计里程超 5 亿公里，同步修订保险与多车运维运营商制度并前置化解出租车劳资摩擦。",
+        "impact": "继美中之后韩国借国家级千辆级实证车队与劳资共生协议加快追赶；能否按期迈过 2027 年全无人门槛仍取决于技术突破、法规松绑及工会阻力。",
+        "date": "2026-12-20",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://www.cartvnews.com/news/articleView.html?idxno=703088",
+        "status": "baseline",
+        "sectorId": "s4",
+        "directionName": "自动驾驶",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "E6e9af9f98add",
         "title": "文远知行首款量产右舵Robotaxi下线",
         "summary": "2026年12月18日，自动驾驶企业文远知行（WeRide）宣布联合吉利远程研发的全球首款前装量产右舵 Robotaxi 正式下线，补齐进军全球主流右舵城市商业运营的车型拼图。",
@@ -14874,6 +14944,20 @@
     ],
     "s5::在轨制造与太空算力": [
       {
+        "id": "E483ce2549f46",
+        "title": "蓝箭控股蓝塔光传增资至2.42亿",
+        "summary": "据科创板日报/东方财富 12 月 19–20 日披露，蓝箭航天旗下激光通信子公司北京蓝塔光传完成工商变更并新增 18 家机构股东，蓝箭航天持股 20.68% 仍为第一大股东。",
+        "details": "注册资本由 1.61 亿元增至约 2.42 亿元（未披露融资额），引入 IDG、红杉中国、华创、金风科技与西安国资；2025 年营收为零、净亏 1.21 亿元，此前已发射光传 01–04 星并验证国内首次 400Gbps 星间激光通信。",
+        "impact": "印证国内一级资本正从高估值火箭本体外溢至千帆/GW 万星组网与未来太空算力刚需的星间激光链路载荷环节；但其目前尚未跨过批量盈利交付门槛。",
+        "date": "2026-12-20",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://finance.eastmoney.com/a/202612203959792259.html?jumph5=1",
+        "status": "baseline",
+        "sectorId": "s5",
+        "directionName": "在轨制造与太空算力",
+        "signalTag": "watchlist_hit"
+      },
+      {
         "id": "Ee6ff517babd5",
         "title": "Vantor联手SATIM将SAR自动AI接入Sentry",
         "summary": "2026年12月17日，空间情报企业 Vantor 宣布与雷达图像 AI 识别厂商 SATIM 达成战略合作，将合成孔径雷达（SAR）自动目标识别引擎深度集成至其 Sentry 空间感知与持续监测平台。",
@@ -16380,6 +16464,34 @@
       }
     ],
     "s11::新型水处理": [
+      {
+        "id": "Eb9c0b778dc22",
+        "title": "沙迦41万吨海淡完5亿美元融资",
+        "summary": "12 月 20 日沙特 Acwa 宣布阿联酋沙迦哈姆里亚独立反渗透海水淡化（IWP）项目完成融资交割，由 Acwa（45%）、SEWA 及伊藤忠合资开发，采用 BOO 模式及 30 年购水协议。",
+        "details": "融资总额约 5 亿美元（10 家银行参团）；采用 SWRO 工艺，日产淡水 41 万立方米（满足约 140 万人用水），配套 9,000 万加仑储水设施，已开工预计 2028Q4 投运。",
+        "impact": "衔接基线埃及与迪拜海淡大单，再度验证中东 SWRO 市政大标的可融资性与亚洲资本深度绑定；需跟踪电价配套与反渗透膜招采落标。",
+        "date": "2026-12-20",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://www.wedoany.com/shortnews/557895.html",
+        "status": "baseline",
+        "sectorId": "s11",
+        "directionName": "新型水处理",
+        "signalTag": "watchlist_hit"
+      },
+      {
+        "id": "Ec4f8fc3240a8",
+        "title": "Nature子刊揭PFAS热解瞬态中间体",
+        "summary": "据 ScienceDaily 12 月 20 日报道，NJIT 与密苏里大学团队在《Nature Communications》发表研究，利用原位火焰高分辨质谱首次系统捕获 PFAS 高温降解瞬态化学中间体。",
+        "details": "覆盖 PFCAs 与 PFSAs 碳链断裂路径，实验发现引入过氧化氢（H₂O₂）可改善部分热解销毁效率。",
+        "impact": "为压降工业级 PFAS 热销毁反应器能耗与副产物提供直接机理抓手；但过氧化氢辅助尚属实验早期，工业放大经济性待测。",
+        "date": "2026-12-20",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm",
+        "status": "baseline",
+        "sectorId": "s11",
+        "directionName": "新型水处理",
+        "signalTag": "breakthrough"
+      },
       {
         "id": "E774b85744665",
         "title": "TPL子公司获德州采出水冷冻脱盐+RO排放许可草案",
@@ -20699,6 +20811,20 @@
       }
     ],
     "s3::下一代风光发电": [
+      {
+        "id": "E967a84a6ebae",
+        "title": "普睿司曼获西班牙HVDC海缆开工许可",
+        "summary": "12 月 19 日，海缆龙头普睿司曼（Prysmian）宣布收到西班牙输电运营商 Red Eléctrica 签发的 Peninsula–Baleares 2 海底 HVDC 互联工程开工通知（NTP），连接西班牙本土电网与马略卡岛。",
+        "details": "据媒体报道该工程合同额达 7.47 亿美元，紧随普睿司曼上周接收 1.9 万吨级深海敷缆船（基线已录），巩固其超 170 亿欧元高压输电在手订单池。",
+        "impact": "印证欧洲跨海及岛屿 525kV 级 HVDC 电网互联高景气持续，高端海缆产线与敷缆船排期紧缺仍强支撑头部欧洲电缆商定价权。",
+        "date": "2026-12-19",
+        "capturedAt": "2026-12-26T08:59:39.930Z",
+        "sourceUrl": "https://renewablesnow.com/news/prysmian-gets-notice-to-proceed-on-hvdc-link-in-spain-1307095/",
+        "status": "baseline",
+        "sectorId": "s3",
+        "directionName": "下一代风光发电",
+        "signalTag": "watchlist_hit"
+      },
       {
         "id": "Ee52e99d2385f",
         "title": "普睿司曼接收1.9万吨级深海海缆敷设船",
