@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-25T23:36:30.755974Z",
+    "updatedAt": "2026-12-26T00:13:58.916Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,13 +17,13 @@
     }
   },
   "stats": {
-    "totalReports": 107,
-    "dynamicReports": 64,
+    "totalReports": 108,
+    "dynamicReports": 65,
     "industryResearchReports": 43,
     "latestDate": "2026-12-26",
     "bySource": {
+      "TechRadar": 29,
       "NasdaqAttribution": 8,
-      "TechRadar": 28,
       "InvestCompass": 16,
       "AgentPulse": 10,
       "ComputeWatch": 2,
@@ -77,6 +77,28 @@
   ],
   "reports": [
     {
+      "id": "TechRadar:全球产业突破预警_2026-12-26",
+      "source": "TechRadar",
+      "type": "daily",
+      "typeLabel": "日报",
+      "title": "全球产业突破预警 · 2026-12-26",
+      "summary": "12 月 25 日 08:00 至 12 月 26 日 08:00 重点：Claude Opus 5.6登顶DualEntry会计基准；美多州失业系统遭AI攻击致SSA切断数据接口；SpaceX 22万块GB300集群20天训3.6T模型",
+      "dateKey": "2026-12-26",
+      "generatedAt": "2026-12-26T00:13:58.916Z",
+      "sizeBytes": 193915,
+      "charCount": 43941,
+      "filename": "全球产业突破预警_2026-12-26.html",
+      "htmlPath": "TechRadar/data/reports/全球产业突破预警_2026-12-26.html",
+      "markdownPath": "TechRadar/data/reports/全球产业突破预警_2026-12-26.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-26.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-26.md",
+      "tags": [
+        "TechRadar",
+        "日报",
+        "2026-12"
+      ]
+    },
+    {
       "id": "NasdaqAttribution:美股日报_2026-12-26",
       "source": "NasdaqAttribution",
       "type": "nasdaq",
@@ -86,7 +108,7 @@
       "dateKey": "2026-12-26",
       "generatedAt": "2026-12-25T23:36:30.755974Z",
       "sizeBytes": 2204694,
-      "charCount": 32571,
+      "charCount": 32579,
       "filename": "美股日报_2026-12-26.html",
       "htmlPath": "NasdaqAttribution/reports/美股日报_2026-12-26.html",
       "markdownPath": "NasdaqAttribution/reports/美股日报_2026-12-26.md",
