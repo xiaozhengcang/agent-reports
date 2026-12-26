@@ -4,7 +4,7 @@
 
 - 站点主页：https://xiaozhengcang.github.io/agent-reports/
 - 最新报告日期：2026-12-26
-- 收录规模：共 110 份报告（动态追踪报告 67 份 + 全球产业深度基线研报 43 册）
+- 收录规模：共 111 份报告（动态追踪报告 68 份 + 全球产业深度基线研报 43 册）
 - Agent 读取建议：每份报告均提供纯文本 **Markdown (`.md`)** 版本（体积更小、无 CSS/JS/SVG 噪声）与完整交互式 **HTML (`.html`)** 版本；程序化筛选请直接读取 `catalog.json`。
 
 ## Machine-Readable Interfaces
@@ -157,3 +157,4 @@
 - [全球产业突破预警 · 2026-12-04 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-04.html): [TechRadar / 2026-12-04] 12 月 3 日 08:00 至 12 月 4 日 08:00 重点：剑桥科技拟15.2亿受让苏州鼎芯20%股权；巴西首场LRCAP储能拍卖批出8.69GWh；欧盟批德奥卢21.2亿欧元eSAF联合援助
 - [全球产业突破预警 · 2026-12-03 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-03.html): [TechRadar / 2026-12-03] 12 月 2 日 08:00 至 12 月 3 日 08:00 重点：HPE首批出货AMD Helios机架AI系统；默克完成113亿美元收购Bio-Techne；Archer完成收购波音旗下Wisk等三项业务
 - [全球产业突破预警 · 2026-12-02 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-02.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-02.html): [TechRadar / 2026-12-02] 12 月 1 日 08:00 至 12 月 2 日 08:00 重点：EC2 P7-VeraRubin实例全面可用；NRC向GLE颁发激光铀浓缩商业许可证；力箭一号遥十七首次海上机动发射成功
+- [全球上市公司研究月报 · 2026-12 (Markdown)](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E7%A0%94%E7%A9%B6%E6%9C%88%E6%8A%A5_2026-12.md) | [HTML](https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%B8%8A%E5%B8%82%E5%85%AC%E5%8F%B8%E7%A0%94%E7%A9%B6%E6%9C%88%E6%8A%A5_2026-12.html): [TechRadar / ] 2026 年 12 月披露；12 月 26 日编制 重点：Oracle Q2云增80%但FCF转负244亿；博通Q4营收增97%至354亿并授权200亿回购；泰瑞达披露机器人业务首次实现盈利
