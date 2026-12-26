@@ -4613,6 +4613,349 @@
       "handle": "elonmusk",
       "headline": "圣诞公开预言：数字超级智能将在 2027 年在几乎所有领域超越人类",
       "sourceUrl": "https://x.com/elonmusk/status/2136330436267622853"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Eugene Yan",
+      "handle": "eugeneyan",
+      "headline": "评测转向 pass^k 稳定性与复核总成本，告别单一总分幻觉",
+      "sourceUrl": "https://eugeneyan.com/speaking/neurips-2026"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Chamath Palihapitiya",
+      "handle": "chamath",
+      "headline": "星舰全回收加速轨道算力平价，美股下跌对 GDP 拖累远超叫停 AI 基建",
+      "sourceUrl": "https://research.socialcapital.com/p/spacex-recovers-entire-rocket"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "headline": "前沿训练真账单是推理机会成本：22 万张卡跑 20 天隐性代价达 12 亿美元",
+      "sourceUrl": "https://elonmuskarchive.org/posts/2136653194910367925"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Dylan Patel",
+      "handle": "dylan522p",
+      "headline": "Token 消费呈极端幂律分布：前 10% 用户占 58% 支出且周均破万刀",
+      "sourceUrl": "https://www.tradingview.com/news/binance_news:2216426d5094b:0-semianalysis-top-10-of-users-account-for-58-of-token-spending/"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Patrick Moorhead",
+      "handle": "PatrickMoorhead",
+      "headline": "美中 6 个月休战远不够供应链替代：磷化铟晶圆与稀土重建需数年",
+      "sourceUrl": "https://www.techmeme.com/261225/h1915"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Jason Wei",
+      "handle": "_jasonwei",
+      "headline": "GPT-6.3 OWE-Bench 85%，单轮耗 7.96 亿 Token",
+      "sourceUrl": "https://daily.dev/sources/_jasonwei"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Chamath Palihapitiya",
+      "handle": "chamath",
+      "headline": "前三季 79% 私募软件贷款遭减值，AI 替代正冲击 SaaS 偿债底座",
+      "sourceUrl": "https://substack.com/@chamath/note/c-422266119"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Song Han",
+      "handle": "SongHan_MIT",
+      "headline": "开源 nano-code2video：515 代理纯代码复现视频",
+      "sourceUrl": "https://digg.com/ai/i8h31p0p"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Bill Gurley",
+      "handle": "bgurley",
+      "headline": "向付费药企拉响“红色警报”：Anthropic 申请生物专利正与客户形成直接竞争",
+      "sourceUrl": "https://www.tikr.com/blog/if-youre-a-life-science-company-paying-anthropic-its-a-red-alert-per-gurley-its-patent-filings-could-cost-it-customers"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Jason Calacanis",
+      "handle": "Jason",
+      "headline": "开源占 OpenRouter 80% 流量，批禁训条款反竞争",
+      "sourceUrl": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Garry Tan",
+      "handle": "garrytan",
+      "headline": "编码蜂群并非越多越好：线程从 165 砍至 24 后产出持平而测试算力降 69%",
+      "sourceUrl": "https://darkfactory.dev/news/2026-12-24-extra-3"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Demis Hassabis",
+      "handle": "demishassabis",
+      "headline": "提议设立联邦监督的 FINRA 式 AI 自律机构，未过强制评测模型禁入美市场",
+      "sourceUrl": "https://www.tokenpost.com/news/regulation/82172"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "François Chollet",
+      "handle": "fchollet",
+      "headline": "GPT-6 提前打穿 ARC-AGI-3 满分，但原创新洞见仍是人类壁垒",
+      "sourceUrl": "https://qz.com/openai-gpt-6-astra-scores-100-arc-agi-3-benchmark-122426"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Citrini",
+      "handle": "Citrini7",
+      "headline": "2027 牛熊看 SpaceX 10 GW：吃下对华被砍算力",
+      "sourceUrl": "https://www.kucoin.com/news/flash/spacex-s-10-gw-ai-compute-capacity-to-decide-2027-ai-trading-outlook"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Garry Tan",
+      "handle": "garrytan",
+      "headline": "将 89 个定时代理切至 particle-1，后台推理成本降至原方案 1/15",
+      "sourceUrl": "https://tradersunion.com/news/market-voices/show/4860283-garry-tan-particle-cost/"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Gavin Baker",
+      "handle": "GavinSBaker",
+      "headline": "网安攻防不对称要求防御侧大模型“近乎免费”，开源基座赋能传统巨头自建",
+      "sourceUrl": "https://flaviocopes.com/jensen-huang-nvidia-open-models/"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Mert Mumtaz",
+      "handle": "mert",
+      "headline": "抗量子升级后加密自托管或比银行更安全：AI 专攻银行旧栈且 FDIC 免赔网攻",
+      "sourceUrl": "https://www.tokenpost.com/news/insights/82436"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Simon Willison",
+      "handle": "simonw",
+      "headline": "内部反思：Opus 5.6 最聪明却过度拘泥规则，成生产力最大绊脚石",
+      "sourceUrl": "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "David Ha",
+      "handle": "hardmaru",
+      "headline": "获日本 NEDO 立项加速 Sawara：用“智能体循环”从零预训练物理世界模型",
+      "sourceUrl": "https://sakana.ai/nedo-sawara/"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Dylan Patel",
+      "handle": "dylan522p",
+      "headline": "GLM-5.4 同源循环架构上线 AgentX，重塑内存容量与带宽比",
+      "sourceUrl": "https://inferencex.semianalysis.com/news/2026-12-25-glm-5-4-loop-transformer-agentx"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Dario Amodei",
+      "handle": "DarioAmodei",
+      "headline": "称强大 AI“在任何人手中都危险”，支持立法授权监管叫停高风险模型",
+      "sourceUrl": "https://unusualwhales.com/news/anthropic-amodei-ai-dangerous-in-anyones-hands-2026-12-25"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "George Hotz",
+      "handle": "realGeorgeHotz",
+      "headline": "痛批联邦监管提案是“求赐护城河”，期待数月内下载中国开源模型",
+      "sourceUrl": "https://www.techmeme.com/261224/h0710"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Adam Back",
+      "handle": "adam3us",
+      "headline": "无状态 SHRINCS 占 5,777 字节恐挤爆比特币区块",
+      "sourceUrl": "https://www.tokenpost.com/news/technology/82252"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Michael Parekh",
+      "handle": "mparekh",
+      "headline": "评 331-0 芯片法案与 EIM-1，重申 2027 瓶颈在电力",
+      "sourceUrl": "https://michaelparekh.substack.com/p/ai-a-chip-bill-yes-nvidias-nice-list"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Reid Hoffman",
+      "handle": "reidhoffman",
+      "headline": "警告“网安末日飓风”明年迎大考，吁中美就开源权重达成协议而非全面减速",
+      "sourceUrl": "https://www.newsmax.com/newsfront/reid-hoffman-linkedin-openai/2026/12/25/id/1280739/"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Vinod Khosla",
+      "handle": "vkhosla",
+      "headline": "预判 2035–2040 失业达 30%–50%，恐引反资本主义",
+      "sourceUrl": "https://www.forbes.com.au/news/billionaires/tech-billionaires-split-on-future-of-ai/"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Nic Carter",
+      "handle": "nic_carter",
+      "headline": "比对 Waystone 与 Hashstone，稳定币通道迈向制度化",
+      "sourceUrl": "https://castleisland.libsyn.com/weekly-roundup-122526-anthropics-cryptography-notes-waystone-vs-hashstone-kalshis-hedgers-that-werent-ep756"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Sergey Levine",
+      "handle": "svlevine",
+      "headline": "反驳机器人一比一抢饭碗：体力供给扩张催生新需求，2050 主流是专用嵌入式机械臂",
+      "sourceUrl": "https://www.youtube.com/watch?v=qJrJnNvm7Ak"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Patrick Collison",
+      "handle": "patrickc",
+      "headline": "实证智能体商业落地：个人代理早间自主采购 $10 OpenRouter 额度",
+      "sourceUrl": "https://finance.biggo.com/influencer/patrick-collison"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Carl Pei",
+      "handle": "getpeid",
+      "headline": "实测 $1,999 iPhone Duo：适配代理审阅但 Siri 掉队",
+      "sourceUrl": "https://www.youtube.com/watch?v=LbeQAMkuVd0"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Amjad Masad",
+      "handle": "amasad",
+      "headline": "Replit 遥测：近 30 天人均跑 440 代理，非研发逾 1/3",
+      "sourceUrl": "https://digg.com/ai/0zfj3pk0"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Vitalik Buterin",
+      "handle": "VitalikButerin",
+      "headline": "拆解 AI 跨语言双语回文诗漏洞：训练语料稀缺处智能水平出现断崖式滑坡",
+      "sourceUrl": "https://www.tradingview.com/news/binance_news:b474625b6094b:0-vitalik-says-ai-agents-struggle-with-cross-language-poetry/"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Dan Ives",
+      "handle": "DivesTech",
+      "headline": "出口管制致芯片与 EDA 股超跌，1 月云巨头指引成催化，首选微软",
+      "sourceUrl": "https://stocktwits.com/news-articles/markets/equity/dan-ives-calls-chip-selloff-overdone-relative-to-ai-buildout-strength-says-hyperscaler-capex-is-the-next-catalyst/cNdlBc2RaJM"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Jason Calacanis",
+      "handle": "Jason",
+      "headline": "世界模型推动自动驾驶迈向商品化，本地运行模型成苹果高内存设备新换机动力",
+      "sourceUrl": "https://podcasts.happyscribe.com/all-in-with-chamath-jason-sacks-friedberg/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Eric Bahn",
+      "handle": "ericbahn",
+      "headline": "自建 MCP 串联纪要与 CRM，低摩擦管理 724 家被投并预判招聘需求",
+      "sourceUrl": "https://www.youtube.com/shorts/awxtn8Br9Ug"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Adam Back",
+      "handle": "adam3us",
+      "headline": "批山寨币用复杂性扩攻击面，以 Logjam 先例论证 521-bit 曲线裕度足",
+      "sourceUrl": "https://www.odaily.news/zh-CN/newsflash/551261"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "David Ha",
+      "handle": "hardmaru",
+      "headline": "联手日本 NII 将开源模型接入 Fugu 多模型路由",
+      "sourceUrl": "https://sakana.ai/nii-press-release/"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Naval Ravikant",
+      "handle": "naval",
+      "headline": "AI 时代苹果并非真正硬件公司：无晶圆厂与自有制造，终将被数字奇点吞没",
+      "sourceUrl": "https://www.tokenpost.com/news/insights/82150"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Daniel Newman",
+      "handle": "danielnewmanUV",
+      "headline": "批特朗普签署芯片出口管制法案“纯属作秀”，警告无益于解决问题反致经济动荡",
+      "sourceUrl": "https://www.techmeme.com/261224/p21"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Gene Munster",
+      "handle": "munster_gene",
+      "headline": "荷兰禁售 Meta 智能眼镜财务冲击微乎其微，却是环境计算十年监管博弈序幕",
+      "sourceUrl": "https://www.techmeme.com/261224/p16"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Shaun Maguire",
+      "handle": "shaunmmaguire",
+      "headline": "美国能源部放行 Valar 核反应堆，预判 2027 美国核能板块高速扩张",
+      "sourceUrl": "https://nai500.com/blog/2026/12/weekly-market-recap-december-25-key-uranium-market-themes-for-2027/"
+    },
+    {
+      "date": "2026-12-25",
+      "author": "Haseeb Qureshi",
+      "handle": "hosseeb",
+      "headline": "反击联邦监管设想：应定向监管巨头“Big AI”以保护开源“Little AI”",
+      "sourceUrl": "https://news.bitcoin.com/opinion-and-analysis/all-i-want-for-christmas-is-a-bitcoin-bottom-week-in-review/"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Martin Casado",
+      "handle": "martin_casado",
+      "headline": "图形学与 3D 重回 CS 真正前沿，LLM 时代信息发现趋同“拜占庭将军问题”",
+      "sourceUrl": "https://finance.biggo.com/influencer/martin-casado"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Mustafa Suleyman",
+      "handle": "mustafasuleyman",
+      "headline": "闭源领先周期正急剧压缩：11 个月前的前沿模型如今已能在笔记本本地运行",
+      "sourceUrl": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo"
+    },
+    {
+      "date": "2026-12-26",
+      "author": "Tyler Cowen",
+      "handle": "tylercowen",
+      "headline": "CWT 300 期复盘：检视 2026 AI 预测与网安教训",
+      "sourceUrl": "https://marginalrevolution.com/marginalrevolution/2026/12/year-end-cwt-retrospective-with-the-excellent-jeff-holmes.html"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Dan Primack",
+      "handle": "danprimack",
+      "headline": "白宫立场急转：特朗普不顾贸易战风险表态签署 331-0 通过的芯片管制法案",
+      "sourceUrl": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Elon Musk",
+      "handle": "elonmusk",
+      "headline": "Cybercab 开启奥斯汀私人交付，工程团队瞄准 200 MPGe 极致能效",
+      "sourceUrl": "https://247wallst.com/investing/2026/12/25/tesla-fsd-is-mindblowing-says-elon-musk-who-also-floated-200-mpge-for-cybercab-tesla-has-jumped-8-in-a-week/"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Clem Delangue",
+      "handle": "ClementDelangue",
+      "headline": "隔空反讽闭源安全监管呼吁：嘴上说得越多的人，行动上做得最少",
+      "sourceUrl": "https://www.thestreet.com/technology/hugging-face-ceo-sends-openai-a-blunt-message"
+    },
+    {
+      "date": "2026-12-24",
+      "author": "Vinod Khosla",
+      "handle": "vkhosla",
+      "headline": "软件与知识全面商品化后，长期价值将向无法速成的资产、品牌与人性特质迁移",
+      "sourceUrl": "https://finance.biggo.com/influencer/vinod-khosla/dossier"
     }
   ]
 }
