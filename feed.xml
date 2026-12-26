@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-26T00:46:31.369398Z</updated>
+  <updated>2026-12-26T08:45:55.766749Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.html</id>
+    <title>ComputeWatch 周度算力与硬件监测 · 2026-12-26</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.md" title="Markdown 版本"/>
+    <updated>2026-12-26T08:45:55.766749Z</updated>
+    <published>2026-12-26T08:45:55.766749Z</published>
+    <category term="ComputeWatch" label="算力监测"/>
+    <summary type="text">本周研判：2027 算力预测温和下修（出货 -15 万张、上线率 -2pp），主线从“纯扩产”转向“合规重配 + 物理/融资兑现”；GPU 租赁盘口平稳分化，存储现货“DRAM 高位缓跌、NAND 腰斩去库”；Token 真实消耗高基数运行，商业化进入“招股书验真 + 按任务计费”阶段；上游监控池扩至 69/69 家，本周新捕获三大隐性…</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.html</id>
     <title>AgentPulse 每日技术突破雷达 · 2026-12-26</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T04:19:08.091779Z</published>
     <category term="AgentPulse" label="Agent 雷达"/>
     <summary type="text">今日背景导读：当 AI 智能体从“单兵聊天”迈向“万人协作与自主进化”。核心脉络：单前向“决策模型”崛起：用零输出概率分布取代慢速且易受注入的自回归审批；多 Agent 规模化迈入深水区：团队加速定律与“审批官僚摩擦”同时浮出水面；Coding Agent 竞合重构：独立插件承压并购，能力边界向安全红队与黑盒 QA 拓展</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html</id>
-    <title>InvestCompass 每日观点简报 · 2026-12-17</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/InvestCompass/reports/2026-12-17.md" title="Markdown 版本"/>
-    <updated>2026-12-17T02:39:30.065394Z</updated>
-    <published>2026-12-17T02:39:30.065394Z</published>
-    <category term="InvestCompass" label="观点简报"/>
-    <summary type="text">核心议题：智能流路由、上下文主权与 Agent 原生组织重构；推理 ASIC 延迟边界、GPU 云定价权与供应链重塑；前沿 AI 攻防不对称、安全红线与开源监管博弈；动作原生世界模型、科研验证瓶颈与抗量子升级。Stripe 斥资 75 亿美元收购 OpenRouter 与 Databricks 以 2,360 亿美元估值开源 Unity…</summary>
   </entry>
 </feed>

@@ -2,10 +2,25 @@
 
 > 自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。
 
-Updated: 2026-12-26 | Dynamic Reports: 66 | Industry Baseline Volumes: 43
+Updated: 2026-12-26 | Dynamic Reports: 67 | Industry Baseline Volumes: 43
 JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short Index: https://xiaozhengcang.github.io/agent-reports/llms.txt | Atom Feed: https://xiaozhengcang.github.io/agent-reports/feed.xml
 
 ## 1. Latest Highlights By Module
+
+### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-26
+- Date: 2026-12-26 | Type: 算力监测 | Chars: 21,933
+- Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.html
+- Summary: 本周研判：2027 算力预测温和下修（出货 -15 万张、上线率 -2pp），主线从“纯扩产”转向“合规重配 + 物理/融资兑现”；GPU 租赁盘口平稳分化，存储现货“DRAM 高位缓跌、NAND 腰斩去库”；Token 真实消耗高基数运行，商业化进入“招股书验真 + 按任务计费”阶段；上游监控池扩至 69/69 家，本周新捕获三大隐性…
+- Key Sections:
+  - 本周综合研判
+  - 一、算力建设发展趋势与 2027 产能预测修正
+  - 1.1 基准模型 vs. 事件修正后预测
+  - 1.2 近 7 天算力建设与供应链关键事件
+  - 晶圆产能与扩产预测（主要厂家 · 2024 Q4 – 2028 Q4）
+  - 二、最新硬件成交与租赁价格监测
+  - 周度价格走势折线图（以周为数据点）
+  - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
 
 ### AgentPulse — AgentPulse 每日技术突破雷达 · 2026-12-26
 - Date: 2026-12-26 | Type: Agent 雷达 | Chars: 28,429
@@ -67,22 +82,13 @@ JSON Catalog: https://xiaozhengcang.github.io/agent-reports/catalog.json | Short
   - 2. 高价值独立观点精选
   - 3. 反共识与观点分歧
 
-### ComputeWatch — ComputeWatch 周度算力与硬件监测 · 2026-12-20
-- Date: 2026-12-20 | Type: 算力监测 | Chars: 17,211
-- Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.md
-- HTML: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-20.html
-- Summary: 本周研判：2027 算力产能基准维持不变（暂无需定量修正）；GPU 租赁盘口对比 2025–2026 历史基准显著上台阶，B300 逐步放量收敛溢价；存储现货高位分化：消费级 NAND/DDR5 季节性回吐，HBM4 与企业级 CPU 维持强溢价；Token 产出与 Agent 商业化闭环：开源权重与编程 Agent 主导 86.4%…
-- Key Sections:
-  - 本周综合研判（Agent 深度解读）
-  - 一、算力建设发展趋势与 2027 产能预测修正
-  - 1.1 基准模型 vs. 事件修正后预测
-  - 1.2 近 7 天算力建设与供应链关键事件
-  - 晶圆产能与扩产预测（主要厂家 · 2024 Q4 – 2028 Q4）
-  - 二、最新硬件成交与租赁价格监测
-  - 周度价格走势折线图（以周为数据点）
-  - 2.1 GPU 算力实时租赁盘口（Vast.ai 公开 API，USD / GPU·时）
-
 ## 2. All Dynamic Reports Catalog
+
+### [2026-12-26] ComputeWatch 周度算力与硬件监测 · 2026-12-26
+- Source: ComputeWatch | Type: 算力监测 | Size: 355,986 B | Chars: 21,933
+- Markdown: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.md
+- HTML: https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.html
+- Summary: 本周研判：2027 算力预测温和下修（出货 -15 万张、上线率 -2pp），主线从“纯扩产”转向“合规重配 + 物理/融资兑现”；GPU 租赁盘口平稳分化，存储现货“DRAM 高位缓跌、NAND 腰斩去库”；Token 真实消耗高基数运行，商业化进入“招股书验真 + 按任务计费”阶段；上游监控池扩至 69/69 家，本周新捕获三大隐性…
 
 ### [2026-12-26] AgentPulse 每日技术突破雷达 · 2026-12-26
 - Source: AgentPulse | Type: Agent 雷达 | Size: 220,070 B | Chars: 28,429

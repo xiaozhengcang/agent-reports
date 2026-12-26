@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-26T00:46:31.369398Z",
+    "updatedAt": "2026-12-26T08:45:55.766749Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,16 +17,16 @@
     }
   },
   "stats": {
-    "totalReports": 109,
-    "dynamicReports": 66,
+    "totalReports": 110,
+    "dynamicReports": 67,
     "industryResearchReports": 43,
     "latestDate": "2026-12-26",
     "bySource": {
+      "ComputeWatch": 3,
       "AgentPulse": 11,
       "TechRadar": 29,
       "NasdaqAttribution": 8,
       "InvestCompass": 16,
-      "ComputeWatch": 2,
       "IndustryResearch": 43
     }
   },
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "ComputeWatch:2026-12-26",
+      "source": "ComputeWatch",
+      "type": "compute",
+      "typeLabel": "算力监测",
+      "title": "ComputeWatch 周度算力与硬件监测 · 2026-12-26",
+      "summary": "本周研判：2027 算力预测温和下修（出货 -15 万张、上线率 -2pp），主线从“纯扩产”转向“合规重配 + 物理/融资兑现”；GPU 租赁盘口平稳分化，存储现货“DRAM 高位缓跌、NAND 腰斩去库”；Token 真实消耗高基数运行，商业化进入“招股书验真 + 按任务计费”阶段；上游监控池扩至 69/69 家，本周新捕获三大隐性…",
+      "dateKey": "2026-12-26",
+      "generatedAt": "2026-12-26T08:45:55.766749Z",
+      "sizeBytes": 355986,
+      "charCount": 21933,
+      "filename": "2026-12-26.html",
+      "htmlPath": "ComputeWatch/reports/2026-12-26.html",
+      "markdownPath": "ComputeWatch/reports/2026-12-26.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/ComputeWatch/reports/2026-12-26.md",
+      "tags": [
+        "ComputeWatch",
+        "算力监测",
+        "2026-12"
+      ]
+    },
     {
       "id": "AgentPulse:2026-12-26",
       "source": "AgentPulse",
