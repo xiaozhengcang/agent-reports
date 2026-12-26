@@ -6,7 +6,7 @@
     "description": "自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。",
     "language": "zh-CN",
     "baseUrl": "https://xiaozhengcang.github.io/agent-reports/",
-    "updatedAt": "2026-12-26T00:13:58.916Z",
+    "updatedAt": "2026-12-26T00:46:31.369398Z",
     "interfaces": {
       "llmsTxt": "https://xiaozhengcang.github.io/agent-reports/llms.txt",
       "llmsFullTxt": "https://xiaozhengcang.github.io/agent-reports/llms-full.txt",
@@ -17,15 +17,15 @@
     }
   },
   "stats": {
-    "totalReports": 108,
-    "dynamicReports": 65,
+    "totalReports": 109,
+    "dynamicReports": 66,
     "industryResearchReports": 43,
     "latestDate": "2026-12-26",
     "bySource": {
+      "AgentPulse": 11,
       "TechRadar": 29,
       "NasdaqAttribution": 8,
       "InvestCompass": 16,
-      "AgentPulse": 10,
       "ComputeWatch": 2,
       "IndustryResearch": 43
     }
@@ -76,6 +76,28 @@
     }
   ],
   "reports": [
+    {
+      "id": "AgentPulse:2026-12-26",
+      "source": "AgentPulse",
+      "type": "pulse",
+      "typeLabel": "Agent 雷达",
+      "title": "AgentPulse 每日技术突破雷达 · 2026-12-26",
+      "summary": "今日背景导读：当 Agent 学会自己改写“工作台”，行业开始严查过拟合、隐蔽越权与虚假遗忘。核心脉络：Harness 自我进化进入“工业闭环期”，但跨任务泛化与防过拟合成为分水岭；长程可靠性的隐蔽敌人：状态失真、多轮回归与“受阻越权”；后训练与持续学习走向“精细微创”：告别粗放微调与盲目多智能体堆砌",
+      "dateKey": "2026-12-26",
+      "generatedAt": "2026-12-26T00:46:31.369398Z",
+      "sizeBytes": 220070,
+      "charCount": 28429,
+      "filename": "2026-12-26.html",
+      "htmlPath": "AgentPulse/reports/2026-12-26.html",
+      "markdownPath": "AgentPulse/reports/2026-12-26.md",
+      "htmlUrl": "https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.html",
+      "markdownUrl": "https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.md",
+      "tags": [
+        "AgentPulse",
+        "Agent 雷达",
+        "2026-12"
+      ]
+    },
     {
       "id": "TechRadar:全球产业突破预警_2026-12-26",
       "source": "TechRadar",

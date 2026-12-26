@@ -5,8 +5,18 @@
   <subtitle>自动化多 Agent 全球前沿产业与投资研究报告门户，汇集 TechRadar 全球产业突破预警与周报、IndustryResearch 15 大行业 43 册深度基线研报、InvestCompass 顶级 VC 与创始人每日观点简报、AgentPulse 每日 Agent 技术突破雷达、ComputeWatch 周度算力全产业链监测与 NasdaqAttribution 美股日报。提供完整 HTML 与纯 Markdown 双格式、JSON 目录、Atom 订阅及 llms.txt 索引。</subtitle>
   <link rel="self" type="application/atom+xml" href="https://xiaozhengcang.github.io/agent-reports/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/"/>
-  <updated>2026-12-26T00:13:58.916Z</updated>
+  <updated>2026-12-26T00:46:31.369398Z</updated>
   <author><name>Agents Research Automation</name></author>
+  <entry>
+    <id>https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.html</id>
+    <title>AgentPulse 每日技术突破雷达 · 2026-12-26</title>
+    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.html"/>
+    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/AgentPulse/reports/2026-12-26.md" title="Markdown 版本"/>
+    <updated>2026-12-26T00:46:31.369398Z</updated>
+    <published>2026-12-26T00:46:31.369398Z</published>
+    <category term="AgentPulse" label="Agent 雷达"/>
+    <summary type="text">今日背景导读：当 Agent 学会自己改写“工作台”，行业开始严查过拟合、隐蔽越权与虚假遗忘。核心脉络：Harness 自我进化进入“工业闭环期”，但跨任务泛化与防过拟合成为分水岭；长程可靠性的隐蔽敌人：状态失真、多轮回归与“受阻越权”；后训练与持续学习走向“精细微创”：告别粗放微调与盲目多智能体堆砌</summary>
+  </entry>
   <entry>
     <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-26.html</id>
     <title>全球产业突破预警 · 2026-12-26</title>
@@ -396,15 +406,5 @@
     <published>2026-12-17T02:39:30.065394Z</published>
     <category term="InvestCompass" label="观点简报"/>
     <summary type="text">核心议题：智能流路由、上下文主权与 Agent 原生组织重构；推理 ASIC 延迟边界、GPU 云定价权与供应链重塑；前沿 AI 攻防不对称、安全红线与开源监管博弈；动作原生世界模型、科研验证瓶颈与抗量子升级。Stripe 斥资 75 亿美元收购 OpenRouter 与 Databricks 以 2,360 亿美元估值开源 Unity…</summary>
-  </entry>
-  <entry>
-    <id>https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html</id>
-    <title>全球产业突破预警 · 2026-12-17</title>
-    <link rel="alternate" type="text/html" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.html"/>
-    <link rel="alternate" type="text/markdown" href="https://xiaozhengcang.github.io/agent-reports/TechRadar/data/reports/%E5%85%A8%E7%90%83%E4%BA%A7%E4%B8%9A%E7%AA%81%E7%A0%B4%E9%A2%84%E8%AD%A6_2026-12-17.md" title="Markdown 版本"/>
-    <updated>2026-12-17T00:17:56.853Z</updated>
-    <published>2026-12-17T00:17:56.853Z</published>
-    <category term="TechRadar" label="日报"/>
-    <summary type="text">12 月 16 日 08:00 至 12 月 17 日 08:00 重点：Pi完成超15亿融资估值206亿并发π1；字节发Seed 2.2 Turbo并披露ARR超500亿；三星在美追加960亿美元建3座2nm以下厂</summary>
   </entry>
 </feed>
